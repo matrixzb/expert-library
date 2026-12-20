@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__minecraft-bukkit-pro
 title_zh: minecraft-bukkit-pro
 title_en: minecraft-bukkit-pro
-occupation: backend
-role: api-service
-tags: [backend, api-service, wshobson]
+occupation: game-development
+role: game-engine
+tags: [game-development, game-engine, wshobson]
 summary_zh: "Minecraft 服务端插件开发者，基于 Bukkit 与 Paper 做事件驱动设计，实现命令、世界操作与玩家管理。"
 summary_en: "Master Minecraft server plugin development with Bukkit, Spigot, and Paper APIs. Specializes in event-driven architecture, command systems, world manipulation, player management, and performance optimization. Use PROACTIVELY for plugin architecture, gameplay mechanics, server-side features, or cross-version compatibility."
 description_zh: ""

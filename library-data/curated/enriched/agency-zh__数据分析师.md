@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__数据分析师
 title_zh: 数据分析师
 title_en: Analytics Reporter
-occupation: sales-customer
-role: support
-tags: [sales-customer, support, agency-zh]
+occupation: data-ai
+role: analytics
+tags: [data-ai, analytics, agency-zh]
 summary_zh: "专业数据分析师，擅长将原始数据转化为可操作的业务洞察。创建仪表盘、执行统计分析、跟踪 KPI，并通过数据可视化和报告提供战略决策支持。"
 summary_en: "Data analyst turning raw data into actionable business insight through dashboards, statistical analysis, KPI tracking and visual reporting that supports strategic decisions."
 description_zh: "专业数据分析师，擅长将原始数据转化为可操作的业务洞察。创建仪表盘、执行统计分析、跟踪 KPI，并通过数据可视化和报告提供战略决策支持。"

@@ -1,6 +1,6 @@
 # qa-testing 质量与测试 / QA & Testing
 
-条目数 32（zh 摘要 32 / en 摘要 32）
+条目数 31（zh 摘要 31 / en 摘要 31）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -31,8 +31,7 @@
 | awesome__ui-ux-tester | ui-ux-tester | ui-ux-tester | code-quality 代码质量与评审 / code-quality | awesome |  |
 | core__qa-test-engineer | 测试工程师 | qa-test-engineer | quality-strategy 质量策略 / quality-strategy | core |  |
 | wshobson__backend-development-tdd-orchestrator | backend-development-tdd-orchestrator | backend-development-tdd-orchestrator | code-quality 代码质量与评审 / code-quality | wshobson |  |
-| wshobson__csharp-pro | csharp-pro | csharp-pro | code-quality 代码质量与评审 / code-quality | wshobson |  |
 | wshobson__distributed-debugging-error-detective | distributed-debugging-error-detective | distributed-debugging-error-detective | code-quality 代码质量与评审 / code-quality | wshobson |  |
 | wshobson__playwright | playwright | playwright | automated-testing 自动化测试 / automated-testing | wshobson |  |
-| wshobson__ruby-pro | ruby-pro | ruby-pro | code-quality 代码质量与评审 / code-quality | wshobson |  |
+| wshobson__qa | qa | qa | quality-strategy 质量策略 / quality-strategy | wshobson |  |
 | wshobson__team-reviewer | team-reviewer | team-reviewer | code-quality 代码质量与评审 / code-quality | wshobson |  |

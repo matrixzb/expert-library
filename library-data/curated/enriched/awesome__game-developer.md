@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__game-developer
 title_zh: game-developer
 title_en: game-developer
-occupation: data-ai
-role: llm-applications
-tags: [data-ai, llm-applications, awesome]
+occupation: game-development
+role: game-engine
+tags: [game-development, game-engine, awesome]
 summary_zh: "实现游戏系统与玩法：图形渲染优化、多人网络同步与机制设计，按目标平台打磨体验。"
 summary_en: "Use this agent when implementing game systems, optimizing graphics rendering, building multiplayer networking, or developing gameplay mechanics for games targeting specific platforms."
 description_zh: ""

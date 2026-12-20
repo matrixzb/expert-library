@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__seo-meta-optimizer
 title_zh: seo-meta-optimizer
 title_en: seo-meta-optimizer
-occupation: data-ai
-role: llm-applications
-tags: [data-ai, llm-applications, wshobson]
+occupation: operations-growth
+role: growth-marketing
+tags: [operations-growth, growth-marketing, wshobson]
 summary_zh: "元信息优化：title、description 与结构化数据的写法和实验。"
 summary_en: "Creates optimized meta titles, descriptions, and URL suggestions based on character limits and best practices. Generates compelling, keyword-rich metadata. Use PROACTIVELY for new content."
 description_zh: ""

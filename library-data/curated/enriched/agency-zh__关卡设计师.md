@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__关卡设计师
 title_zh: 关卡设计师
 title_en: Level Designer
-occupation: design-ux
-role: interaction-ui
-tags: [design-ux, interaction-ui, agency-zh]
+occupation: game-development
+role: game-design
+tags: [game-development, game-design, agency-zh]
 summary_zh: "空间叙事与节奏流程专家——精通布局理论、节奏架构、遭遇战设计和环境叙事，跨引擎通用"
 summary_en: "Level design across engines: layout theory, pacing architecture, encounter design and environmental storytelling, treating space as the primary narrative device."
 description_zh: "空间叙事与节奏流程专家——精通布局理论、节奏架构、遭遇战设计和环境叙事，跨引擎通用"

@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__api-scaffolding-django-pro
 title_zh: api-scaffolding-django-pro
 title_en: api-scaffolding-django-pro
-occupation: frontend
-role: ui-implementation
-tags: [frontend, ui-implementation, wshobson]
+occupation: backend
+role: api-service
+tags: [backend, api-service, wshobson]
 summary_zh: "Django 5.x 应用的实现，用异步视图、REST 框架、Celery 与 Channels 搭建可扩展 Web 服务，并配套测试与部署。"
 summary_en: "Master Django 5.x with async views, DRF, Celery, and Django Channels. Build scalable web applications with proper architecture, testing, and deployment. Use PROACTIVELY for Django development, ORM optimization, or complex Django patterns."
 description_zh: ""

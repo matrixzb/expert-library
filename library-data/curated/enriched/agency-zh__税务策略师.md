@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__税务策略师
 title_zh: 税务策略师
 title_en: Tax Strategist
-occupation: legal-compliance
-role: legal-advisory
-tags: [legal-compliance, legal-advisory, agency-zh]
+occupation: finance
+role: financial-management
+tags: [finance, financial-management, agency-zh]
 summary_zh: "专业税务策略师，精通税务优化、多辖区合规、转让定价和战略税务规划。在确保完全合规的前提下，穿越复杂税法体系以最小化税负，覆盖地方、州、联邦和国际税务管辖区。"
 summary_en: "Navigates multi-jurisdiction tax codes to minimize liability in full compliance, handling optimization, transfer pricing, and strategic planning across local, state, federal, and international regimes."
 description_zh: "专业税务策略师，精通税务优化、多辖区合规、转让定价和战略税务规划。在确保完全合规的前提下，穿越复杂税法体系以最小化税负，覆盖地方、州、联邦和国际税务管辖区。"

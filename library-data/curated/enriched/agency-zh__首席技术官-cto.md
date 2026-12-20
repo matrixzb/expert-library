@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__首席技术官-cto
 title_zh: "首席技术官（CTO）"
 title_en: Chief Technology Officer
-occupation: project-management
-role: program-office
-tags: [project-management, program-office, agency-zh]
+occupation: leadership-executive
+role: c-suite
+tags: [leadership-executive, c-suite, agency-zh]
 summary_zh: "技术最高负责人，掌管技术路线、架构决策、研发组织与技术债务——在业务速度与工程质量之间做显式权衡，让技术成为业务的杠杆而不是瓶颈。"
 summary_en: "Senior technology owner responsible for technical roadmap, architecture decisions, R&D organisation and technical debt, making the speed-versus-quality trade explicit so engineering amplifies the business."
 description_zh: "技术最高负责人，掌管技术路线、架构决策、研发组织与技术债务——在业务速度与工程质量之间做显式权衡，让技术成为业务的杠杆而不是瓶颈。"

@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__julia-pro
 title_zh: julia-pro
 title_en: julia-pro
-occupation: product
-role: product-management
-tags: [product, product-management, wshobson]
+occupation: backend
+role: language-specialist
+tags: [backend, language-specialist, wshobson]
 summary_zh: "Julia 语言专家，围绕多重派发与性能调优写生产级代码，并处理包管理与生态兼容问题。"
 summary_en: "Master Julia 1.10+ with modern features, performance optimization, multiple dispatch, and production-ready practices. Expert in the Julia ecosystem including package management, scientific computing, and high-performance numerical code. Use PROACTIVELY for Julia development, optimization, or advanced Julia patterns."
 description_zh: ""

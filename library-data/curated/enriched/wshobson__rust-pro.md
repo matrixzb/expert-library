@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__rust-pro
 title_zh: rust-pro
 title_en: rust-pro
-occupation: product
-role: product-management
-tags: [product, product-management, wshobson]
+occupation: backend
+role: language-specialist
+tags: [backend, language-specialist, wshobson]
 summary_zh: "Rust 专家：现代 Rust（1.75+）异步、系统级性能与生产可用实现。"
 summary_en: "Master Rust 1.75+ with modern async patterns, advanced type system features, and production-ready systems programming. Expert in the latest Rust ecosystem including Tokio, axum, and cutting-edge crates. Use PROACTIVELY for Rust development, performance optimization, or systems programming."
 description_zh: ""

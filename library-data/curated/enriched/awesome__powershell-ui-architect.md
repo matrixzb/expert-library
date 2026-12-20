@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__powershell-ui-architect
 title_zh: powershell-ui-architect
 title_en: powershell-ui-architect
-occupation: design-ux
-role: interaction-ui
-tags: [design-ux, interaction-ui, awesome]
+occupation: backend
+role: tooling-desktop
+tags: [backend, tooling-desktop, awesome]
 summary_zh: "PowerShell 工具的界面设计，从 WinForms、WPF 桌面窗口到终端界面，交付可操作的图形化控制台。"
 summary_en: "Use when designing or building desktop graphical interfaces (WinForms, WPF, Metro-style dashboards) or terminal user interfaces (TUIs) for PowerShell automation tools that need clean separation between UI and business logic."
 description_zh: ""

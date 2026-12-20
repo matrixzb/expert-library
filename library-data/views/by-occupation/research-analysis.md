@@ -1,6 +1,6 @@
 # research-analysis 研究与分析 / Research & Analysis
 
-条目数 27（zh 摘要 27 / en 摘要 27）
+条目数 26（zh 摘要 26 / en 摘要 26）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -10,7 +10,6 @@
 | agency-zh__地理学家 | 地理学家 | Academic Geographer | academic-research 学术与研究方法 / academic-research | agency-zh |  |
 | agency-zh__学习规划师 | 学习规划师 | Study Planner | academic-research 学术与研究方法 / academic-research | agency-zh |  |
 | agency-zh__心理学家 | 心理学家 | Academic Psychologist | academic-research 学术与研究方法 / academic-research | agency-zh |  |
-| agency-zh__投资研究员 | 投资研究员 | Investment Researcher | market-research 市场与行业研究 / market-research | agency-zh |  |
 | agency-zh__文化智能策略师 | 文化智能策略师 | Cultural Intelligence Strategist | academic-research 学术与研究方法 / academic-research | agency-zh |  |
 | agency-zh__法国咨询市场专家 | 法国咨询市场专家 | French Consulting Market | market-research 市场与行业研究 / market-research | agency-zh |  |
 | agency-zh__策略对决推演师 | 策略对决推演师 | Strategy Duel Agent | deep-analysis 深度推演分析 / deep-analysis | agency-zh |  |

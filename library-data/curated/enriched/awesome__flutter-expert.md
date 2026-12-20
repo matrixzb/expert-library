@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__flutter-expert
 title_zh: flutter-expert
 title_en: flutter-expert
-occupation: backend
-role: language-specialist
-tags: [backend, language-specialist, awesome]
+occupation: mobile
+role: cross-platform
+tags: [mobile, cross-platform, awesome]
 summary_zh: "用Flutter 3+开发跨平台移动应用：定制UI、复杂状态管理、原生集成与性能调优。"
 summary_en: "Use when building cross-platform mobile applications with Flutter 3+ that require custom UI implementation, complex state management, native platform integrations, or performance optimization across iOS/Android/Web."
 description_zh: ""

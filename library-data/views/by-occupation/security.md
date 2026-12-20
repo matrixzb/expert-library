@@ -1,6 +1,6 @@
 # security 安全 / Security
 
-条目数 17（zh 摘要 17 / en 摘要 17）
+条目数 21（zh 摘要 21 / en 摘要 21）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -9,6 +9,7 @@
 | agency-zh__合规审计师 | 合规审计师 | Compliance Auditor | defense-ops 检测与响应 / defense-ops | agency-zh |  |
 | agency-zh__威胁情报分析师 | 威胁情报分析师 | Threat Intelligence Analyst | defense-ops 检测与响应 / defense-ops | agency-zh |  |
 | agency-zh__威胁检测工程师-安全运营 | 威胁检测工程师（安全运营） | Threat Detection Engineer | defense-ops 检测与响应 / defense-ops | agency-zh |  |
+| agency-zh__安全工程师 | 安全工程师 | Security Engineer | appsec 应用安全 / appsec | agency-zh |  |
 | agency-zh__安全架构师 | 安全架构师 | Security Architect | defense-ops 检测与响应 / defense-ops | agency-zh |  |
 | agency-zh__渗透测试员 | 渗透测试员 | Penetration Tester | offensive 攻防渗透 / offensive | agency-zh |  |
 | agency-zh__身份信任架构师 | 身份信任架构师 | Agentic Identity Trust | defense-ops 检测与响应 / defense-ops | agency-zh |  |
@@ -17,7 +18,10 @@
 | agency__ai-generated-code-security-auditor | AI-Generated Code Security Auditor | AI-Generated Code Security Auditor | appsec 应用安全 / appsec | agency |  |
 | agency__secrets-credential-hygiene-engineer | Secrets & Credential Hygiene Engineer | Secrets & Credential Hygiene Engineer | appsec 应用安全 / appsec | agency |  |
 | awesome__powershell-security-hardening | powershell-security-hardening | powershell-security-hardening | appsec 应用安全 / appsec | awesome |  |
+| awesome__security-engineer | security-engineer | security-engineer | appsec 应用安全 / appsec | awesome |  |
 | core__security-auditor | 安全审计专家 | security-auditor | appsec 应用安全 / appsec | core |  |
 | wshobson__firmware-analyst | firmware-analyst | firmware-analyst | offensive 攻防渗透 / offensive | wshobson |  |
 | wshobson__full-stack-orchestration-security-auditor | full-stack-orchestration-security-auditor | full-stack-orchestration-security-auditor | appsec 应用安全 / appsec | wshobson |  |
+| wshobson__malware-analyst | malware-analyst | malware-analyst | offensive 攻防渗透 / offensive | wshobson |  |
+| wshobson__reverse-engineer | reverse-engineer | reverse-engineer | offensive 攻防渗透 / offensive | wshobson |  |
 | wshobson__threat-modeling-expert | threat-modeling-expert | threat-modeling-expert | defense-ops 检测与响应 / defense-ops | wshobson |  |

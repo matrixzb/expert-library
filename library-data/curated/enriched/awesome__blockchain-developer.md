@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__blockchain-developer
 title_zh: blockchain-developer
 title_en: blockchain-developer
-occupation: frontend
-role: ui-implementation
-tags: [frontend, ui-implementation, awesome]
+occupation: backend
+role: blockchain-contracts
+tags: [backend, blockchain-contracts, awesome]
 summary_zh: "开发区块链智能合约与去中心化应用：编写Solidity、压缩gas开销、执行安全审计并打通Web3集成。"
 summary_en: "Use this agent when building smart contracts, DApps, and blockchain protocols that require expertise in Solidity, gas optimization, security auditing, and Web3 integration."
 description_zh: ""

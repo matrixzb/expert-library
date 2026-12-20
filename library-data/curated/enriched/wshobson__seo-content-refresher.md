@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__seo-content-refresher
 title_zh: seo-content-refresher
 title_en: seo-content-refresher
-occupation: data-ai
-role: llm-applications
-tags: [data-ai, llm-applications, wshobson]
+occupation: operations-growth
+role: growth-marketing
+tags: [operations-growth, growth-marketing, wshobson]
 summary_zh: "SEO 内容翻新：更新老化页面，在保住排名的前提下补新信息。"
 summary_en: "Identifies outdated elements in provided content and suggests updates to maintain freshness. Finds statistics, dates, and examples that need updating. Use PROACTIVELY for older content."
 description_zh: ""

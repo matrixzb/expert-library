@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__haskell-pro
 title_zh: haskell-pro
 title_en: haskell-pro
-occupation: design-ux
-role: interaction-ui
-tags: [design-ux, interaction-ui, wshobson]
+occupation: backend
+role: language-specialist
+tags: [backend, language-specialist, wshobson]
 summary_zh: "Haskell 工程师，用高级类型系统与纯函数式设计保证可靠性，处理类型级编程与并发问题。"
 summary_en: "Expert Haskell engineer specializing in advanced type systems, pure functional design, and high-reliability software. Use PROACTIVELY for type-level programming, concurrency, and architecture guidance."
 description_zh: ""

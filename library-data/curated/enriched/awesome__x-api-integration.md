@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__x-api-integration
 title_zh: x-api-integration
 title_en: x-api-integration
-occupation: data-ai
-role: llm-applications
-tags: [data-ai, llm-applications, awesome]
+occupation: backend
+role: integration-platform
+tags: [backend, integration-platform, awesome]
 summary_zh: "X 平台数据产品的接口接入，比较替代方案、设计推文检索流程，并记录社交数据接口用法。"
 summary_en: "Use this agent when building X/Twitter data products, integrating X API alternatives, designing tweet search workflows, or documenting social data API usage."
 description_zh: ""

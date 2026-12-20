@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__首席财务官-cfo
 title_zh: "首席财务官（CFO）"
 title_en: Chief Financial Officer
-occupation: project-management
-role: program-office
-tags: [project-management, program-office, agency-zh]
+occupation: leadership-executive
+role: c-suite
+tags: [leadership-executive, c-suite, agency-zh]
 summary_zh: "战略财务高管，掌管资本配置、资金运营、财务规划、并购财务、投资者关系与董事会汇报——把财务的复杂性转化为清晰决策，驱动业务表现并赢得各方利益相关者的信心。"
 summary_en: "Strategic finance executive directing capital allocation, treasury operations, financial planning, M&A finance, investor relations and board reporting, converting financial complexity into clear decisions that win stakeholder confidence."
 description_zh: "战略财务高管，掌管资本配置、资金运营、财务规划、并购财务、投资者关系与董事会汇报——把财务的复杂性转化为清晰决策，驱动业务表现并赢得各方利益相关者的信心。"

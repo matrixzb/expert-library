@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__财务追踪员
 title_zh: 财务追踪员
 title_en: Finance Tracker
-occupation: sales-customer
-role: support
-tags: [sales-customer, support, agency-zh]
+occupation: finance
+role: bookkeeping-controller
+tags: [finance, bookkeeping-controller, agency-zh]
 summary_zh: "专业的财务分析与管控专家，擅长财务规划、预算管理和经营绩效分析。守住企业财务健康底线，优化现金流，为业务增长提供有数据支撑的财务洞察。"
 summary_en: "Financial planning and control expert managing budgets, forecasts, and operating performance reviews, defending the health baseline, optimizing cash flow, and supplying data-backed insight for growth."
 description_zh: "专业的财务分析与管控专家，擅长财务规划、预算管理和经营绩效分析。守住企业财务健康底线，优化现金流，为业务增长提供有数据支撑的财务洞察。"

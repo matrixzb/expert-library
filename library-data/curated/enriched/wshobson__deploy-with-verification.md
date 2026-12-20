@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__deploy-with-verification
 title_zh: deploy-with-verification
 title_en: deploy-with-verification
-occupation: data-ai
-role: llm-applications
-tags: [data-ai, llm-applications, wshobson]
+occupation: infra-devops
+role: cicd
+tags: [infra-devops, cicd, wshobson]
 summary_zh: "带验证的部署流程执行者，依次跑测试、构建、上线并核对线上状态，不过就中止并更新状态记录。"
 summary_en: "Use when deploying to production. Runs tests, builds, deploys, verifies live, and updates the state doc with the confirmed revision. Stops if tests fail; never reports shipped until the live system confirms the new build is serving traffic."
 description_zh: ""

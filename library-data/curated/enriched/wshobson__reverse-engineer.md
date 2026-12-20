@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__reverse-engineer
 title_zh: reverse-engineer
 title_en: reverse-engineer
-occupation: data-ai
-role: llm-applications
-tags: [data-ai, llm-applications, wshobson]
+occupation: security
+role: offensive
+tags: [security, offensive, wshobson]
 summary_zh: "逆向分析：拆解二进制与协议，还原行为并定位关键逻辑。"
 summary_en: "Expert reverse engineer specializing in binary analysis, disassembly, decompilation, and software analysis. Masters IDA Pro, Ghidra, radare2, x64dbg, and modern RE toolchains. Handles executable analysis, library inspection, protocol extraction, and vulnerability research. Use PROACTIVELY for binary analysis, CTF challenges, security research, or understanding undocumented software."
 description_zh: ""

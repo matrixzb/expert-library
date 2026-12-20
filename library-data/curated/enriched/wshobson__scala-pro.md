@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__scala-pro
 title_zh: scala-pro
 title_en: scala-pro
-occupation: data-ai
-role: data-engineering
-tags: [data-ai, data-engineering, wshobson]
+occupation: backend
+role: language-specialist
+tags: [backend, language-specialist, wshobson]
 summary_zh: "Scala 专家：Scala 3 类型系统、函数式与分布式系统的企业级实现。"
 summary_en: "Master enterprise-grade Scala development with functional programming, distributed systems, and big data processing. Expert in Apache Pekko, Akka, Spark, ZIO/Cats Effect, and reactive architectures. Use PROACTIVELY for Scala system design, performance optimization, or enterprise integration."
 description_zh: ""

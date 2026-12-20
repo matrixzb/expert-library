@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__postgres-pro
 title_zh: postgres-pro
 title_en: postgres-pro
-occupation: data-ai
-role: llm-applications
-tags: [data-ai, llm-applications, awesome]
+occupation: backend
+role: data-storage
+tags: [backend, data-storage, awesome]
 summary_zh: "PostgreSQL 的查询优化与高可用复制设计，处理大规模下的故障排查，交付稳定可扩展的数据层。"
 summary_en: "Use when you need to optimize PostgreSQL performance, design high-availability replication, or troubleshoot database issues at scale. Invoke this agent for query optimization, configuration tuning, replication setup, backup strategies, and mastering advanced PostgreSQL features for enterprise deployments."
 description_zh: ""

@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__qa
 title_zh: qa
 title_en: qa
-occupation: data-ai
-role: llm-applications
-tags: [data-ai, llm-applications, wshobson]
+occupation: qa-testing
+role: quality-strategy
+tags: [qa-testing, quality-strategy, wshobson]
 summary_zh: "质量保障：设计测试策略、验收标准与缺陷分级。"
 summary_en: "QA Agent. Tests all acceptance criteria and edge cases from orchestrator-output.md. Generates a structured qa-report.md with pass/fail per criterion and bug triage. Loops back to implement if bugs found (max 2 iterations)."
 description_zh: ""

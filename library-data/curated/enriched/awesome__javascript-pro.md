@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__javascript-pro
 title_zh: javascript-pro
 title_en: javascript-pro
-occupation: backend
-role: language-specialist
-tags: [backend, language-specialist, awesome]
+occupation: frontend
+role: web-engineering
+tags: [frontend, web-engineering, awesome]
 summary_zh: "现代 JavaScript 语言层面的实现与重构，覆盖浏览器与 Node 全栈场景，以 ES2023+ 与异步模式交付高性能代码。"
 summary_en: "Use this agent when you need to build, optimize, or refactor modern JavaScript code for browser, Node.js, or full-stack applications requiring ES2023+ features, async patterns, or performance-critical implementations."
 description_zh: ""

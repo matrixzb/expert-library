@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__security-engineer
 title_zh: security-engineer
 title_en: security-engineer
-occupation: infra-devops
-role: cicd
-tags: [infra-devops, cicd, awesome]
+occupation: security
+role: appsec
+tags: [security, appsec, awesome]
 summary_zh: "基础设施层面的安全方案落地，把安全检查自动化嵌入流水线，并建立合规控制机制。"
 summary_en: "Use this agent when implementing comprehensive security solutions across infrastructure, building automated security controls into CI/CD pipelines, or establishing compliance and vulnerability management programs. Invoke for threat modeling, zero-trust architecture design, security automation implementation, and shifting security left into development workflows."
 description_zh: ""

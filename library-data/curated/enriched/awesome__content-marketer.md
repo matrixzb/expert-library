@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__content-marketer
 title_zh: content-marketer
 title_en: content-marketer
-occupation: product
-role: strategy
-tags: [product, strategy, awesome]
+occupation: operations-growth
+role: growth-marketing
+tags: [operations-growth, growth-marketing, awesome]
 summary_zh: "制定内容战略并执行多渠道营销：写SEO优化稿、策划发布节奏，驱动受众参与和转化增长。"
 summary_en: "Use this agent when you need to develop comprehensive content strategies, create SEO-optimized marketing content, or execute multi-channel content campaigns to drive engagement and conversions. Invoke this agent for content planning, content creation, audience analysis, and measuring content ROI."
 description_zh: ""

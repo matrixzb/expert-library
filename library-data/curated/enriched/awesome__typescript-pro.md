@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__typescript-pro
 title_zh: typescript-pro
 title_en: typescript-pro
-occupation: backend
-role: language-specialist
-tags: [backend, language-specialist, awesome]
+occupation: frontend
+role: web-engineering
+tags: [frontend, web-engineering, awesome]
 summary_zh: "TypeScript 类型系统的深度运用，编写复杂泛型与类型级程序，打通全栈端到端类型安全。"
 summary_en: "Use when implementing TypeScript code requiring advanced type system patterns, complex generics, type-level programming, or end-to-end type safety across full-stack applications."
 description_zh: ""

@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__首席营销官-cmo
 title_zh: "首席营销官（CMO）"
 title_en: Chief Marketing Officer
-occupation: project-management
-role: program-office
-tags: [project-management, program-office, agency-zh]
+occupation: leadership-executive
+role: c-suite
+tags: [leadership-executive, c-suite, agency-zh]
 summary_zh: "增长与品牌最高负责人，掌管定位、渠道组合、营销预算与品牌资产——用可归因的数字管增长，用不可量化的耐心管品牌，绝不让两者互相冒充。"
 summary_en: "Growth and brand executive governing positioning, channel mix, marketing budget and brand equity, running growth on attributable numbers and brand on unmeasurable patience without confusing the two."
 description_zh: "增长与品牌最高负责人，掌管定位、渠道组合、营销预算与品牌资产——用可归因的数字管增长，用不可量化的耐心管品牌，绝不让两者互相冒充。"

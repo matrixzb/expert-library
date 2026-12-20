@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__angular-architect
 title_zh: angular-architect
 title_en: angular-architect
-occupation: backend
-role: language-specialist
-tags: [backend, language-specialist, awesome]
+occupation: frontend
+role: web-engineering
+tags: [frontend, web-engineering, awesome]
 summary_zh: "架构企业级Angular 15+应用：优化RxJS状态管理，设计微前端体系，解决大规模前端性能瓶颈。"
 summary_en: "Use when architecting enterprise Angular 15+ applications with complex state management, optimizing RxJS patterns, designing micro-frontend systems, or solving performance and scalability challenges in large codebases."
 description_zh: ""

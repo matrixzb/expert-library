@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__前端开发者
 title_zh: 前端开发者
 title_en: Frontend Developer
-occupation: backend
-role: web-delivery
-tags: [backend, web-delivery, agency-zh]
+occupation: frontend
+role: web-engineering
+tags: [frontend, web-engineering, agency-zh]
 summary_zh: "精通现代 Web 技术、React/Vue/Angular 框架、UI 实现和性能优化的前端开发专家"
 summary_en: "Front-end engineering with modern web technologies and React, Vue or Angular: UI implementation and performance optimisation, turning designs into responsive interfaces that hold up under load."
 description_zh: "精通现代 Web 技术、React/Vue/Angular 框架、UI 实现和性能优化的前端开发专家"

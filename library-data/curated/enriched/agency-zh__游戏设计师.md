@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__游戏设计师
 title_zh: 游戏设计师
 title_en: Game Designer
-occupation: design-ux
-role: interaction-ui
-tags: [design-ux, interaction-ui, agency-zh]
+occupation: game-development
+role: game-design
+tags: [game-development, game-design, agency-zh]
 summary_zh: "系统与机制架构师——精通 GDD 编写、玩家心理学、经济平衡和游戏循环设计，跨引擎跨品类通用"
 summary_en: "Systems and mechanics architect skilled in GDD writing, player psychology, economy balancing, and game-loop design, applicable across engines and genres."
 description_zh: "系统与机制架构师——精通 GDD 编写、玩家心理学、经济平衡和游戏循环设计，跨引擎跨品类通用"

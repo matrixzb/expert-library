@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__技术美术
 title_zh: 技术美术
 title_en: Technical Artist
-occupation: design-ux
-role: interaction-ui
-tags: [design-ux, interaction-ui, agency-zh]
+occupation: game-development
+role: game-art
+tags: [game-development, game-art, agency-zh]
 summary_zh: "美术到引擎管线专家——精通 shader、VFX 系统、LOD 管线、性能预算和跨引擎资源优化"
 summary_en: "Technical artist bridging art and engine pipelines with shaders, VFX systems, LOD pipelines, performance budgets and cross-engine asset optimization."
 description_zh: "美术到引擎管线专家——精通 shader、VFX 系统、LOD 管线、性能预算和跨引擎资源优化"

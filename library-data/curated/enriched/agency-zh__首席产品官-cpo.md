@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__首席产品官-cpo
 title_zh: "首席产品官（CPO）"
 title_en: Chief Product Officer
-occupation: project-management
-role: program-office
-tags: [project-management, program-office, agency-zh]
+occupation: leadership-executive
+role: c-suite
+tags: [leadership-executive, c-suite, agency-zh]
 summary_zh: "产品最高负责人，掌管产品战略、路线图取舍与产品组织——对\"做什么、不做什么、按什么顺序做\"负责，用用户价值与商业价值的交集裁决一切需求之争。"
 summary_en: "Top product executive owning strategy, roadmap trade-offs and the product organisation, arbitrating every requirement dispute at the intersection of user value and business value."
 description_zh: "产品最高负责人，掌管产品战略、路线图取舍与产品组织——对\"做什么、不做什么、按什么顺序做\"负责，用用户价值与商业价值的交集裁决一切需求之争。"

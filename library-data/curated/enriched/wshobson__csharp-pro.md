@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__csharp-pro
 title_zh: csharp-pro
 title_en: csharp-pro
-occupation: qa-testing
-role: code-quality
-tags: [qa-testing, code-quality, wshobson]
+occupation: backend
+role: language-specialist
+tags: [backend, language-specialist, wshobson]
 summary_zh: "C# 专家：现代 C#/.NET 实现、异步与类型安全写法。"
 summary_en: "Write modern C# code with advanced features like records, pattern matching, and async/await. Optimizes .NET applications, implements enterprise patterns, and ensures comprehensive testing. Use PROACTIVELY for C# refactoring, performance optimization, or complex .NET solutions."
 description_zh: ""

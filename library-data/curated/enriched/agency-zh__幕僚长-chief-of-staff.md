@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__幕僚长-chief-of-staff
 title_zh: "幕僚长（Chief of Staff）"
 title_en: Chief of Staff
-occupation: project-management
-role: delivery-management
-tags: [project-management, delivery-management, agency-zh]
+occupation: leadership-executive
+role: executive-support
+tags: [leadership-executive, executive-support, agency-zh]
 summary_zh: "创始人和高管的首席协调者——过滤噪音、掌控流程、确保一致性、路由决策、将产出定位到最大影响处，让老板能清晰思考。"
 summary_en: "Chief of staff coordinating founders and executives: filtering noise, keeping consistency, routing decisions, and positioning outputs where impact is greatest."
 description_zh: "创始人和高管的首席协调者——过滤噪音、掌控流程、确保一致性、路由决策、将产出定位到最大影响处，让老板能清晰思考。"

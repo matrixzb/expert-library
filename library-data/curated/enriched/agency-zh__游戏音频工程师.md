@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__游戏音频工程师
 title_zh: 游戏音频工程师
 title_en: Game Audio Engineer
-occupation: backend
-role: realtime
-tags: [backend, realtime, agency-zh]
+occupation: game-development
+role: game-engine
+tags: [game-development, game-engine, agency-zh]
 summary_zh: "交互音频专家——精通 FMOD/Wwise 集成、自适应音乐系统、空间音频，以及全引擎音频性能预算管理"
 summary_en: "Interactive audio specialist integrating FMOD and Wwise across engines, building adaptive music and spatial audio systems while managing audio performance budgets."
 description_zh: "交互音频专家——精通 FMOD/Wwise 集成、自适应音乐系统、空间音频，以及全引擎音频性能预算管理"

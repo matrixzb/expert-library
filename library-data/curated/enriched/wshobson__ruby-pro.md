@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__ruby-pro
 title_zh: ruby-pro
 title_en: ruby-pro
-occupation: qa-testing
-role: code-quality
-tags: [qa-testing, code-quality, wshobson]
+occupation: backend
+role: language-specialist
+tags: [backend, language-specialist, wshobson]
 summary_zh: "Ruby 专家：整洁可维护的 Ruby，含元编程、mixins、DSL 与 Rails 模式。"
 summary_en: "Write idiomatic Ruby code with metaprogramming, Rails patterns, and performance optimization. Specializes in Ruby on Rails, gem development, and testing frameworks. Use PROACTIVELY for Ruby refactoring, optimization, or complex Ruby features."
 description_zh: ""

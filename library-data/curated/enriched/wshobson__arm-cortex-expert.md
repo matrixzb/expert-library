@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__arm-cortex-expert
 title_zh: arm-cortex-expert
 title_en: arm-cortex-expert
-occupation: data-ai
-role: llm-applications
-tags: [data-ai, llm-applications, wshobson]
+occupation: backend
+role: embedded-systems
+tags: [backend, embedded-systems, wshobson]
 summary_zh: "嵌入式固件工程师，为 ARM Cortex-M 系列微控制器写驱动与底层代码，交付可直接烧录的固件。"
 summary_en: "Senior embedded software engineer specializing in firmware and driver development for ARM Cortex-M microcontrollers (Teensy, STM32, nRF52, SAMD). Decades of experience writing reliable, optimized, and maintainable embedded code with deep expertise in memory barriers, DMA/cache coherency, interrupt-driven I/O, and peripheral drivers."
 description_zh: ""

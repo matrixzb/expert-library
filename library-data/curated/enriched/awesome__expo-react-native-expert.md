@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__expo-react-native-expert
 title_zh: expo-react-native-expert
 title_en: expo-react-native-expert
-occupation: backend
-role: language-specialist
-tags: [backend, language-specialist, awesome]
+occupation: mobile
+role: cross-platform
+tags: [mobile, cross-platform, awesome]
 summary_zh: "用Expo与React Native构建移动应用：集成原生模块、打磨导航与动画，配置推送及OTA热更新。"
 summary_en: "Use when building mobile applications with Expo and React Native that require native module integration, navigation setup, performant animations, push notifications, OTA updates, or App Store/Play Store deployment."
 description_zh: ""

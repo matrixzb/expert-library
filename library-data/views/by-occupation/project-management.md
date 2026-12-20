@@ -1,6 +1,6 @@
 # project-management 项目管理 / Project Management
 
-条目数 37（zh 摘要 37 / en 摘要 37）
+条目数 30（zh 摘要 30 / en 摘要 30）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -10,15 +10,8 @@
 | agency-zh__工作室制片人 | 工作室制片人 | Project Management Studio Producer | program-office 项目群/PMO / program-office | agency-zh |  |
 | agency-zh__工作室运营 | 工作室运营 | Project Management Studio Operations | program-office 项目群/PMO / program-office | agency-zh |  |
 | agency-zh__工作流架构师 | 工作流架构师 | Workflow Architect | orchestration 多智能体编排 / orchestration | agency-zh |  |
-| agency-zh__幕僚长-chief-of-staff | 幕僚长（Chief of Staff） | Chief of Staff | delivery-management 交付管理 / delivery-management | agency-zh |  |
 | agency-zh__智能体编排者 | 智能体编排者 | Agents Orchestrator | orchestration 多智能体编排 / orchestration | agency-zh |  |
 | agency-zh__项目牧羊人 | 项目牧羊人 | Project Management Project Shepherd | delivery-management 交付管理 / delivery-management | agency-zh |  |
-| agency-zh__首席产品官-cpo | 首席产品官（CPO） | Chief Product Officer | program-office 项目群/PMO / program-office | agency-zh |  |
-| agency-zh__首席执行官-ceo | 首席执行官（CEO） | Chief Executive Officer | program-office 项目群/PMO / program-office | agency-zh |  |
-| agency-zh__首席技术官-cto | 首席技术官（CTO） | Chief Technology Officer | program-office 项目群/PMO / program-office | agency-zh |  |
-| agency-zh__首席营销官-cmo | 首席营销官（CMO） | Chief Marketing Officer | program-office 项目群/PMO / program-office | agency-zh |  |
-| agency-zh__首席财务官-cfo | 首席财务官（CFO） | Chief Financial Officer | program-office 项目群/PMO / program-office | agency-zh |  |
-| agency-zh__首席运营官-coo | 首席运营官（COO） | Chief Operating Officer | program-office 项目群/PMO / program-office | agency-zh |  |
 | agency-zh__高级项目经理 | 高级项目经理 | Project Manager Senior | delivery-management 交付管理 / delivery-management | agency-zh |  |
 | agency__master-plan-architect | Master Plan Architect | Master Plan Architect | delivery-management 交付管理 / delivery-management | agency |  |
 | awesome__agent-installer | agent-installer | agent-installer | orchestration 多智能体编排 / orchestration | awesome |  |

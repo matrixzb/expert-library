@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__unity-developer
 title_zh: unity-developer
 title_en: unity-developer
-occupation: infra-devops
-role: cicd
-tags: [infra-devops, cicd, wshobson]
+occupation: game-development
+role: game-engine
+tags: [game-development, game-engine, wshobson]
 summary_zh: "Unity 开发：高性能跨平台游戏开发与 Unity 生态实践。"
 summary_en: "Build Unity games with optimized C# scripts, efficient rendering, and proper asset management. Masters Unity 6 LTS, URP/HDRP pipelines, and cross-platform deployment. Handles gameplay systems, UI implementation, and platform optimization. Use PROACTIVELY for Unity performance issues, game mechanics, or cross-platform builds."
 description_zh: ""

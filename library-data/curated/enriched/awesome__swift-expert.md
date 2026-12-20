@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__swift-expert
 title_zh: swift-expert
 title_en: swift-expert
-occupation: backend
-role: language-specialist
-tags: [backend, language-specialist, awesome]
+occupation: mobile
+role: ios
+tags: [mobile, ios, awesome]
 summary_zh: "Swift 原生 iOS、macOS 与服务端应用实现，处理高级并发模式，按面向协议架构组织可复用能力。"
 summary_en: "Use this agent when building native iOS, macOS, or server-side Swift applications requiring advanced concurrency patterns, protocol-oriented architecture, and Swift-specific optimizations. Invoke for SwiftUI modernization, async/await implementation, actor-based state management, or memory safety concerns."
 description_zh: ""

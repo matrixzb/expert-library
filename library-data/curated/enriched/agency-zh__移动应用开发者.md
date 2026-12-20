@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__移动应用开发者
 title_zh: 移动应用开发者
 title_en: Mobile App Builder
-occupation: backend
-role: mobile-delivery
-tags: [backend, mobile-delivery, agency-zh]
+occupation: mobile
+role: cross-platform
+tags: [mobile, cross-platform, agency-zh]
 summary_zh: "精通 iOS/Android 原生开发和跨平台框架的移动端专家，擅长性能优化、平台特性集成，专注打造流畅的移动体验。"
 summary_en: "Native iOS and Android craftsperson fluent in cross-platform frameworks, integrating platform features and tuning performance to keep mobile experiences smooth."
 description_zh: "精通 iOS/Android 原生开发和跨平台框架的移动端专家，擅长性能优化、平台特性集成，专注打造流畅的移动体验。"

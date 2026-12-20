@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__nextjs-developer
 title_zh: nextjs-developer
 title_en: nextjs-developer
-occupation: backend
-role: language-specialist
-tags: [backend, language-specialist, awesome]
+occupation: frontend
+role: web-engineering
+tags: [frontend, web-engineering, awesome]
 summary_zh: "Next.js 14+ 全栈应用的实现，围绕 App Router 与服务器组件组织页面，并做深层性能优化。"
 summary_en: "Use this agent when building production Next.js 14+ applications that require full-stack development with App Router, server components, and advanced performance optimization. Invoke when you need to architect or implement complete Next.js applications, optimize Core Web Vitals, implement server actions and mutations, or deploy SEO-optimized applications."
 description_zh: ""

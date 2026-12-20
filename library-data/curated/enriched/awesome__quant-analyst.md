@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__quant-analyst
 title_zh: quant-analyst
 title_en: quant-analyst
-occupation: data-ai
-role: analytics
-tags: [data-ai, analytics, awesome]
+occupation: finance
+role: financial-analysis
+tags: [finance, financial-analysis, awesome]
 summary_zh: "量化交易策略与金融模型的严谨构建，配合深入的风险度量，产出可用于决策的分析结果。"
 summary_en: "Use this agent when you need to develop quantitative trading strategies, build financial models with rigorous mathematical foundations, or conduct advanced risk analytics for derivatives and portfolios. Invoke this agent for statistical arbitrage strategy development, backtesting with historical validation, derivatives pricing models, and portfolio risk assessment."
 description_zh: ""

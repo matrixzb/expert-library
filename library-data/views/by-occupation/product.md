@@ -1,6 +1,6 @@
 # product 产品 / Product
 
-条目数 21（zh 摘要 21 / en 摘要 21）
+条目数 16（zh 摘要 16 / en 摘要 16）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -14,14 +14,9 @@
 | awesome__assumption-mapping | assumption-mapping | assumption-mapping | strategy 产品与业务战略 / strategy | awesome |  |
 | awesome__backlog-grooming | backlog-grooming | backlog-grooming | product-management 产品管理 / product-management | awesome |  |
 | awesome__business-analyst | business-analyst | business-analyst | product-management 产品管理 / product-management | awesome |  |
-| awesome__content-marketer | content-marketer | content-marketer | strategy 产品与业务战略 / strategy | awesome |  |
 | awesome__content-quality-editor | content-quality-editor | content-quality-editor | strategy 产品与业务战略 / strategy | awesome |  |
 | awesome__growth-loops | growth-loops | growth-loops | strategy 产品与业务战略 / strategy | awesome |  |
 | awesome__landing-page-copywriter | landing-page-copywriter | landing-page-copywriter | strategy 产品与业务战略 / strategy | awesome |  |
-| awesome__legal-advisor | legal-advisor | legal-advisor | product-management 产品管理 / product-management | awesome |  |
 | awesome__license-engineer | license-engineer | license-engineer | strategy 产品与业务战略 / strategy | awesome |  |
 | awesome__scrum-master | scrum-master | scrum-master | product-management 产品管理 / product-management | awesome |  |
-| awesome__wordpress-master | wordpress-master | wordpress-master | product-management 产品管理 / product-management | awesome |  |
-| wshobson__julia-pro | julia-pro | julia-pro | product-management 产品管理 / product-management | wshobson |  |
-| wshobson__rust-pro | rust-pro | rust-pro | product-management 产品管理 / product-management | wshobson |  |
 | wshobson__startup-analyst | startup-analyst | startup-analyst | strategy 产品与业务战略 / strategy | wshobson |  |

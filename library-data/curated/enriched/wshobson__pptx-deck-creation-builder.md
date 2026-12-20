@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__pptx-deck-creation-builder
 title_zh: pptx-deck-creation-builder
 title_en: pptx-deck-creation-builder
-occupation: data-ai
-role: llm-applications
-tags: [data-ai, llm-applications, wshobson]
+occupation: documentation-writing
+role: technical-writing
+tags: [documentation-writing, technical-writing, wshobson]
 summary_zh: "PPTX 生成：按模板与信息层级产出可用的演示文稿文件。"
 summary_en: "Use when creating, repairing, or auditing a production-ready editable PowerPoint (PPTX) deck from a brief, source material, or reference deck."
 description_zh: ""

@@ -1,6 +1,6 @@
 # data-ai__analytics
 
-条目数 18（zh 摘要 18 / en 摘要 18）
+条目数 14（zh 摘要 14 / en 摘要 14）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -13,12 +13,8 @@
 | agency-zh__地图制图设计师 | 地图制图设计师 | Cartography Designer | analytics 数据分析 / analytics | agency-zh |  |
 | agency-zh__定价分析师 | 定价分析师 | Pricing Analyst | analytics 数据分析 / analytics | agency-zh |  |
 | agency-zh__技术顾问 | 技术顾问 | Technical Consultant | analytics 数据分析 / analytics | agency-zh |  |
+| agency-zh__数据分析师 | 数据分析师 | Analytics Reporter | analytics 数据分析 / analytics | agency-zh |  |
 | agency-zh__无人机实景测绘专家 | 无人机实景测绘专家 | Drone Reality Mapping | analytics 数据分析 / analytics | agency-zh |  |
 | agency-zh__空间数据科学家 | 空间数据科学家 | Spatial Data Scientist | analytics 数据分析 / analytics | agency-zh |  |
 | agency-zh__解决方案工程师 | 解决方案工程师 | Solution Engineer | analytics 数据分析 / analytics | agency-zh |  |
-| agency-zh__财务分析师 | 财务分析师 | Financial Analyst | analytics 数据分析 / analytics | agency-zh |  |
-| agency-zh__金融风控分析师 | 金融风控分析师 | Fraud Detector | analytics 数据分析 / analytics | agency-zh |  |
-| agency__economy-designer | Economy Designer | Economy Designer | analytics 数据分析 / analytics | agency |  |
-| awesome__fintech-engineer | fintech-engineer | fintech-engineer | analytics 数据分析 / analytics | awesome |  |
-| awesome__quant-analyst | quant-analyst | quant-analyst | analytics 数据分析 / analytics | awesome |  |
 | core__data-analyst | 数据分析专家 | data-analyst | analytics 数据分析 / analytics | core |  |

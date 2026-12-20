@@ -540,6 +540,36 @@ occupations:
         zh: 行程规划
         en: Itinerary Planning
         aliases: [itinerary, trip, travel, transport, accommodation, travel-budget]
+  - key: game-development
+    zh: 游戏开发
+    en: Game Development
+    keywords: [game, unity, unreal, godot, gameplay, level-design, game-design, game-dev, 游戏, 关卡, 游戏设计, 游戏开发]
+    roles:
+      - key: game-design
+        zh: 游戏设计
+        en: Game Design
+        aliases: [game-designer, game-design, economy-designer, level-designer, game-balance, 游戏设计师, 关卡设计师, 经济设计, 数值策划]
+      - key: game-engine
+        zh: 游戏工程
+        en: Game Engineering
+        aliases: [game-developer, unity, unity-developer, unreal-engine, game-engine, minecraft, bukkit, game-audio, 游戏开发, 游戏音频, unity-developer, 游戏程序]
+      - key: game-art
+        zh: 游戏美术
+        en: Game Art
+        aliases: [technical-artist, tech-art, game-art, 技术美术, 游戏美术, 游戏视觉]
+  - key: leadership-executive
+    zh: 领导力与高管
+    en: Leadership & Executive
+    keywords: [ceo, cto, cfo, coo, cmo, cpo, executive, c-suite, chief, 首席, 高管, 幕僚长, 领导力]
+    roles:
+      - key: c-suite
+        zh: 高管团队（C-Suite）
+        en: C-Suite
+        aliases: [ceo, cto, cfo, coo, cmo, cpo, chief-executive-officer, chief-technology-officer, chief-financial-officer, chief-operating-officer, chief-marketing-officer, chief-product-officer, 首席执行官, 首席技术官, 首席财务官, 首席运营官, 首席营销官, 首席产品官]
+      - key: executive-support
+        zh: 高管幕僚
+        en: Executive Support
+        aliases: [chief-of-staff, head-of-staff, 幕僚长, 幕僚, 行政辅佐]
   - key: other
     zh: 其他
     en: Other

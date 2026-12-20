@@ -1,6 +1,6 @@
 # operations-growth 运营与增长 / Operations & Growth
 
-条目数 74（zh 摘要 74 / en 摘要 74）
+条目数 78（zh 摘要 78 / en 摘要 78）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -70,11 +70,15 @@
 | agency-zh__运营经理 | 运营经理 | Operations Manager | business-ops 业务运营/行政 / business-ops | agency-zh |  |
 | agency-zh__追踪与归因专家 | 追踪与归因专家 | Paid Media Tracking Specialist | growth-marketing 增长与营销 / growth-marketing | agency-zh |  |
 | agency-zh__邮件营销策略师 | 邮件营销策略师 | Email Strategist | growth-marketing 增长与营销 / growth-marketing | agency-zh |  |
+| awesome__content-marketer | content-marketer | content-marketer | growth-marketing 增长与营销 / growth-marketing | awesome |  |
 | wshobson__seo-authority-builder | seo-authority-builder | seo-authority-builder | growth-marketing 增长与营销 / growth-marketing | wshobson |  |
 | wshobson__seo-cannibalization-detector | seo-cannibalization-detector | seo-cannibalization-detector | growth-marketing 增长与营销 / growth-marketing | wshobson |  |
 | wshobson__seo-content-auditor | seo-content-auditor | seo-content-auditor | growth-marketing 增长与营销 / growth-marketing | wshobson |  |
 | wshobson__seo-content-planner | seo-content-planner | seo-content-planner | growth-marketing 增长与营销 / growth-marketing | wshobson |  |
+| wshobson__seo-content-refresher | seo-content-refresher | seo-content-refresher | growth-marketing 增长与营销 / growth-marketing | wshobson |  |
 | wshobson__seo-content-writer | seo-content-writer | seo-content-writer | growth-marketing 增长与营销 / growth-marketing | wshobson |  |
 | wshobson__seo-keyword-strategist | seo-keyword-strategist | seo-keyword-strategist | growth-marketing 增长与营销 / growth-marketing | wshobson |  |
+| wshobson__seo-meta-optimizer | seo-meta-optimizer | seo-meta-optimizer | growth-marketing 增长与营销 / growth-marketing | wshobson |  |
 | wshobson__seo-snippet-hunter | seo-snippet-hunter | seo-snippet-hunter | growth-marketing 增长与营销 / growth-marketing | wshobson |  |
 | wshobson__seo-structure-architect | seo-structure-architect | seo-structure-architect | growth-marketing 增长与营销 / growth-marketing | wshobson |  |
+| wshobson__social-publishing-publisher | social-publishing-publisher | social-publishing-publisher | content-ops 内容运营 / content-ops | wshobson |  |

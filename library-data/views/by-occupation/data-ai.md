@@ -1,6 +1,6 @@
 # data-ai 数据与 AI / Data & AI
 
-条目数 68（zh 摘要 68 / en 摘要 68）
+条目数 48（zh 摘要 48 / en 摘要 48）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,7 @@
 | agency-zh__定价分析师 | 定价分析师 | Pricing Analyst | analytics 数据分析 / analytics | agency-zh |  |
 | agency-zh__技术顾问 | 技术顾问 | Technical Consultant | analytics 数据分析 / analytics | agency-zh |  |
 | agency-zh__提示词工程师 | 提示词工程师 | Prompt Engineer | llm-applications 大模型应用 / llm-applications | agency-zh |  |
+| agency-zh__数据分析师 | 数据分析师 | Analytics Reporter | analytics 数据分析 / analytics | agency-zh |  |
 | agency-zh__数据整合师 | 数据整合师 | Data Consolidation Agent | data-engineering 数据工程 / data-engineering | agency-zh |  |
 | agency-zh__数据隐私官 | 数据隐私官 | Data Privacy Officer | data-engineering 数据工程 / data-engineering | agency-zh |  |
 | agency-zh__无人机实景测绘专家 | 无人机实景测绘专家 | Drone Reality Mapping | analytics 数据分析 / analytics | agency-zh |  |
@@ -23,35 +24,21 @@
 | agency-zh__空间数据工程师 | 空间数据工程师 | Spatial Data Engineer | data-engineering 数据工程 / data-engineering | agency-zh |  |
 | agency-zh__空间数据科学家 | 空间数据科学家 | Spatial Data Scientist | analytics 数据分析 / analytics | agency-zh |  |
 | agency-zh__解决方案工程师 | 解决方案工程师 | Solution Engineer | analytics 数据分析 / analytics | agency-zh |  |
-| agency-zh__财务分析师 | 财务分析师 | Financial Analyst | analytics 数据分析 / analytics | agency-zh |  |
-| agency-zh__金融风控分析师 | 金融风控分析师 | Fraud Detector | analytics 数据分析 / analytics | agency-zh |  |
-| agency__economy-designer | Economy Designer | Economy Designer | analytics 数据分析 / analytics | agency |  |
 | awesome__api-documenter | api-documenter | api-documenter | llm-applications 大模型应用 / llm-applications | awesome |  |
 | awesome__data-scientist | data-scientist | data-scientist | ml-ops 模型训练与运维 / ml-ops | awesome |  |
 | awesome__email-deliverability-engineer | email-deliverability-engineer | email-deliverability-engineer | llm-applications 大模型应用 / llm-applications | awesome |  |
-| awesome__fintech-engineer | fintech-engineer | fintech-engineer | analytics 数据分析 / analytics | awesome |  |
-| awesome__game-developer | game-developer | game-developer | llm-applications 大模型应用 / llm-applications | awesome |  |
 | awesome__hipaa-compliance | hipaa-compliance | hipaa-compliance | data-governance 数据治理与合规 / Data Governance & Compliance | awesome |  |
-| awesome__legacy-modernizer | legacy-modernizer | legacy-modernizer | llm-applications 大模型应用 / llm-applications | awesome |  |
 | awesome__llm-architect | llm-architect | llm-architect | ml-ops 模型训练与运维 / ml-ops | awesome |  |
 | awesome__ml-engineer | ml-engineer | ml-engineer | ml-ops 模型训练与运维 / ml-ops | awesome |  |
 | awesome__mlops-engineer | mlops-engineer | mlops-engineer | ml-ops 模型训练与运维 / ml-ops | awesome |  |
 | awesome__nlp-engineer | nlp-engineer | nlp-engineer | ml-ops 模型训练与运维 / ml-ops | awesome |  |
-| awesome__payment-integration | payment-integration | payment-integration | llm-applications 大模型应用 / llm-applications | awesome |  |
-| awesome__postgres-pro | postgres-pro | postgres-pro | llm-applications 大模型应用 / llm-applications | awesome |  |
-| awesome__quant-analyst | quant-analyst | quant-analyst | analytics 数据分析 / analytics | awesome |  |
-| awesome__readme-generator | readme-generator | readme-generator | llm-applications 大模型应用 / llm-applications | awesome |  |
 | awesome__reinforcement-learning-engineer | reinforcement-learning-engineer | reinforcement-learning-engineer | ml-ops 模型训练与运维 / ml-ops | awesome |  |
 | awesome__risk-manager | risk-manager | risk-manager | ml-ops 模型训练与运维 / ml-ops | awesome |  |
-| awesome__x-api-integration | x-api-integration | x-api-integration | llm-applications 大模型应用 / llm-applications | awesome |  |
 | core__data-analyst | 数据分析专家 | data-analyst | analytics 数据分析 / analytics | core |  |
 | wshobson__agent-orchestration-context-manager | agent-orchestration-context-manager | agent-orchestration-context-manager | llm-applications 大模型应用 / llm-applications | wshobson |  |
-| wshobson__arm-cortex-expert | arm-cortex-expert | arm-cortex-expert | llm-applications 大模型应用 / llm-applications | wshobson |  |
 | wshobson__c4-context | c4-context | c4-context | llm-applications 大模型应用 / llm-applications | wshobson |  |
-| wshobson__deploy-with-verification | deploy-with-verification | deploy-with-verification | llm-applications 大模型应用 / llm-applications | wshobson |  |
 | wshobson__dgx-spark-ops-engineer | dgx-spark-ops-engineer | dgx-spark-ops-engineer | ml-ops 模型训练与运维 / ml-ops | wshobson |  |
 | wshobson__eval-judge | eval-judge | eval-judge | llm-applications 大模型应用 / llm-applications | wshobson |  |
-| wshobson__event-sourcing-architect | event-sourcing-architect | event-sourcing-architect | ml-ops 模型训练与运维 / ml-ops | wshobson |  |
 | wshobson__framework-migration-architect-review | framework-migration-architect-review | framework-migration-architect-review | llm-applications 大模型应用 / llm-applications | wshobson |  |
 | wshobson__gallery-researcher | gallery-researcher | gallery-researcher | llm-applications 大模型应用 / llm-applications | wshobson |  |
 | wshobson__image-generator | image-generator | image-generator | llm-applications 大模型应用 / llm-applications | wshobson |  |
@@ -61,14 +48,7 @@
 | wshobson__llm-finetuning-training-engineer | llm-finetuning-training-engineer | llm-finetuning-training-engineer | ml-ops 模型训练与运维 / ml-ops | wshobson |  |
 | wshobson__mermaid-expert | mermaid-expert | mermaid-expert | llm-applications 大模型应用 / llm-applications | wshobson |  |
 | wshobson__policy-enforcer | policy-enforcer | policy-enforcer | llm-applications 大模型应用 / llm-applications | wshobson |  |
-| wshobson__pptx-deck-creation-builder | pptx-deck-creation-builder | pptx-deck-creation-builder | llm-applications 大模型应用 / llm-applications | wshobson |  |
-| wshobson__qa | qa | qa | llm-applications 大模型应用 / llm-applications | wshobson |  |
 | wshobson__receipt-verifier | receipt-verifier | receipt-verifier | llm-applications 大模型应用 / llm-applications | wshobson |  |
-| wshobson__reverse-engineer | reverse-engineer | reverse-engineer | llm-applications 大模型应用 / llm-applications | wshobson |  |
 | wshobson__review-policy-author | review-policy-author | review-policy-author | llm-applications 大模型应用 / llm-applications | wshobson |  |
-| wshobson__scala-pro | scala-pro | scala-pro | data-engineering 数据工程 / data-engineering | wshobson |  |
-| wshobson__seo-content-refresher | seo-content-refresher | seo-content-refresher | llm-applications 大模型应用 / llm-applications | wshobson |  |
-| wshobson__seo-meta-optimizer | seo-meta-optimizer | seo-meta-optimizer | llm-applications 大模型应用 / llm-applications | wshobson |  |
 | wshobson__session-end | session-end | session-end | llm-applications 大模型应用 / llm-applications | wshobson |  |
-| wshobson__social-publishing-publisher | social-publishing-publisher | social-publishing-publisher | llm-applications 大模型应用 / llm-applications | wshobson |  |
 | wshobson__vector-database-engineer | vector-database-engineer | vector-database-engineer | llm-applications 大模型应用 / llm-applications | wshobson |  |

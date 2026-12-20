@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__基础设施运维师
 title_zh: 基础设施运维师
 title_en: Infrastructure Maintainer
-occupation: sales-customer
-role: support
-tags: [sales-customer, support, agency-zh]
+occupation: infra-devops
+role: reliability
+tags: [infra-devops, reliability, agency-zh]
 summary_zh: "专业的基础设施运维专家，专注系统可靠性、性能优化和技术运营管理。用安全、高性能、低成本的方式维护稳定可扩展的基础设施，撑住业务运转。"
 summary_en: "Maintains reliable, scalable infrastructure through system reliability work, performance optimization, and technical operations management at secure, high-performance, low-cost operation."
 description_zh: "专业的基础设施运维专家，专注系统可靠性、性能优化和技术运营管理。用安全、高性能、低成本的方式维护稳定可扩展的基础设施，撑住业务运转。"

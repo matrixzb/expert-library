@@ -4,6 +4,8 @@
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
+| agency-zh__it-服务经理 | IT 服务经理 | It Service Manager | platform 平台工程 / platform | agency-zh |  |
+| agency-zh__基础设施运维师 | 基础设施运维师 | Infrastructure Maintainer | reliability 可靠性/SRE / reliability | agency-zh |  |
 | awesome__azure-infra-engineer | azure-infra-engineer | azure-infra-engineer | cloud-infra 云基础设施 / cloud-infra | awesome |  |
 | awesome__cloud-architect | cloud-architect | cloud-architect | cloud-infra 云基础设施 / cloud-infra | awesome |  |
 | awesome__database-administrator | database-administrator | database-administrator | cloud-infra 云基础设施 / cloud-infra | awesome |  |
@@ -15,7 +17,6 @@
 | awesome__m365-admin | m365-admin | m365-admin | cloud-infra 云基础设施 / cloud-infra | awesome |  |
 | awesome__network-engineer | network-engineer | network-engineer | cloud-infra 云基础设施 / cloud-infra | awesome |  |
 | awesome__platform-engineer | platform-engineer | platform-engineer | platform 平台工程 / platform | awesome |  |
-| awesome__security-engineer | security-engineer | security-engineer | cicd CI/CD与发布 / cicd | awesome |  |
 | awesome__sre-engineer | sre-engineer | sre-engineer | reliability 可靠性/SRE / reliability | awesome |  |
 | awesome__terraform-engineer | terraform-engineer | terraform-engineer | cloud-infra 云基础设施 / cloud-infra | awesome |  |
 | awesome__terragrunt-expert | terragrunt-expert | terragrunt-expert | cicd CI/CD与发布 / cicd | awesome |  |
@@ -32,9 +33,8 @@
 | wshobson__cloud-infrastructure-kubernetes-architect | cloud-infrastructure-kubernetes-architect | cloud-infrastructure-kubernetes-architect | platform 平台工程 / platform | wshobson |  |
 | wshobson__cloud-infrastructure-network-engineer | cloud-infrastructure-network-engineer | cloud-infrastructure-network-engineer | cloud-infra 云基础设施 / cloud-infra | wshobson |  |
 | wshobson__database-cloud-optimization-database-optimizer | database-cloud-optimization-database-optimizer | database-cloud-optimization-database-optimizer | reliability 可靠性/SRE / reliability | wshobson |  |
+| wshobson__deploy-with-verification | deploy-with-verification | deploy-with-verification | cicd CI/CD与发布 / cicd | wshobson |  |
 | wshobson__full-stack-orchestration-test-automator | full-stack-orchestration-test-automator | full-stack-orchestration-test-automator | cicd CI/CD与发布 / cicd | wshobson |  |
-| wshobson__malware-analyst | malware-analyst | malware-analyst | cicd CI/CD与发布 / cicd | wshobson |  |
 | wshobson__prod-logs-health-check | prod-logs-health-check | prod-logs-health-check | cicd CI/CD与发布 / cicd | wshobson |  |
 | wshobson__service-mesh-expert | service-mesh-expert | service-mesh-expert | cloud-infra 云基础设施 / cloud-infra | wshobson |  |
 | wshobson__session-start | session-start | session-start | cicd CI/CD与发布 / cicd | wshobson |  |
-| wshobson__unity-developer | unity-developer | unity-developer | cicd CI/CD与发布 / cicd | wshobson |  |

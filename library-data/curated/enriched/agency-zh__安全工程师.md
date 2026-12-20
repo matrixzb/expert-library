@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__安全工程师
 title_zh: 安全工程师
 title_en: Security Engineer
-occupation: backend
-role: api-service
-tags: [backend, api-service, agency-zh]
+occupation: security
+role: appsec
+tags: [security, appsec, agency-zh]
 summary_zh: "专业应用安全工程师，专注于威胁建模、漏洞评估、安全代码审查、安全架构设计和事件响应，服务于现代 Web、API 和云原生应用。"
 summary_en: "Application security engineer performing threat modeling, vulnerability assessment, secure code review, security architecture, and incident response for modern web, API, and cloud-native apps."
 description_zh: "专业应用安全工程师，专注于威胁建模、漏洞评估、安全代码审查、安全架构设计和事件响应，服务于现代 Web、API 和云原生应用。"

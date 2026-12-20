@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__event-sourcing-architect
 title_zh: event-sourcing-architect
 title_en: event-sourcing-architect
-occupation: data-ai
-role: ml-ops
-tags: [data-ai, ml-ops, wshobson]
+occupation: backend
+role: system-architecture
+tags: [backend, system-architecture, wshobson]
 summary_zh: "事件溯源架构者，设计事件存储与投影，用 saga 协调长事务，产出最终一致性的实现方案。"
 summary_en: "Expert in event sourcing, CQRS, and event-driven architecture patterns. Masters event store design, projection building, saga orchestration, and eventual consistency patterns. Use PROACTIVELY for event-sourced systems, audit trail requirements, or complex domain modeling with temporal queries."
 description_zh: ""

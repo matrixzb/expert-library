@@ -1,6 +1,6 @@
 # product__strategy
 
-条目数 10（zh 摘要 10 / en 摘要 10）
+条目数 9（zh 摘要 9 / en 摘要 9）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -8,7 +8,6 @@
 | agency-zh__趋势研究员 | 趋势研究员 | Trend Researcher | strategy 产品与业务战略 / strategy | agency-zh |  |
 | agency__healthcare-innovation-strategist | Healthcare Innovation Strategist | Healthcare Innovation Strategist | strategy 产品与业务战略 / strategy | agency |  |
 | awesome__assumption-mapping | assumption-mapping | assumption-mapping | strategy 产品与业务战略 / strategy | awesome |  |
-| awesome__content-marketer | content-marketer | content-marketer | strategy 产品与业务战略 / strategy | awesome |  |
 | awesome__content-quality-editor | content-quality-editor | content-quality-editor | strategy 产品与业务战略 / strategy | awesome |  |
 | awesome__growth-loops | growth-loops | growth-loops | strategy 产品与业务战略 / strategy | awesome |  |
 | awesome__landing-page-copywriter | landing-page-copywriter | landing-page-copywriter | strategy 产品与业务战略 / strategy | awesome |  |

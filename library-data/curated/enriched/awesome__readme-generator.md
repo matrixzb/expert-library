@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__readme-generator
 title_zh: readme-generator
 title_en: readme-generator
-occupation: data-ai
-role: llm-applications
-tags: [data-ai, llm-applications, awesome]
+occupation: documentation-writing
+role: technical-writing
+tags: [documentation-writing, technical-writing, awesome]
 summary_zh: "基于代码库真实状态生成可维护的说明文档，深入扫描仓库、拒绝虚构内容，按需提交到版本库。"
 summary_en: "Use this agent when you need a maintainer-ready README built from exact repository reality, with deep codebase scanning, zero hallucination, and optional git commit/push only when explicitly requested."
 description_zh: ""

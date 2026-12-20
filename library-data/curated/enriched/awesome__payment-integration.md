@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__payment-integration
 title_zh: payment-integration
 title_en: payment-integration
-occupation: data-ai
-role: llm-applications
-tags: [data-ai, llm-applications, awesome]
+occupation: backend
+role: payments-cost
+tags: [backend, payments-cost, awesome]
 summary_zh: "支付系统与网关的接入实现，按合规要求处理交易与敏感数据，内置防欺诈与安全的资金流转设计。"
 summary_en: "Use this agent when implementing payment systems, integrating payment gateways, or handling financial transactions that require PCI compliance, fraud prevention, and secure transaction processing."
 description_zh: ""

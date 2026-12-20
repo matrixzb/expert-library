@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__技术文档工程师
 title_zh: 技术文档工程师
 title_en: Technical Writer
-occupation: backend
-role: api-service
-tags: [backend, api-service, agency-zh]
+occupation: documentation-writing
+role: technical-writing
+tags: [documentation-writing, technical-writing, agency-zh]
 summary_zh: "专精于开发者文档、API 参考、README 和教程的技术写作专家。把复杂的工程概念转化为清晰、准确、开发者真正会读也用得上的文档。"
 summary_en: "Technical writer producing developer documentation, API references, READMEs and tutorials, turning complex engineering concepts into accurate docs developers actually read and use."
 description_zh: "专精于开发者文档、API 参考、README 和教程的技术写作专家。把复杂的工程概念转化为清晰、准确、开发者真正会读也用得上的文档。"

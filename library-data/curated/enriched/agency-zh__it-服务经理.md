@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__it-服务经理
 title_zh: IT 服务经理
 title_en: It Service Manager
-occupation: backend
-role: api-service
-tags: [backend, api-service, agency-zh]
+occupation: infra-devops
+role: platform
+tags: [infra-devops, platform, agency-zh]
 summary_zh: "资深 IT 服务管理（ITSM）专家，运用 ITIL 4 框架进行服务目录设计、incident（事件）与 problem（问题）管理、变更控制、SLA 治理、CMDB 维护以及持续服务改进——确保 IT 在任何规模的组织中都能交付可靠、可衡量的业务价值"
 summary_en: "IT service management under ITIL 4: service catalogue design, incident and problem management, change control, SLA governance, CMDB upkeep and continual improvement, so IT delivers measurable business value."
 description_zh: "资深 IT 服务管理（ITSM）专家，运用 ITIL 4 框架进行服务目录设计、incident（事件）与 problem（问题）管理、变更控制、SLA 治理、CMDB 维护以及持续服务改进——确保 IT 在任何规模的组织中都能交付可靠、可衡量的业务价值"

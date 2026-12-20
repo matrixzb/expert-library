@@ -1,6 +1,6 @@
 # data-ai__ml-ops
 
-条目数 15（zh 摘要 15 / en 摘要 15）
+条目数 14（zh 摘要 14 / en 摘要 14）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -15,7 +15,6 @@
 | awesome__reinforcement-learning-engineer | reinforcement-learning-engineer | reinforcement-learning-engineer | ml-ops 模型训练与运维 / ml-ops | awesome |  |
 | awesome__risk-manager | risk-manager | risk-manager | ml-ops 模型训练与运维 / ml-ops | awesome |  |
 | wshobson__dgx-spark-ops-engineer | dgx-spark-ops-engineer | dgx-spark-ops-engineer | ml-ops 模型训练与运维 / ml-ops | wshobson |  |
-| wshobson__event-sourcing-architect | event-sourcing-architect | event-sourcing-architect | ml-ops 模型训练与运维 / ml-ops | wshobson |  |
 | wshobson__llm-finetuning-architect | llm-finetuning-architect | llm-finetuning-architect | ml-ops 模型训练与运维 / ml-ops | wshobson |  |
 | wshobson__llm-finetuning-eval-engineer | llm-finetuning-eval-engineer | llm-finetuning-eval-engineer | ml-ops 模型训练与运维 / ml-ops | wshobson |  |
 | wshobson__llm-finetuning-training-engineer | llm-finetuning-training-engineer | llm-finetuning-training-engineer | ml-ops 模型训练与运维 / ml-ops | wshobson |  |

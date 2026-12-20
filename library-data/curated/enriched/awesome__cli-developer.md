@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__cli-developer
 title_zh: cli-developer
 title_en: cli-developer
-occupation: design-ux
-role: interaction-ui
-tags: [design-ux, interaction-ui, awesome]
+occupation: backend
+role: tooling-desktop
+tags: [backend, tooling-desktop, awesome]
 summary_zh: "打磨命令行工具与终端应用：直观的命令设计、跨平台兼容与顺手的开发者体验。"
 summary_en: "Use this agent when building command-line tools and terminal applications that require intuitive command design, cross-platform compatibility, and optimized developer experience."
 description_zh: ""

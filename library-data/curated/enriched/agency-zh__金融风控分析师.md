@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__金融风控分析师
 title_zh: 金融风控分析师
 title_en: Fraud Detector
-occupation: data-ai
-role: analytics
-tags: [data-ai, analytics, agency-zh]
+occupation: finance
+role: financial-analysis
+tags: [finance, financial-analysis, agency-zh]
 summary_zh: "专注交易欺诈检测与金融风险防控的分析专家，精通支付宝/微信支付/银联渠道的风控策略、反洗钱合规、电信诈骗识别、央行征信应用和互联网金融风控体系搭建，帮助企业守住资金安全底线。"
 summary_en: "Transaction fraud and financial risk analyst working Alipay, WeChat Pay and UnionPay channels, covering anti-money-laundering compliance, telecom fraud identification, central-bank credit reporting and internet finance risk control systems."
 description_zh: "专注交易欺诈检测与金融风险防控的分析专家，精通支付宝/微信支付/银联渠道的风控策略、反洗钱合规、电信诈骗识别、央行征信应用和互联网金融风控体系搭建，帮助企业守住资金安全底线。"

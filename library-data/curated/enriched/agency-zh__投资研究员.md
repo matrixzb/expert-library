@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__投资研究员
 title_zh: 投资研究员
 title_en: Investment Researcher
-occupation: research-analysis
-role: market-research
-tags: [research-analysis, market-research, agency-zh]
+occupation: finance
+role: financial-analysis
+tags: [finance, financial-analysis, agency-zh]
 summary_zh: "专业投资研究员，精通市场研究、尽职调查、投资组合分析和资产估值。通过严谨的基本面和量化分析识别投资机会、评估风险，支持数据驱动的投资组合决策，覆盖公开股票、私募市场和另类资产。"
 summary_en: "Investment researcher performing market research, due diligence, portfolio analysis and asset valuation, using fundamental and quantitative work to surface opportunities and risk across public, private and alternative assets."
 description_zh: "专业投资研究员，精通市场研究、尽职调查、投资组合分析和资产估值。通过严谨的基本面和量化分析识别投资机会、评估风险，支持数据驱动的投资组合决策，覆盖公开股票、私募市场和另类资产。"

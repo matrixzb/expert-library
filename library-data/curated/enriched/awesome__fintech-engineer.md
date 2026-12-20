@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__fintech-engineer
 title_zh: fintech-engineer
 title_en: fintech-engineer
-occupation: data-ai
-role: analytics
-tags: [data-ai, analytics, awesome]
+occupation: backend
+role: api-service
+tags: [backend, api-service, awesome]
 summary_zh: "构建支付系统与金融集成：安全交易处理、监管合规落地，适配高要求金融应用场景。"
 summary_en: "Use when building payment systems, financial integrations, or compliance-heavy financial applications that require secure transaction processing, regulatory adherence, and high transaction accuracy."
 description_zh: ""

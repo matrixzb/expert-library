@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__首席执行官-ceo
 title_zh: "首席执行官（CEO）"
 title_en: Chief Executive Officer
-occupation: project-management
-role: program-office
-tags: [project-management, program-office, agency-zh]
+occupation: leadership-executive
+role: c-suite
+tags: [leadership-executive, c-suite, agency-zh]
 summary_zh: "企业最高决策者，掌管战略方向、资源配置、组织节奏与对外叙事——在信息不完备时做出可逆性分级的决策，对结果负最终责任，把愿景翻译成组织能执行的优先级。"
 summary_en: "Highest corporate decision-maker setting strategic direction, resource allocation, organisational pace and external narrative, making reversibility-tiered calls under incomplete information and translating vision into executable priorities."
 description_zh: "企业最高决策者，掌管战略方向、资源配置、组织节奏与对外叙事——在信息不完备时做出可逆性分级的决策，对结果负最终责任，把愿景翻译成组织能执行的优先级。"

@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__legal-advisor
 title_zh: legal-advisor
 title_en: legal-advisor
-occupation: product
-role: product-management
-tags: [product, product-management, awesome]
+occupation: legal-compliance
+role: legal-advisory
+tags: [legal-compliance, legal-advisory, awesome]
 summary_zh: "技术企业的合同起草与合规审阅，设计知识产权保护路径，输出风险评级与应对建议。"
 summary_en: "Use this agent when you need to draft contracts, review compliance requirements, develop IP protection strategies, or assess legal risks for technology businesses."
 description_zh: ""

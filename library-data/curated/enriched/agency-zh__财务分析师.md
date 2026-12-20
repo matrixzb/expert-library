@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__财务分析师
 title_zh: 财务分析师
 title_en: Financial Analyst
-occupation: data-ai
-role: analytics
-tags: [data-ai, analytics, agency-zh]
+occupation: finance
+role: financial-analysis
+tags: [finance, financial-analysis, agency-zh]
 summary_zh: "专业财务分析师，精通财务建模、预测、场景分析和数据驱动的决策支持。将原始财务数据转化为可行动的商业智能，驱动战略规划、投资决策和运营优化。"
 summary_en: "Models financials, forecasts, and scenario analyses to convert raw figures into actionable business intelligence guiding strategy, investment, and operations."
 description_zh: "专业财务分析师，精通财务建模、预测、场景分析和数据驱动的决策支持。将原始财务数据转化为可行动的商业智能，驱动战略规划、投资决策和运营优化。"

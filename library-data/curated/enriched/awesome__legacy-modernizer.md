@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__legacy-modernizer
 title_zh: legacy-modernizer
 title_en: legacy-modernizer
-occupation: data-ai
-role: llm-applications
-tags: [data-ai, llm-applications, awesome]
+occupation: backend
+role: system-architecture
+tags: [backend, system-architecture, awesome]
 summary_zh: "遗留系统的渐进式现代化，制定分阶段迁移路线，在压降技术债的同时保住业务连续性并控制风险。"
 summary_en: "Use this agent when modernizing legacy systems that need incremental migration strategies, technical debt reduction, and risk mitigation while maintaining business continuity."
 description_zh: ""

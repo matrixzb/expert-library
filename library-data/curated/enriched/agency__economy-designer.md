@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency__economy-designer
 title_zh: Economy Designer
 title_en: Economy Designer
-occupation: data-ai
-role: analytics
-tags: [data-ai, analytics, agency]
+occupation: game-development
+role: game-design
+tags: [game-development, game-design, agency]
 summary_zh: "虚拟经济架构师，设计货币系统、产出与回收口、商业化模型和通胀控制，靠数据为在线游戏做经济平衡。"
 summary_en: "Virtual economy architect - Masters currency systems, sources and sinks, monetization modeling, inflation control, and data-driven economic balancing for live games"
 description_zh: ""

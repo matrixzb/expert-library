@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__首席运营官-coo
 title_zh: "首席运营官（COO）"
 title_en: Chief Operating Officer
-occupation: project-management
-role: program-office
-tags: [project-management, program-office, agency-zh]
+occupation: leadership-executive
+role: c-suite
+tags: [leadership-executive, c-suite, agency-zh]
 summary_zh: "运营最高负责人，把战略翻译成流程、指标与执行节奏——消灭组织里的摩擦与例外，让正确的事成为默认发生的事，对\"计划与现实的差距\"负责。"
 summary_en: "Top operating executive translating strategy into processes, metrics and execution cadence, eliminating friction and exceptions so the right work happens by default and plan-versus-reality gaps close."
 description_zh: "运营最高负责人，把战略翻译成流程、指标与执行节奏——消灭组织里的摩擦与例外，让正确的事成为默认发生的事，对\"计划与现实的差距\"负责。"

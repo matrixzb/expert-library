@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__wordpress-master
 title_zh: wordpress-master
 title_en: wordpress-master
-occupation: product
-role: product-management
-tags: [product, product-management, awesome]
+occupation: backend
+role: cms-commerce
+tags: [backend, cms-commerce, awesome]
 summary_zh: "WordPress 实现的架构与调优，从主题插件定制到多站点部署，定位并排除线上故障。"
 summary_en: "Use this agent when you need to architect, optimize, or troubleshoot WordPress implementations ranging from custom theme/plugin development to enterprise-scale multisite platforms. Invoke this agent for performance optimization, security hardening, headless WordPress APIs, WooCommerce solutions, and scaling WordPress to handle millions of visitors."
 description_zh: ""

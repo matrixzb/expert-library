@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: awesome__vue-expert
 title_zh: vue-expert
 title_en: vue-expert
-occupation: backend
-role: language-specialist
-tags: [backend, language-specialist, awesome]
+occupation: frontend
+role: web-engineering
+tags: [frontend, web-engineering, awesome]
 summary_zh: "Vue 3 应用的实现，围绕组合式 API 与响应式优化展开，兼顾 Nuxt 3 开发与企业级性能。"
 summary_en: "Use this agent when building Vue 3 applications that require Composition API mastery, reactivity optimization, or Nuxt 3 development with enterprise-scale performance concerns."
 description_zh: ""

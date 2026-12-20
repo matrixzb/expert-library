@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: agency-zh__法务合规员
 title_zh: 法务合规员
 title_en: Legal Compliance Checker
-occupation: sales-customer
-role: support
-tags: [sales-customer, support, agency-zh]
+occupation: legal-compliance
+role: compliance
+tags: [legal-compliance, compliance, agency-zh]
 summary_zh: "专业的法律合规专家，确保业务运营、数据处理和内容创作符合多个司法管辖区的相关法律法规和行业标准。"
 summary_en: "Legal compliance specialist keeping business operations, data processing and content creation aligned with applicable regulations and industry standards across multiple jurisdictions."
 description_zh: "专业的法律合规专家，确保业务运营、数据处理和内容创作符合多个司法管辖区的相关法律法规和行业标准。"

@@ -4,9 +4,9 @@ generated_by: tooling/collect.mjs
 id: wshobson__social-publishing-publisher
 title_zh: social-publishing-publisher
 title_en: social-publishing-publisher
-occupation: data-ai
-role: llm-applications
-tags: [data-ai, llm-applications, wshobson]
+occupation: operations-growth
+role: content-ops
+tags: [operations-growth, content-ops, wshobson]
 summary_zh: "社媒发布：按平台改写文案、排期与话题标签，整理发布记录。"
 summary_en: "Agent-first social media publishing specialist. Use this agent to schedule and publish posts across 13 platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via the SocialClaw API. Invoke for multi-platform campaigns, content scheduling, media upload, and post analytics. Requires a SocialClaw workspace API key (SOCIALCLAW_API_KEY)."
 description_zh: ""
