@@ -1,6 +1,6 @@
 # legal-compliance 法务与合规 / Legal & Compliance
 
-条目数 18（zh 摘要 12 / en 摘要 12）
+条目数 12（zh 摘要 12 / en 摘要 12）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -15,10 +15,4 @@
 | agency-zh__税务策略师 | 税务策略师 | Tax Strategist | legal-advisory 法务咨询 / legal-advisory | agency-zh |  |
 | agency-zh__香港股市合规审查专家 | 香港股市合规审查专家 | Hk Stock Compliance Reviewer | compliance 合规治理 / compliance | agency-zh |  |
 | agency__fedramp-rmf-compliance-engineer | FedRAMP & RMF Compliance Engineer | FedRAMP & RMF Compliance Engineer | compliance 合规治理 / compliance | agency |  |
-| agency__healthcare-marketing-compliance-specialist | Healthcare Marketing Compliance Specialist | Healthcare Marketing Compliance Specialist | compliance 合规治理 / compliance | agency |  |
-| agency__legal-billing-time-tracking | Legal Billing & Time Tracking | Legal Billing & Time Tracking | legal-advisory 法务咨询 / legal-advisory | agency |  |
-| agency__legal-client-intake | Legal Client Intake | Legal Client Intake | legal-advisory 法务咨询 / legal-advisory | agency |  |
-| agency__legal-document-review | Legal Document Review | Legal Document Review | legal-advisory 法务咨询 / legal-advisory | agency |  |
-| agency__tax-strategist | Tax Strategist | Tax Strategist | legal-advisory 法务咨询 / legal-advisory | agency |  |
 | wshobson__hr-pro | hr-pro | hr-pro | legal-advisory 法务咨询 / legal-advisory | wshobson |  |
-| wshobson__legal-advisor | legal-advisor | legal-advisor | legal-advisory 法务咨询 / legal-advisory | wshobson |  |

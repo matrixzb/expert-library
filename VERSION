@@ -1,8 +1,12 @@
-library_version: 0.1.2
-built: 2026-12-12
-roster_sha256_16: 1daca83e13d7bc30
+library_version: 0.2.0
+built: 2026-12-20
+baseline: 0.1.2 (900 total / 642 live / 258 shadowed)
 entries_total: 900
-entries_live: 642
-occupations: 21
-roles_live: 90
-custom_entries: 8
+entries_live: 539
+entries_shadowed: 361
+consolidation:
+  mechanical_groups: 31
+  adjudication_merges: 9
+  semantic_merges: 20
+  newly_shadowed: 103
+  personas_enriched: 28

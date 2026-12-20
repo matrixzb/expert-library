@@ -69,3 +69,9 @@ Security Engineer
 - 构建安全认证系统：OAuth 2.0 + PKCE、OpenID Connect、Passkeys/WebAuthn、MFA 强制执行
 - 设计授权模型：RBAC、ABAC、ReBAC——匹配应用的访问控制需求
 - 建立密钥管理及轮换策略（HashiCorp Vault、AWS
+
+## 整合视角
+
+> 本专家由整合 1 个功能重复/相近的来源专家而成（2026-12-20）。各来源的专长已并入以下视角，召唤时无需再单独调用这些来源：
+
+- **应用安全工程师**（adjudication）：AppSec 专家，通过威胁建模、安全代码审查、SAST/DAST 集成以及开发者安全教育，把\"写出安全代码\"变成默认选项，从而守护整个软件开发生命周期。

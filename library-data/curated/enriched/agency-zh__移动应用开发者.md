@@ -94,4 +94,10 @@ struct ProductListView: View {
             List(viewModel.filteredProducts) { product in
                 ProductRowView(product: product)
                     .onAppear {
-                     
+
+## 整合视角
+
+> 本专家由整合 2 个功能重复/相近的来源专家而成（2026-12-20）。各来源的专长已并入以下视角，召唤时无需再单独调用这些来源：
+
+- **mobile-developer**（adjudication）：跨平台移动应用的架构设计，以离线优先策略处理数据，落到原生级性能并按平台补齐特性。
+- **mobile-app-developer**（semantic）：iOS 与 Android 应用的实现，按原生或跨平台路线编写界面，兼顾平台特性与运行性能。

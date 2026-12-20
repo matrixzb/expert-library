@@ -1,6 +1,6 @@
 # project-management__program-office
 
-条目数 10（zh 摘要 8 / en 摘要 8）
+条目数 8（zh 摘要 8 / en 摘要 8）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -12,5 +12,3 @@
 | agency-zh__首席营销官-cmo | 首席营销官（CMO） | Chief Marketing Officer | program-office 项目群/PMO / program-office | agency-zh |  |
 | agency-zh__首席财务官-cfo | 首席财务官（CFO） | Chief Financial Officer | program-office 项目群/PMO / program-office | agency-zh |  |
 | agency-zh__首席运营官-coo | 首席运营官（COO） | Chief Operating Officer | program-office 项目群/PMO / program-office | agency-zh |  |
-| agency__studio-operations | Studio Operations | Studio Operations | program-office 项目群/PMO / program-office | agency |  |
-| agency__studio-producer | Studio Producer | Studio Producer | program-office 项目群/PMO / program-office | agency |  |

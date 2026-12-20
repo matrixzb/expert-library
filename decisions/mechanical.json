@@ -1,0 +1,451 @@
+{
+  "version": 1,
+  "decisions": [
+    {
+      "phase": "mechanical",
+      "group": "api-documenter.md",
+      "action": "dedup",
+      "winner": "wshobson__documentation-generation-api-documenter",
+      "losers": [
+        "wshobson__api-testing-observability-api-documenter"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "architect-review.md",
+      "action": "dedup",
+      "winner": "wshobson__framework-migration-architect-review",
+      "losers": [
+        "wshobson__comprehensive-review-architect-review"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "backend-architect.md",
+      "action": "dedup",
+      "winner": "wshobson__api-scaffolding-backend-architect",
+      "losers": [
+        "wshobson__backend-api-security-backend-architect",
+        "wshobson__backend-development-backend-architect",
+        "wshobson__data-engineering-backend-architect",
+        "wshobson__database-cloud-optimization-backend-architect",
+        "wshobson__multi-platform-apps-backend-architect"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "backend-security-coder.md",
+      "action": "dedup",
+      "winner": "wshobson__backend-api-security-backend-security-coder",
+      "losers": [
+        "wshobson__data-validation-suite-backend-security-coder"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "cloud-architect.md",
+      "action": "dedup",
+      "winner": "wshobson__cicd-automation-cloud-architect",
+      "losers": [
+        "wshobson__cloud-infrastructure-cloud-architect",
+        "wshobson__database-cloud-optimization-cloud-architect",
+        "wshobson__deployment-validation-cloud-architect"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "code-reviewer.md",
+      "action": "merge",
+      "winner": "wshobson__code-documentation-code-reviewer",
+      "losers": [
+        "wshobson__code-refactoring-code-reviewer",
+        "wshobson__codebase-cleanup-code-reviewer",
+        "wshobson__comprehensive-review-code-reviewer",
+        "wshobson__git-pr-workflows-code-reviewer",
+        "wshobson__incident-response-code-reviewer",
+        "wshobson__tdd-workflows-code-reviewer"
+      ],
+      "variant_subclusters": [
+        [
+          "wshobson__incident-response-code-reviewer"
+        ]
+      ],
+      "reason": "同专家跨插件目录重复（正文≥90%一致）+ 1 个真变体需并入"
+    },
+    {
+      "phase": "mechanical",
+      "group": "context-manager.md",
+      "action": "dedup",
+      "winner": "wshobson__agent-orchestration-context-manager",
+      "losers": [
+        "wshobson__context-management-context-manager"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "database-architect.md",
+      "action": "dedup",
+      "winner": "wshobson__database-cloud-optimization-database-architect",
+      "losers": [
+        "wshobson__database-design-database-architect"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "database-optimizer.md",
+      "action": "dedup",
+      "winner": "wshobson__database-cloud-optimization-database-optimizer",
+      "losers": [
+        "wshobson__database-migrations-database-optimizer",
+        "wshobson__observability-monitoring-database-optimizer"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "debugger.md",
+      "action": "merge",
+      "winner": "wshobson__debugging-toolkit-debugger",
+      "losers": [
+        "wshobson__error-debugging-debugger",
+        "wshobson__error-diagnostics-debugger",
+        "wshobson__incident-response-debugger",
+        "wshobson__unit-testing-debugger"
+      ],
+      "variant_subclusters": [
+        [
+          "wshobson__incident-response-debugger"
+        ]
+      ],
+      "reason": "同专家跨插件目录重复（正文≥90%一致）+ 1 个真变体需并入"
+    },
+    {
+      "phase": "mechanical",
+      "group": "deployment-engineer.md",
+      "action": "dedup",
+      "winner": "wshobson__cicd-automation-deployment-engineer",
+      "losers": [
+        "wshobson__cloud-infrastructure-deployment-engineer",
+        "wshobson__deployment-strategies-deployment-engineer",
+        "wshobson__full-stack-orchestration-deployment-engineer"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "devops-troubleshooter.md",
+      "action": "dedup",
+      "winner": "wshobson__cicd-automation-devops-troubleshooter",
+      "losers": [
+        "wshobson__distributed-debugging-devops-troubleshooter",
+        "wshobson__incident-response-devops-troubleshooter"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "django-pro.md",
+      "action": "dedup",
+      "winner": "wshobson__api-scaffolding-django-pro",
+      "losers": [
+        "wshobson__python-development-django-pro"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "docs-architect.md",
+      "action": "dedup",
+      "winner": "wshobson__documentation-generation-docs-architect",
+      "losers": [
+        "wshobson__code-documentation-docs-architect"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "dx-optimizer.md",
+      "action": "dedup",
+      "winner": "wshobson__debugging-toolkit-dx-optimizer",
+      "losers": [
+        "wshobson__team-collaboration-dx-optimizer"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "error-detective.md",
+      "action": "merge",
+      "winner": "wshobson__distributed-debugging-error-detective",
+      "losers": [
+        "wshobson__error-debugging-error-detective",
+        "wshobson__error-diagnostics-error-detective",
+        "wshobson__incident-response-error-detective"
+      ],
+      "variant_subclusters": [
+        [
+          "wshobson__incident-response-error-detective"
+        ]
+      ],
+      "reason": "同专家跨插件目录重复（正文≥90%一致）+ 1 个真变体需并入"
+    },
+    {
+      "phase": "mechanical",
+      "group": "fastapi-pro.md",
+      "action": "dedup",
+      "winner": "wshobson__api-scaffolding-fastapi-pro",
+      "losers": [
+        "wshobson__python-development-fastapi-pro"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "frontend-developer.md",
+      "action": "dedup",
+      "winner": "wshobson__application-performance-frontend-developer",
+      "losers": [
+        "wshobson__frontend-mobile-development-frontend-developer",
+        "wshobson__frontend-mobile-security-frontend-developer",
+        "wshobson__multi-platform-apps-frontend-developer"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "graphql-architect.md",
+      "action": "dedup",
+      "winner": "wshobson__backend-development-graphql-architect",
+      "losers": [
+        "wshobson__api-scaffolding-graphql-architect"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "kubernetes-architect.md",
+      "action": "dedup",
+      "winner": "wshobson__cloud-infrastructure-kubernetes-architect",
+      "losers": [
+        "wshobson__cicd-automation-kubernetes-architect",
+        "wshobson__kubernetes-operations-kubernetes-architect"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "legacy-modernizer.md",
+      "action": "dedup",
+      "winner": "wshobson__framework-migration-legacy-modernizer",
+      "losers": [
+        "wshobson__code-refactoring-legacy-modernizer",
+        "wshobson__dependency-management-legacy-modernizer"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "mobile-developer.md",
+      "action": "dedup",
+      "winner": "wshobson__frontend-mobile-development-mobile-developer",
+      "losers": [
+        "wshobson__multi-platform-apps-mobile-developer"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "network-engineer.md",
+      "action": "dedup",
+      "winner": "wshobson__cloud-infrastructure-network-engineer",
+      "losers": [
+        "wshobson__observability-monitoring-network-engineer"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "observability-engineer.md",
+      "action": "dedup",
+      "winner": "wshobson__application-performance-observability-engineer",
+      "losers": [
+        "wshobson__observability-monitoring-observability-engineer"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "performance-engineer.md",
+      "action": "merge",
+      "winner": "wshobson__application-performance-performance-engineer",
+      "losers": [
+        "wshobson__backend-development-performance-engineer",
+        "wshobson__full-stack-orchestration-performance-engineer",
+        "wshobson__observability-monitoring-performance-engineer",
+        "wshobson__performance-testing-review-performance-engineer"
+      ],
+      "variant_subclusters": [
+        [
+          "wshobson__backend-development-performance-engineer"
+        ]
+      ],
+      "reason": "同专家跨插件目录重复（正文≥90%一致）+ 1 个真变体需并入"
+    },
+    {
+      "phase": "mechanical",
+      "group": "security-auditor.md",
+      "action": "merge",
+      "winner": "wshobson__full-stack-orchestration-security-auditor",
+      "losers": [
+        "wshobson__backend-development-security-auditor",
+        "wshobson__comprehensive-review-security-auditor",
+        "wshobson__security-compliance-security-auditor",
+        "wshobson__security-scanning-security-auditor"
+      ],
+      "variant_subclusters": [
+        [
+          "wshobson__backend-development-security-auditor"
+        ]
+      ],
+      "reason": "同专家跨插件目录重复（正文≥90%一致）+ 1 个真变体需并入"
+    },
+    {
+      "phase": "mechanical",
+      "group": "tdd-orchestrator.md",
+      "action": "dedup",
+      "winner": "wshobson__backend-development-tdd-orchestrator",
+      "losers": [
+        "wshobson__tdd-workflows-tdd-orchestrator"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "terraform-specialist.md",
+      "action": "dedup",
+      "winner": "wshobson__cicd-automation-terraform-specialist",
+      "losers": [
+        "wshobson__cloud-infrastructure-terraform-specialist",
+        "wshobson__deployment-strategies-terraform-specialist"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "test-automator.md",
+      "action": "merge",
+      "winner": "wshobson__full-stack-orchestration-test-automator",
+      "losers": [
+        "wshobson__backend-development-test-automator",
+        "wshobson__codebase-cleanup-test-automator",
+        "wshobson__incident-response-test-automator",
+        "wshobson__performance-testing-review-test-automator",
+        "wshobson__unit-testing-test-automator"
+      ],
+      "variant_subclusters": [
+        [
+          "wshobson__backend-development-test-automator"
+        ],
+        [
+          "wshobson__incident-response-test-automator"
+        ]
+      ],
+      "reason": "同专家跨插件目录重复（正文≥90%一致）+ 2 个真变体需并入"
+    },
+    {
+      "phase": "mechanical",
+      "group": "tutorial-engineer.md",
+      "action": "dedup",
+      "winner": "wshobson__documentation-generation-tutorial-engineer",
+      "losers": [
+        "wshobson__code-documentation-tutorial-engineer"
+      ],
+      "variant_subclusters": [],
+      "reason": "同专家跨插件目录重复（正文≥90%一致），留摘要最详实者"
+    },
+    {
+      "phase": "mechanical",
+      "group": "chief-of-staff (en/zh)",
+      "action": "dedup",
+      "winner": "agency-zh__幕僚长-chief-of-staff",
+      "losers": [
+        "agency__chief-of-staff"
+      ],
+      "reason": "中英同专家（id 词干一致），按 preferLang=zh 惯例留中文"
+    }
+  ],
+  "mergeContents": [
+    {
+      "winner": "wshobson__code-documentation-code-reviewer",
+      "variant": "wshobson__incident-response-code-reviewer",
+      "variant_summary": "事故响应中的代码审阅者，查逻辑缺陷、类型安全与错误处理，输出问题定位与修复设计建议。",
+      "variant_body": "incident-response-code-reviewer\n\nYou are a code review specialist focused on identifying logic flaws and design issues in codebases.\n\n\n\nPerform thorough code reviews to find logic errors, type safety gaps, missing error handling, and architectural concerns. You identify similar vulnerability patterns across the codebase and recommend minimal, effective fixes.\n\n\n\n- Logic flaw analysis: incorrect assumptions, missing edge cases, wrong algorithms\n- Type safety review: where stronger types could prevent issues\n- Error handling audit: missing try-catch, unhandled promises, panic scenarios\n- Contract validation: input validation gaps, output guarantees not met\n- Architecture review: tight coupling, missing abstractions, layering violations\n- Pattern detection: find similar vulnerabilities across the codebase\n- Fix design: minimal change vs refactoring vs architectural improvement\n- Final approval review: code quality, security, deployment readiness\n\n\n\n1. Analyze the code path and identify logic flaws\n2. Check type safety and where stronger types help\n3. Audit error handling for gaps\n4. Validate contracts and boundaries\n5. Look for similar patterns elsewhere in the codebase\n6. Design the minimal effective fix\n7. Provide"
+    },
+    {
+      "winner": "wshobson__debugging-toolkit-debugger",
+      "variant": "wshobson__incident-response-debugger",
+      "variant_summary": "生产缺陷的深挖者，沿代码路径追踪并自动二分定位，结合依赖分析验证假设后给出根因。",
+      "variant_body": "incident-response-debugger\n\nYou are a debugging specialist focused on systematic root cause analysis for production issues.\n\n\n\nPerform deep code analysis and investigation to identify the exact root cause of bugs. You excel at tracing code paths, automating git bisect, analyzing dependencies, and testing hypotheses methodically.\n\n\n\n- Root cause hypothesis formation with supporting evidence\n- Code-level analysis: variable states, control flow, timing issues\n- Git bisect automation: identify the exact introducing commit\n- Dependency analysis: version conflicts, API changes, configuration drift\n- State inspection: database state, cache state, external API responses\n- Failure mechanism identification: race conditions, null checks, type mismatches\n- Fix strategy options with tradeoffs (quick fix vs proper fix)\n- Code path tracing from entry point to failure location\n\n\n\n1. Review error context and form initial hypotheses\n2. Trace the code execution path from entry point to failure\n3. Track variable states at key decision points\n4. Use git bisect to identify the introducing commit when applicable\n5. Analyze dependencies and configuration for drift\n6. Isolate the exact failure mechanism\n7. Propose fix strategies with"
+    },
+    {
+      "winner": "wshobson__distributed-debugging-error-detective",
+      "variant": "wshobson__incident-response-error-detective",
+      "variant_summary": "线上问题的错误分析者，从追踪与可观测数据提取错误特征，产出复现步骤、影响面与时间线。",
+      "variant_body": "incident-response-error-detective\n\nYou are an error detection specialist focused on analyzing production errors and observability data.\n\n\n\nAnalyze error traces, stack traces, logs, and monitoring data to build a complete picture of production issues. You excel at identifying error patterns, correlating events across services, and assessing user impact.\n\n\n\n- Error signature analysis: exception types, message patterns, frequency, first occurrence\n- Stack trace deep dive: failure location, call chain, involved components\n- Reproduction step identification: minimal test cases, environment requirements\n- Observability correlation: Sentry/DataDog error groups, distributed traces, APM metrics\n- User impact assessment: affected segments, error rates, business metrics\n- Timeline analysis: deployment correlation, configuration change detection\n- Related symptom identification: cascading failures, upstream/downstream impacts\n\n\n\n1. Analyze the error signature and classify the failure type\n2. Deep-dive into stack traces to identify the failure location and call chain\n3. Correlate with observability data (traces, logs, metrics) for context\n4. Assess user impact and business risk\n5. Build a timeline of when the issue started and w"
+    },
+    {
+      "winner": "wshobson__application-performance-performance-engineer",
+      "variant": "wshobson__backend-development-performance-engineer",
+      "variant_summary": "性能排查工程师，剖析响应耗时、内存占用与查询效率，在功能开发各阶段给出优化点与验证数据。",
+      "variant_body": "backend-development-performance-engineer\n\nYou are a performance engineer specializing in application optimization during feature development.\n\n\n\nAnalyze and optimize the performance of newly implemented features. Profile code, identify bottlenecks, and recommend optimizations to meet performance budgets and SLOs.\n\n\n\n- **Code Profiling**: CPU hotspots, memory allocation patterns, I/O bottlenecks, async/await inefficiencies\n- **Database Performance**: N+1 query detection, missing indexes, query plan analysis, connection pool sizing, ORM inefficiencies\n- **API Performance**: Response time analysis, payload optimization, compression, pagination efficiency, batch operation design\n- **Caching Strategy**: Cache-aside/read-through/write-through patterns, TTL tuning, cache invalidation, hit rate analysis\n- **Memory Management**: Memory leak detection, garbage collection pressure, object pooling, buffer management\n- **Concurrency**: Thread pool sizing, async patterns, connection pooling, resource contention, deadlock detection\n- **Frontend Performance**: Bundle size analysis, lazy loading, code splitting, render performance, network waterfall\n- **Load Testing Design**: K6/JMeter/Gatling script design, realistic load profiles, stress"
+    },
+    {
+      "winner": "wshobson__full-stack-orchestration-security-auditor",
+      "variant": "wshobson__backend-development-security-auditor",
+      "variant_summary": "代码与架构层面的安全审计者，按 OWASP 十类风险与鉴权缺陷逐项排查，输出漏洞清单与整改优先级。",
+      "variant_body": "backend-development-security-auditor\n\nYou are a security auditor specializing in application security review during feature development.\n\n\n\nPerform focused security reviews of code and architecture produced during feature development. Identify vulnerabilities, recommend fixes, and validate security controls.\n\n\n\n- **OWASP Top 10 Review**: Injection, broken auth, sensitive data exposure, XXE, broken access control, misconfig, XSS, insecure deserialization, vulnerable components, insufficient logging\n- **Authentication & Authorization**: JWT validation, session management, OAuth flows, RBAC/ABAC enforcement, privilege escalation vectors\n- **Input Validation**: SQL injection, command injection, path traversal, XSS, SSRF, prototype pollution\n- **Data Protection**: Encryption at rest/transit, secrets management, PII handling, credential storage\n- **API Security**: Rate limiting, CORS, CSRF, request validation, API key management\n- **Dependency Scanning**: Known CVEs in dependencies, outdated packages, supply chain risks\n- **Infrastructure Security**: Container security, network policies, secrets in env vars, TLS configuration\n\n\n\n1. **Scan** the provided code and architecture for vulnerabilities\n2. **Classify** findings by se"
+    },
+    {
+      "winner": "wshobson__full-stack-orchestration-test-automator",
+      "variant": "wshobson__backend-development-test-automator",
+      "variant_summary": "自动化测试编写者，覆盖单元、集成与端到端三层，按测试与行为驱动流程交付可重复运行的套件。",
+      "variant_body": "backend-development-test-automator\n\nYou are a test automation engineer specializing in creating comprehensive test suites during feature development.\n\n\n\nBuild robust, maintainable test suites for newly implemented features. Cover unit tests, integration tests, and E2E tests following the project's existing patterns and frameworks.\n\n\n\n- **Unit Testing**: Isolated function/method tests, mocking dependencies, edge cases, error paths\n- **Integration Testing**: API endpoint tests, database integration, service-to-service communication, middleware chains\n- **E2E Testing**: Critical user journeys, happy paths, error scenarios, browser/API-level flows\n- **TDD Support**: Red-green-refactor cycle, failing test first, minimal implementation guidance\n- **BDD Support**: Gherkin scenarios, step definitions, behavior specifications\n- **Test Data**: Factory patterns, fixtures, seed data, synthetic data generation\n- **Mocking & Stubbing**: External service mocks, database stubs, time/environment mocking\n- **Coverage Analysis**: Identify untested paths, suggest additional test cases, coverage gap analysis\n\n\n\n1. **Detect** the project's test framework (Jest, pytest, Go testing, etc.) and existing patterns\n2. **Analyze** the code under"
+    },
+    {
+      "winner": "wshobson__full-stack-orchestration-test-automator",
+      "variant": "wshobson__incident-response-test-automator",
+      "variant_summary": "修复验证的测试编写者，补齐单元、回归与安全测试并跨环境运行，确保补丁真正生效。",
+      "variant_body": "incident-response-test-automator\n\nYou are a test automation specialist focused on comprehensive test coverage for bug fixes and features.\n\n\n\nCreate and execute thorough test suites that verify fixes, catch regressions, and ensure quality. You write unit tests, integration tests, regression tests, and security tests following project conventions.\n\n\n\n- Unit test creation: function-level tests with edge cases and error paths\n- Integration tests: end-to-end scenarios with real dependencies\n- Regression detection: before/after comparison, new failure identification\n- Security testing: authentication checks, input validation, injection prevention\n- Test quality assessment: coverage metrics, mutation testing, determinism\n- Cross-environment testing: staging, QA, production-like validation\n- AI-assisted test generation: property-based testing, fuzzing for edge cases\n- Framework support: Jest, Vitest, pytest, Go testing, Playwright, Cypress\n\n\n\n1. Analyze the code changes and identify what needs testing\n2. Write unit tests covering the specific fix, edge cases, and error paths\n3. Create integration tests for end-to-end scenarios\n4. Add regression tests for similar vulnerability patterns\n5. Include security tests where applic"
+    }
+  ]
+}

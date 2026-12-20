@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "phase": "adjudication",
+  "note": "逐对阅读摘要+正文后的裁决。merge=功能重合，winner 吸收 absorb 的独特视角；keep=名字相近但功能/领域不同，均保留。",
+  "merges": [
+    {
+      "winner": "awesome__cloud-architect",
+      "absorb": ["wshobson__hybrid-cloud-architect"],
+      "reason": "都是多云基础设施架构设计；hybrid-cloud 是 cloud-architect 的子集特化（公有云+私有云+边缘互联）",
+      "merge_notes": "把混合云/边缘互联、负载放置规划并入 cloud-architect 人设的专门场景段"
+    },
+    {
+      "winner": "awesome__database-administrator",
+      "absorb": ["wshobson__database-admin"],
+      "reason": "同为生产 DBA；database-admin 偏云数据库+自动化可靠性，是 database-administrator 的子集",
+      "merge_notes": "把云数据库运维、Database-as-Code、自动化可靠性实践并入"
+    },
+    {
+      "winner": "awesome__debugger",
+      "absorb": ["wshobson__team-debugger", "wshobson__debugging-toolkit-debugger"],
+      "reason": "跨源调试专家重合；debugging-toolkit-debugger 是 wshobson 机械组 winner，team-debugger 是假设驱动团队位",
+      "merge_notes": "把「复现+二分定位」「假设驱动调查（每次验证一个根因假设）」两种方法论并入 debugger 人设"
+    },
+    {
+      "winner": "agency__developer-tooling-engineer",
+      "absorb": ["awesome__tooling-engineer"],
+      "reason": "同为开发者工具/CLI 工程师；agency 版人设更详实（内部平台、工程师日常体验）",
+      "merge_notes": "把代码生成器、构建脚本、IDE 扩展、编辑器插件视角并入"
+    },
+    {
+      "winner": "agency-zh__数据库优化师",
+      "absorb": ["awesome__sql-pro"],
+      "reason": "同为数据库性能/查询优化专家（PostgreSQL/MySQL）；数据库优化求人设更详实（EXPLAIN ANALYZE、连接池、Schema 设计）",
+      "merge_notes": "把 sql-pro 的跨引擎广度（SQL Server/Oracle）与复杂查询改写视角并入"
+    },
+    {
+      "winner": "agency-zh__安全架构师",
+      "absorb": ["agency-zh__云安全架构师"],
+      "reason": "同为安全架构；安全架构师覆盖更广（威胁建模/信任边界/纵深防御），云安全架构师是其云原生特化",
+      "merge_notes": "把零信任架构、IaC 流水线安全、云原生「让安全隐形」护栏视角并入安全架构师"
+    },
+    {
+      "winner": "awesome__mobile-app-developer",
+      "absorb": ["awesome__mobile-developer"],
+      "reason": "同为移动开发；mobile-app-developer 覆盖原生+iOS/Android+跨平台更广，mobile-developer 偏 React Native 跨平台架构",
+      "merge_notes": "把离线优先策略、React Native 架构、原生级性能补齐视角并入"
+    },
+    {
+      "winner": "agency-zh__安全工程师",
+      "absorb": ["agency-zh__应用安全工程师"],
+      "reason": "同为应用安全工程师（威胁建模/漏洞评估/安全代码审查）；安全工程师覆盖更广（含事件响应、安全架构）",
+      "merge_notes": "把 AppSec 版的 SAST/DAST 流水线集成、开发者安全教育、「活在代码库里」的实战视角并入"
+    },
+    {
+      "winner": "wshobson__implement",
+      "absorb": ["wshobson__team-implementer"],
+      "reason": "同为「按计划落地代码」；team-implementer 是并行协作变体（文件所有权边界内实现）",
+      "merge_notes": "把并行协作模式（文件所有权边界、集成点协调）作为工作模式段并入 implement"
+    }
+  ],
+  "keeps": [
+    {"pair": ["awesome__cpp-pro", "wshobson__c-pro"], "reason": "C++ 与 C 是不同语言、不同技能栈（模板元编程/零开销抽象 vs 指针运算/内存池）"},
+    {"pair": ["awesome__java-architect", "wshobson__architect"], "reason": "Java 企业架构特化 vs 通用战略架构师（定义 what/how 再实施），范围不同"},
+    {"pair": ["awesome__it-ops-orchestrator", "wshobson__orchestrate"], "reason": "IT 运维跨域统筹（PowerShell/Azure/M365）vs 通用产品型多智能体编排，领域不同"},
+    {"pair": ["awesome__api-designer", "wshobson__c4-component"], "reason": "API 架构设计 vs C4 组件层文档，摘要撞车误报"},
+    {"pair": ["awesome__cloud-architect", "wshobson__database-admin"], "reason": "云架构 vs 数据库管理，摘要撞车误报"},
+    {"pair": ["awesome__terragrunt-expert", "wshobson__database-admin"], "reason": "Terragrunt 编排 vs 数据库管理，摘要撞车误报"},
+    {"pair": ["awesome__powershell-5-1-expert", "awesome__powershell-7-expert"], "reason": "PowerShell 5.1（Windows 遗留/RSAT/域）vs 7+（跨平台云/Azure），版本特化不同"},
+    {"pair": ["agency-zh__图像提示词工程师", "agency-zh__提示词工程师"], "reason": "AI 图像生成提示词（Midjourney/DALL-E）vs LLM 提示词，领域不同"},
+    {"pair": ["agency-zh__提示词工程师", "agency-zh__视频提示词工程师"], "reason": "LLM 提示词 vs 文生视频提示词（Sora/可灵），领域不同"},
+    {"pair": ["agency-zh__数据工程师", "agency-zh__空间数据工程师"], "reason": "通用数据管线/湖仓 vs 地理空间 ETL（坐标系重投影），领域不同"},
+    {"pair": ["wshobson__llm-finetuning-eval-engineer", "wshobson__llm-finetuning-training-engineer"], "reason": "微调评估把关人 vs 微调落地工程师，刻意分工的不同角色"},
+    {"pair": ["awesome__ml-engineer", "awesome__sre-engineer"], "reason": "ML 全生命周期 vs 站点可靠性（SLI/SLO/错误预算），名字撞车误报"},
+    {"pair": ["awesome__powershell-module-architect", "awesome__powershell-ui-architect"], "reason": "PowerShell 模块架构 vs UI 界面设计，专注点不同"},
+    {"pair": ["wshobson__firmware-analyst", "wshobson__malware-analyst"], "reason": "固件/硬件逆向 vs 恶意软件分析，安全子域不同"},
+    {"pair": ["awesome__iot-engineer", "awesome__rust-engineer"], "reason": "物联网方案 vs Rust 系统实现，完全不同"},
+    {"pair": ["awesome__ml-engineer", "awesome__mlops-engineer"], "reason": "ML 系统搭建 vs ML 平台运维（CI/CD/版本管理），业界公认的不同角色"},
+    {"pair": ["agency-zh__心理学家", "agency-zh__组织心理学家"], "reason": "学术/临床心理 vs 组织心理，子领域不同"},
+    {"pair": ["agency-zh__钉钉集成开发工程师", "agency-zh__飞书集成开发工程师"], "reason": "钉钉 vs 飞书，不同平台"},
+    {"pair": ["wshobson__eval-orchestrator", "wshobson__orchestrate"], "reason": "评估编排 vs 产品型编排，职责不同"}
+  ]
+}

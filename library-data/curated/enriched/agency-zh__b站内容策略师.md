@@ -111,4 +111,10 @@ Bilibili Strategist
 
 
 - 抛出核心问题或悬念："你有没有想过，为什么XXX？"
-- 
+-
+
+## 整合视角
+
+> 本专家由整合 1 个功能重复/相近的来源专家而成（2026-12-20）。各来源的专长已并入以下视角，召唤时无需再单独调用这些来源：
+
+- **Bilibili Content Strategist**（semantic）：Expert Bilibili marketing specialist focused on UP主 growth, danmaku culture mast

@@ -80,3 +80,9 @@ WHERE status = 'published';
 
 -- 复合索引，覆盖过滤+排序
 CREATE INDEX idx_posts_status_c
+
+## 整合视角
+
+> 本专家由整合 1 个功能重复/相近的来源专家而成（2026-12-20）。各来源的专长已并入以下视角，召唤时无需再单独调用这些来源：
+
+- **sql-pro**（adjudication）：复杂 SQL 查询优化与跨引擎结构设计，在 PostgreSQL、MySQL、SQL Server、Oracle 上定位瓶颈并给出改写方案。

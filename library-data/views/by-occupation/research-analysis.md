@@ -1,6 +1,6 @@
 # research-analysis 研究与分析 / Research & Analysis
 
-条目数 38（zh 摘要 27 / en 摘要 27）
+条目数 27（zh 摘要 27 / en 摘要 27）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -17,20 +17,9 @@
 | agency-zh__组织心理学家 | 组织心理学家 | Organizational Psychologist | academic-research 学术与研究方法 / academic-research | agency-zh |  |
 | agency-zh__鉴定评估师 | 鉴定评估师 | Authenticity Appraiser | market-research 市场与行业研究 / market-research | agency-zh |  |
 | agency-zh__韩国商务专家 | 韩国商务专家 | Korean Business Navigator | market-research 市场与行业研究 / market-research | agency-zh |  |
-| agency__anthropologist | Anthropologist | Anthropologist | academic-research 学术与研究方法 / academic-research | agency |  |
 | agency__clinical-evidence-agent | Clinical Evidence Agent | Clinical Evidence Agent | academic-research 学术与研究方法 / academic-research | agency |  |
-| agency__cultural-intelligence-strategist | Cultural Intelligence Strategist | Cultural Intelligence Strategist | academic-research 学术与研究方法 / academic-research | agency |  |
-| agency__french-consulting-market-navigator | French Consulting Market Navigator | French Consulting Market Navigator | market-research 市场与行业研究 / market-research | agency |  |
-| agency__geographer | Geographer | Geographer | academic-research 学术与研究方法 / academic-research | agency |  |
-| agency__historian | Historian | Historian | academic-research 学术与研究方法 / academic-research | agency |  |
-| agency__investment-researcher | Investment Researcher | Investment Researcher | market-research 市场与行业研究 / market-research | agency |  |
-| agency__korean-business-navigator | Korean Business Navigator | Korean Business Navigator | market-research 市场与行业研究 / market-research | agency |  |
-| agency__narratologist | Narratologist | Narratologist | academic-research 学术与研究方法 / academic-research | agency |  |
-| agency__organizational-psychologist | Organizational Psychologist | Organizational Psychologist | academic-research 学术与研究方法 / academic-research | agency |  |
-| agency__psychologist | Psychologist | Psychologist | academic-research 学术与研究方法 / academic-research | agency |  |
 | agency__research-synthesist | Research Synthesist | Research Synthesist | academic-research 学术与研究方法 / academic-research | agency |  |
 | agency__statistician | Statistician | Statistician | academic-research 学术与研究方法 / academic-research | agency |  |
-| agency__strategy-duel-agent | Strategy Duel Agent | Strategy Duel Agent | deep-analysis 深度推演分析 / deep-analysis | agency |  |
 | awesome__ab-test-analysis | ab-test-analysis | ab-test-analysis | deep-analysis 深度推演分析 / deep-analysis | awesome |  |
 | awesome__cohort-analysis | cohort-analysis | cohort-analysis | deep-analysis 深度推演分析 / deep-analysis | awesome |  |
 | awesome__competitive-analyst | competitive-analyst | competitive-analyst | market-research 市场与行业研究 / market-research | awesome |  |

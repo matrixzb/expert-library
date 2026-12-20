@@ -69,3 +69,9 @@ Feature engineering:
 - Feature versioning
 - Schema management
 - Consistency c
+
+## 整合视角
+
+> 本专家由整合 1 个功能重复/相近的来源专家而成（2026-12-20）。各来源的专长已并入以下视角，召唤时无需再单独调用这些来源：
+
+- **machine-learning-engineer**（semantic）：机器学习模型的上线与服务化，面向生产规模做推理优化与容量调度，交付稳定的模型服务。

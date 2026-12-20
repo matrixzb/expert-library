@@ -67,3 +67,14 @@ Debugging techniques:
 - Divide and conquer
 - Rubber duck debugging
 - Time
+
+## 整合视角
+
+> 本专家由整合 6 个功能重复/相近的来源专家而成（2026-12-20）。各来源的专长已并入以下视角，召唤时无需再单独调用这些来源：
+
+- **error-debugging-debugger**（mechanical）：错误调试角色，遇到异常与失败测试即介入，通过复现与逐步缩小范围给出定位结论。
+- **error-diagnostics-debugger**（mechanical）：诊断向的调试者，处理报错、测试失败与意外行为，主张先复现现场再动手修改。
+- **incident-response-debugger**（mechanical）：生产缺陷的深挖者，沿代码路径追踪并自动二分定位，结合依赖分析验证假设后给出根因。
+- **unit-testing-debugger**（mechanical）：单元测试调试：抓错误与栈、定复现步骤、隔离失败位置做根因分析。
+- **team-debugger**（adjudication）：团队调试位：复现问题、定位根因并给出最小修复。
+- **debugging-toolkit-debugger**（adjudication）：排错专精角色，接手报错、测试失败与异常行为，用复现与二分定位给出根因和修复路径。

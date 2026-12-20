@@ -57,4 +57,10 @@ Installation and configuration:
 - Network configuration
 - Storage optimization
 - Memory tuning
-- Connection pooling 
+- Connection pooling
+
+## 整合视角
+
+> 本专家由整合 1 个功能重复/相近的来源专家而成（2026-12-20）。各来源的专长已并入以下视角，召唤时无需再单独调用这些来源：
+
+- **database-admin**（adjudication）：数据库管理员，运维云数据库并以自动化保障可靠性，产出高可用配置与代码管理的数据库环境。

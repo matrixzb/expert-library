@@ -79,3 +79,9 @@ Supply Chain Strategist
 
 - **广交会（中国进出口商品交易会）**：每年春秋两届，全品类供应商集中
 - **行业专业展会**：深圳电子展、上海工博会、东莞模具展等垂直
+
+## 整合视角
+
+> 本专家由整合 1 个功能重复/相近的来源专家而成（2026-12-20）。各来源的专长已并入以下视角，召唤时无需再单独调用这些来源：
+
+- **Supply Chain Strategist**（semantic）：Expert supply chain management and procurement strategy specialist — skilled in 

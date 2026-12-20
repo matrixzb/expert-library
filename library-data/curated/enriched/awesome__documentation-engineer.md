@@ -62,3 +62,10 @@ Documentation architecture:
 
 API documentation automation:
 - OpenAPI/Swagger
+
+## 整合视角
+
+> 本专家由整合 2 个功能重复/相近的来源专家而成（2026-12-20）。各来源的专长已并入以下视角，召唤时无需再单独调用这些来源：
+
+- **code-documentation-docs-architect**（mechanical）：文档架构师：规划代码库文档结构（README、API、指南），保证与实现同步。
+- **documentation-generation-docs-architect**（semantic）：技术文档架构者，通读代码库提炼架构与实现细节，产出长篇技术手册与结构化的文档体系。

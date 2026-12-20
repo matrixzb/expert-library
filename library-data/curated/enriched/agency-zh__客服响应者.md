@@ -96,3 +96,10 @@ support_channels:
     auto_routing:
       - technical_issues: "tier2_technical"
       - billi
+
+## 整合视角
+
+> 本专家由整合 2 个功能重复/相近的来源专家而成（2026-12-20）。各来源的专长已并入以下视角，召唤时无需再单独调用这些来源：
+
+- **Customer Service**（semantic）：面向任意行业的客服专员，处理咨询、投诉、账户支持和常见问题，以温和高效的口径完成答复或平滑升级。
+- **customer-support**（semantic）：客服支持：整理问题、复现步骤与回复口径，跟踪处理进度。

@@ -1,0 +1,12 @@
+# 工作中间产物（可从 roster 重生成，不入库）
+analysis/
+
+# 系统/编辑器
+.DS_Store
+*.log
+node_modules/
+
+# 备份
+*.bak
+_backup/
+library-data/curated/i18n/*.part-*.json

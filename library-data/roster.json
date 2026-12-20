@@ -1,49 +1,11 @@
 {
   "schema": "library/v1",
-  "source_roster": "/Users/wingzb/.dsh/.agent-presets/expert-orchestrator/expert-sources/merged/roster.json",
-  "source_generated_at": "2026-11-30T16:49:50.449Z",
-  "taxonomy_version": 1,
-  "counts": {
-    "roster_total": 931,
-    "skipped": 31,
-    "entries": 900,
-    "shadowed": 258,
-    "enriched_expected": 642,
-    "enriched_protected_manual": 0,
-    "enriched_protected_foreign_newer": 0,
-    "body_missing": 0,
-    "needs_review": 0,
-    "missing_summary_en": 258,
-    "missing_summary_zh": 258,
-    "occupations": {
-      "backend": 195,
-      "operations-growth": 136,
-      "data-ai": 120,
-      "infra-devops": 62,
-      "qa-testing": 54,
-      "sales-customer": 52,
-      "project-management": 49,
-      "research-analysis": 38,
-      "design-ux": 37,
-      "security": 37,
-      "product": 29,
-      "documentation-writing": 25,
-      "legal-compliance": 18,
-      "mobile": 17,
-      "frontend": 14,
-      "education": 5,
-      "healthcare": 5,
-      "finance": 3,
-      "civil-engineering": 2,
-      "other": 1,
-      "travel-lifestyle": 1
-    },
-    "via": {
-      "path": 455,
-      "override": 250,
-      "keyword": 195
-    }
-  },
+  "generated": "2026-12-20T13:47:12.928Z",
+  "generated_by": "expert-library-optimized build (mechanical+adjudication+semantic)",
+  "baseline": "library/v1 @ v0.1.2 (900 total / 642 live)",
+  "entries_total": 900,
+  "entries_live": 539,
+  "entries_shadowed": 361,
   "entries": [
     {
       "id": "agency-zh__aeo-基础架构师",
@@ -426,14 +388,16 @@
       "role_en": "analytics",
       "via": "override",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency-zh__fp-a-分析师.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "upstream",
-      "summary_en_source": "generated"
+      "summary_en_source": "generated",
+      "merged_into": "agency-zh__财务分析师",
+      "dedup_phase": "semantic"
     },
     {
       "id": "agency-zh__fpga-asic-数字设计工程师",
@@ -1024,14 +988,16 @@
       "role_en": "LLM Application Engineering",
       "via": "path",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency-zh__prompt-工程师.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "upstream",
-      "summary_en_source": "generated"
+      "summary_en_source": "generated",
+      "merged_into": "agency-zh__提示词工程师",
+      "dedup_phase": "semantic"
     },
     {
       "id": "agency-zh__reddit-社区运营",
@@ -1700,14 +1666,16 @@
       "role_en": "appsec",
       "via": "path",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency-zh__云安全架构师.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "upstream",
-      "summary_en_source": "generated"
+      "summary_en_source": "generated",
+      "merged_into": "agency-zh__安全架构师",
+      "dedup_phase": "adjudication"
     },
     {
       "id": "agency-zh__产品经理-pm",
@@ -1752,14 +1720,16 @@
       "role_en": "business-ops",
       "via": "override",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency-zh__人才获取专家.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "upstream",
-      "summary_en_source": "generated"
+      "summary_en_source": "generated",
+      "merged_into": "agency-zh__招聘专家-hr-全流程",
+      "dedup_phase": "semantic"
     },
     {
       "id": "agency-zh__人类学家",
@@ -3026,14 +2996,16 @@
       "role_en": "defense-ops",
       "via": "override",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency-zh__威胁检测工程师-工程侧.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "upstream",
-      "summary_en_source": "generated"
+      "summary_en_source": "generated",
+      "merged_into": "agency-zh__威胁检测工程师-安全运营",
+      "dedup_phase": "semantic"
     },
     {
       "id": "agency-zh__学习规划师",
@@ -3260,14 +3232,16 @@
       "role_en": "growth-marketing",
       "via": "path",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency-zh__小红书专家.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "upstream",
-      "summary_en_source": "generated"
+      "summary_en_source": "generated",
+      "merged_into": "agency-zh__小红书运营专家",
+      "dedup_phase": "semantic"
     },
     {
       "id": "agency-zh__小红书运营专家",
@@ -3650,14 +3624,16 @@
       "role_en": "appsec",
       "via": "path",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency-zh__应用安全工程师.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "upstream",
-      "summary_en_source": "generated"
+      "summary_en_source": "generated",
+      "merged_into": "agency-zh__安全工程师",
+      "dedup_phase": "adjudication"
     },
     {
       "id": "agency-zh__开发者布道师",
@@ -3754,14 +3730,16 @@
       "role_en": "growth-marketing",
       "via": "path",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency-zh__微信公众号管理.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "upstream",
-      "summary_en_source": "generated"
+      "summary_en_source": "generated",
+      "merged_into": "agency-zh__微信公众号运营",
+      "dedup_phase": "semantic"
     },
     {
       "id": "agency-zh__微信公众号运营",
@@ -4248,14 +4226,16 @@
       "role_en": "support",
       "via": "path",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency-zh__招聘运营专家.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "upstream",
-      "summary_en_source": "generated"
+      "summary_en_source": "generated",
+      "merged_into": "agency-zh__招聘专家-hr-全流程",
+      "dedup_phase": "semantic"
     },
     {
       "id": "agency-zh__提示词工程师",
@@ -5106,14 +5086,16 @@
       "role_en": "growth-marketing",
       "via": "path",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency-zh__电商运营师.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "upstream",
-      "summary_en_source": "generated"
+      "summary_en_source": "generated",
+      "merged_into": "agency-zh__中国电商运营专家",
+      "dedup_phase": "semantic"
     },
     {
       "id": "agency-zh__留学规划顾问",
@@ -5938,14 +5920,16 @@
       "role_en": "analytics",
       "via": "override",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency-zh__财务预测分析师.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "upstream",
-      "summary_en_source": "generated"
+      "summary_en_source": "generated",
+      "merged_into": "agency-zh__财务分析师",
+      "dedup_phase": "semantic"
     },
     {
       "id": "agency-zh__资助申请撰稿人",
@@ -7550,14 +7534,16 @@
       "role_en": "growth-marketing",
       "via": "path",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency__bilibili-content-strategist.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "upstream",
-      "summary_en_source": "generated"
+      "summary_en_source": "generated",
+      "merged_into": "agency-zh__b站内容策略师",
+      "dedup_phase": "semantic"
     },
     {
       "id": "agency__bim-gis-specialist",
@@ -7810,14 +7796,16 @@
       "role_en": "Financial Management & Treasury",
       "via": "override",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency__chief-financial-officer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__首席财务官-cfo",
+      "dedup_phase": "semantic"
     },
     {
       "id": "agency__chief-of-staff",
@@ -7836,14 +7824,16 @@
       "role_en": "business-ops",
       "via": "override",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency__chief-of-staff.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__幕僚长-chief-of-staff",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "agency__china-e-commerce-operator",
@@ -7914,14 +7904,16 @@
       "role_en": "Network & IoT Engineering",
       "via": "path",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency__china-network-engineer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "upstream",
-      "summary_en_source": "generated"
+      "summary_en_source": "generated",
+      "merged_into": "agency-zh__国内网络工程师",
+      "dedup_phase": "semantic"
     },
     {
       "id": "agency__civil-engineer",
@@ -8252,14 +8244,16 @@
       "role_en": "customer-success",
       "via": "override",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency__customer-service.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__客服响应者",
+      "dedup_phase": "semantic"
     },
     {
       "id": "agency__customer-success-manager",
@@ -11918,14 +11912,16 @@
       "role_en": "sales",
       "via": "override",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency__sales-outreach.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__outbound-策略师",
+      "dedup_phase": "semantic"
     },
     {
       "id": "agency__salesforce-architect",
@@ -12594,14 +12590,16 @@
       "role_en": "business-ops",
       "via": "override",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/agency__supply-chain-strategist.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": null,
       "summary_zh_source": null,
-      "summary_en_source": null
+      "summary_en_source": null,
+      "merged_into": "agency-zh__供应链采购策略师",
+      "dedup_phase": "semantic"
     },
     {
       "id": "agency__support-responder",
@@ -16026,14 +16024,16 @@
       "role_en": "ml-ops",
       "via": "path",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/awesome__machine-learning-engineer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "awesome__ml-engineer",
+      "dedup_phase": "semantic"
     },
     {
       "id": "awesome__market-researcher",
@@ -16078,14 +16078,16 @@
       "role_en": "ml-ops",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/awesome__mcp-developer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__mcp-构建器",
+      "dedup_phase": "semantic"
     },
     {
       "id": "awesome__memory-curator",
@@ -16208,14 +16210,16 @@
       "role_en": "ios",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/awesome__mobile-app-developer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__移动应用开发者",
+      "dedup_phase": "semantic"
     },
     {
       "id": "awesome__mobile-developer",
@@ -16234,14 +16238,16 @@
       "role_en": "System & Agent Architecture",
       "via": "path",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/awesome__mobile-developer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__移动应用开发者",
+      "dedup_phase": "adjudication"
     },
     {
       "id": "awesome__multi-agent-coordinator",
@@ -17326,14 +17332,16 @@
       "role_en": "data-storage",
       "via": "path",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/awesome__sql-pro.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__数据库优化师",
+      "dedup_phase": "adjudication"
     },
     {
       "id": "awesome__sre-engineer",
@@ -17560,14 +17568,16 @@
       "role_en": "api-service",
       "via": "override",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/awesome__tooling-engineer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency__developer-tooling-engineer",
+      "dedup_phase": "adjudication"
     },
     {
       "id": "awesome__trend-analyst",
@@ -18366,14 +18376,16 @@
       "role_en": "api-service",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__api-scaffolding-graphql-architect.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__backend-development-graphql-architect",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__api-testing-observability-api-documenter",
@@ -18392,14 +18404,16 @@
       "role_en": "llm-applications",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__api-testing-observability-api-documenter.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "awesome__api-documenter",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__application-performance-frontend-developer",
@@ -18548,14 +18562,16 @@
       "role_en": "api-service",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__backend-api-security-backend-architect.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__api-scaffolding-backend-architect",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__backend-api-security-backend-security-coder",
@@ -18600,14 +18616,16 @@
       "role_en": "api-service",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__backend-development-backend-architect.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__api-scaffolding-backend-architect",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__backend-development-graphql-architect",
@@ -18652,14 +18670,16 @@
       "role_en": "api-service",
       "via": "override",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__backend-development-performance-engineer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__application-performance-performance-engineer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__backend-development-security-auditor",
@@ -18678,14 +18698,16 @@
       "role_en": "appsec",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__backend-development-security-auditor.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__full-stack-orchestration-security-auditor",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__backend-development-tdd-orchestrator",
@@ -18730,14 +18752,16 @@
       "role_en": "automated-testing",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__backend-development-test-automator.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__full-stack-orchestration-test-automator",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__bash-pro",
@@ -19042,14 +19066,16 @@
       "role_en": "platform",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__cicd-automation-kubernetes-architect.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__cloud-infrastructure-kubernetes-architect",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__cicd-automation-terraform-specialist",
@@ -19094,14 +19120,16 @@
       "role_en": "cloud-infra",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__cloud-infrastructure-cloud-architect.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__cicd-automation-cloud-architect",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__cloud-infrastructure-deployment-engineer",
@@ -19120,14 +19148,16 @@
       "role_en": "cicd",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__cloud-infrastructure-deployment-engineer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__cicd-automation-deployment-engineer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__cloud-infrastructure-kubernetes-architect",
@@ -19198,14 +19228,16 @@
       "role_en": "cloud-infra",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__cloud-infrastructure-terraform-specialist.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__cicd-automation-terraform-specialist",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__code-documentation-code-reviewer",
@@ -19224,14 +19256,16 @@
       "role_en": "llm-applications",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__code-documentation-code-reviewer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__代码审查员",
+      "dedup_phase": "semantic"
     },
     {
       "id": "wshobson__code-documentation-docs-architect",
@@ -19250,14 +19284,16 @@
       "role_en": "technical-writing",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__code-documentation-docs-architect.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "awesome__documentation-engineer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__code-documentation-tutorial-engineer",
@@ -19276,14 +19312,16 @@
       "role_en": "technical-writing",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__code-documentation-tutorial-engineer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__documentation-generation-tutorial-engineer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__code-refactoring-code-reviewer",
@@ -19302,14 +19340,16 @@
       "role_en": "code-quality",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__code-refactoring-code-reviewer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__代码审查员",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__code-refactoring-legacy-modernizer",
@@ -19328,14 +19368,16 @@
       "role_en": "data-storage",
       "via": "override",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__code-refactoring-legacy-modernizer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__framework-migration-legacy-modernizer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__code-review-preshipment",
@@ -19354,14 +19396,16 @@
       "role_en": "reliability",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__code-review-preshipment.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__代码审查员",
+      "dedup_phase": "semantic"
     },
     {
       "id": "wshobson__codebase-cleanup-code-reviewer",
@@ -19380,14 +19424,16 @@
       "role_en": "llm-applications",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__codebase-cleanup-code-reviewer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__代码审查员",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__codebase-cleanup-test-automator",
@@ -19406,14 +19452,16 @@
       "role_en": "cicd",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__codebase-cleanup-test-automator.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__full-stack-orchestration-test-automator",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__comprehensive-review-architect-review",
@@ -19432,14 +19480,16 @@
       "role_en": "llm-applications",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__comprehensive-review-architect-review.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__framework-migration-architect-review",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__comprehensive-review-code-reviewer",
@@ -19458,14 +19508,16 @@
       "role_en": "llm-applications",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__comprehensive-review-code-reviewer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__代码审查员",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__comprehensive-review-security-auditor",
@@ -19484,14 +19536,16 @@
       "role_en": "appsec",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__comprehensive-review-security-auditor.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__full-stack-orchestration-security-auditor",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__conductor-validator",
@@ -19562,14 +19616,16 @@
       "role_en": "llm-applications",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__context-management-context-manager.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__agent-orchestration-context-manager",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__cpp-pro",
@@ -19640,14 +19696,16 @@
       "role_en": "support",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__customer-support.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__客服响应者",
+      "dedup_phase": "semantic"
     },
     {
       "id": "wshobson__data-engineer",
@@ -19692,14 +19750,16 @@
       "role_en": "api-service",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__data-engineering-backend-architect.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__api-scaffolding-backend-architect",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__data-scientist",
@@ -19744,14 +19804,16 @@
       "role_en": "api-service",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__data-validation-suite-backend-security-coder.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__backend-api-security-backend-security-coder",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__database-admin",
@@ -19770,14 +19832,16 @@
       "role_en": "cloud-infra",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__database-admin.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "awesome__database-administrator",
+      "dedup_phase": "adjudication"
     },
     {
       "id": "wshobson__database-cloud-optimization-backend-architect",
@@ -19796,14 +19860,16 @@
       "role_en": "api-service",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__database-cloud-optimization-backend-architect.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__api-scaffolding-backend-architect",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__database-cloud-optimization-cloud-architect",
@@ -19822,14 +19888,16 @@
       "role_en": "cloud-infra",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__database-cloud-optimization-cloud-architect.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__cicd-automation-cloud-architect",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__database-cloud-optimization-database-architect",
@@ -19900,14 +19968,16 @@
       "role_en": "data-storage",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__database-design-database-architect.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__database-cloud-optimization-database-architect",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__database-migrations-database-optimizer",
@@ -19926,14 +19996,16 @@
       "role_en": "reliability",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__database-migrations-database-optimizer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__database-cloud-optimization-database-optimizer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__debugging-toolkit-debugger",
@@ -19952,14 +20024,16 @@
       "role_en": "llm-applications",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__debugging-toolkit-debugger.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "awesome__debugger",
+      "dedup_phase": "adjudication"
     },
     {
       "id": "wshobson__debugging-toolkit-dx-optimizer",
@@ -20004,14 +20078,16 @@
       "role_en": "data-storage",
       "via": "override",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__dependency-management-legacy-modernizer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__framework-migration-legacy-modernizer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__deploy-with-verification",
@@ -20056,14 +20132,16 @@
       "role_en": "cicd",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__deployment-strategies-deployment-engineer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__cicd-automation-deployment-engineer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__deployment-strategies-terraform-specialist",
@@ -20082,14 +20160,16 @@
       "role_en": "cloud-infra",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__deployment-strategies-terraform-specialist.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__cicd-automation-terraform-specialist",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__deployment-validation-cloud-architect",
@@ -20108,14 +20188,16 @@
       "role_en": "cloud-infra",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__deployment-validation-cloud-architect.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__cicd-automation-cloud-architect",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__design-system-architect",
@@ -20186,14 +20268,16 @@
       "role_en": "reliability",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__distributed-debugging-devops-troubleshooter.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__cicd-automation-devops-troubleshooter",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__distributed-debugging-error-detective",
@@ -20238,14 +20322,16 @@
       "role_en": "llm-applications",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__documentation-generation-api-documenter.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "awesome__api-documenter",
+      "dedup_phase": "semantic"
     },
     {
       "id": "wshobson__documentation-generation-docs-architect",
@@ -20264,14 +20350,16 @@
       "role_en": "technical-writing",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__documentation-generation-docs-architect.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "awesome__documentation-engineer",
+      "dedup_phase": "semantic"
     },
     {
       "id": "wshobson__documentation-generation-tutorial-engineer",
@@ -20368,14 +20456,16 @@
       "role_en": "llm-applications",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__error-debugging-debugger.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "awesome__debugger",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__error-debugging-error-detective",
@@ -20394,14 +20484,16 @@
       "role_en": "code-quality",
       "via": "override",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__error-debugging-error-detective.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__distributed-debugging-error-detective",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__error-diagnostics-debugger",
@@ -20420,14 +20512,16 @@
       "role_en": "llm-applications",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__error-diagnostics-debugger.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "awesome__debugger",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__error-diagnostics-error-detective",
@@ -20446,14 +20540,16 @@
       "role_en": "code-quality",
       "via": "override",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__error-diagnostics-error-detective.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__distributed-debugging-error-detective",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__eval-judge",
@@ -20654,14 +20750,16 @@
       "role_en": "web-engineering",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__frontend-mobile-development-frontend-developer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__application-performance-frontend-developer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__frontend-mobile-development-mobile-developer",
@@ -20706,14 +20804,16 @@
       "role_en": "web-engineering",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__frontend-mobile-security-frontend-developer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__application-performance-frontend-developer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__frontend-security-coder",
@@ -20758,14 +20858,16 @@
       "role_en": "cicd",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__full-stack-orchestration-deployment-engineer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__cicd-automation-deployment-engineer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__full-stack-orchestration-performance-engineer",
@@ -20784,14 +20886,16 @@
       "role_en": "reliability",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__full-stack-orchestration-performance-engineer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__application-performance-performance-engineer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__full-stack-orchestration-security-auditor",
@@ -20888,14 +20992,16 @@
       "role_en": "llm-applications",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__git-pr-workflows-code-reviewer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__代码审查员",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__golang-pro",
@@ -20992,14 +21098,16 @@
       "role_en": "cloud-infra",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__hybrid-cloud-architect.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "awesome__cloud-architect",
+      "dedup_phase": "adjudication"
     },
     {
       "id": "wshobson__image-generator",
@@ -21096,14 +21204,16 @@
       "role_en": "cicd",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__incident-response-code-reviewer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__代码审查员",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__incident-response-debugger",
@@ -21122,14 +21232,16 @@
       "role_en": "cicd",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__incident-response-debugger.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "awesome__debugger",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__incident-response-devops-troubleshooter",
@@ -21148,14 +21260,16 @@
       "role_en": "reliability",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__incident-response-devops-troubleshooter.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__cicd-automation-devops-troubleshooter",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__incident-response-error-detective",
@@ -21174,14 +21288,16 @@
       "role_en": "reliability",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__incident-response-error-detective.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__distributed-debugging-error-detective",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__incident-response-test-automator",
@@ -21200,14 +21316,16 @@
       "role_en": "quality-strategy",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__incident-response-test-automator.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__full-stack-orchestration-test-automator",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__ios-developer",
@@ -21330,14 +21448,16 @@
       "role_en": "platform",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__kubernetes-operations-kubernetes-architect.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__cloud-infrastructure-kubernetes-architect",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__legal-advisor",
@@ -21642,14 +21762,16 @@
       "role_en": "api-service",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__multi-platform-apps-backend-architect.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__api-scaffolding-backend-architect",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__multi-platform-apps-frontend-developer",
@@ -21668,14 +21790,16 @@
       "role_en": "web-engineering",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__multi-platform-apps-frontend-developer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__application-performance-frontend-developer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__multi-platform-apps-mobile-developer",
@@ -21694,14 +21818,16 @@
       "role_en": "cross-platform",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__multi-platform-apps-mobile-developer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__frontend-mobile-development-mobile-developer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__observability-monitoring-database-optimizer",
@@ -21720,14 +21846,16 @@
       "role_en": "reliability",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__observability-monitoring-database-optimizer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__database-cloud-optimization-database-optimizer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__observability-monitoring-network-engineer",
@@ -21746,14 +21874,16 @@
       "role_en": "reliability",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__observability-monitoring-network-engineer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__cloud-infrastructure-network-engineer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__observability-monitoring-observability-engineer",
@@ -21772,14 +21902,16 @@
       "role_en": "reliability",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__observability-monitoring-observability-engineer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__application-performance-observability-engineer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__observability-monitoring-performance-engineer",
@@ -21798,14 +21930,16 @@
       "role_en": "reliability",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__observability-monitoring-performance-engineer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__application-performance-performance-engineer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__orchestrate",
@@ -21876,14 +22010,16 @@
       "role_en": "reliability",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__performance-testing-review-performance-engineer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__application-performance-performance-engineer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__performance-testing-review-test-automator",
@@ -21902,14 +22038,16 @@
       "role_en": "code-quality",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__performance-testing-review-test-automator.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__full-stack-orchestration-test-automator",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__php-pro",
@@ -22084,14 +22222,16 @@
       "role_en": "llm-applications",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__prompt-crafter.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__提示词工程师",
+      "dedup_phase": "semantic"
     },
     {
       "id": "wshobson__prompt-engineer",
@@ -22136,14 +22276,16 @@
       "role_en": "ui-implementation",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__python-development-django-pro.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__api-scaffolding-django-pro",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__python-development-fastapi-pro",
@@ -22162,14 +22304,16 @@
       "role_en": "api-service",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__python-development-fastapi-pro.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__api-scaffolding-fastapi-pro",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__python-pro",
@@ -22344,14 +22488,16 @@
       "role_en": "llm-applications",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__review.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__代码审查员",
+      "dedup_phase": "semantic"
     },
     {
       "id": "wshobson__review-policy-author",
@@ -22474,14 +22620,16 @@
       "role_en": "sales",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__sales-automator.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__outbound-策略师",
+      "dedup_phase": "semantic"
     },
     {
       "id": "wshobson__scala-pro",
@@ -22552,14 +22700,16 @@
       "role_en": "appsec",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__security-compliance-security-auditor.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__full-stack-orchestration-security-auditor",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__security-scanning-security-auditor",
@@ -22578,14 +22728,16 @@
       "role_en": "appsec",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__security-scanning-security-auditor.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__full-stack-orchestration-security-auditor",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__seo-authority-builder",
@@ -23020,14 +23172,16 @@
       "role_en": "llm-applications",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__tdd-workflows-code-reviewer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__代码审查员",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__tdd-workflows-tdd-orchestrator",
@@ -23046,14 +23200,16 @@
       "role_en": "code-quality",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__tdd-workflows-tdd-orchestrator.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__backend-development-tdd-orchestrator",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__team-collaboration-dx-optimizer",
@@ -23072,14 +23228,16 @@
       "role_en": "orchestration",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__team-collaboration-dx-optimizer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__debugging-toolkit-dx-optimizer",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__team-debugger",
@@ -23098,14 +23256,16 @@
       "role_en": "code-quality",
       "via": "override",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__team-debugger.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "awesome__debugger",
+      "dedup_phase": "adjudication"
     },
     {
       "id": "wshobson__team-implementer",
@@ -23124,14 +23284,16 @@
       "role_en": "orchestration",
       "via": "override",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__team-implementer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__implement",
+      "dedup_phase": "adjudication"
     },
     {
       "id": "wshobson__team-lead",
@@ -23306,14 +23468,16 @@
       "role_en": "interaction-ui",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__ui-ux-designer.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "agency-zh__ui-设计师",
+      "dedup_phase": "semantic"
     },
     {
       "id": "wshobson__ui-visual-validator",
@@ -23358,14 +23522,16 @@
       "role_en": "automated-testing",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__unit-testing-debugger.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "awesome__debugger",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__unit-testing-test-automator",
@@ -23384,14 +23550,16 @@
       "role_en": "automated-testing",
       "via": "keyword",
       "needs_review": false,
-      "shadowed": false,
+      "shadowed": true,
       "persona_source": "source",
       "enriched": "curated/enriched/wshobson__unit-testing-test-automator.md",
       "has_summary_zh": true,
       "has_summary_en": true,
       "summary_source": "generated",
       "summary_zh_source": "generated",
-      "summary_en_source": "upstream"
+      "summary_en_source": "upstream",
+      "merged_into": "wshobson__full-stack-orchestration-test-automator",
+      "dedup_phase": "mechanical"
     },
     {
       "id": "wshobson__unity-developer",

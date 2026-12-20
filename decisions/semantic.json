@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "phase": "semantic",
+  "note": "通读全部 566 存活者摘要后的功能聚类裁决。保守原则：摘要几乎一致 / 明确中英同专家 / 同源近重复才合并；细分领域不同则保留。winner 优先取中文（preferLang=zh）或人设更详实者。",
+  "merges": [
+    {"winner": "agency-zh__微信公众号运营", "absorb": ["agency-zh__微信公众号管理"], "reason": "同为微信公众号运营（内容策略/社群/转化），摘要高度重合", "merge_notes": "并入「多格式内容与自动化工作流」视角"},
+    {"winner": "agency-zh__小红书运营专家", "absorb": ["agency-zh__小红书专家"], "reason": "同为小红书营销（种草笔记/达人合作/爆款公式）", "merge_notes": "并入「审美叙事制造病毒式增长」视角"},
+    {"winner": "agency-zh__中国电商运营专家", "absorb": ["agency-zh__电商运营师"], "reason": "同为淘宝/天猫/拼多多/京东全平台电商运营，摘要几乎一致", "merge_notes": "两者摘要高度重合，直接去重"},
+    {"winner": "agency-zh__招聘专家-hr-全流程", "absorb": ["agency-zh__人才获取专家", "agency-zh__招聘运营专家"], "reason": "三个招聘专家（人才获取/招聘全流程/招聘运营），摘要均为中国招聘渠道+人才评估+劳动法合规", "merge_notes": "合并为单一全流程招聘专家，吸收人才评估体系与劳动法合规细节"},
+    {"winner": "agency-zh__供应链采购策略师", "absorb": ["agency__supply-chain-strategist"], "reason": "中英同专家（供应链管理与采购策略）", "merge_notes": "留中文，吸收英文版表述"},
+    {"winner": "agency-zh__首席财务官-cfo", "absorb": ["agency__chief-financial-officer"], "reason": "中英同 CFO（资本配置/资金运营/并购财务/投资者关系）", "merge_notes": "留中文"},
+    {"winner": "agency-zh__mcp-构建器", "absorb": ["awesome__mcp-developer"], "reason": "同为 MCP（Model Context Protocol）服务器设计构建测试", "merge_notes": "并入「把智能体接到外部工具」的客户端视角"},
+    {"winner": "agency-zh__提示词工程师", "absorb": ["agency-zh__prompt-工程师", "wshobson__prompt-crafter"], "reason": "三个 LLM 提示词工程专家（prompt-工程师/提示词工程师/prompt-crafter），功能一致", "merge_notes": "合并为单一提示词工程师，吸收任务级提示词打磨与效果对比视角"},
+    {"winner": "awesome__ml-engineer", "absorb": ["awesome__machine-learning-engineer"], "reason": "同为生产 ML 系统搭建（训练流水线/模型服务/重训练），摘要高度重合", "merge_notes": "并入推理优化与容量调度细节"},
+    {"winner": "awesome__api-documenter", "absorb": ["wshobson__documentation-generation-api-documenter"], "reason": "同为 API 文档（OpenAPI 规范/交互式文档/调用示例）", "merge_notes": "并入 OpenAPI 3.1 SDK 生成视角"},
+    {"winner": "agency-zh__财务分析师", "absorb": ["agency-zh__财务预测分析师", "agency-zh__fp-a-分析师"], "reason": "财务分析/预测/FP&A 三者功能重合（财务建模/预测/预算/差异分析）", "merge_notes": "合并为财务分析师（FP&A），吸收收入预测/现金流/烧钱率/滚动预测视角"},
+    {"winner": "agency-zh__代码审查员", "absorb": ["wshobson__code-documentation-code-reviewer", "wshobson__review", "wshobson__code-review-preshipment"], "reason": "代码评审跨源重复：中文代码审查员 + wshobson 三个评审变体（静态分析/30年diff审查/上线前把关）", "merge_notes": "以中文代码审查员为主，并入静态分析+安全性能视角、上线前最后把关场景"},
+    {"winner": "agency-zh__客服响应者", "absorb": ["agency__customer-service", "wshobson__customer-support"], "reason": "三个客服专家（客服响应者/Customer Service/customer-support），功能一致", "merge_notes": "合并为单一客服专家，吸收问题整理/复现步骤/进度跟踪视角"},
+    {"winner": "agency-zh__outbound-策略师", "absorb": ["agency__sales-outreach", "wshobson__sales-automator"], "reason": "外联销售重复（outbound策略师/Sales Outreach冷开发/sales-automator冷邮件自动化）", "merge_notes": "合并为 Outbound 策略师，吸收冷邮件个性化/跟进节奏/报价提案模板视角"},
+    {"winner": "agency-zh__ui-设计师", "absorb": ["wshobson__ui-ux-designer"], "reason": "同为 UI/UX 设计（设计系统/组件库/可访问界面）", "merge_notes": "并入以用户为中心的设计系统视角"},
+    {"winner": "agency-zh__国内网络工程师", "absorb": ["agency__china-network-engineer"], "reason": "中英同专家（华为VRP/华三Comware/锐捷RGOS 中国企业网）", "merge_notes": "留中文"},
+    {"winner": "agency-zh__移动应用开发者", "absorb": ["awesome__mobile-app-developer"], "reason": "中英同功能（iOS/Android 原生+跨平台实现）；preferLang=zh 取中文winner", "merge_notes": "留中文，吸收英文版表述"},
+    {"winner": "awesome__documentation-engineer", "absorb": ["wshobson__documentation-generation-docs-architect"], "reason": "同为文档体系架构（API参考/教程/指南分层）", "merge_notes": "并入「通读代码库提炼架构细节」视角"},
+    {"winner": "agency-zh__威胁检测工程师-安全运营", "absorb": ["agency-zh__威胁检测工程师-工程侧"], "reason": "两个威胁检测工程师摘要几乎一致（SIEM规则/ATT&CK映射/威胁狩猎/告警调优）", "merge_notes": "合并为单一威胁检测工程师"},
+    {"winner": "agency-zh__b站内容策略师", "absorb": ["agency__bilibili-content-strategist"], "reason": "中英同专家（B站内容策略）", "merge_notes": "留中文"}
+  ],
+  "kept_candidates": [
+    {"pair": ["agency-zh__AEO-基础架构师", "agency-zh__AI-搜索可见性与-geo-策略师"], "reason": "AEO 偏技术基础设施、GEO 偏策略，且库内「搜索增长编排器」分别引用两者，保留细分"},
+    {"pair": ["agency-zh__合同审查专家", "agency-zh__法律文书审查专家"], "reason": "合同专项 vs 多类型法律文书，细分不同"},
+    {"pair": ["awesome__research-analyst", "agency__research-synthesist"], "reason": "综合调研 vs 证据综合，侧重不同"},
+    {"pair": ["agency-zh__高级安全运营工程师", "agency-zh__安全工程师"], "reason": "提交扫描/密钥运营 vs 广义应用安全工程，保留"},
+    {"pair": ["wshobson seo 八件套"], "reason": "SEO 子任务套件（权威建设/互蚕食/审计/规划/写作/关键词/摘要/结构），刻意细分，保留"},
+    {"pair": ["GIS 十二件套"], "reason": "GIS 空间领域不同角色（分析/质检/web/三维/制图/处理/工程/科学/方案/测绘/咨询），保留"}
+  ]
+}

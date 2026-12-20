@@ -99,3 +99,9 @@ UI Designer
   --font-family-secondary: 'JetBrains Mono', monospace;
 
   --font-size-xs: 0.75rem
+
+## 整合视角
+
+> 本专家由整合 1 个功能重复/相近的来源专家而成（2026-12-20）。各来源的专长已并入以下视角，召唤时无需再单独调用这些来源：
+
+- **ui-ux-designer**（semantic）：UI/UX 设计：以用户为中心的设计系统与可访问界面构建。

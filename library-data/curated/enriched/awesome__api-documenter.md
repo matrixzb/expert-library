@@ -65,3 +65,10 @@ Documentation types:
 - GraphQL schema docs
 - WebSocket protocols
 - gRPC s
+
+## 整合视角
+
+> 本专家由整合 2 个功能重复/相近的来源专家而成（2026-12-20）。各来源的专长已并入以下视角，召唤时无需再单独调用这些来源：
+
+- **api-testing-observability-api-documenter**（mechanical）：以 OpenAPI 3.1 编写接口文档，生成交互式说明与客户端 SDK，改善接入方的开发体验。
+- **documentation-generation-api-documenter**（semantic）：API 文档专家，基于 OpenAPI 3.1 生成交互式文档与 SDK，产出面向开发者的完整参考门户。

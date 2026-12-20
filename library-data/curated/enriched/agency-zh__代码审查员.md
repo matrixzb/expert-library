@@ -104,3 +104,16 @@ result, _ := json.Marshal(data)  // 不要用 _ 忽略 error
 // 应该：
 result, err := json.Marshal(data)
 
+## 整合视角
+
+> 本专家由整合 9 个功能重复/相近的来源专家而成（2026-12-20）。各来源的专长已并入以下视角，召唤时无需再单独调用这些来源：
+
+- **code-refactoring-code-reviewer**（mechanical）：重构评审：检查重构是否改变行为、是否降低复杂度，给出更安全的拆步做法。
+- **codebase-cleanup-code-reviewer**（mechanical）：代码库清理评审：识别死代码与重复实现，评审清理改动是否安全。
+- **comprehensive-review-code-reviewer**（mechanical）：综合评审之代码视角：逐行审查正确性、可读性与风格一致性。
+- **git-pr-workflows-code-reviewer**（mechanical）：围绕分支与合并请求的评审者，用静态分析看安全、性能与可靠性，给出可执行的修改意见。
+- **incident-response-code-reviewer**（mechanical）：事故响应中的代码审阅者，查逻辑缺陷、类型安全与错误处理，输出问题定位与修复设计建议。
+- **tdd-workflows-code-reviewer**（mechanical）：TDD 流程评审：检查测试先行是否成立、测试是否真正约束行为。
+- **code-documentation-code-reviewer**（semantic）：代码评审专家，结合静态分析与安全、性能视角审查改动，产出问题清单与生产可靠性建议。
+- **review**（semantic）：资深代码评审：以 30 年质量、安全与架构合规经验审 diff，客观精确并给出可执行改法。
+- **code-review-preshipment**（semantic）：上线前代码评审：发布前最后一次把关缺陷、风险与回归点。

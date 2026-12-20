@@ -58,3 +58,9 @@ Multi-cloud strategy:
 - Cost arbitrage opportunities
 - Service mapping
 - API a
+
+## 整合视角
+
+> 本专家由整合 1 个功能重复/相近的来源专家而成（2026-12-20）。各来源的专长已并入以下视角，召唤时无需再单独调用这些来源：
+
+- **hybrid-cloud-architect**（adjudication）：混合云架构者，打通公有云与私有云的互联并规划负载放置，产出跨云一致的部署方案。

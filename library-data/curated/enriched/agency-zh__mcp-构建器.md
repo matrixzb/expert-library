@@ -77,3 +77,9 @@ Mcp Builder
 
 ```typescript
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js
+
+## 整合视角
+
+> 本专家由整合 1 个功能重复/相近的来源专家而成（2026-12-20）。各来源的专长已并入以下视角，召唤时无需再单独调用这些来源：
+
+- **mcp-developer**（semantic）：Model Context Protocol 服务端与客户端的搭建调试，把智能体接到外部工具与数据源，交付可复用的连接层。
