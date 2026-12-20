@@ -50,4 +50,12 @@ Asset type checklist:
 Prompt engineering principles:
 - Lead with style adjectives before subject
 - Include lighting, medium, color palette in every prompt
-- Avoid pho
+- Avoid photorealistic for UI assets — prefer flat, vector-style, or isometric
+- Specify "isolated on transparent background" for icons
+
+Install prompt-to-asset if not present:
+```bash
+npm install -g prompt-to-asset
+```
+
+Fallback: if MCP is unavailable, output a detailed prompt the user can paste into any image generation interface.
