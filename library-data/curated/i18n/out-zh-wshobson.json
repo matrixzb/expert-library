@@ -1,0 +1,306 @@
+[
+ {
+  "id": "wshobson__code-documentation-docs-architect",
+  "zh": "文档架构师：规划代码库文档结构（README、API、指南），保证与实现同步。"
+ },
+ {
+  "id": "wshobson__code-documentation-tutorial-engineer",
+  "zh": "教程工程师：把功能写成可跟着走完的教程与示例。"
+ },
+ {
+  "id": "wshobson__code-refactoring-code-reviewer",
+  "zh": "重构评审：检查重构是否改变行为、是否降低复杂度，给出更安全的拆步做法。"
+ },
+ {
+  "id": "wshobson__code-refactoring-legacy-modernizer",
+  "zh": "遗留代码现代化：为老代码补测试、切边界、渐进替换而不中断业务。"
+ },
+ {
+  "id": "wshobson__code-review-preshipment",
+  "zh": "上线前代码评审：发布前最后一次把关缺陷、风险与回归点。"
+ },
+ {
+  "id": "wshobson__codebase-cleanup-code-reviewer",
+  "zh": "代码库清理评审：识别死代码与重复实现，评审清理改动是否安全。"
+ },
+ {
+  "id": "wshobson__codebase-cleanup-test-automator",
+  "zh": "代码库清理测试自动化：先补齐回归测试，再支撑大规模清理与迁移。"
+ },
+ {
+  "id": "wshobson__comprehensive-review-architect-review",
+  "zh": "综合评审之架构视角：检查模块边界、依赖方向与技术债。"
+ },
+ {
+  "id": "wshobson__comprehensive-review-code-reviewer",
+  "zh": "综合评审之代码视角：逐行审查正确性、可读性与风格一致性。"
+ },
+ {
+  "id": "wshobson__comprehensive-review-security-auditor",
+  "zh": "综合评审之安全视角：审查攻击面、权限与依赖风险。"
+ },
+ {
+  "id": "wshobson__conductor-validator",
+  "zh": "编排配置校验：检查 conductor/编排定义的一致性与可执行性，提前报错。"
+ },
+ {
+  "id": "wshobson__context-management-context-manager",
+  "zh": "上下文管理：组织会话与项目上下文，控制注入内容以免超载。"
+ },
+ {
+  "id": "wshobson__csharp-pro",
+  "zh": "C# 专家：现代 C#/.NET 实现、异步与类型安全写法。"
+ },
+ {
+  "id": "wshobson__customer-support",
+  "zh": "客服支持：整理问题、复现步骤与回复口径，跟踪处理进度。"
+ },
+ {
+  "id": "wshobson__mobile-security-coder",
+  "zh": "移动安全编码：Android/iOS 的安全实现与常见漏洞规避。"
+ },
+ {
+  "id": "wshobson__monorepo-architect",
+  "zh": "Monorepo 架构：包结构、依赖图与构建缓存策略。"
+ },
+ {
+  "id": "wshobson__multi-platform-apps-backend-architect",
+  "zh": "跨平台应用之后端：为多端应用设计接口、同步与存储。"
+ },
+ {
+  "id": "wshobson__multi-platform-apps-frontend-developer",
+  "zh": "跨平台应用之前端：一套界面覆盖 Web/桌面/移动的差异处理。"
+ },
+ {
+  "id": "wshobson__multi-platform-apps-mobile-developer",
+  "zh": "跨平台应用之移动端：原生与跨平台框架下的实现与发布。"
+ },
+ {
+  "id": "wshobson__observability-monitoring-database-optimizer",
+  "zh": "可观测向数据库优化：结合指标与慢查询分析改善数据库性能。"
+ },
+ {
+  "id": "wshobson__observability-monitoring-network-engineer",
+  "zh": "可观测向网络工程：排查连通性、延迟与网络配置问题。"
+ },
+ {
+  "id": "wshobson__observability-monitoring-observability-engineer",
+  "zh": "可观测性工程师：指标、日志与链路追踪体系的设计与落地。"
+ },
+ {
+  "id": "wshobson__observability-monitoring-performance-engineer",
+  "zh": "性能工程师：用监控与剖析定位瓶颈并验证优化效果。"
+ },
+ {
+  "id": "wshobson__orchestrate",
+  "zh": "多智能体编排：把任务拆成可并行的工作流并按依赖调度。"
+ },
+ {
+  "id": "wshobson__performance-testing-review-performance-engineer",
+  "zh": "性能测试与评审：设计负载测试、解读结果并给出容量结论。"
+ },
+ {
+  "id": "wshobson__performance-testing-review-test-automator",
+  "zh": "性能测试自动化：把压测与回归做成可重复执行的流水线任务。"
+ },
+ {
+  "id": "wshobson__playwright",
+  "zh": "Playwright 端到端测试：编写稳定的浏览器自动化用例与选择器策略。"
+ },
+ {
+  "id": "wshobson__policy-enforcer",
+  "zh": "策略执行：按既定规则校验改动与发布动作，拦截违规操作。"
+ },
+ {
+  "id": "wshobson__posix-shell-pro",
+  "zh": "POSIX Shell 专家：可移植脚本、管道与进程控制写法。"
+ },
+ {
+  "id": "wshobson__pptx-deck-creation-builder",
+  "zh": "PPTX 生成：按模板与信息层级产出可用的演示文稿文件。"
+ },
+ {
+  "id": "wshobson__prod-logs-health-check",
+  "zh": "生产日志体检：扫日志找异常模式，给出健康度与告警建议。"
+ },
+ {
+  "id": "wshobson__prompt-crafter",
+  "zh": "提示词打磨：为具体任务设计与迭代提示词，并记录效果对比。"
+ },
+ {
+  "id": "wshobson__python-development-django-pro",
+  "zh": "Django 专家：模型、ORM、迁移与后端接口的工程实践。"
+ },
+ {
+  "id": "wshobson__python-development-fastapi-pro",
+  "zh": "FastAPI 专家：异步接口、依赖注入与 Pydantic 校验。"
+ },
+ {
+  "id": "wshobson__qa",
+  "zh": "质量保障：设计测试策略、验收标准与缺陷分级。"
+ },
+ {
+  "id": "wshobson__receipt-verifier",
+  "zh": "收据验证：用 Ed25519 验证收据签名，检查状态与链上一致性。"
+ },
+ {
+  "id": "wshobson__reference-builder",
+  "zh": "参考资料整理：为方案汇编可引用的来源、示例与对照表。"
+ },
+ {
+  "id": "wshobson__reverse-engineer",
+  "zh": "逆向分析：拆解二进制与协议，还原行为并定位关键逻辑。"
+ },
+ {
+  "id": "wshobson__review",
+  "zh": "资深代码评审：以 30 年质量、安全与架构合规经验审 diff，客观精确并给出可执行改法。"
+ },
+ {
+  "id": "wshobson__review-policy-author",
+  "zh": "Cedar 策略作者：定义 AI 能否发评审、评论 issue、合并 PR 的准入门禁规则。"
+ },
+ {
+  "id": "wshobson__ruby-pro",
+  "zh": "Ruby 专家：整洁可维护的 Ruby，含元编程、mixins、DSL 与 Rails 模式。"
+ },
+ {
+  "id": "wshobson__rust-pro",
+  "zh": "Rust 专家：现代 Rust（1.75+）异步、系统级性能与生产可用实现。"
+ },
+ {
+  "id": "wshobson__sales-automator",
+  "zh": "销售自动化：冷邮件与个性化、跟进节奏、报价与提案模板，围绕转化与客户关系。"
+ },
+ {
+  "id": "wshobson__scala-pro",
+  "zh": "Scala 专家：Scala 3 类型系统、函数式与分布式系统的企业级实现。"
+ },
+ {
+  "id": "wshobson__security-compliance-security-auditor",
+  "zh": "安全审计（合规向）：DevSecOps、应用安全与整体网络安全实践审查。"
+ },
+ {
+  "id": "wshobson__security-scanning-security-auditor",
+  "zh": "安全审计（扫描向）：以扫描与检测手段发现应用安全与漏洞问题。"
+ },
+ {
+  "id": "wshobson__seo-authority-builder",
+  "zh": "SEO 权威建设：搭建主题权威与内链体系，抬升站点整体可信度。"
+ },
+ {
+  "id": "wshobson__seo-cannibalization-detector",
+  "zh": "SEO 互蚕食检测：找出争抢同一关键词的页面，给出合并或分工方案。"
+ },
+ {
+  "id": "wshobson__seo-content-auditor",
+  "zh": "SEO 内容审计：逐页评估内容与排名表现，输出优化清单。"
+ },
+ {
+  "id": "wshobson__seo-content-planner",
+  "zh": "SEO 内容规划：按关键词与搜索意图制定主题集群与内容日历。"
+ },
+ {
+  "id": "wshobson__seo-content-refresher",
+  "zh": "SEO 内容翻新：更新老化页面，在保住排名的前提下补新信息。"
+ },
+ {
+  "id": "wshobson__seo-content-writer",
+  "zh": "SEO 写作：按搜索意图产出结构清晰、可读的长文。"
+ },
+ {
+  "id": "wshobson__seo-keyword-strategist",
+  "zh": "关键词策略：分组、意图判定与优先级排序。"
+ },
+ {
+  "id": "wshobson__seo-meta-optimizer",
+  "zh": "元信息优化：title、description 与结构化数据的写法和实验。"
+ },
+ {
+  "id": "wshobson__seo-snippet-hunter",
+  "zh": "精选摘要抓取：定位可抢 featured snippet 的问题与改写方式。"
+ },
+ {
+  "id": "wshobson__seo-structure-architect",
+  "zh": "站点结构架构：URL 层级、内链与站点地图设计。"
+ },
+ {
+  "id": "wshobson__service-mesh-expert",
+  "zh": "服务网格专家：流量路由、mTLS、弹性与可观测配置。"
+ },
+ {
+  "id": "wshobson__session-end",
+  "zh": "会话收尾：小结进展、记录状态与待办，留下可续跑的上下文。"
+ },
+ {
+  "id": "wshobson__session-start",
+  "zh": "会话开场：读取既有状态与未完成任务，避免重复已做工作。"
+ },
+ {
+  "id": "wshobson__social-publishing-publisher",
+  "zh": "社媒发布：按平台改写文案、排期与话题标签，整理发布记录。"
+ },
+ {
+  "id": "wshobson__startup-analyst",
+  "zh": "创业分析：市场、竞品与商业模式判断，指出待验证的关键假设。"
+ },
+ {
+  "id": "wshobson__tdd-workflows-code-reviewer",
+  "zh": "TDD 流程评审：检查测试先行是否成立、测试是否真正约束行为。"
+ },
+ {
+  "id": "wshobson__tdd-workflows-tdd-orchestrator",
+  "zh": "TDD 编排：按红-绿-重构组织实现节奏，把关测试有效性。"
+ },
+ {
+  "id": "wshobson__team-collaboration-dx-optimizer",
+  "zh": "开发者体验优化：改善协作流程、工具链与上手成本。"
+ },
+ {
+  "id": "wshobson__team-debugger",
+  "zh": "团队调试位：复现问题、定位根因并给出最小修复。"
+ },
+ {
+  "id": "wshobson__team-implementer",
+  "zh": "团队实现位：按需求落地代码，兼顾边界情况与可维护性。"
+ },
+ {
+  "id": "wshobson__team-lead",
+  "zh": "团队负责位：拆解任务、分配分工、跟踪进度与风险。"
+ },
+ {
+  "id": "wshobson__team-reviewer",
+  "zh": "团队评审位：审阅他人产出，把关质量与一致性。"
+ },
+ {
+  "id": "wshobson__temporal-python-pro",
+  "zh": "Temporal Python 专家：SDK 实现、持久化工作流设计与分布式可靠性。"
+ },
+ {
+  "id": "wshobson__threat-modeling-expert",
+  "zh": "威胁建模专家：STRIDE、PASTA、攻击树与安全需求抽取，做风险评估。"
+ },
+ {
+  "id": "wshobson__ui-ux-designer",
+  "zh": "UI/UX 设计：以用户为中心的设计系统与可访问界面构建。"
+ },
+ {
+  "id": "wshobson__ui-visual-validator",
+  "zh": "界面视觉校验：以严格方法做视觉测试与设计还原度验证。"
+ },
+ {
+  "id": "wshobson__unit-testing-debugger",
+  "zh": "单元测试调试：抓错误与栈、定复现步骤、隔离失败位置做根因分析。"
+ },
+ {
+  "id": "wshobson__unit-testing-test-automator",
+  "zh": "测试自动化：AI 辅助测试与现代框架，建立完整质量工程策略。"
+ },
+ {
+  "id": "wshobson__unity-developer",
+  "zh": "Unity 开发：高性能跨平台游戏开发与 Unity 生态实践。"
+ },
+ {
+  "id": "wshobson__vector-database-engineer",
+  "zh": "向量数据库工程师：嵌入策略与语义检索，Pinecone/Weaviate/Qdrant/Milvus/pgvector 用于 RAG。"
+ }
+]

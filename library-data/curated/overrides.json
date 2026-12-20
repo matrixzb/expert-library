@@ -1,0 +1,1454 @@
+{
+  "version": 1,
+  "overrides": [
+    {
+      "id": "agency-zh__ai-治理政策专家",
+      "occupation": "legal-compliance",
+      "role": "compliance",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__esg-与可持续发展官",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__fp-a-分析师",
+      "occupation": "data-ai",
+      "role": "analytics",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__hr-入职管理专家",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__lsp-索引工程师",
+      "occupation": "backend",
+      "role": "api-service",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__m-a-整合经理",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__mcp-构建器",
+      "occupation": "backend",
+      "role": "api-service",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__salesforce-架构师",
+      "occupation": "backend",
+      "role": "api-service",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__人才获取专家",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__企业培训课程设计师",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__企业风险评估师",
+      "occupation": "legal-compliance",
+      "role": "compliance",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__会议效率专家",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__信贷经理助手",
+      "occupation": "sales-customer",
+      "role": "sales",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__关卡设计师",
+      "occupation": "design-ux",
+      "role": "interaction-ui",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__动态定价策略师",
+      "occupation": "data-ai",
+      "role": "analytics",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__医疗健康营销合规师",
+      "occupation": "legal-compliance",
+      "role": "compliance",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__医疗客服专家",
+      "occupation": "sales-customer",
+      "role": "customer-success",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__发票管理专家",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__变革管理顾问",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__叙事设计师",
+      "occupation": "documentation-writing",
+      "role": "editing",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__商业战略家",
+      "occupation": "product",
+      "role": "strategy",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__定价分析师",
+      "occupation": "data-ai",
+      "role": "analytics",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__客户成功经理",
+      "occupation": "sales-customer",
+      "role": "customer-success",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__工作流架构师",
+      "occupation": "project-management",
+      "role": "orchestration",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__应付账款智能体",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__开发者布道师",
+      "occupation": "documentation-writing",
+      "role": "technical-writing",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__律所客户接案专家",
+      "occupation": "legal-compliance",
+      "role": "legal-advisory",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__律所计费与工时专家",
+      "occupation": "legal-compliance",
+      "role": "legal-advisory",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__房地产经纪助手",
+      "occupation": "sales-customer",
+      "role": "sales",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__技术美术",
+      "occupation": "design-ux",
+      "role": "interaction-ui",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__技术翻译专家",
+      "occupation": "documentation-writing",
+      "role": "editing",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__投资研究员",
+      "occupation": "research-analysis",
+      "role": "market-research",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__报告分发师",
+      "occupation": "operations-growth",
+      "role": "content-ops",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__提示词工程师",
+      "occupation": "data-ai",
+      "role": "llm-applications",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__政务数字化售前顾问",
+      "occupation": "sales-customer",
+      "role": "sales",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__数据整合师",
+      "occupation": "data-ai",
+      "role": "data-engineering",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__数据隐私官",
+      "occupation": "data-ai",
+      "role": "data-engineering",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__文化智能策略师",
+      "occupation": "research-analysis",
+      "role": "academic-research",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__文档生成器",
+      "occupation": "documentation-writing",
+      "role": "technical-writing",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__智能体编排者",
+      "occupation": "project-management",
+      "role": "orchestration",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__模型-qa-专家",
+      "occupation": "data-ai",
+      "role": "ml-ops",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__法国咨询市场专家",
+      "occupation": "research-analysis",
+      "role": "market-research",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__法律文书审查专家",
+      "occupation": "legal-compliance",
+      "role": "legal-advisory",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__游戏设计师",
+      "occupation": "design-ux",
+      "role": "interaction-ui",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__税务策略师",
+      "occupation": "legal-compliance",
+      "role": "legal-advisory",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__策略对决推演师",
+      "occupation": "research-analysis",
+      "role": "deep-analysis",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__组织心理学家",
+      "occupation": "research-analysis",
+      "role": "academic-research",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__语言翻译专家",
+      "occupation": "documentation-writing",
+      "role": "editing",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__财务分析师",
+      "occupation": "data-ai",
+      "role": "analytics",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__财务预测分析师",
+      "occupation": "data-ai",
+      "role": "analytics",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__资助申请撰稿人",
+      "occupation": "documentation-writing",
+      "role": "technical-writing",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__身份信任架构师",
+      "occupation": "security",
+      "role": "defense-ops",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__身份图谱操作员",
+      "occupation": "security",
+      "role": "defense-ops",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__运营经理",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__酒店宾客服务专家",
+      "occupation": "sales-customer",
+      "role": "customer-success",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__金融风控分析师",
+      "occupation": "data-ai",
+      "role": "analytics",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__销售数据提取师",
+      "occupation": "sales-customer",
+      "role": "sales",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__零售退货专家",
+      "occupation": "sales-customer",
+      "role": "customer-success",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__韩国商务专家",
+      "occupation": "research-analysis",
+      "role": "market-research",
+      "weak": true
+    },
+    {
+      "id": "agency-zh__香港股市合规审查专家",
+      "occupation": "legal-compliance",
+      "role": "compliance",
+      "weak": false
+    },
+    {
+      "id": "agency__accounts-payable-agent",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": true
+    },
+    {
+      "id": "agency__agentic-identity-trust-architect",
+      "occupation": "security",
+      "role": "defense-ops",
+      "weak": true
+    },
+    {
+      "id": "agency__agents-orchestrator",
+      "occupation": "project-management",
+      "role": "orchestration",
+      "weak": false
+    },
+    {
+      "id": "agency__business-strategist",
+      "occupation": "product",
+      "role": "strategy",
+      "weak": true
+    },
+    {
+      "id": "agency__change-management-consultant",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": false
+    },
+    {
+      "id": "agency__chief-of-staff",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": false
+    },
+    {
+      "id": "agency__clinical-evidence-agent",
+      "occupation": "research-analysis",
+      "role": "academic-research",
+      "weak": true
+    },
+    {
+      "id": "agency__codebase-archaeologist",
+      "occupation": "documentation-writing",
+      "role": "knowledge-base",
+      "weak": true
+    },
+    {
+      "id": "agency__corporate-training-designer",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": false
+    },
+    {
+      "id": "agency__cultural-intelligence-strategist",
+      "occupation": "research-analysis",
+      "role": "academic-research",
+      "weak": true
+    },
+    {
+      "id": "agency__customer-service",
+      "occupation": "sales-customer",
+      "role": "customer-success",
+      "weak": false
+    },
+    {
+      "id": "agency__customer-success-manager",
+      "occupation": "sales-customer",
+      "role": "customer-success",
+      "weak": false
+    },
+    {
+      "id": "agency__data-consolidation-agent",
+      "occupation": "data-ai",
+      "role": "data-engineering",
+      "weak": false
+    },
+    {
+      "id": "agency__data-privacy-officer",
+      "occupation": "data-ai",
+      "role": "data-engineering",
+      "weak": false
+    },
+    {
+      "id": "agency__developer-advocate",
+      "occupation": "documentation-writing",
+      "role": "technical-writing",
+      "weak": true
+    },
+    {
+      "id": "agency__document-generator",
+      "occupation": "documentation-writing",
+      "role": "technical-writing",
+      "weak": false
+    },
+    {
+      "id": "agency__economy-designer",
+      "occupation": "data-ai",
+      "role": "analytics",
+      "weak": true
+    },
+    {
+      "id": "agency__esg-sustainability-officer",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": true
+    },
+    {
+      "id": "agency__fedramp-rmf-compliance-engineer",
+      "occupation": "legal-compliance",
+      "role": "compliance",
+      "weak": false
+    },
+    {
+      "id": "agency__financial-analyst",
+      "occupation": "data-ai",
+      "role": "analytics",
+      "weak": true
+    },
+    {
+      "id": "agency__fp-a-analyst",
+      "occupation": "data-ai",
+      "role": "analytics",
+      "weak": true
+    },
+    {
+      "id": "agency__french-consulting-market-navigator",
+      "occupation": "research-analysis",
+      "role": "market-research",
+      "weak": true
+    },
+    {
+      "id": "agency__game-designer",
+      "occupation": "design-ux",
+      "role": "interaction-ui",
+      "weak": true
+    },
+    {
+      "id": "agency__government-digital-presales-consultant",
+      "occupation": "sales-customer",
+      "role": "sales",
+      "weak": false
+    },
+    {
+      "id": "agency__grant-writer",
+      "occupation": "documentation-writing",
+      "role": "technical-writing",
+      "weak": false
+    },
+    {
+      "id": "agency__healthcare-customer-service",
+      "occupation": "sales-customer",
+      "role": "customer-success",
+      "weak": false
+    },
+    {
+      "id": "agency__healthcare-marketing-compliance-specialist",
+      "occupation": "legal-compliance",
+      "role": "compliance",
+      "weak": false
+    },
+    {
+      "id": "agency__hospitality-guest-services",
+      "occupation": "sales-customer",
+      "role": "customer-success",
+      "weak": false
+    },
+    {
+      "id": "agency__hr-onboarding",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": false
+    },
+    {
+      "id": "agency__identity-graph-operator",
+      "occupation": "security",
+      "role": "defense-ops",
+      "weak": true
+    },
+    {
+      "id": "agency__investment-researcher",
+      "occupation": "research-analysis",
+      "role": "market-research",
+      "weak": true
+    },
+    {
+      "id": "agency__korean-business-navigator",
+      "occupation": "research-analysis",
+      "role": "market-research",
+      "weak": true
+    },
+    {
+      "id": "agency__language-translator",
+      "occupation": "documentation-writing",
+      "role": "editing",
+      "weak": true
+    },
+    {
+      "id": "agency__legal-billing-time-tracking",
+      "occupation": "legal-compliance",
+      "role": "legal-advisory",
+      "weak": false
+    },
+    {
+      "id": "agency__legal-client-intake",
+      "occupation": "legal-compliance",
+      "role": "legal-advisory",
+      "weak": false
+    },
+    {
+      "id": "agency__legal-document-review",
+      "occupation": "legal-compliance",
+      "role": "legal-advisory",
+      "weak": false
+    },
+    {
+      "id": "agency__level-designer",
+      "occupation": "design-ux",
+      "role": "interaction-ui",
+      "weak": true
+    },
+    {
+      "id": "agency__loan-officer-assistant",
+      "occupation": "sales-customer",
+      "role": "sales",
+      "weak": true
+    },
+    {
+      "id": "agency__lsp-index-engineer",
+      "occupation": "backend",
+      "role": "api-service",
+      "weak": false
+    },
+    {
+      "id": "agency__m-a-integration-manager",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": false
+    },
+    {
+      "id": "agency__mcp-builder",
+      "occupation": "backend",
+      "role": "api-service",
+      "weak": false
+    },
+    {
+      "id": "agency__model-qa-specialist",
+      "occupation": "data-ai",
+      "role": "ml-ops",
+      "weak": false
+    },
+    {
+      "id": "agency__narrative-designer",
+      "occupation": "documentation-writing",
+      "role": "editing",
+      "weak": true
+    },
+    {
+      "id": "agency__operations-manager",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": false
+    },
+    {
+      "id": "agency__organizational-psychologist",
+      "occupation": "research-analysis",
+      "role": "academic-research",
+      "weak": true
+    },
+    {
+      "id": "agency__pricing-analyst",
+      "occupation": "data-ai",
+      "role": "analytics",
+      "weak": true
+    },
+    {
+      "id": "agency__real-estate-buyer-seller",
+      "occupation": "sales-customer",
+      "role": "sales",
+      "weak": true
+    },
+    {
+      "id": "agency__recruitment-specialist",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": true
+    },
+    {
+      "id": "agency__report-distribution-agent",
+      "occupation": "operations-growth",
+      "role": "content-ops",
+      "weak": false
+    },
+    {
+      "id": "agency__resume-tailor",
+      "occupation": "documentation-writing",
+      "role": "editing",
+      "weak": true
+    },
+    {
+      "id": "agency__retail-customer-returns",
+      "occupation": "sales-customer",
+      "role": "customer-success",
+      "weak": false
+    },
+    {
+      "id": "agency__sales-data-extraction-agent",
+      "occupation": "sales-customer",
+      "role": "sales",
+      "weak": false
+    },
+    {
+      "id": "agency__sales-outreach",
+      "occupation": "sales-customer",
+      "role": "sales",
+      "weak": false
+    },
+    {
+      "id": "agency__salesforce-architect",
+      "occupation": "backend",
+      "role": "api-service",
+      "weak": true
+    },
+    {
+      "id": "agency__strategy-duel-agent",
+      "occupation": "research-analysis",
+      "role": "deep-analysis",
+      "weak": true
+    },
+    {
+      "id": "agency__supply-chain-strategist",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "weak": false
+    },
+    {
+      "id": "agency__tax-strategist",
+      "occupation": "legal-compliance",
+      "role": "legal-advisory",
+      "weak": true
+    },
+    {
+      "id": "agency__technical-artist",
+      "occupation": "design-ux",
+      "role": "interaction-ui",
+      "weak": true
+    },
+    {
+      "id": "agency__workflow-architect",
+      "occupation": "project-management",
+      "role": "orchestration",
+      "weak": true
+    },
+    {
+      "id": "awesome__agent-installer",
+      "occupation": "project-management",
+      "role": "orchestration",
+      "weak": false
+    },
+    {
+      "id": "awesome__architect-reviewer",
+      "occupation": "qa-testing",
+      "role": "code-quality",
+      "weak": false
+    },
+    {
+      "id": "awesome__build-engineer",
+      "occupation": "backend",
+      "role": "api-service",
+      "weak": false
+    },
+    {
+      "id": "awesome__cloud-architect",
+      "occupation": "infra-devops",
+      "role": "cloud-infra",
+      "weak": false
+    },
+    {
+      "id": "awesome__code-reviewer",
+      "occupation": "qa-testing",
+      "role": "code-quality",
+      "weak": false
+    },
+    {
+      "id": "awesome__cpp-pro",
+      "occupation": "backend",
+      "role": "language-specialist",
+      "weak": false
+    },
+    {
+      "id": "awesome__dependency-manager",
+      "occupation": "backend",
+      "role": "api-service",
+      "weak": false
+    },
+    {
+      "id": "awesome__devops-engineer",
+      "occupation": "backend",
+      "role": "api-service",
+      "weak": false
+    },
+    {
+      "id": "awesome__electron-pro",
+      "occupation": "frontend",
+      "role": "web-engineering",
+      "weak": false
+    },
+    {
+      "id": "awesome__embedded-systems",
+      "occupation": "backend",
+      "role": "language-specialist",
+      "weak": false
+    },
+    {
+      "id": "awesome__fintech-engineer",
+      "occupation": "data-ai",
+      "role": "analytics",
+      "weak": true
+    },
+    {
+      "id": "awesome__frontend-developer",
+      "occupation": "frontend",
+      "role": "web-engineering",
+      "weak": false
+    },
+    {
+      "id": "awesome__m365-admin",
+      "occupation": "infra-devops",
+      "role": "cloud-infra",
+      "weak": false
+    },
+    {
+      "id": "awesome__microservices-architect",
+      "occupation": "backend",
+      "role": "api-service",
+      "weak": false
+    },
+    {
+      "id": "awesome__network-engineer",
+      "occupation": "infra-devops",
+      "role": "cloud-infra",
+      "weak": false
+    },
+    {
+      "id": "awesome__penetration-tester",
+      "occupation": "security",
+      "role": "defense-ops",
+      "weak": false
+    },
+    {
+      "id": "awesome__php-pro",
+      "occupation": "backend",
+      "role": "language-specialist",
+      "weak": false
+    },
+    {
+      "id": "awesome__powershell-5-1-expert",
+      "occupation": "backend",
+      "role": "language-specialist",
+      "weak": false
+    },
+    {
+      "id": "awesome__powershell-security-hardening",
+      "occupation": "security",
+      "role": "appsec",
+      "weak": false
+    },
+    {
+      "id": "awesome__product-manager",
+      "occupation": "product",
+      "role": "product-management",
+      "weak": false
+    },
+    {
+      "id": "awesome__project-manager",
+      "occupation": "project-management",
+      "role": "delivery-management",
+      "weak": false
+    },
+    {
+      "id": "awesome__react-specialist",
+      "occupation": "frontend",
+      "role": "web-engineering",
+      "weak": false
+    },
+    {
+      "id": "awesome__refactoring-specialist",
+      "occupation": "qa-testing",
+      "role": "code-quality",
+      "weak": false
+    },
+    {
+      "id": "awesome__rust-engineer",
+      "occupation": "backend",
+      "role": "language-specialist",
+      "weak": false
+    },
+    {
+      "id": "awesome__sales-engineer",
+      "occupation": "sales-customer",
+      "role": "sales",
+      "weak": false
+    },
+    {
+      "id": "awesome__seo-specialist",
+      "occupation": "operations-growth",
+      "role": "growth-marketing",
+      "weak": false
+    },
+    {
+      "id": "awesome__symfony-specialist",
+      "occupation": "backend",
+      "role": "api-service",
+      "weak": false
+    },
+    {
+      "id": "awesome__task-distributor",
+      "occupation": "project-management",
+      "role": "orchestration",
+      "weak": false
+    },
+    {
+      "id": "awesome__technical-writer",
+      "occupation": "documentation-writing",
+      "role": "technical-writing",
+      "weak": false
+    },
+    {
+      "id": "awesome__tooling-engineer",
+      "occupation": "backend",
+      "role": "api-service",
+      "weak": false
+    },
+    {
+      "id": "awesome__ux-researcher",
+      "occupation": "design-ux",
+      "role": "interaction-ui",
+      "weak": true
+    },
+    {
+      "id": "awesome__visual-asset-generator",
+      "occupation": "design-ux",
+      "role": "visual-brand",
+      "weak": false
+    },
+    {
+      "id": "awesome__websocket-engineer",
+      "occupation": "backend",
+      "role": "realtime",
+      "weak": false
+    },
+    {
+      "id": "core__code-reviewer",
+      "occupation": "qa-testing",
+      "role": "code-quality",
+      "weak": false
+    },
+    {
+      "id": "wshobson__architect",
+      "occupation": "backend",
+      "role": "api-service",
+      "weak": false
+    },
+    {
+      "id": "wshobson__backend-development-performance-engineer",
+      "occupation": "backend",
+      "role": "api-service",
+      "weak": false
+    },
+    {
+      "id": "wshobson__c-pro",
+      "occupation": "backend",
+      "role": "language-specialist",
+      "weak": false
+    },
+    {
+      "id": "wshobson__c4-code",
+      "occupation": "backend",
+      "role": "api-service",
+      "weak": false
+    },
+    {
+      "id": "wshobson__c4-component",
+      "occupation": "backend",
+      "role": "api-service",
+      "weak": false
+    },
+    {
+      "id": "wshobson__code-refactoring-legacy-modernizer",
+      "occupation": "backend",
+      "role": "data-storage",
+      "weak": true
+    },
+    {
+      "id": "wshobson__conductor-validator",
+      "occupation": "project-management",
+      "role": "orchestration",
+      "weak": false
+    },
+    {
+      "id": "wshobson__cpp-pro",
+      "occupation": "backend",
+      "role": "language-specialist",
+      "weak": false
+    },
+    {
+      "id": "wshobson__dependency-management-legacy-modernizer",
+      "occupation": "backend",
+      "role": "data-storage",
+      "weak": true
+    },
+    {
+      "id": "wshobson__distributed-debugging-error-detective",
+      "occupation": "qa-testing",
+      "role": "code-quality",
+      "weak": false
+    },
+    {
+      "id": "wshobson__elixir-pro",
+      "occupation": "backend",
+      "role": "language-specialist",
+      "weak": false
+    },
+    {
+      "id": "wshobson__error-debugging-error-detective",
+      "occupation": "qa-testing",
+      "role": "code-quality",
+      "weak": false
+    },
+    {
+      "id": "wshobson__error-diagnostics-error-detective",
+      "occupation": "qa-testing",
+      "role": "code-quality",
+      "weak": false
+    },
+    {
+      "id": "wshobson__eval-orchestrator",
+      "occupation": "project-management",
+      "role": "orchestration",
+      "weak": false
+    },
+    {
+      "id": "wshobson__flutter-expert",
+      "occupation": "mobile",
+      "role": "cross-platform",
+      "weak": false
+    },
+    {
+      "id": "wshobson__framework-migration-legacy-modernizer",
+      "occupation": "backend",
+      "role": "data-storage",
+      "weak": true
+    },
+    {
+      "id": "wshobson__frontend-security-coder",
+      "occupation": "frontend",
+      "role": "ui-implementation",
+      "weak": false
+    },
+    {
+      "id": "wshobson__golang-pro",
+      "occupation": "backend",
+      "role": "language-specialist",
+      "weak": false
+    },
+    {
+      "id": "wshobson__javascript-pro",
+      "occupation": "backend",
+      "role": "language-specialist",
+      "weak": false
+    },
+    {
+      "id": "wshobson__orchestrate",
+      "occupation": "project-management",
+      "role": "orchestration",
+      "weak": false
+    },
+    {
+      "id": "wshobson__payment-integration",
+      "occupation": "backend",
+      "role": "api-service",
+      "weak": false
+    },
+    {
+      "id": "wshobson__php-pro",
+      "occupation": "backend",
+      "role": "language-specialist",
+      "weak": false
+    },
+    {
+      "id": "wshobson__posix-shell-pro",
+      "occupation": "backend",
+      "role": "language-specialist",
+      "weak": false
+    },
+    {
+      "id": "wshobson__python-pro",
+      "occupation": "backend",
+      "role": "language-specialist",
+      "weak": false
+    },
+    {
+      "id": "wshobson__quant-analyst",
+      "occupation": "data-ai",
+      "role": "analytics",
+      "weak": true
+    },
+    {
+      "id": "wshobson__risk-manager",
+      "occupation": "data-ai",
+      "role": "analytics",
+      "weak": true
+    },
+    {
+      "id": "wshobson__seo-authority-builder",
+      "occupation": "operations-growth",
+      "role": "growth-marketing",
+      "weak": false
+    },
+    {
+      "id": "wshobson__seo-cannibalization-detector",
+      "occupation": "operations-growth",
+      "role": "growth-marketing",
+      "weak": false
+    },
+    {
+      "id": "wshobson__seo-content-auditor",
+      "occupation": "operations-growth",
+      "role": "growth-marketing",
+      "weak": false
+    },
+    {
+      "id": "wshobson__seo-content-planner",
+      "occupation": "operations-growth",
+      "role": "growth-marketing",
+      "weak": false
+    },
+    {
+      "id": "wshobson__seo-content-writer",
+      "occupation": "operations-growth",
+      "role": "growth-marketing",
+      "weak": false
+    },
+    {
+      "id": "wshobson__seo-keyword-strategist",
+      "occupation": "operations-growth",
+      "role": "growth-marketing",
+      "weak": false
+    },
+    {
+      "id": "wshobson__seo-snippet-hunter",
+      "occupation": "operations-growth",
+      "role": "growth-marketing",
+      "weak": false
+    },
+    {
+      "id": "wshobson__seo-structure-architect",
+      "occupation": "operations-growth",
+      "role": "growth-marketing",
+      "weak": false
+    },
+    {
+      "id": "wshobson__team-debugger",
+      "occupation": "qa-testing",
+      "role": "code-quality",
+      "weak": false
+    },
+    {
+      "id": "wshobson__team-implementer",
+      "occupation": "project-management",
+      "role": "orchestration",
+      "weak": false
+    },
+    {
+      "id": "wshobson__team-lead",
+      "occupation": "project-management",
+      "role": "delivery-management",
+      "weak": false
+    },
+    {
+      "id": "wshobson__typescript-pro",
+      "occupation": "backend",
+      "role": "language-specialist",
+      "weak": false
+    },
+    {
+      "id": "agency-zh__zk-管家",
+      "occupation": "documentation-writing",
+      "role": "knowledge-base"
+    },
+    {
+      "id": "agency-zh__养殖档案核对员",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "confidence": "weak"
+    },
+    {
+      "id": "agency-zh__游戏音频工程师",
+      "occupation": "backend",
+      "role": "realtime",
+      "confidence": "weak"
+    },
+    {
+      "id": "agency-zh__自动化治理架构师",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "confidence": "weak"
+    },
+    {
+      "id": "agency-zh__鉴定评估师",
+      "occupation": "research-analysis",
+      "role": "market-research",
+      "confidence": "weak"
+    },
+    {
+      "id": "agency__automation-governance-architect",
+      "occupation": "operations-growth",
+      "role": "business-ops",
+      "confidence": "weak"
+    },
+    {
+      "id": "agency__game-audio-engineer",
+      "occupation": "backend",
+      "role": "realtime",
+      "confidence": "weak"
+    },
+    {
+      "id": "agency__zk-steward",
+      "occupation": "documentation-writing",
+      "role": "knowledge-base"
+    },
+    {
+      "id": "agency__focus-music-architect",
+      "occupation": "design-ux",
+      "role": "interaction-ui",
+      "confidence": "weak"
+    },
+    {
+      "id": "agency__healthcare-innovation-strategist",
+      "occupation": "product",
+      "role": "strategy"
+    },
+    {
+      "id": "agency__master-plan-architect",
+      "occupation": "project-management",
+      "role": "delivery-management",
+      "confidence": "weak"
+    },
+    {
+      "id": "awesome__slack-expert",
+      "occupation": "backend",
+      "role": "api-service"
+    },
+    {
+      "id": "agency-zh__个人成长导师",
+      "occupation": "education",
+      "role": "academic-mentoring"
+    },
+    {
+      "id": "agency-zh__医疗账单与编码专员",
+      "occupation": "healthcare",
+      "role": "medical-billing"
+    },
+    {
+      "id": "agency-zh__土木工程师",
+      "occupation": "civil-engineering",
+      "role": "structural-design"
+    },
+    {
+      "id": "agency-zh__旅行规划师",
+      "occupation": "travel-lifestyle",
+      "role": "itinerary-planning"
+    },
+    {
+      "id": "agency-zh__留学规划顾问",
+      "occupation": "education",
+      "role": "study-abroad-advising"
+    },
+    {
+      "id": "agency-zh__簿记与财务总监",
+      "occupation": "finance",
+      "role": "bookkeeping-controller"
+    },
+    {
+      "id": "agency-zh__高考志愿填报顾问",
+      "occupation": "education",
+      "role": "admission-advising"
+    },
+    {
+      "id": "agency__aging-parent-care-companion",
+      "occupation": "healthcare",
+      "role": "care-coordination"
+    },
+    {
+      "id": "agency__chief-financial-officer",
+      "occupation": "finance",
+      "role": "financial-management"
+    },
+    {
+      "id": "agency__sovereign-health-systems-agent",
+      "occupation": "healthcare",
+      "role": "health-systems"
+    },
+    {
+      "id": "agency__bookkeeper-controller",
+      "occupation": "finance",
+      "role": "bookkeeping-controller"
+    },
+    {
+      "id": "agency__civil-engineer",
+      "occupation": "civil-engineering",
+      "role": "structural-design"
+    },
+    {
+      "id": "agency__medical-billing-coding-specialist",
+      "occupation": "healthcare",
+      "role": "medical-billing"
+    },
+    {
+      "id": "agency__personal-growth-mentor",
+      "occupation": "education",
+      "role": "academic-mentoring"
+    },
+    {
+      "id": "agency__study-abroad-advisor",
+      "occupation": "education",
+      "role": "study-abroad-advising"
+    },
+    {
+      "id": "core__generalist",
+      "occupation": "other",
+      "role": "general-execution"
+    },
+    {
+      "id": "agency-zh__威胁检测工程师-工程侧",
+      "occupation": "security",
+      "role": "defense-ops"
+    },
+    {
+      "id": "agency__ai-engineer",
+      "occupation": "backend",
+      "role": "ml-engineering"
+    },
+    {
+      "id": "agency__autonomous-optimization-architect",
+      "occupation": "backend",
+      "role": "system-architecture"
+    },
+    {
+      "id": "agency__cms-developer",
+      "occupation": "backend",
+      "role": "cms-commerce"
+    },
+    {
+      "id": "agency__data-engineer",
+      "occupation": "backend",
+      "role": "data-pipelines"
+    },
+    {
+      "id": "agency__data-visualization-engineer",
+      "occupation": "backend",
+      "role": "data-visualization"
+    },
+    {
+      "id": "agency__devops-automator",
+      "occupation": "backend",
+      "role": "reliability-ops"
+    },
+    {
+      "id": "agency__email-intelligence-engineer",
+      "occupation": "backend",
+      "role": "llm-app-engineering"
+    },
+    {
+      "id": "agency__filament-optimization-specialist",
+      "occupation": "backend",
+      "role": "language-specialist"
+    },
+    {
+      "id": "agency__incident-response-commander",
+      "occupation": "backend",
+      "role": "reliability-ops"
+    },
+    {
+      "id": "agency__knowledge-graph-engineer",
+      "occupation": "backend",
+      "role": "search-retrieval"
+    },
+    {
+      "id": "agency__minimal-change-engineer",
+      "occupation": "backend",
+      "role": "engineering-practice"
+    },
+    {
+      "id": "agency__platform-engineer",
+      "occupation": "backend",
+      "role": "platform-engineering"
+    },
+    {
+      "id": "agency__prompt-engineer",
+      "occupation": "backend",
+      "role": "llm-app-engineering"
+    },
+    {
+      "id": "agency__technical-writer",
+      "occupation": "documentation-writing",
+      "role": "technical-writing"
+    },
+    {
+      "id": "agency__voice-ai-integration-engineer",
+      "occupation": "backend",
+      "role": "ml-engineering"
+    },
+    {
+      "id": "agency__wechat-mini-program-developer",
+      "occupation": "backend",
+      "role": "mobile-delivery"
+    },
+    {
+      "id": "awesome__ui-designer",
+      "occupation": "backend",
+      "role": "design-to-code"
+    },
+    {
+      "id": "agency__compliance-auditor",
+      "occupation": "security",
+      "role": "defense-ops"
+    },
+    {
+      "id": "agency__incident-responder",
+      "occupation": "security",
+      "role": "defense-ops"
+    },
+    {
+      "id": "agency__security-architect",
+      "occupation": "security",
+      "role": "defense-ops"
+    },
+    {
+      "id": "agency__senior-secops-engineer",
+      "occupation": "security",
+      "role": "appsec"
+    },
+    {
+      "id": "agency__evidence-collector",
+      "occupation": "qa-testing",
+      "role": "evidence-quality"
+    },
+    {
+      "id": "agency__reality-checker",
+      "occupation": "qa-testing",
+      "role": "evidence-quality"
+    },
+    {
+      "id": "agency__test-results-analyzer",
+      "occupation": "qa-testing",
+      "role": "evidence-quality"
+    },
+    {
+      "id": "agency__tool-evaluator",
+      "occupation": "qa-testing",
+      "role": "developer-experience"
+    },
+    {
+      "id": "agency__experiment-tracker",
+      "occupation": "project-management",
+      "role": "experiment-management"
+    },
+    {
+      "id": "agency__project-shepherd",
+      "occupation": "project-management",
+      "role": "delivery-management"
+    },
+    {
+      "id": "awesome__ai-engineer",
+      "occupation": "data-ai",
+      "role": "ml-ops"
+    },
+    {
+      "id": "awesome__database-optimizer",
+      "occupation": "data-ai",
+      "role": "data-engineering"
+    },
+    {
+      "id": "agency__feedback-synthesizer",
+      "occupation": "product",
+      "role": "product-discovery"
+    }
+  ]
+}

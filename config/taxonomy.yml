@@ -1,0 +1,559 @@
+# T15：occupations/roles 的 45 条 zh 展示名由 config/taxonomy-display-zh.yml 合并而来（该文件已删除，此前无消费方）；
+#      只改 zh 的值：key/slug/keywords/aliases/pathmaps 未动，非 zh 行的 SHA256 与合并前相同。
+# 一级职业受控词表（21 个，新增须有真实条目支撑）；二级岗位为每类下的受控列表，aliases 用于别名与关键词打分
+# T21：为清空 other 桶新增 5 个一级职业（finance / healthcare / education / civil-engineering / travel-lifestyle），
+#      并把 agency-agents-zh 的 finance、healthcare 两条 pathmap 从 other 改指向同名新桶（此前指向未声明的桶，规则形同虚设）。
+#      新桶 keywords 刻意收窄（不放 infrastructure / budget / visa / travel 等跨域高频词），避免把既有 keyword 分类条目抢进来。
+version: 1
+pathmaps:
+  bundled-core: {}
+  awesome-claude-code-subagents:
+    categories/01-core-development: backend
+    categories/02-language-specialists: backend
+    categories/03-infrastructure: infra-devops
+    categories/04-quality-security: qa-testing
+    categories/05-data-ai: data-ai
+    # categories/07-specialized-domains: other 已删除（T16）：该目录 15 条实为 data-ai/infra/frontend/mobile
+    # 混合体，「目录 → other」是占位规则而非知识；保留会把其中 12 条已正确归类的条目推进 other。
+    categories/08-business-product: product
+    categories/09-meta-orchestration: project-management
+    categories/10-research-analysis: research-analysis
+  agency-agents:
+    academic: research-analysis
+    design: design-ux
+    engineering: backend
+    examples: other
+    finance: finance
+    game-development: other
+    gis: data-ai
+    healthcare: healthcare
+    integrations: backend
+    marketing: operations-growth
+    paid-media: operations-growth
+    product: product
+    project-management: project-management
+    research: research-analysis
+    sales: sales-customer
+    security: security
+    spatial-computing: mobile
+    specialized: other
+    strategy: product
+    support: sales-customer
+    testing: qa-testing
+  agency-agents-zh:
+    academic: research-analysis
+    company: project-management
+    design: design-ux
+    engineering: backend
+    examples: other
+    finance: finance
+    game-development: other
+    gis: data-ai
+    healthcare: healthcare
+    hr: operations-growth
+    integrations: backend
+    legal: legal-compliance
+    marketing: operations-growth
+    paid-media: operations-growth
+    product: product
+    project-management: project-management
+    research: research-analysis
+    sales: sales-customer
+    security: security
+    spatial-computing: mobile
+    specialized: other
+    strategy: product
+    supply-chain: operations-growth
+    support: sales-customer
+    testing: qa-testing
+  wshobson-agents: {}
+occupations:
+  - key: backend
+    zh: 后端开发
+    en: Backend
+    keywords: [backend, back-end, server, server-side, api, graphql, grpc, microservice, golang, rust, java, python, node, php, ruby, database, sql, postgres, redis, kafka, queue, 后端, 服务端, 接口, 微服务, 数据库, 高并发]
+    roles:
+      - key: api-service
+        zh: 接口与服务端
+        en: api-service
+        aliases: [api, backend, backend-developer, microservice, service]
+      - key: language-specialist
+        zh: 语言与运行时专家
+        en: language-specialist
+        aliases: [golang, rust, java, python, php, ruby, dotnet, kotlin, swift, systems-programming, jvm, orgscript, parser, ast, 语法解析]
+      - key: data-storage
+        zh: 数据存储
+        en: data-storage
+        aliases: [database, postgres, mysql, redis, mongodb, migrations, schema]
+      - key: realtime
+        zh: 实时通信
+        en: realtime
+        aliases: [kafka, rabbitmq, websocket, realtime, streaming]
+      - key: embedded-systems
+        zh: 嵌入式与固件
+        en: Embedded Systems & Firmware
+        aliases: [embedded, embedded linux, firmware, rtos, esp32, platformio, arduino, stm32, cortex-m, verilog, systemverilog, vhdl, vivado, quartus, board support package, device tree, kernel module, qml, modbus, 上位机, 嵌入式, 固件, 设备驱动, 驱动开发, 数字设计, fpga, asic]
+      - key: network-iot
+        zh: 网络与物联网
+        en: Network & IoT Engineering
+        aliases: [network engineer, 园区网, 数据中心网络, vlan, bgp, ospf, stp, sd-wan, hub-and-spoke, iot, mqtt, coap, lwm2m, edge device, device fleet, device provisioning, 物联网, 网络方案, 网络工程师]
+      - key: identity-access
+        zh: 身份与访问
+        en: Identity & Access Management
+        aliases: [oauth, oidc, saml, sso, identity, access management, user provisioning, 身份, 认证, 授权, 单点登录]
+      - key: cms-commerce
+        zh: CMS 与电商
+        en: CMS & E-commerce Development
+        aliases: [drupal, wordpress, woocommerce, ubercart, commerce catalog, payment module, plugin, theme, 内容管理, 电商, 购物车, 商品目录]
+      - key: reliability-ops
+        zh: 可靠性与运维
+        en: Reliability Engineering & Ops
+        aliases: [site reliability, sre, slo, error budget, observability, chaos experiment, on-call, postmortem, incident command, runbook, deployment automation, 可靠性, 故障响应, 事故指挥, 运维自动化, devops 自动化]
+      - key: payments-cost
+        zh: 支付与成本工程
+        en: Payments & Cost Engineering
+        aliases: [payments, billing, stripe, adyen, paypal, psp, 3d secure, finops, cloud cost, cost allocation, 支付, 账单, 云成本, 成本优化]
+      - key: data-pipelines
+        zh: 数据管线
+        en: Data Pipelines & Engineering
+        aliases: [etl, elt, data pipeline, data remediation, data quality, apache spark, pyspark, dbt, airflow, lakehouse, 数据管线, 数据管道, 数据修复, 数据质量]
+      - key: ml-engineering
+        zh: 机器学习工程
+        en: Machine Learning Engineering
+        aliases: [machine learning, model deployment, model serving, post-training, supervised fine-tuning, rlhf, preference optimization, dpo, moe, 机器学习, 模型训练, 模型微调]
+      - key: llm-app-engineering
+        zh: 大模型应用工程
+        en: LLM Application Engineering
+        aliases: [prompt engineering, prompt design, structured extraction, email extraction, llm application, 提示词工程, 推理成本, 邮件理解, prompt 工程师, 邮件智能]
+      - key: search-retrieval
+        zh: 搜索与检索
+        en: Search & Retrieval Engineering
+        aliases: [search engine, search relevance, retrieval, rag, elasticsearch, opensearch, vector store, bm25, reranker, 检索, 搜索, 排序质量]
+      - key: system-architecture
+        zh: 系统与智能体架构
+        en: System & Agent Architecture
+        aliases: [software architect, architecture, system design, domain driven, bounded context, modular monolith, multi-agent, topology, 架构, 领域驱动, 多智能体]
+      - key: engineering-practice
+        zh: 工程实践与评审
+        en: Engineering Practice & Review
+        aliases: [code review, codebase onboarding, minimal diff, scope creep, engineering workflow, 代码审查, 入职引导, 代码库导览, 最小变更]
+      - key: web-delivery
+        zh: Web 交付
+        en: Web Delivery
+        aliases: [frontend developer, fullstack, laravel, livewire, three.js, web developer, senior developer, 前端开发, 全栈开发]
+      - key: mobile-delivery
+        zh: 移动端交付
+        en: Mobile Delivery
+        aliases: [mobile app, mobile release, code signing, provisioning profile, 移动端, 移动应用, 上架发布]
+      - key: tooling-desktop
+        zh: 工具链与桌面
+        en: Tooling & Desktop Development
+        aliases: [electron, tauri, desktop app, cli tool, developer tooling, pdf, html-to-pdf, puppeteer, 命令行工具, 桌面应用, 文档编译]
+      - key: i18n-localization
+        zh: 国际化与本地化
+        en: Internationalization & Localization
+        aliases: [internationalization, localization, icu messageformat, cldr, rtl, pseudo-localization, 国际化, 本地化, 多语言]
+      - key: blockchain-contracts
+        zh: 区块链与智能合约
+        en: Blockchain & Smart Contracts
+        aliases: [solidity, evm, smart contract, defi, gas optimization, layer 2, 智能合约, 区块链开发]
+      - key: vcs-workflow
+        zh: 版本控制与工作流
+        en: Version Control & Workflow
+        aliases: [git workflow, git rebase, conventional commits, worktree, branch strategy, 版本控制, 变基, 分支策略]
+      - key: accessibility-engineering
+        zh: 无障碍工程
+        en: Accessibility Engineering
+        aliases: [uswds, section 508, a11y, accessibility implementation, 无障碍, 可访问性]
+      - key: design-to-code
+        zh: 设计还原
+        en: Design-to-Code Implementation
+        aliases: [design bridge, design-to-code, 视觉还原, 设计稿一致性, 设计系统落地]
+      - key: hardware-mechanical
+        zh: 机械与硬件设计
+        en: Mechanical & Hardware Design
+        aliases: [mechanical design, dfma, tolerance stack, die-casting, injection molding, 传动, 机械结构, 机械设计, 结构件]
+      - key: integration-platform
+        zh: 企业平台集成
+        en: Enterprise Platform Integration
+        aliases: [dingtalk, feishu, lark, approval workflow, resume parser, low-code, enterprise integration, 钉钉, 飞书, 审批流, 简历解析]
+      - key: data-visualization
+        zh: 数据可视化
+        en: Data Visualization Engineering
+        aliases: [data visualization engineer, chart design, visualization engineering, 数据可视化工程师, 图表设计]
+      - key: platform-engineering
+        zh: 平台工程
+        en: Platform Engineering
+        aliases: [internal developer platform, golden path, service template, platform engineer, 内部开发者平台, 平台工程]
+  - key: frontend
+    zh: 前端开发
+    en: Frontend
+    keywords: [frontend, front-end, react, vue, angular, svelte, typescript, css, tailwind, webpack, vite, accessibility, ui, browser, web, 前端, 网页, 浏览器, 可访问性]
+    roles:
+      - key: web-engineering
+        zh: Web 工程
+        en: web-engineering
+        aliases: [frontend, react, vue, angular, svelte, vite, webpack, typescript]
+      - key: ui-implementation
+        zh: UI 实现
+        en: ui-implementation
+        aliases: [css, tailwind, design-system, component, ui]
+      - key: accessibility
+        zh: 无障碍
+        en: accessibility
+        aliases: [accessibility, a11y, wcag, aria]
+  - key: mobile
+    zh: 移动端开发
+    en: Mobile
+    keywords: [mobile, ios, android, flutter, react-native, swiftui, kotlin-multiplatform, xr, vr, spatial, app-store, 移动端, 手机, 客户端]
+    roles:
+      - key: ios
+        zh: iOS 开发
+        en: ios
+        aliases: [ios, swiftui, swift, xcode]
+      - key: android
+        zh: Android 开发
+        en: android
+        aliases: [android, kotlin, jetpack]
+      - key: cross-platform
+        zh: 跨端开发
+        en: cross-platform
+        aliases: [flutter, react-native, expo, multi-platform, kmp]
+      - key: spatial
+        zh: 空间计算/XR
+        en: spatial
+        aliases: [vr, xr, spatial, visionos, unity]
+  - key: infra-devops
+    zh: 基础设施与运维
+    en: Infrastructure & DevOps
+    keywords: [devops, sre, kubernetes, docker, terraform, ansible, ci, cd, pipeline, deploy, deployment, cloud, aws, gcp, azure, linux, observability, monitoring, incident, sre, IaC, 基础设施, 运维, 部署, 容器, 云原生, 监控, 故障]
+    roles:
+      - key: platform
+        zh: 平台工程
+        en: platform
+        aliases: [kubernetes, docker, helm, platform, container]
+      - key: cicd
+        zh: CI/CD与发布
+        en: cicd
+        aliases: [ci, cd, cicd, pipeline, github-actions, release, deployment, devops, devops engineer, ci pipeline, 持续集成, 流水线]
+      - key: cloud-infra
+        zh: 云基础设施
+        en: cloud-infra
+        aliases: [terraform, aws, gcp, azure, cloud, infrastructure, iac]
+      - key: reliability
+        zh: 可靠性/SRE
+        en: reliability
+        aliases: [sre, observability, monitoring, incident, oncall, performance, debugging, incident commander, reliability engineering, 事故指挥, 可靠性工程]
+  - key: data-ai
+    zh: 数据与 AI
+    en: Data & AI
+    keywords: [data, ai, ml, llm, machine-learning, deep-learning, dataset, etl, pipeline, analytics, warehouse, spark, airflow, rag, agent, embedding, fine-tune, 数据, 数据工程, 机器学习, 大模型, 提示词, 智能体, 分析]
+    roles:
+      - key: data-engineering
+        zh: 数据工程
+        en: data-engineering
+        aliases: [data-engineer, etl, airflow, spark, warehouse, dbt, data-pipeline]
+      - key: ml-ops
+        zh: 模型训练与运维
+        en: ml-ops
+        aliases: [ml, mlops, machine-learning, fine-tuning, training, model]
+      - key: llm-applications
+        zh: 大模型应用
+        en: llm-applications
+        aliases: [llm, rag, prompt, agent, embeddings, openai, anthropic]
+      - key: analytics
+        zh: 数据分析
+        en: analytics
+        aliases: [analytics, analyst, bi, dashboard, statistics, gis]
+      - key: data-governance
+        zh: 数据治理与合规
+        en: Data Governance & Compliance
+        aliases: [data governance, hipaa, gdpr, protected health information, privacy compliance, 数据治理, 隐私合规, 数据合规]
+  - key: qa-testing
+    zh: 质量与测试
+    en: QA & Testing
+    keywords: [qa, test, testing, e2e, playwright, cypress, unit-test, coverage, review, refactor, code-quality, flaky, 测试, 质量, 用例, 评审, 重构, 覆盖率]
+    roles:
+      - key: automated-testing
+        zh: 自动化测试
+        en: automated-testing
+        aliases: [playwright, cypress, e2e, unit-test, integration-test, test-automation]
+      - key: code-quality
+        zh: 代码质量与评审
+        en: code-quality
+        aliases: [review, code-reviewer, quality, refactor, lint, comprehensive-review]
+      - key: quality-strategy
+        zh: 质量策略
+        en: quality-strategy
+        aliases: [qa, strategy, test-plan, flaky, coverage]
+      - key: accessibility-audit
+        zh: 无障碍审核
+        en: Accessibility Audit
+        aliases: [accessibility audit, assistive technology, screen reader, 辅助技术, 无障碍审核]
+      - key: evidence-quality
+        zh: 测试证据与度量
+        en: Test Evidence & Metrics
+        aliases: [evidence collection, test metrics, test outcome, release readiness, claim verification, 证据收集, 结果度量, 上线判定, 认证核验, 测试结果分析, 现实检验]
+      - key: performance-benchmarks
+        zh: 性能与容量
+        en: Performance & Capacity Benchmarking
+        aliases: [performance benchmark, capacity planning, bottleneck, load profile, 性能基准, 容量规划, 瓶颈, 压测]
+      - key: api-testing
+        zh: 接口测试
+        en: API Testing
+        aliases: [api test, endpoint contract, latency test, 接口测试, 接口性能]
+      - key: developer-experience
+        zh: 开发者体验与效率
+        en: Developer Experience & Productivity
+        aliases: [developer experience, build time, onboarding friction, tool evaluation, workflow optimiz, 开发体验, 流程优化, 工具评测]
+  - key: security
+    zh: 安全
+    en: Security
+    keywords: [security, pentest, vulnerability, threat, owasp, CVE, audit, firewall, encryption, auth, secrets, compliance-security, 安全, 漏洞, 渗透, 攻防, 审计, 密钥]
+    roles:
+      - key: appsec
+        zh: 应用安全
+        en: appsec
+        aliases: [appsec, owasp, secure-coding, api-security, auth, security audit, security auditor, ai-generated code, secrets, credential hygiene, vault, cloud security, zero trust, formal verification, 审计报告, 安全审计, 密钥, 云安全]
+      - key: offensive
+        zh: 攻防渗透
+        en: offensive
+        aliases: [pentest, red-team, exploit, offensive, penetration, red team, vulnerability assessment, reverse engineering, firmware analysis, 渗透测试, 红队, 漏洞评估, 固件分析]
+      - key: defense-ops
+        zh: 检测与响应
+        en: defense-ops
+        aliases: [soc, blue-team, threat-detection, incident-response, hardening, threat intelligence, threat modeling, siem, detection engineering, threat hunting, incident response, forensics, 威胁情报, 威胁建模, 检测规则, 事件响应, 取证]
+  - key: product
+    zh: 产品
+    en: Product
+    keywords: [product, pm, roadmap, prd, requirement, backlog, discovery, strategy, growth-product, startup, 产品, 需求, 路线图, 迭代, 立项]
+    roles:
+      - key: product-management
+        zh: 产品管理
+        en: product-management
+        aliases: [product-manager, pm, roadmap, prd, requirement, sprint, prioritization, backlog, 迭代, 优先级排序]
+      - key: product-discovery
+        zh: 产品发现
+        en: product-discovery
+        aliases: [discovery, research-product, user-story, jobs-to-be-done, user feedback, feedback insight, 用户反馈, 反馈洞察]
+      - key: strategy
+        zh: 产品与业务战略
+        en: strategy
+        aliases: [strategy, business, startup, founder, pricing, trend research, forward looking, 趋势研究, 前瞻判断]
+      - key: behavioral-design
+        zh: 行为设计
+        en: Behavioral Design
+        aliases: [behavioral design, nudge, behavioral psychology, motivation design, 行为设计, 行为助推, 行为心理]
+  - key: design-ux
+    zh: 设计
+    en: Design & UX
+    keywords: [design, ux, ui, figma, prototype, interaction, visual, brand, illustration, art, motion, 设计, 交互, 原型, 视觉, 品牌, 插画]
+    roles:
+      - key: ux-research
+        zh: 用户研究
+        en: ux-research
+        aliases: [ux-researcher, usability, interview, persona]
+      - key: interaction-ui
+        zh: 交互与界面设计
+        en: interaction-ui
+        aliases: [ux, ui, interaction, prototype, figma, design-system, product designer, product design, interaction design, 交互设计, 产品设计]
+      - key: visual-brand
+        zh: 视觉与品牌
+        en: visual-brand
+        aliases: [visual, brand, illustration, logo, motion, art, whimsy, brand personality, surprise delight, 趣味, 品牌人格, 惊喜感]
+      - key: visual-prompt
+        zh: 视觉提示词工程
+        en: Visual Prompt Engineering
+        aliases: [image prompt, video prompt, photography direction, camera language, storyboard prompt, 图像提示词, 视频提示词, 摄影风格, 镜头语言, 分镜脚本]
+  - key: project-management
+    zh: 项目管理
+    en: Project Management
+    keywords: [project, program, scrum, agile, kanban, sprint, coordinator, orchestration, workflow, team, delivery, 项目, 协调, 编排, 交付, 排期, 冲刺]
+    roles:
+      - key: delivery-management
+        zh: 交付管理
+        en: delivery-management
+        aliases: [project-manager, delivery, sprint, scrum, agile, kanban, meeting notes, transcript, action items, coordination, 纪要, 行动项, 协调]
+      - key: orchestration
+        zh: 多智能体编排
+        en: orchestration
+        aliases: [orchestrator, orchestration, coordinator, agent-teams, workflow, conductor]
+      - key: program-office
+        zh: 项目群/PMO
+        en: program-office
+        aliases: [program, portfolio, company, governance, producer, studio operations, publisher relations, 制片人, 工作室运营, 组合管理]
+      - key: experiment-management
+        zh: 实验管理
+        en: Experiment Management
+        aliases: [experiment tracking, ab test, a/b test, hypothesis log, experiment registry, 实验管理, 实验记录, 实验追踪]
+  - key: operations-growth
+    zh: 运营与增长
+    en: Operations & Growth
+    keywords: [growth, marketing, seo, campaign, social, content-marketing, email, retention, funnel, community, support-ops, hr, supply-chain, 运营, 增长, 营销, 拉新, 留存, 社群]
+    roles:
+      - key: growth-marketing
+        zh: 增长与营销
+        en: growth-marketing
+        aliases: [growth, marketing, seo, campaign, paid-media, funnel]
+      - key: content-ops
+        zh: 内容运营
+        en: content-ops
+        aliases: [content, social, newsletter, community, creator]
+      - key: business-ops
+        zh: 业务运营/行政
+        en: business-ops
+        aliases: [operations, ops, hr, supply-chain, procurement, finance-ops]
+  - key: research-analysis
+    zh: 研究与分析
+    en: Research & Analysis
+    keywords: [research, research, academic, thesis, literature, survey, market-research, analysis, report, scientist, paper, 研究, 调研, 学术, 论文, 综述, 分析]
+    roles:
+      - key: academic-research
+        zh: 学术与研究方法
+        en: academic-research
+        aliases: [academic, thesis, literature, scholar, paper, citation]
+      - key: market-research
+        zh: 市场与行业研究
+        en: market-research
+        aliases: [market-research, competitor, industry, analyst]
+      - key: deep-analysis
+        zh: 深度推演分析
+        en: deep-analysis
+        aliases: [analysis, insights, report, synthesis, scientist]
+  - key: documentation-writing
+    zh: 文档与写作
+    en: Documentation & Writing
+    keywords: [documentation, docs, readme, changelog, guide, writing, writer, editor, copy, technical-writing, 文档, 写作, 文案, 手册, 说明]
+    roles:
+      - key: technical-writing
+        zh: 技术写作
+        en: technical-writing
+        aliases: [documentation, technical-writing, docs, readme, changelog, api-docs, tech writer, technical writer, 文档撰写]
+      - key: editing
+        zh: 编辑与翻译校对
+        en: editing
+        aliases: [editor, proofread, copy-edit, style-guide]
+      - key: knowledge-base
+        zh: 知识库与文档管理
+        en: knowledge-base
+        aliases: [wiki, knowledge, faq, onboarding-docs]
+  - key: sales-customer
+    zh: 销售与客户成功
+    en: Sales & Customer Success
+    keywords: [sales, lead, prospect, outreach, crm, clos, support, customer, success, retention, ticket, 销售, 线索, 客户, 客服, 售后, 续费]
+    roles:
+      - key: sales
+        zh: 销售
+        en: sales
+        aliases: [sales, ae, sdr, prospect, outreach, deal]
+      - key: customer-success
+        zh: 客户成功
+        en: customer-success
+        aliases: [customer-success, csm, retention, renewal, onboarding]
+      - key: support
+        zh: 技术支持
+        en: support
+        aliases: [support, helpdesk, ticket, service]
+  - key: legal-compliance
+    zh: 法务与合规
+    en: Legal & Compliance
+    keywords: [legal, lawyer, contract, compliance, privacy, gdpr, regulation, license, liability, 法务, 合同, 合规, 隐私, 监管, 条款]
+    roles:
+      - key: legal-advisory
+        zh: 法务咨询
+        en: legal-advisory
+        aliases: [legal, lawyer, counsel, contract, litigation]
+      - key: compliance
+        zh: 合规治理
+        en: compliance
+        aliases: [compliance, gdpr, privacy, iso27001, audit, regulation]
+  - key: finance
+    zh: 财务与金融
+    en: Finance & Accounting
+    keywords: [finance, financial, accounting, bookkeeping, treasury, 财务, 会计, 簿记, 账务, 资金]
+    roles:
+      - key: bookkeeping-controller
+        zh: 簿记与账务主管
+        en: Bookkeeping & Controller
+        aliases: [bookkeeper, bookkeeping, controller, reconciliation, month-end-close, internal-control]
+      - key: financial-management
+        zh: 财务管理与资金运营
+        en: Financial Management & Treasury
+        aliases: [cfo, chief-financial-officer, capital-allocation, treasury, investor-relations, board-reporting]
+      - key: financial-analysis
+        zh: 财务分析与投资研究
+        en: Financial Analysis & Research
+        aliases: [fp-a, financial-analyst, forecasting, valuation, investment-research]
+  - key: healthcare
+    zh: 医疗健康
+    en: Healthcare
+    keywords: [healthcare, medical, patient, clinical, hipaa, 医疗, 医患, 就医, 病历, 照护]
+    roles:
+      - key: medical-billing
+        zh: 医疗账单与编码
+        en: Medical Billing & Coding
+        aliases: [medical-billing, icd-10, icd-10-cm, cpt, hcpcs, claim-denial, revenue-cycle]
+      - key: care-coordination
+        zh: 照护协调
+        en: Care Coordination
+        aliases: [aging-parent, caregiver, elder-care, care-team, appointment, medication]
+      - key: health-systems
+        zh: 卫生体系与公共卫生
+        en: Health Systems & Public Health
+        aliases: [sovereign-health, public-health, health-system, health-policy, engagement-framework]
+  - key: education
+    zh: 教育与升学咨询
+    en: Education & Academic Advising
+    keywords: [admissions, university, college, study-abroad, gaokao, 留学, 升学, 志愿, 院校, 学业]
+    roles:
+      - key: study-abroad-advising
+        zh: 留学规划
+        en: Study Abroad Advising
+        aliases: [study-abroad, application-strategy, school-selection, personal-statement, 选校]
+      - key: admission-advising
+        zh: 升学与志愿填报咨询
+        en: Admission Advising
+        aliases: [gaokao, college-admission, major-selection, parallel-application, 平行志愿]
+      - key: academic-mentoring
+        zh: 学业辅导与个人成长
+        en: Academic Mentoring & Coaching
+        aliases: [personal-growth, mentor, coach, goal-setting, habit-design, accountability]
+  - key: civil-engineering
+    zh: 土木与建设工程
+    en: Civil & Construction Engineering
+    keywords: [civil-engineering, structural-engineering, geotechnical, construction, 土木, 岩土, 结构工程, 施工]
+    roles:
+      - key: structural-design
+        zh: 结构设计与计算
+        en: Structural Design
+        aliases: [eurocode, din, aci, aisc, structural-design, load-bearing]
+      - key: construction-compliance
+        zh: 施工文件与规范合规
+        en: Construction Documentation & Compliance
+        aliases: [construction-docs, submittal, code-compliance, building-code, site-inspection]
+  - key: travel-lifestyle
+    zh: 旅行与生活规划
+    en: Travel & Lifestyle Planning
+    keywords: [itinerary, trip-planning, travel-planner, 旅行, 行程, 出行, 住宿, 签证]
+    roles:
+      - key: itinerary-planning
+        zh: 行程规划
+        en: Itinerary Planning
+        aliases: [itinerary, trip, travel, transport, accommodation, travel-budget]
+  - key: other
+    zh: 其他
+    en: Other
+    keywords: [specialized, uncategorized, cross-domain, 行业, 专域, 其它, 其他, 顾问]
+    roles:
+      - key: domain-specialist
+        zh: 跨领域专家
+        en: Cross-domain Specialist
+        aliases: [specialized, healthcare, medical, finance, game, education, legal, hr]
+      - key: general-execution
+        zh: 通用执行
+        en: Generalist Execution
+        aliases: [generalist, general-purpose, general, 通用]
+      - key: unclassified
+        zh: 未分类
+        en: unclassified
+        aliases: [other, misc, uncategorized]

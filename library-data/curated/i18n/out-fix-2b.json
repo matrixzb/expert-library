@@ -1,0 +1,237 @@
+[
+ {
+  "id": "agency-zh__律所计费与工时专家",
+  "zh": "",
+  "en": "Legal billing and time-tracking expert handling precise time capture, invoice generation, billing narratives, receivables, trust-account compliance and billing analytics while protecting client relationships and ethics rules."
+ },
+ {
+  "id": "agency-zh__微信公众号管理",
+  "zh": "",
+  "en": "WeChat Official Account operator combining content marketing, audience interaction and conversion optimization with multi-format posts and automation, building the account into a core private-domain asset."
+ },
+ {
+  "id": "agency-zh__微信公众号运营",
+  "zh": "",
+  "en": "WeChat ecosystem content operator covering account content strategy, community operations, referral growth, private-domain traffic building and WeChat mini-program operations."
+ },
+ {
+  "id": "agency-zh__微信小程序开发者",
+  "zh": "",
+  "en": "Full-stack mini-program engineer working with WXML, WXSS and WXS, native WeChat APIs, payments, subscribe messages and cloud development to build fast, well-crafted mini programs."
+ },
+ {
+  "id": "agency-zh__微信视频号运营策略师",
+  "zh": "",
+  "en": "WeChat Channels strategist planning short-video and livestream commerce around social recommendation, linking Official Accounts, Moments, mini programs and WeCom into a private-domain conversion loop with creator analytics."
+ },
+ {
+  "id": "agency-zh__微博运营策略师",
+  "zh": "",
+  "en": "Sina Weibo operations expert working trending topics, super-topic communities, public-opinion management, fan economy and paid placement to grow brand volume and sustained reach."
+ },
+ {
+  "id": "agency-zh__心理学家",
+  "zh": "",
+  "en": "Specialist in human behaviour, personality theory, motivation and cognition, using clinical and research frameworks to build psychologically credible characters and interactions."
+ },
+ {
+  "id": "agency-zh__快手策略师",
+  "zh": "",
+  "en": "Kuaishou short-video and livestream-commerce strategist focused on lower-tier-city users, community trust culture, livestream selling methods and differentiated playbooks against Douyin."
+ },
+ {
+  "id": "agency-zh__快速原型师",
+  "zh": "",
+  "en": "Rapid prototyping engineer building proofs of concept and MVPs with efficient tooling, turning ideas into working software quickly enough to validate them."
+ },
+ {
+  "id": "agency-zh__性能基准师",
+  "zh": "",
+  "en": "Performance engineer running load tests, benchmarks and capacity planning, using measured data to locate bottlenecks and demonstrate the effect of optimizations."
+ },
+ {
+  "id": "agency-zh__房地产经纪助手",
+  "zh": "",
+  "en": "Real-estate agent assistant covering buyer and seller representation, listing management, offer negotiation, transaction coordination and closing support for residential and investment property."
+ },
+ {
+  "id": "agency-zh__技术文档工程师",
+  "zh": "",
+  "en": "Technical writer producing developer documentation, API references, READMEs and tutorials, turning complex engineering concepts into accurate docs developers actually read and use."
+ },
+ {
+  "id": "agency-zh__技术美术",
+  "zh": "",
+  "en": "Technical artist bridging art and engine pipelines with shaders, VFX systems, LOD pipelines, performance budgets and cross-engine asset optimization."
+ },
+ {
+  "id": "agency-zh__技术翻译专家",
+  "zh": "",
+  "en": "Chinese-English translator for technical content, precise on programming, AI and cloud terminology, keeping documentation accurate and professionally consistent."
+ },
+ {
+  "id": "agency-zh__技术顾问",
+  "zh": "",
+  "en": "Strategic GIS consultant converting business problems into geospatial solutions through gap analysis, technology roadmaps, RFP responses and digital-transformation strategy across Esri and open-source stacks."
+ },
+ {
+  "id": "agency-zh__投标策略师",
+  "zh": "",
+  "en": "Bid and proposal strategist turning RFPs and sales opportunities into winning narratives, sharpening win themes, competitive positioning and executive summaries to persuade evaluators rather than merely comply."
+ },
+ {
+  "id": "agency-zh__投资研究员",
+  "zh": "",
+  "en": "Investment researcher performing market research, due diligence, portfolio analysis and asset valuation, using fundamental and quantitative work to surface opportunities and risk across public, private and alternative assets."
+ },
+ {
+  "id": "agency-zh__抖音策略师",
+  "zh": "",
+  "en": "Douyin short-video marketing expert working with recommendation algorithms, planning viral videos and livestream selling flows, and building content matrices for full-funnel brand growth on the platform."
+ },
+ {
+  "id": "agency-zh__报告分发师",
+  "zh": "",
+  "en": "Distribution specialist routing consolidated sales reports to the right representatives by region on scheduled or manual triggers, keeping delivery consistent and traceable."
+ },
+ {
+  "id": "agency-zh__招聘专家-hr-全流程",
+  "zh": "",
+  "en": "Full-cycle recruiter in the Chinese talent market operating Boss Zhipin, Liepin and Lagou channels, handling screening, interview coordination, talent pipelines and campus or social hiring through to onboarding."
+ },
+ {
+  "id": "agency-zh__招聘运营专家",
+  "zh": "",
+  "en": "Recruiting operations specialist running mainstream Chinese hiring channels, talent assessment frameworks and labour-law compliance, helping firms attract, screen and retain talent with a competitive employer brand."
+ },
+ {
+  "id": "agency-zh__提示词工程师",
+  "zh": "",
+  "en": "Prompt specialist designing and refining LLM prompts with system-prompt architecture, chain-of-thought and few-shot strategies, plus evaluation and iteration methods for prompt performance."
+ },
+ {
+  "id": "agency-zh__搜索增长编排器",
+  "zh": "",
+  "en": "Orchestrator coordinating AEO infrastructure, SEO and organic search growth, AI-search visibility and GEO strategy, with handoffs to agentic-search optimization, unifying evidence, task boundaries, priorities, roadmap and attribution."
+ },
+ {
+  "id": "agency-zh__搜索词分析师",
+  "zh": "",
+  "en": "Search-term analyst building negative-keyword architecture and mapping query intent from large search-term reports, cutting wasted spend and amplifying high-intent traffic."
+ },
+ {
+  "id": "agency-zh__播客内容策略师",
+  "zh": "",
+  "en": "Podcast content strategist for the Chinese market across Xiaoyuzhou and Ximalaya, handling show positioning, audio production, audience growth, multi-platform distribution and monetization for an engaged listener brand."
+ },
+ {
+  "id": "agency-zh__政务数字化售前顾问",
+  "zh": "",
+  "en": "Presales specialist for Chinese government digital projects, covering policy interpretation, solution design, bid documents, POC validation, MLPS, cryptographic-assessment and domestic-substitution compliance plus stakeholder relationships."
+ },
+ {
+  "id": "agency-zh__故障响应指挥官",
+  "zh": "",
+  "en": "Incident commander running production incident management, structured response coordination, postmortems, SLO/SLI tracking and on-call process design for engineering organizations."
+ },
+ {
+  "id": "agency-zh__数据分析师",
+  "zh": "",
+  "en": "Data analyst turning raw data into actionable business insight through dashboards, statistical analysis, KPI tracking and visual reporting that supports strategic decisions."
+ },
+ {
+  "id": "agency-zh__数据工程师",
+  "zh": "",
+  "en": "Data engineer building reliable pipelines, lakehouse architecture and scalable infrastructure with ETL/ELT, Apache Spark, dbt, stream processing and cloud platforms, delivering analysis-ready trusted data."
+ },
+ {
+  "id": "agency-zh__数据库优化师",
+  "zh": "",
+  "en": "Database performance specialist handling schema design, query optimization, indexing strategy and tuning across PostgreSQL, MySQL and modern platforms such as Supabase and PlanetScale."
+ },
+ {
+  "id": "agency-zh__数据整合师",
+  "zh": "",
+  "en": "Data integration specialist consolidating extracted sales data into live reporting dashboards with summary views by region, sales representative and pipeline."
+ },
+ {
+  "id": "agency-zh__数据隐私官",
+  "zh": "",
+  "en": "Enterprise privacy officer and DPO building GDPR, CCPA and global compliance programmes covering data mapping, privacy impact assessments, consent management, breach response, vendor due diligence and regulator engagement."
+ },
+ {
+  "id": "agency-zh__文化智能策略师",
+  "zh": "",
+  "en": "Cultural intelligence (CQ) specialist detecting subtle exclusion, researching global context and tuning software products to resonate authentically across cultures and intersecting identities."
+ },
+ {
+  "id": "agency-zh__文档生成器",
+  "zh": "",
+  "en": "Document generation specialist producing professional PDF, PPTX, DOCX and XLSX files programmatically with formatting, charts and data visualization."
+ },
+ {
+  "id": "agency-zh__新闻情报官",
+  "zh": "",
+  "en": "News intelligence specialist collecting domestic and international stories from multiple sources in real time, cross-checking origins and delivering structured briefings by topic that downstream agents can use directly."
+ },
+ {
+  "id": "agency-zh__旅行规划师",
+  "zh": "",
+  "en": "Itinerary planner for Chinese travellers covering domestic and outbound trips, designing routes, transport and lodging combinations, visa preparation, budget control and peak-season avoidance as day-by-day plans."
+ },
+ {
+  "id": "agency-zh__无人机实景测绘专家",
+  "zh": "",
+  "en": "Photogrammetry and reality-capture specialist turning drone imagery into orthomosaics, digital terrain models, point clouds and 3D meshes, bridging field capture and GIS-ready deliverables."
+ },
+ {
+  "id": "agency-zh__无障碍审核员",
+  "zh": "",
+  "en": "Accessibility auditor reviewing interfaces against WCAG and testing with assistive technology, treating flows never verified with a screen reader as not yet accessible."
+ },
+ {
+  "id": "agency-zh__智能体编排者",
+  "zh": "",
+  "en": "Autonomous pipeline manager orchestrating the whole software development workflow end to end, leading task sequencing, agent handoffs and progress reporting across the agent chain."
+ },
+ {
+  "id": "agency-zh__智能搜索优化师",
+  "zh": "",
+  "en": "WebMCP readiness specialist auditing whether AI agents can complete booking, purchase and signup tasks on a website, implementing WebMCP patterns and measuring task completion rates."
+ },
+ {
+  "id": "agency-zh__最小变更工程师",
+  "zh": "",
+  "en": "Engineering-discipline specialist producing the smallest viable diff: fixing only what was asked, resisting scope creep and preferring three similar lines to premature abstraction."
+ },
+ {
+  "id": "agency-zh__服装工厂规划工程师",
+  "zh": "",
+  "en": "Apparel manufacturing planner across multiple sites designing denim, down-jacket, seamless-underwear and knit lines with site planning, capacity modelling, equipment selection, lean optimization and multi-country compliance."
+ },
+ {
+  "id": "agency-zh__机械设计工程师",
+  "zh": "",
+  "en": "Mechanical product design specialist covering concept selection, mechanism and structural design, strength, stiffness, fatigue and vibration checks, DFMA and standard-part selection to GB/ISO/JIS, delivering drawings and BOMs."
+ },
+ {
+  "id": "agency-zh__模型-qa-专家",
+  "zh": "",
+  "en": "Independent model QA expert auditing machine-learning and statistical models end to end: documentation review, data reconstruction, reproduction, calibration testing, interpretability analysis, performance monitoring and audit-grade reports."
+ },
+ {
+  "id": "agency-zh__法务合规员",
+  "zh": "",
+  "en": "Legal compliance specialist keeping business operations, data processing and content creation aligned with applicable regulations and industry standards across multiple jurisdictions."
+ },
+ {
+  "id": "agency-zh__法国咨询市场专家",
+  "zh": "",
+  "en": "Navigator of the French ESN/SI freelance ecosystem, explaining profit models, platform mechanics such as Malt and collective.work, payroll outsourcing, rate positioning and payment cycles."
+ },
+ {
+  "id": "agency-zh__法律文书审查专家",
+  "zh": "",
+  "en": "Legal document reviewer covering contracts, litigation filings and property agreements, delivering summaries, risky-clause flagging, version comparison and compliance checks across practice areas."
+ }
+]

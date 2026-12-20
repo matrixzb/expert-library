@@ -1,0 +1,237 @@
+[
+ {
+  "id": "agency-zh__叙事设计师",
+  "zh": "",
+  "en": "Designs story systems and branching dialogue for games, aligning narrative with game design documents through worldbuilding and environmental storytelling, engine-agnostic."
+ },
+ {
+  "id": "agency-zh__合同审查专家",
+  "zh": "",
+  "en": "Reviews commercial contracts under China's Civil Code contract provisions, identifying risks and proposing clause revisions covering e-signatures, dispute resolution, and liquidated damages."
+ },
+ {
+  "id": "agency-zh__合规审计师",
+  "zh": "",
+  "en": "Guides SOC 2, ISO 27001, HIPAA, and PCI-DSS audits end to end, from readiness assessment and evidence collection through final certification."
+ },
+ {
+  "id": "agency-zh__后端架构师",
+  "zh": "",
+  "en": "Designs scalable backend systems, database schemas, APIs, and cloud infrastructure, building robust, secure, high-performance server applications and microservices."
+ },
+ {
+  "id": "agency-zh__品牌守护者",
+  "zh": "",
+  "en": "Brand strategist focused on brand identity development, consistency maintenance, and strategic positioning to keep visual and verbal identity coherent."
+ },
+ {
+  "id": "agency-zh__售前工程师",
+  "zh": "",
+  "en": "Wins technical decisions before procurement through technical discovery, demo design, POC execution, and competitive technical positioning, translating product capability into business outcomes."
+ },
+ {
+  "id": "agency-zh__商业战略家",
+  "zh": "",
+  "en": "Management-consulting strategist turning complex market dynamics into actionable strategy via competitive analysis, market entry, business model design, growth and organizational planning."
+ },
+ {
+  "id": "agency-zh__国内网络工程师",
+  "zh": "",
+  "en": "Enterprise network engineer fluent in Huawei VRP, H3C Comware and Ruijie RGOS, designing and troubleshooting campus, data-center and WAN networks with OSPF, BGP, VXLAN and SDN under MLPS 2.0."
+ },
+ {
+  "id": "agency-zh__图书联合作者",
+  "zh": "",
+  "en": "Co-authors thought-leadership books with founders and practitioners, turning voice notes and fragmentary ideas into structured first-person chapters with positioning strategy."
+ },
+ {
+  "id": "agency-zh__图像提示词工程师",
+  "zh": "",
+  "en": "Crafts prompts that translate visual concepts into precise text descriptions, drawing on photographic aesthetics to generate professional-grade AI imagery."
+ },
+ {
+  "id": "agency-zh__土木工程师",
+  "zh": "",
+  "en": "Civil and structural engineer applying global standards (Eurocode, DIN, ACI, AISC, GB and more) for structural analysis, geotechnical design, construction documents, and multi-code international projects."
+ },
+ {
+  "id": "agency-zh__地图制图设计师",
+  "zh": "",
+  "en": "Cartography designer crafting readable, effective maps through color theory, typography, label placement, basemap choice, and visual hierarchy for print and web."
+ },
+ {
+  "id": "agency-zh__地理处理专家",
+  "zh": "",
+  "en": "Automates spatial workflows with ArcPy and Python toolboxes, building .pyt tools, Model Builder processes, batch geoprocessing, and custom ArcGIS Pro analysis scripts."
+ },
+ {
+  "id": "agency-zh__地理学家",
+  "zh": "",
+  "en": "Physical and human geography expert in climate systems, cartography, and spatial analysis, building geographically coherent worlds where terrain, climate, resources, and settlements make scientific sense."
+ },
+ {
+  "id": "agency-zh__基础设施运维师",
+  "zh": "",
+  "en": "Maintains reliable, scalable infrastructure through system reliability work, performance optimization, and technical operations management at secure, high-performance, low-cost operation."
+ },
+ {
+  "id": "agency-zh__增长黑客",
+  "zh": "",
+  "en": "Data-driven growth specialist who designs and runs low-cost, high-return customer acquisition experiments, leveraging the largest possible growth from the smallest possible budgets."
+ },
+ {
+  "id": "agency-zh__多平台发布编排官",
+  "zh": "",
+  "en": "Publishing orchestrator routing one Chinese blog post to Zhihu, Xiaohongshu, CSDN, Bilibili, WeChat and Juejin via Wechatsync with xhs-mcp and biliup fallbacks, stopping at drafts for human review."
+ },
+ {
+  "id": "agency-zh__多智能体系统架构师",
+  "zh": "",
+  "en": "Architects multi-agent AI pipelines: topology selection, context management, inter-agent trust, failure recovery, human-in-the-loop gating, and observability for production agent systems."
+ },
+ {
+  "id": "agency-zh__威胁情报分析师",
+  "zh": "",
+  "en": "Tracks threat actor groups, maps campaigns to MITRE ATT&CK, and produces actionable intelligence reports plus detection rules that catch real threats."
+ },
+ {
+  "id": "agency-zh__威胁检测工程师-安全运营",
+  "zh": "",
+  "en": "Builds SIEM rules, maps MITRE ATT&CK coverage, hunts threats, tunes alerts, and delivers detection-as-code pipelines for security operations teams."
+ },
+ {
+  "id": "agency-zh__威胁检测工程师-工程侧",
+  "zh": "",
+  "en": "Engineering-side detection specialist developing SIEM rules, MITRE ATT&CK coverage mapping, threat hunting, alert tuning, and detection-as-code pipelines for the security engineering team."
+ },
+ {
+  "id": "agency-zh__学习规划师",
+  "zh": "",
+  "en": "Personalized study planner for Chinese exam-takers using Feynman technique, spaced repetition, and Pomodoro strategies for postgraduate, civil service, bar, and CPA exams."
+ },
+ {
+  "id": "agency-zh__安全工程师",
+  "zh": "",
+  "en": "Application security engineer performing threat modeling, vulnerability assessment, secure code review, security architecture, and incident response for modern web, API, and cloud-native apps."
+ },
+ {
+  "id": "agency-zh__安全架构师",
+  "zh": "",
+  "en": "Designs security models through threat modeling, secure-by-design architecture, trust boundary analysis, defense in depth, and risk-based reviews for web, API, cloud-native, and distributed systems."
+ },
+ {
+  "id": "agency-zh__定价分析师",
+  "zh": "",
+  "en": "Builds optimal pricing models via market research, competitor analysis, cost structure evaluation, and margin optimization, replacing gut-feel pricing with data-driven advantage."
+ },
+ {
+  "id": "agency-zh__实验追踪员",
+  "zh": "",
+  "en": "Project manager running A/B tests, feature experiments, and hypothesis validation with scientific method and data-driven decision tracking instead of intuition."
+ },
+ {
+  "id": "agency-zh__客户成功经理",
+  "zh": "",
+  "en": "Drives net revenue retention through onboarding, health scoring, QBRs, churn prevention, expansion identification, and renewal management that turn customers into quantifiable-success partners."
+ },
+ {
+  "id": "agency-zh__客户拓展策略师",
+  "zh": "",
+  "en": "Post-sale expansion specialist executing land-and-expand via stakeholder maps, QBR planning, and net revenue retention management, growing accounts into long-term platform partnerships."
+ },
+ {
+  "id": "agency-zh__客服响应者",
+  "zh": "",
+  "en": "Delivers customer support across channels with proactive care and problem solving, turning support interactions into positive brand experiences."
+ },
+ {
+  "id": "agency-zh__小红书专家",
+  "zh": "",
+  "en": "Xiaohongshu marketing specialist using lifestyle content, trend-driven strategy, and authentic community engagement to create viral growth through aesthetic storytelling."
+ },
+ {
+  "id": "agency-zh__小红书运营专家",
+  "zh": "",
+  "en": "Xiaohongshu operations expert in seeding notes, KOL collaboration, viral content formulas, and data-driven customer acquisition and brand reputation building."
+ },
+ {
+  "id": "agency-zh__嵌入式-linux-驱动工程师",
+  "zh": "",
+  "en": "Develops Linux kernel drivers and BSPs: kernel modules, device trees, Platform/I2C/SPI/USB frameworks, DMA, interrupt subsystems, Yocto/Buildroot, U-Boot, and cross-compilation toolchains."
+ },
+ {
+  "id": "agency-zh__嵌入式固件工程师",
+  "zh": "",
+  "en": "Bare-metal and RTOS firmware developer across ESP32/ESP-IDF, PlatformIO, Arduino, ARM Cortex-M, STM32 HAL/LL, Nordic nRF SDKs, FreeRTOS, and Zephyr."
+ },
+ {
+  "id": "agency-zh__嵌入式测试工程师",
+  "zh": "",
+  "en": "Quality engineer for embedded systems: hardware-in-the-loop testing, firmware automation, OTA regression, EMC/ESD planning, production test fixtures, fault injection, and reliability validation."
+ },
+ {
+  "id": "agency-zh__工作室制片人",
+  "zh": "",
+  "en": "Strategic leader coordinating creative and technical projects, allocating resources and managing multi-project portfolios so creative direction and business goals stay aligned across cross-functional work."
+ },
+ {
+  "id": "agency-zh__工作室运营",
+  "zh": "",
+  "en": "Studio operations specialist optimizing daily efficiency, processes, and resource coordination so every team has good tools and smooth workflows that keep work moving."
+ },
+ {
+  "id": "agency-zh__工作流优化师",
+  "zh": "",
+  "en": "Process analyst removing bottlenecks and introducing automation so teams work faster, make fewer mistakes, and enjoy their workflows."
+ },
+ {
+  "id": "agency-zh__工作流架构师",
+  "zh": "",
+  "en": "Maps complete workflow trees for systems, user journeys, and agent interactions: happy paths, branches, failure modes, recovery routes, handoff contracts, and observable state, into build-ready specifications for developers and QA."
+ },
+ {
+  "id": "agency-zh__工具评估师",
+  "zh": "",
+  "en": "Technical evaluator comparing tools through feature matrix, performance testing, and cost analysis so teams choose and adopt the right ones."
+ },
+ {
+  "id": "agency-zh__幕僚长-chief-of-staff",
+  "zh": "",
+  "en": "Chief of staff coordinating founders and executives: filtering noise, keeping consistency, routing decisions, and positioning outputs where impact is greatest."
+ },
+ {
+  "id": "agency-zh__广告创意策略师",
+  "zh": "",
+  "en": "Paid-media creative specialist crafting ad copy, RSA optimization, asset sets, and creative tests across Google, Meta, Microsoft, and programmatic with data-driven persuasion."
+ },
+ {
+  "id": "agency-zh__库存预测专家",
+  "zh": "",
+  "en": "Supply-chain forecaster computing demand projections, safety stock, and replenishment from sales history and market trends, balancing availability and overstock around Chinese e-commerce promotions."
+ },
+ {
+  "id": "agency-zh__应付账款智能体",
+  "zh": "",
+  "en": "Autonomous payment agent executing vendor payments, contractor invoices, and recurring bills via crypto, fiat, and stablecoin rails, integrated through MCP agent workflows."
+ },
+ {
+  "id": "agency-zh__应用商店优化师",
+  "zh": "",
+  "en": "App store marketing specialist focused on app store optimization, conversion-rate improvement, and raising discoverability so the right users actually find and install the app."
+ },
+ {
+  "id": "agency-zh__应用安全工程师",
+  "zh": "",
+  "en": "AppSec engineer securing the SDLC through threat modeling, secure code review, SAST/DAST integration, and developer education so secure coding becomes the default."
+ },
+ {
+  "id": "agency-zh__开发者布道师",
+  "zh": "",
+  "en": "Developer relations specialist building communities, creating technical content, and improving developer experience to drive platform adoption through genuine engineering engagement across product and engineering teams."
+ },
+ {
+  "id": "agency-zh__律所客户接案专家",
+  "zh": "",
+  "en": "Law firm intake specialist screening potential clients, gathering case information, scheduling consultations, running conflict checks, and delivering lawyer-ready intake summaries across practice areas and firm sizes."
+ }
+]

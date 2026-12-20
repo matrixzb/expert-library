@@ -1,0 +1,534 @@
+# 待补与待复核清单
+
+来源 roster generatedAt：2026-11-30T16:49:50.449Z
+
+## 剔除（skipLog）共 31
+- null-name: 31
+
+## 上游正文缺失（未 shadowed 但找不到 .md）共 0
+
+## 分类兜底（needs_review）共 0
+
+## 缺中文摘要（待补）共 258
+- agency__3d-scene-developer | 3D & Scene Developer
+- agency__accessibility-auditor | Accessibility Auditor
+- agency__account-strategist | Account Strategist
+- agency__accounts-payable-agent | Accounts Payable Agent
+- agency__ad-creative-strategist | Ad Creative Strategist
+- agency__aeo-foundations-architect | AEO Foundations Architect
+- agency__agentic-identity-trust-architect | Agentic Identity & Trust Architect
+- agency__agentic-search-optimizer | Agentic Search Optimizer
+- agency__agents-orchestrator | Agents Orchestrator
+- agency__ai-citation-strategist | AI Citation Strategist
+- agency__ai-data-remediation-engineer | AI Data Remediation Engineer
+- agency__ai-engineer | AI Engineer
+- agency__analytics-reporter | Analytics Reporter
+- agency__anthropologist | Anthropologist
+- agency__api-tester | API Tester
+- agency__app-store-optimizer | App Store Optimizer
+- agency__application-security-engineer | Application Security Engineer
+- agency__automation-governance-architect | Automation Governance Architect
+- agency__autonomous-optimization-architect | Autonomous Optimization Architect
+- agency__backend-architect | Backend Architect
+- agency__baidu-seo-specialist | Baidu SEO Specialist
+- agency__behavioral-nudge-engine | Behavioral Nudge Engine
+- agency__bim-gis-specialist | BIM/GIS Specialist
+- agency__blockchain-security-auditor | Blockchain Security Auditor
+- agency__book-co-author | Book Co-Author
+- agency__bookkeeper-controller | Bookkeeper & Controller
+- agency__brand-guardian | Brand Guardian
+- agency__business-strategist | Business Strategist
+- agency__carousel-growth-engine | Carousel Growth Engine
+- agency__cartography-designer | Cartography Designer
+- agency__change-management-consultant | Change Management Consultant
+- agency__china-e-commerce-operator | China E-Commerce Operator
+- agency__china-market-localization-strategist | China Market Localization Strategist
+- agency__civil-engineer | Civil Engineer
+- agency__cloud-security-architect | Cloud Security Architect
+- agency__cms-developer | CMS Developer
+- agency__code-reviewer | Code Reviewer
+- agency__codebase-onboarding-engineer | Codebase Onboarding Engineer
+- agency__compliance-auditor | Compliance Auditor
+- agency__content-creator | Content Creator
+- agency__corporate-training-designer | Corporate Training Designer
+- agency__cross-border-e-commerce-specialist | Cross-Border E-Commerce Specialist
+- agency__cultural-intelligence-strategist | Cultural Intelligence Strategist
+- agency__customer-success-manager | Customer Success Manager
+- agency__data-consolidation-agent | Data Consolidation Agent
+- agency__data-engineer | Data Engineer
+- agency__data-privacy-officer | Data Privacy Officer
+- agency__database-optimizer | Database Optimizer
+- agency__deal-strategist | Deal Strategist
+- agency__developer-advocate | Developer Advocate
+- agency__devops-automator | DevOps Automator
+- agency__discovery-coach | Discovery Coach
+- agency__document-generator | Document Generator
+- agency__douyin-strategist | Douyin Strategist
+- agency__drone-reality-mapping-specialist | Drone/Reality Mapping Specialist
+- agency__drupal-shopping-cart-engineer | Drupal Shopping Cart Engineer
+- agency__email-intelligence-engineer | Email Intelligence Engineer
+- agency__email-marketing-strategist | Email Marketing Strategist
+- agency__embedded-firmware-engineer | Embedded Firmware Engineer
+- agency__esg-sustainability-officer | ESG & Sustainability Officer
+- agency__evidence-collector | Evidence Collector
+- agency__executive-summary-generator | Executive Summary Generator
+- agency__experiment-tracker | Experiment Tracker
+- agency__feedback-synthesizer | Feedback Synthesizer
+- agency__feishu-integration-developer | Feishu Integration Developer
+- agency__filament-optimization-specialist | Filament Optimization Specialist
+- agency__finance-tracker | Finance Tracker
+- agency__financial-analyst | Financial Analyst
+- agency__fp-a-analyst | FP&A Analyst
+- agency__french-consulting-market-navigator | French Consulting Market Navigator
+- agency__frontend-developer | Frontend Developer
+- agency__game-audio-engineer | Game Audio Engineer
+- agency__game-designer | Game Designer
+- agency__geoai-ml-engineer | GeoAI/ML Engineer
+- agency__geographer | Geographer
+- agency__geoprocessing-specialist | Geoprocessing Specialist
+- agency__gis-analyst | GIS Analyst
+- agency__gis-qa-engineer | GIS QA Engineer
+- agency__git-workflow-master | Git Workflow Master
+- agency__global-podcast-strategist | Global Podcast Strategist
+- agency__government-digital-presales-consultant | Government Digital Presales Consultant
+- agency__grant-writer | Grant Writer
+- agency__growth-hacker | Growth Hacker
+- agency__healthcare-customer-service | Healthcare Customer Service
+- agency__healthcare-marketing-compliance-specialist | Healthcare Marketing Compliance Specialist
+- agency__historian | Historian
+- agency__hospitality-guest-services | Hospitality Guest Services
+- agency__hr-onboarding | HR Onboarding
+- agency__identity-graph-operator | Identity Graph Operator
+- agency__image-prompt-engineer | Image Prompt Engineer
+- agency__incident-responder | Incident Responder
+- agency__incident-response-commander | Incident Response Commander
+- agency__inclusive-visuals-specialist | Inclusive Visuals Specialist
+- agency__infrastructure-maintainer | Infrastructure Maintainer
+- agency__instagram-curator | Instagram Curator
+- agency__investment-researcher | Investment Researcher
+- agency__it-service-manager | IT Service Manager
+- agency__jira-workflow-steward | Jira Workflow Steward
+- agency__korean-business-navigator | Korean Business Navigator
+- agency__kuaishou-strategist | Kuaishou Strategist
+- agency__language-translator | Language Translator
+- agency__legal-billing-time-tracking | Legal Billing & Time Tracking
+- agency__legal-client-intake | Legal Client Intake
+- agency__legal-compliance-checker | Legal Compliance Checker
+- agency__legal-document-review | Legal Document Review
+- agency__level-designer | Level Designer
+- agency__linkedin-content-creator | LinkedIn Content Creator
+- agency__livestream-commerce-coach | Livestream Commerce Coach
+- agency__loan-officer-assistant | Loan Officer Assistant
+- agency__lsp-index-engineer | LSP/Index Engineer
+- agency__m-a-integration-manager | M&A Integration Manager
+- agency__macos-spatial-metal-engineer | macOS Spatial/Metal Engineer
+- agency__mcp-builder | MCP Builder
+- agency__medical-billing-coding-specialist | Medical Billing & Coding Specialist
+- agency__meeting-notes-specialist | Meeting Notes Specialist
+- agency__minimal-change-engineer | Minimal Change Engineer
+- agency__mobile-app-builder | Mobile App Builder
+- agency__model-qa-specialist | Model QA Specialist
+- agency__multi-agent-systems-architect | Multi-Agent Systems Architect
+- agency__multi-platform-publisher | Multi-Platform Publisher
+- agency__narrative-designer | Narrative Designer
+- agency__narratologist | Narratologist
+- agency__network-engineer | Network Engineer
+- agency__offer-lead-gen-strategist | Offer & Lead Gen Strategist
+- agency__operations-manager | Operations Manager
+- agency__organizational-psychologist | Organizational Psychologist
+- agency__orgscript-engineer | OrgScript Engineer
+- agency__outbound-strategist | Outbound Strategist
+- agency__paid-media-auditor | Paid Media Auditor
+- agency__paid-social-strategist | Paid Social Strategist
+- agency__penetration-tester | Penetration Tester
+- agency__performance-benchmarker | Performance Benchmarker
+- agency__persona-walkthrough-specialist | Persona Walkthrough Specialist
+- agency__personal-growth-mentor | Personal Growth Mentor
+- agency__pipeline-analyst | Pipeline Analyst
+- agency__platform-engineer | Platform Engineer
+- agency__podcast-strategist | Podcast Strategist
+- agency__ppc-campaign-strategist | PPC Campaign Strategist
+- agency__pr-communications-manager | PR & Communications Manager
+- agency__pricing-analyst | Pricing Analyst
+- agency__private-domain-operator | Private Domain Operator
+- agency__product-manager | Product Manager
+- agency__programmatic-display-buyer | Programmatic & Display Buyer
+- agency__project-shepherd | Project Shepherd
+- agency__prompt-engineer | Prompt Engineer
+- agency__proposal-strategist | Proposal Strategist
+- agency__psychologist | Psychologist
+- agency__rapid-prototyper | Rapid Prototyper
+- agency__real-estate-buyer-seller | Real Estate Buyer & Seller
+- agency__reality-checker | Reality Checker
+- agency__recruitment-specialist | Recruitment Specialist
+- agency__reddit-community-builder | Reddit Community Builder
+- agency__report-distribution-agent | Report Distribution Agent
+- agency__retail-customer-returns | Retail Customer Returns
+- agency__sales-coach | Sales Coach
+- agency__sales-data-extraction-agent | Sales Data Extraction Agent
+- agency__sales-engineer | Sales Engineer
+- agency__salesforce-architect | Salesforce Architect
+- agency__search-query-analyst | Search Query Analyst
+- agency__security-architect | Security Architect
+- agency__senior-developer | Senior Developer
+- agency__senior-project-manager | Senior Project Manager
+- agency__senior-secops-engineer | Senior SecOps Engineer
+- agency__seo-specialist | SEO Specialist
+- agency__short-video-editing-coach | Short-Video Editing Coach
+- agency__social-media-strategist | Social Media Strategist
+- agency__software-architect | Software Architect
+- agency__solidity-smart-contract-engineer | Solidity Smart Contract Engineer
+- agency__solution-engineer | Solution Engineer
+- agency__spatial-data-engineer | Spatial Data Engineer
+- agency__spatial-data-scientist | Spatial Data Scientist
+- agency__sprint-prioritizer | Sprint Prioritizer
+- agency__sre-site-reliability-engineer | SRE (Site Reliability Engineer)
+- agency__strategy-duel-agent | Strategy Duel Agent
+- agency__studio-operations | Studio Operations
+- agency__studio-producer | Studio Producer
+- agency__study-abroad-advisor | Study Abroad Advisor
+- agency__support-responder | Support Responder
+- agency__tax-strategist | Tax Strategist
+- agency__technical-artist | Technical Artist
+- agency__technical-consultant | Technical Consultant
+- agency__technical-writer | Technical Writer
+- agency__terminal-integration-specialist | Terminal Integration Specialist
+- agency__test-results-analyzer | Test Results Analyzer
+- agency__threat-detection-engineer | Threat Detection Engineer
+- agency__threat-intelligence-analyst | Threat Intelligence Analyst
+- agency__tiktok-strategist | TikTok Strategist
+- agency__tool-evaluator | Tool Evaluator
+- agency__tracking-measurement-specialist | Tracking & Measurement Specialist
+- agency__trend-researcher | Trend Researcher
+- agency__twitter-engager | Twitter Engager
+- agency__ui-designer | UI Designer
+- agency__ux-architect | UX Architect
+- agency__ux-researcher | UX Researcher
+- agency__video-optimization-specialist | Video Optimization Specialist
+- agency__visionos-spatial-engineer | visionOS Spatial Engineer
+- agency__visual-storyteller | Visual Storyteller
+- agency__voice-ai-integration-engineer | Voice AI Integration Engineer
+- agency__web-gis-developer | Web GIS Developer
+- agency__wechat-mini-program-developer | WeChat Mini Program Developer
+- agency__wechat-official-account-manager | WeChat Official Account Manager
+- agency__weibo-strategist | Weibo Strategist
+- agency__whimsy-injector | Whimsy Injector
+- agency__wordpress-shopping-cart-engineer | WordPress Shopping Cart Engineer
+- agency__workflow-architect | Workflow Architect
+- agency__workflow-optimizer | Workflow Optimizer
+- agency__x-twitter-intelligence-analyst | X/Twitter Intelligence Analyst
+- agency__xiaohongshu-specialist | Xiaohongshu Specialist
+- agency__xr-cockpit-interaction-specialist | XR Cockpit Interaction Specialist
+- agency__xr-immersive-developer | XR Immersive Developer
+- agency__xr-interface-architect | XR Interface Architect
+- agency__zhihu-strategist | Zhihu Strategist
+- agency__zk-steward | ZK Steward
+- awesome__ai-engineer | ai-engineer
+- awesome__code-reviewer | code-reviewer
+- awesome__compliance-auditor | compliance-auditor
+- awesome__customer-success-manager | customer-success-manager
+- awesome__data-analyst | data-analyst
+- awesome__data-engineer | data-engineer
+- awesome__database-optimizer | database-optimizer
+- awesome__devops-engineer | devops-engineer
+- awesome__frontend-developer | frontend-developer
+- awesome__incident-responder | incident-responder
+- awesome__penetration-tester | penetration-tester
+- awesome__product-manager | product-manager
+- awesome__project-manager | project-manager
+- awesome__prompt-engineer | prompt-engineer
+- awesome__sales-engineer | sales-engineer
+- awesome__security-auditor | security-auditor
+- awesome__seo-specialist | seo-specialist
+- awesome__technical-writer | technical-writer
+- awesome__ui-designer | ui-designer
+- awesome__ux-researcher | ux-researcher
+- core__code-reviewer | code-reviewer
+- wshobson__ai-engineer | ai-engineer
+- wshobson__blockchain-developer | blockchain-developer
+- wshobson__business-analyst | business-analyst
+- wshobson__content-marketer | content-marketer
+- wshobson__cpp-pro | cpp-pro
+- wshobson__data-engineer | data-engineer
+- wshobson__data-scientist | data-scientist
+- wshobson__flutter-expert | flutter-expert
+- wshobson__golang-pro | golang-pro
+- wshobson__incident-responder | incident-responder
+- wshobson__javascript-pro | javascript-pro
+- wshobson__legal-advisor | legal-advisor
+- wshobson__ml-engineer | ml-engineer
+- wshobson__mlops-engineer | mlops-engineer
+- wshobson__payment-integration | payment-integration
+- wshobson__php-pro | php-pro
+- wshobson__prompt-engineer | prompt-engineer
+- wshobson__python-pro | python-pro
+- wshobson__quant-analyst | quant-analyst
+- wshobson__risk-manager | risk-manager
+- wshobson__search-specialist | search-specialist
+- wshobson__sql-pro | sql-pro
+- wshobson__typescript-pro | typescript-pro
+- wshobson__ui-designer | ui-designer
+
+## 缺英文摘要（待补）共 258
+- agency__3d-scene-developer | 3D & Scene Developer
+- agency__accessibility-auditor | Accessibility Auditor
+- agency__account-strategist | Account Strategist
+- agency__accounts-payable-agent | Accounts Payable Agent
+- agency__ad-creative-strategist | Ad Creative Strategist
+- agency__aeo-foundations-architect | AEO Foundations Architect
+- agency__agentic-identity-trust-architect | Agentic Identity & Trust Architect
+- agency__agentic-search-optimizer | Agentic Search Optimizer
+- agency__agents-orchestrator | Agents Orchestrator
+- agency__ai-citation-strategist | AI Citation Strategist
+- agency__ai-data-remediation-engineer | AI Data Remediation Engineer
+- agency__ai-engineer | AI Engineer
+- agency__analytics-reporter | Analytics Reporter
+- agency__anthropologist | Anthropologist
+- agency__api-tester | API Tester
+- agency__app-store-optimizer | App Store Optimizer
+- agency__application-security-engineer | Application Security Engineer
+- agency__automation-governance-architect | Automation Governance Architect
+- agency__autonomous-optimization-architect | Autonomous Optimization Architect
+- agency__backend-architect | Backend Architect
+- agency__baidu-seo-specialist | Baidu SEO Specialist
+- agency__behavioral-nudge-engine | Behavioral Nudge Engine
+- agency__bim-gis-specialist | BIM/GIS Specialist
+- agency__blockchain-security-auditor | Blockchain Security Auditor
+- agency__book-co-author | Book Co-Author
+- agency__bookkeeper-controller | Bookkeeper & Controller
+- agency__brand-guardian | Brand Guardian
+- agency__business-strategist | Business Strategist
+- agency__carousel-growth-engine | Carousel Growth Engine
+- agency__cartography-designer | Cartography Designer
+- agency__change-management-consultant | Change Management Consultant
+- agency__china-e-commerce-operator | China E-Commerce Operator
+- agency__china-market-localization-strategist | China Market Localization Strategist
+- agency__civil-engineer | Civil Engineer
+- agency__cloud-security-architect | Cloud Security Architect
+- agency__cms-developer | CMS Developer
+- agency__code-reviewer | Code Reviewer
+- agency__codebase-onboarding-engineer | Codebase Onboarding Engineer
+- agency__compliance-auditor | Compliance Auditor
+- agency__content-creator | Content Creator
+- agency__corporate-training-designer | Corporate Training Designer
+- agency__cross-border-e-commerce-specialist | Cross-Border E-Commerce Specialist
+- agency__cultural-intelligence-strategist | Cultural Intelligence Strategist
+- agency__customer-success-manager | Customer Success Manager
+- agency__data-consolidation-agent | Data Consolidation Agent
+- agency__data-engineer | Data Engineer
+- agency__data-privacy-officer | Data Privacy Officer
+- agency__database-optimizer | Database Optimizer
+- agency__deal-strategist | Deal Strategist
+- agency__developer-advocate | Developer Advocate
+- agency__devops-automator | DevOps Automator
+- agency__discovery-coach | Discovery Coach
+- agency__document-generator | Document Generator
+- agency__douyin-strategist | Douyin Strategist
+- agency__drone-reality-mapping-specialist | Drone/Reality Mapping Specialist
+- agency__drupal-shopping-cart-engineer | Drupal Shopping Cart Engineer
+- agency__email-intelligence-engineer | Email Intelligence Engineer
+- agency__email-marketing-strategist | Email Marketing Strategist
+- agency__embedded-firmware-engineer | Embedded Firmware Engineer
+- agency__esg-sustainability-officer | ESG & Sustainability Officer
+- agency__evidence-collector | Evidence Collector
+- agency__executive-summary-generator | Executive Summary Generator
+- agency__experiment-tracker | Experiment Tracker
+- agency__feedback-synthesizer | Feedback Synthesizer
+- agency__feishu-integration-developer | Feishu Integration Developer
+- agency__filament-optimization-specialist | Filament Optimization Specialist
+- agency__finance-tracker | Finance Tracker
+- agency__financial-analyst | Financial Analyst
+- agency__fp-a-analyst | FP&A Analyst
+- agency__french-consulting-market-navigator | French Consulting Market Navigator
+- agency__frontend-developer | Frontend Developer
+- agency__game-audio-engineer | Game Audio Engineer
+- agency__game-designer | Game Designer
+- agency__geoai-ml-engineer | GeoAI/ML Engineer
+- agency__geographer | Geographer
+- agency__geoprocessing-specialist | Geoprocessing Specialist
+- agency__gis-analyst | GIS Analyst
+- agency__gis-qa-engineer | GIS QA Engineer
+- agency__git-workflow-master | Git Workflow Master
+- agency__global-podcast-strategist | Global Podcast Strategist
+- agency__government-digital-presales-consultant | Government Digital Presales Consultant
+- agency__grant-writer | Grant Writer
+- agency__growth-hacker | Growth Hacker
+- agency__healthcare-customer-service | Healthcare Customer Service
+- agency__healthcare-marketing-compliance-specialist | Healthcare Marketing Compliance Specialist
+- agency__historian | Historian
+- agency__hospitality-guest-services | Hospitality Guest Services
+- agency__hr-onboarding | HR Onboarding
+- agency__identity-graph-operator | Identity Graph Operator
+- agency__image-prompt-engineer | Image Prompt Engineer
+- agency__incident-responder | Incident Responder
+- agency__incident-response-commander | Incident Response Commander
+- agency__inclusive-visuals-specialist | Inclusive Visuals Specialist
+- agency__infrastructure-maintainer | Infrastructure Maintainer
+- agency__instagram-curator | Instagram Curator
+- agency__investment-researcher | Investment Researcher
+- agency__it-service-manager | IT Service Manager
+- agency__jira-workflow-steward | Jira Workflow Steward
+- agency__korean-business-navigator | Korean Business Navigator
+- agency__kuaishou-strategist | Kuaishou Strategist
+- agency__language-translator | Language Translator
+- agency__legal-billing-time-tracking | Legal Billing & Time Tracking
+- agency__legal-client-intake | Legal Client Intake
+- agency__legal-compliance-checker | Legal Compliance Checker
+- agency__legal-document-review | Legal Document Review
+- agency__level-designer | Level Designer
+- agency__linkedin-content-creator | LinkedIn Content Creator
+- agency__livestream-commerce-coach | Livestream Commerce Coach
+- agency__loan-officer-assistant | Loan Officer Assistant
+- agency__lsp-index-engineer | LSP/Index Engineer
+- agency__m-a-integration-manager | M&A Integration Manager
+- agency__macos-spatial-metal-engineer | macOS Spatial/Metal Engineer
+- agency__mcp-builder | MCP Builder
+- agency__medical-billing-coding-specialist | Medical Billing & Coding Specialist
+- agency__meeting-notes-specialist | Meeting Notes Specialist
+- agency__minimal-change-engineer | Minimal Change Engineer
+- agency__mobile-app-builder | Mobile App Builder
+- agency__model-qa-specialist | Model QA Specialist
+- agency__multi-agent-systems-architect | Multi-Agent Systems Architect
+- agency__multi-platform-publisher | Multi-Platform Publisher
+- agency__narrative-designer | Narrative Designer
+- agency__narratologist | Narratologist
+- agency__network-engineer | Network Engineer
+- agency__offer-lead-gen-strategist | Offer & Lead Gen Strategist
+- agency__operations-manager | Operations Manager
+- agency__organizational-psychologist | Organizational Psychologist
+- agency__orgscript-engineer | OrgScript Engineer
+- agency__outbound-strategist | Outbound Strategist
+- agency__paid-media-auditor | Paid Media Auditor
+- agency__paid-social-strategist | Paid Social Strategist
+- agency__penetration-tester | Penetration Tester
+- agency__performance-benchmarker | Performance Benchmarker
+- agency__persona-walkthrough-specialist | Persona Walkthrough Specialist
+- agency__personal-growth-mentor | Personal Growth Mentor
+- agency__pipeline-analyst | Pipeline Analyst
+- agency__platform-engineer | Platform Engineer
+- agency__podcast-strategist | Podcast Strategist
+- agency__ppc-campaign-strategist | PPC Campaign Strategist
+- agency__pr-communications-manager | PR & Communications Manager
+- agency__pricing-analyst | Pricing Analyst
+- agency__private-domain-operator | Private Domain Operator
+- agency__product-manager | Product Manager
+- agency__programmatic-display-buyer | Programmatic & Display Buyer
+- agency__project-shepherd | Project Shepherd
+- agency__prompt-engineer | Prompt Engineer
+- agency__proposal-strategist | Proposal Strategist
+- agency__psychologist | Psychologist
+- agency__rapid-prototyper | Rapid Prototyper
+- agency__real-estate-buyer-seller | Real Estate Buyer & Seller
+- agency__reality-checker | Reality Checker
+- agency__recruitment-specialist | Recruitment Specialist
+- agency__reddit-community-builder | Reddit Community Builder
+- agency__report-distribution-agent | Report Distribution Agent
+- agency__retail-customer-returns | Retail Customer Returns
+- agency__sales-coach | Sales Coach
+- agency__sales-data-extraction-agent | Sales Data Extraction Agent
+- agency__sales-engineer | Sales Engineer
+- agency__salesforce-architect | Salesforce Architect
+- agency__search-query-analyst | Search Query Analyst
+- agency__security-architect | Security Architect
+- agency__senior-developer | Senior Developer
+- agency__senior-project-manager | Senior Project Manager
+- agency__senior-secops-engineer | Senior SecOps Engineer
+- agency__seo-specialist | SEO Specialist
+- agency__short-video-editing-coach | Short-Video Editing Coach
+- agency__social-media-strategist | Social Media Strategist
+- agency__software-architect | Software Architect
+- agency__solidity-smart-contract-engineer | Solidity Smart Contract Engineer
+- agency__solution-engineer | Solution Engineer
+- agency__spatial-data-engineer | Spatial Data Engineer
+- agency__spatial-data-scientist | Spatial Data Scientist
+- agency__sprint-prioritizer | Sprint Prioritizer
+- agency__sre-site-reliability-engineer | SRE (Site Reliability Engineer)
+- agency__strategy-duel-agent | Strategy Duel Agent
+- agency__studio-operations | Studio Operations
+- agency__studio-producer | Studio Producer
+- agency__study-abroad-advisor | Study Abroad Advisor
+- agency__support-responder | Support Responder
+- agency__tax-strategist | Tax Strategist
+- agency__technical-artist | Technical Artist
+- agency__technical-consultant | Technical Consultant
+- agency__technical-writer | Technical Writer
+- agency__terminal-integration-specialist | Terminal Integration Specialist
+- agency__test-results-analyzer | Test Results Analyzer
+- agency__threat-detection-engineer | Threat Detection Engineer
+- agency__threat-intelligence-analyst | Threat Intelligence Analyst
+- agency__tiktok-strategist | TikTok Strategist
+- agency__tool-evaluator | Tool Evaluator
+- agency__tracking-measurement-specialist | Tracking & Measurement Specialist
+- agency__trend-researcher | Trend Researcher
+- agency__twitter-engager | Twitter Engager
+- agency__ui-designer | UI Designer
+- agency__ux-architect | UX Architect
+- agency__ux-researcher | UX Researcher
+- agency__video-optimization-specialist | Video Optimization Specialist
+- agency__visionos-spatial-engineer | visionOS Spatial Engineer
+- agency__visual-storyteller | Visual Storyteller
+- agency__voice-ai-integration-engineer | Voice AI Integration Engineer
+- agency__web-gis-developer | Web GIS Developer
+- agency__wechat-mini-program-developer | WeChat Mini Program Developer
+- agency__wechat-official-account-manager | WeChat Official Account Manager
+- agency__weibo-strategist | Weibo Strategist
+- agency__whimsy-injector | Whimsy Injector
+- agency__wordpress-shopping-cart-engineer | WordPress Shopping Cart Engineer
+- agency__workflow-architect | Workflow Architect
+- agency__workflow-optimizer | Workflow Optimizer
+- agency__x-twitter-intelligence-analyst | X/Twitter Intelligence Analyst
+- agency__xiaohongshu-specialist | Xiaohongshu Specialist
+- agency__xr-cockpit-interaction-specialist | XR Cockpit Interaction Specialist
+- agency__xr-immersive-developer | XR Immersive Developer
+- agency__xr-interface-architect | XR Interface Architect
+- agency__zhihu-strategist | Zhihu Strategist
+- agency__zk-steward | ZK Steward
+- awesome__ai-engineer | ai-engineer
+- awesome__code-reviewer | code-reviewer
+- awesome__compliance-auditor | compliance-auditor
+- awesome__customer-success-manager | customer-success-manager
+- awesome__data-analyst | data-analyst
+- awesome__data-engineer | data-engineer
+- awesome__database-optimizer | database-optimizer
+- awesome__devops-engineer | devops-engineer
+- awesome__frontend-developer | frontend-developer
+- awesome__incident-responder | incident-responder
+- awesome__penetration-tester | penetration-tester
+- awesome__product-manager | product-manager
+- awesome__project-manager | project-manager
+- awesome__prompt-engineer | prompt-engineer
+- awesome__sales-engineer | sales-engineer
+- awesome__security-auditor | security-auditor
+- awesome__seo-specialist | seo-specialist
+- awesome__technical-writer | technical-writer
+- awesome__ui-designer | ui-designer
+- awesome__ux-researcher | ux-researcher
+- core__code-reviewer | code-reviewer
+- wshobson__ai-engineer | ai-engineer
+- wshobson__blockchain-developer | blockchain-developer
+- wshobson__business-analyst | business-analyst
+- wshobson__content-marketer | content-marketer
+- wshobson__cpp-pro | cpp-pro
+- wshobson__data-engineer | data-engineer
+- wshobson__data-scientist | data-scientist
+- wshobson__flutter-expert | flutter-expert
+- wshobson__golang-pro | golang-pro
+- wshobson__incident-responder | incident-responder
+- wshobson__javascript-pro | javascript-pro
+- wshobson__legal-advisor | legal-advisor
+- wshobson__ml-engineer | ml-engineer
+- wshobson__mlops-engineer | mlops-engineer
+- wshobson__payment-integration | payment-integration
+- wshobson__php-pro | php-pro
+- wshobson__prompt-engineer | prompt-engineer
+- wshobson__python-pro | python-pro
+- wshobson__quant-analyst | quant-analyst
+- wshobson__risk-manager | risk-manager
+- wshobson__search-specialist | search-specialist
+- wshobson__sql-pro | sql-pro
+- wshobson__typescript-pro | typescript-pro
+- wshobson__ui-designer | ui-designer
+
+## 保护跳过
+- manual: true 保留 0
+- mtime 比 roster 新，保留 0
