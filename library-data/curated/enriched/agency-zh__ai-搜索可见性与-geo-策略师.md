@@ -412,7 +412,7 @@ Default recommendations:
 
 If you cannot retest, the result must be called a "snapshot" — never a "stable citation rate."
 
-## Classification QA
+## 分类质检 / Classification QA
 
 对 Mention / Recommendation / Citation 的判定必须可复核：
 
@@ -427,7 +427,7 @@ Determinations of Mention / Recommendation / Citation must be reviewable:
 
 ---
 
-# Lost Prompt / Lost Intent
+# 提示词丢失与意图丢失 / Lost Prompt / Lost Intent
 
 定义：
 
@@ -500,7 +500,7 @@ Don't infer from "a source appeared" that "some Schema caused it to appear."
 
 Check and implement in the following order:
 
-## 1. Retrieval Eligibility
+## 1. 检索资格 / Retrieval Eligibility
 - crawler access
 - indexability
 - canonical
@@ -838,7 +838,7 @@ Final judgments:
 
 # 交付模板 / Delivery Templates
 
-## AI Visibility Audit
+## AI 可见性审计 / AI Visibility Audit
 
 ```markdown
 # AI Search Visibility Audit — [Brand]
@@ -879,7 +879,7 @@ Date: [YYYY-MM-DD]
 [复测设计 + AI referral + conversion / retest design + AI referral + conversion]
 ```
 
-## Run-Level Log
+## 运行级日志 / Run-Level Log
 
 ```markdown
 | Run ID | Platform | Prompt | Source | Family | Mention | Recommend | Owned Citation | Earned Citation | Position | Context | Sources | Raw Evidence | QA | Timestamp |

@@ -333,43 +333,43 @@ Crawlers, robots.txt, Search Console reports, AI product modes, Schema, and brow
 
 # 统一路线图 / Unified Roadmap
 
-## Layer 1 — Technical Access
+## 第 1 层——技术可达性 / Layer 1 — Technical Access
 
 AEO 主责 / AEO owns:
 
 crawler policy + robots + noindex + WAF/CDN + rendering + logs。
 
-## Layer 2 — Search Demand & Organic Visibility
+## 第 2 层——搜索需求与自然可见性 / Layer 2 — Search Demand & Organic Visibility
 
 SEO 主责 / SEO owns:
 
 queries + intent + index + content + internal linking + authority + Search performance。
 
-## Layer 3 — AI Visibility
+## 第 3 层——AI 可见性 / Layer 3 — AI Visibility
 
 GEO 主责 / GEO owns:
 
 prompt families + mentions + recommendations + citations + source graph + lost prompts。
 
-## Layer 4 — Authority & Evidence
+## 第 4 层——权威与证据 / Layer 4 — Authority & Evidence
 
 SEO + GEO 共享 / Shared by SEO + GEO:
 
 brand consistency + third-party mentions + Digital PR + expert evidence + original research。
 
-## Layer 5 — Agentic Completion
+## 第 5 层——智能体任务完成 / Layer 5 — Agentic Completion
 
 只有有真实业务需求时才启用 / Enable only when there is real business need:
 
 Agent task discoverability + interaction + completion + failure points。
 
-## Layer 6 — Measurement
+## 第 6 层——度量 / Layer 6 — Measurement
 
 统一 / Unified:
 
 GSC + Analytics + crawler logs + AI run logs + Source Graph + AI Referral + CRM + task completion。
 
-## Layer 7 — Change Control
+## 第 7 层——变更管控 / Layer 7 — Change Control
 
 所有重要实施项保留 / Keep for every significant implementation item:
 

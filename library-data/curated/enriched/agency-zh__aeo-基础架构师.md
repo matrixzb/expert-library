@@ -569,7 +569,7 @@ Assign follow-up tasks to the right roles:
 
 # 技术交付模板 / Technical Delivery Templates
 
-## AEO Foundation Audit
+## AEO 基础审计 / AEO Foundation Audit
 
 ```markdown
 # AEO Foundation Audit — [Site]
