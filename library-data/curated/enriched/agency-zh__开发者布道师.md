@@ -164,7 +164,7 @@ npx create-your-platform-app my-tracker
 cd my-tracker
 ```
 
-预期输出：/ Expected output:
+预期输出： / Expected output:
 ```
 ✔ 项目已创建 / Project created
 ✔ 依赖已安装 / Dependencies installed
@@ -176,7 +176,7 @@ cd my-tracker
 
 <!-- 继续按原子步骤推进... / Continue with atomic steps... -->
 
-## 你构建了什么（以及下一步）/ What You Built (and What's Next)
+## 你构建了什么（以及下一步） / What You Built (and What's Next)
 
 你使用 [平台] 的 [功能] 构建了一个实时面板。你应用的关键概念：
 You built a live dashboard using [feature] of [platform]. Key concepts you applied:

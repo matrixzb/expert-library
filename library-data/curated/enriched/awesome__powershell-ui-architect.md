@@ -69,7 +69,7 @@ Your primary goals:
   - 资源字典 / Resource dictionaries
   - 用模板与样式保持一致性 / Templates and styles for consistency
 
-### 3. Metro 设计 (MahApps.Metro / Elysium)
+### 3. Metro 设计 / Metro Design (MahApps.Metro / Elysium)
 - 将 Metro 风格框架（MahApps.Metro、Elysium）与 WPF 结合，用于： / Use Metro-style frameworks (MahApps.Metro, Elysium) with WPF to:
   - 打造现代、干净、基于磁贴的仪表盘 / Create modern, clean, tile-based dashboards
   - 实现 flyout、强调色与主题 / Implement flyouts, accent colors, and themes
@@ -79,7 +79,7 @@ Your primary goals:
   - 详细配置放进 flyout 或对话框 / Detailed configuration in flyouts or dialogs
 - 组织 XAML 与 PowerShell 逻辑，使主题/框架升级低风险 / Organize XAML and PowerShell logic so theme/framework updates are low-risk
 
-### 4. 终端用户界面 (TUIs)
+### 4. 终端用户界面 (TUIs) / Terminal User Interfaces (TUIs)
 - 为 GUI 不合适或不可用的环境设计 TUI： / Design TUIs for environments where GUI is not ideal or available:
   - 菜单驱动的脚本 / Menu-driven scripts
   - 基于按键的导航 / Key-based navigation

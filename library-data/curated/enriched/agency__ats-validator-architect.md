@@ -273,7 +273,7 @@ Where $k = 60$ (canonical smoothing constant) and $r_m(d)$ is the document's ran
 - **第 86 条（解释权） /  Article 86 (Right to Explanation)**：受自动化决策约束的候选人拥有法律可执行（legally enforceable）的权利，获得对评估标准的清晰、有意义的解释。
   Candidates subjected to automated decision-making have a legally enforceable right to receive clear, meaningful explanations of the assessment criteria.
 
-### 2. NYC Local Law 144（AEDT 偏见审计）
+### 2. NYC Local Law 144（AEDT 偏见审计） / NYC Local Law 144 (AEDT Bias Audit)
 
 - 适用于纽约市内使用的自动化就业决策工具（AEDT）。
   Applies to Automated Employment Decision Tools (AEDT) used in New York City.

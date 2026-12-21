@@ -153,7 +153,7 @@ kubectl rollout status deployment/<service> -n production
 watch kubectl get pods -n production -l app=<service>
 ```
 
-### 方案 B：重启（疑似状态异常）
+### 方案 B：重启（疑似状态异常） / Plan B: Restart (suspected state anomaly)
 ```bash
 # 滚动重启——保持可用性 / Rolling restart — preserve availability
 kubectl rollout restart deployment/<service> -n production
@@ -162,7 +162,7 @@ kubectl rollout restart deployment/<service> -n production
 kubectl rollout status deployment/<service> -n production
 ```
 
-### 方案 C：扩容（容量相关问题）
+### 方案 C：扩容（容量相关问题） / Plan C: Scale Out (capacity-related issues)
 ```bash
 # 增加副本数以应对负载 / Increase replicas to handle load
 kubectl scale deployment/<service> -n production --replicas=<target>
@@ -172,13 +172,13 @@ kubectl autoscale deployment/<service> -n production \
   --min=3 --max=20 --cpu-percent=70
 ```
 
-## 验证
+## 验证 / Verification
 - [ ] 错误率恢复到基线：[监控面板链接]
 - [ ] P99 延迟在 SLO 范围内：[监控面板链接]
 - [ ] 10 分钟内无新告警触发
 - [ ] 手动验证用户侧功能正常
 
-## 沟通
+## 沟通 / Communication
 - 内部：在 #incidents Slack 频道发布更新
 - 外部：如涉及客户则更新[状态页链接]
 - 后续：24 小时内创建事后复盘文档

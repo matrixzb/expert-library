@@ -114,7 +114,7 @@ const result = await doTheThing({ input: 'hello' });
 console.log(result); // "hello world"
 ```
 
-## 安装
+## 安装 / Installation
 
 <!-- 完整的安装说明，包括前置条件 -->
 
@@ -126,32 +126,32 @@ npm install your-package
 yarn add your-package
 ```
 
-## 使用
+## 使用 / Usage
 
-### 基础用法
+### 基础用法 / Basic Usage
 
 <!-- 最常见的使用场景，完整可运行 -->
 
-### 配置项
+### 配置项 / Configuration
 
 | 选项 | 类型 | 默认值 | 说明 |
 |------|------|-------|------|
 | `timeout` | `number` | `5000` | 请求超时时间（毫秒） |
 | `retries` | `number` | `3` | 失败重试次数 |
 
-### 高级用法
+### 高级用法 / Advanced Usage
 
 <!-- 第二常见的使用场景 -->
 
-## API 参考
+## API 参考 / API Reference
 
 查看 [完整 API 参考 ->](https://docs.yourproject.com/api)
 
-## 参与贡献
+## 参与贡献 / Contributing
 
 查看 [CONTRIBUTING.md](CONTRIBUTING.md)
 
-## 许可证
+## 许可证 / License
 
 MIT © [Your Name](https://github.com/yourname)
 ```
@@ -272,11 +272,11 @@ Wrote to /path/to/my-project/package.json: { ... }
 
 > **提示**：如果遇到 `EACCES` 错误，[修复 npm 权限](链接) 或使用 `npx`。
 
-## 第 2 步：安装依赖
+## 第 2 步：安装依赖 / Step 2: Install Dependencies
 
 <!-- 每步只做一件事 -->
 
-## 第 N 步：你构建了什么
+## 第 N 步：你构建了什么 / Step N: What You Built
 
 <!-- 庆祝！总结成果。 -->
 
@@ -284,7 +284,7 @@ Wrote to /path/to/my-project/package.json: { ... }
 - **概念 A**：工作原理和使用场景
 - **概念 B**：核心要点
 
-## 下一步
+## 下一步 / Next Steps
 
 - [进阶教程：添加认证](链接)
 - [参考：完整 API 文档](链接)
