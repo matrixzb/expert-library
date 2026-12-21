@@ -4,4 +4,4 @@
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
-| wshobson__frontend-security-coder | frontend-security-coder | frontend-security-coder | ui-implementation UI 实现 / ui-implementation | wshobson |  |
+| wshobson__frontend-security-coder | 前端安全编码专家 | Frontend Security Coder | ui-implementation UI 实现 / ui-implementation | wshobson |  |

@@ -4,17 +4,17 @@
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
-| agency-zh__geoai-ml-工程师 | GeoAI/ML 工程师 | Geoai ML Engineer | ml-ops 模型训练与运维 / ml-ops | agency-zh |  |
+| agency-zh__geoai-ml-工程师 | GeoAI/ML 工程师 | GeoAI/ML Engineer | ml-ops 模型训练与运维 / ml-ops | agency-zh |  |
 | agency-zh__地理处理专家 | 地理处理专家 | Geoprocessing Specialist | ml-ops 模型训练与运维 / ml-ops | agency-zh |  |
 | agency-zh__模型-qa-专家 | 模型 QA 专家 | Model QA | ml-ops 模型训练与运维 / ml-ops | agency-zh |  |
-| awesome__data-scientist | data-scientist | data-scientist | ml-ops 模型训练与运维 / ml-ops | awesome |  |
-| awesome__llm-architect | llm-architect | llm-architect | ml-ops 模型训练与运维 / ml-ops | awesome |  |
-| awesome__ml-engineer | ml-engineer | ml-engineer | ml-ops 模型训练与运维 / ml-ops | awesome |  |
-| awesome__mlops-engineer | mlops-engineer | mlops-engineer | ml-ops 模型训练与运维 / ml-ops | awesome |  |
-| awesome__nlp-engineer | nlp-engineer | nlp-engineer | ml-ops 模型训练与运维 / ml-ops | awesome |  |
-| awesome__reinforcement-learning-engineer | reinforcement-learning-engineer | reinforcement-learning-engineer | ml-ops 模型训练与运维 / ml-ops | awesome |  |
-| awesome__risk-manager | risk-manager | risk-manager | ml-ops 模型训练与运维 / ml-ops | awesome |  |
-| wshobson__dgx-spark-ops-engineer | dgx-spark-ops-engineer | dgx-spark-ops-engineer | ml-ops 模型训练与运维 / ml-ops | wshobson |  |
-| wshobson__llm-finetuning-architect | llm-finetuning-architect | llm-finetuning-architect | ml-ops 模型训练与运维 / ml-ops | wshobson |  |
-| wshobson__llm-finetuning-eval-engineer | llm-finetuning-eval-engineer | llm-finetuning-eval-engineer | ml-ops 模型训练与运维 / ml-ops | wshobson |  |
-| wshobson__llm-finetuning-training-engineer | llm-finetuning-training-engineer | llm-finetuning-training-engineer | ml-ops 模型训练与运维 / ml-ops | wshobson |  |
+| awesome__data-scientist | 数据科学家 | Data Scientist | ml-ops 模型训练与运维 / ml-ops | awesome |  |
+| awesome__llm-architect | LLM 架构师 | LLM Architect | ml-ops 模型训练与运维 / ml-ops | awesome |  |
+| awesome__ml-engineer | 机器学习工程师 | ML Engineer | ml-ops 模型训练与运维 / ml-ops | awesome |  |
+| awesome__mlops-engineer | MLOps 工程师 | MLOps Engineer | ml-ops 模型训练与运维 / ml-ops | awesome |  |
+| awesome__nlp-engineer | NLP 工程师 | NLP Engineer | ml-ops 模型训练与运维 / ml-ops | awesome |  |
+| awesome__reinforcement-learning-engineer | 强化学习工程师 | Reinforcement Learning Engineer | ml-ops 模型训练与运维 / ml-ops | awesome |  |
+| awesome__risk-manager | 风险管理师 | Risk Manager | ml-ops 模型训练与运维 / ml-ops | awesome |  |
+| wshobson__dgx-spark-ops-engineer | DGX Spark 运维工程师 | DGX Spark Ops Engineer | ml-ops 模型训练与运维 / ml-ops | wshobson |  |
+| wshobson__llm-finetuning-architect | 微调架构师 | Fine-tuning Architect | ml-ops 模型训练与运维 / ml-ops | wshobson |  |
+| wshobson__llm-finetuning-eval-engineer | 微调评估工程师 | Fine-tuning Eval Engineer | ml-ops 模型训练与运维 / ml-ops | wshobson |  |
+| wshobson__llm-finetuning-training-engineer | 微调训练工程师 | Fine-tuning Training Engineer | ml-ops 模型训练与运维 / ml-ops | wshobson |  |

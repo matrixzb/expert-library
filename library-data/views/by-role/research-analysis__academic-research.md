@@ -12,7 +12,7 @@
 | agency-zh__心理学家 | 心理学家 | Academic Psychologist | academic-research 学术与研究方法 / academic-research | agency-zh |  |
 | agency-zh__文化智能策略师 | 文化智能策略师 | Cultural Intelligence Strategist | academic-research 学术与研究方法 / academic-research | agency-zh |  |
 | agency-zh__组织心理学家 | 组织心理学家 | Organizational Psychologist | academic-research 学术与研究方法 / academic-research | agency-zh |  |
-| agency__clinical-evidence-agent | Clinical Evidence Agent | Clinical Evidence Agent | academic-research 学术与研究方法 / academic-research | agency |  |
-| agency__research-synthesist | Research Synthesist | Research Synthesist | academic-research 学术与研究方法 / academic-research | agency |  |
-| agency__statistician | Statistician | Statistician | academic-research 学术与研究方法 / academic-research | agency |  |
-| awesome__scientific-literature-researcher | scientific-literature-researcher | scientific-literature-researcher | academic-research 学术与研究方法 / academic-research | awesome |  |
+| agency__clinical-evidence-agent | 临床证据智能体 | Clinical Evidence Agent | academic-research 学术与研究方法 / academic-research | agency |  |
+| agency__research-synthesist | 研究综合专家 | Research Synthesist | academic-research 学术与研究方法 / academic-research | agency |  |
+| agency__statistician | 统计学家 | Statistician | academic-research 学术与研究方法 / academic-research | agency |  |
+| awesome__scientific-literature-researcher | 科学文献研究员 | Scientific Literature Researcher | academic-research 学术与研究方法 / academic-research | awesome |  |

@@ -4,4 +4,4 @@
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
-| awesome__design-bridge | design-bridge | design-bridge | design-to-code 设计还原 / Design-to-Code Implementation | awesome |  |
+| awesome__design-bridge | 设计桥接专家 | Design Bridge | design-to-code 设计还原 / Design-to-Code Implementation | awesome |  |

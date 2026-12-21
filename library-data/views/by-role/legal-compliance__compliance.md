@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- | --- |
 | agency-zh__ai-治理政策专家 | AI 治理政策专家 | AI Policy Writer | compliance 合规治理 / compliance | agency-zh |  |
 | agency-zh__企业风险评估师 | 企业风险评估师 | Risk Assessor | compliance 合规治理 / compliance | agency-zh |  |
-| agency-zh__医疗健康营销合规师 | 医疗健康营销合规师 | Healthcare Marketing Compliance | compliance 合规治理 / compliance | agency-zh |  |
+| agency-zh__医疗健康营销合规师 | 医疗健康营销合规师 | Healthcare Marketing Compliance Specialist | compliance 合规治理 / compliance | agency-zh |  |
 | agency-zh__法务合规员 | 法务合规员 | Legal Compliance Checker | compliance 合规治理 / compliance | agency-zh |  |
-| agency-zh__香港股市合规审查专家 | 香港股市合规审查专家 | Hk Stock Compliance Reviewer | compliance 合规治理 / compliance | agency-zh |  |
-| agency__fedramp-rmf-compliance-engineer | FedRAMP & RMF Compliance Engineer | FedRAMP & RMF Compliance Engineer | compliance 合规治理 / compliance | agency |  |
+| agency-zh__香港股市合规审查专家 | 香港股市合规审查专家 | HK Stock Compliance Reviewer | compliance 合规治理 / compliance | agency-zh |  |
+| agency__fedramp-rmf-compliance-engineer | FedRAMP 与 RMF 合规工程师 | FedRAMP & RMF Compliance Engineer | compliance 合规治理 / compliance | agency |  |

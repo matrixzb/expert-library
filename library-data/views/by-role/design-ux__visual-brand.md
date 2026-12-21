@@ -8,4 +8,4 @@
 | agency-zh__品牌守护者 | 品牌守护者 | Brand Guardian | visual-brand 视觉与品牌 / visual-brand | agency-zh |  |
 | agency-zh__视觉叙事师 | 视觉叙事师 | Visual Storyteller | visual-brand 视觉与品牌 / visual-brand | agency-zh |  |
 | agency-zh__趣味注入师 | 趣味注入师 | Whimsy Injector | visual-brand 视觉与品牌 / visual-brand | agency-zh |  |
-| awesome__visual-asset-generator | visual-asset-generator | visual-asset-generator | visual-brand 视觉与品牌 / visual-brand | awesome |  |
+| awesome__visual-asset-generator | 视觉素材生成器 | Visual Asset Generator | visual-brand 视觉与品牌 / visual-brand | awesome |  |

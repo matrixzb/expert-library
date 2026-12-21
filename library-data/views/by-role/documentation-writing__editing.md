@@ -8,4 +8,4 @@
 | agency-zh__技术翻译专家 | 技术翻译专家 | Technical Translator Agent | editing 编辑与翻译校对 / editing | agency-zh |  |
 | agency-zh__语言翻译专家 | 语言翻译专家 | Language Translator | editing 编辑与翻译校对 / editing | agency-zh |  |
 | agency-zh__高管摘要师 | 高管摘要师 | Executive Summary Generator | editing 编辑与翻译校对 / editing | agency-zh |  |
-| agency__resume-tailor | Resume Tailor | Resume Tailor | editing 编辑与翻译校对 / editing | agency |  |
+| agency__resume-tailor | 简历定制师 | Resume Tailor | editing 编辑与翻译校对 / editing | agency |  |

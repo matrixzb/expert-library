@@ -5,7 +5,7 @@
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
 | agency-zh__discovery-教练 | Discovery 教练 | Discovery Coach | sales 销售 / sales | agency-zh |  |
-| agency-zh__offer-与-lead-gen-策略师 | Offer 与 Lead Gen 策略师 | Offer Lead Gen Strategist | sales 销售 / sales | agency-zh |  |
+| agency-zh__offer-与-lead-gen-策略师 | Offer 与 Lead Gen 策略师 | Offer & Lead Gen Strategist | sales 销售 / sales | agency-zh |  |
 | agency-zh__outbound-策略师 | Outbound 策略师 | Outbound Strategist | sales 销售 / sales | agency-zh |  |
 | agency-zh__pipeline-分析师 | Pipeline 分析师 | Pipeline Analyst | sales 销售 / sales | agency-zh |  |
 | agency-zh__信贷经理助手 | 信贷经理助手 | Loan Officer Assistant | sales 销售 / sales | agency-zh |  |

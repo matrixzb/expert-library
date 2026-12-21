@@ -5,6 +5,6 @@
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
 | agency-zh__渗透测试员 | 渗透测试员 | Penetration Tester | offensive 攻防渗透 / offensive | agency-zh |  |
-| wshobson__firmware-analyst | firmware-analyst | firmware-analyst | offensive 攻防渗透 / offensive | wshobson |  |
-| wshobson__malware-analyst | malware-analyst | malware-analyst | offensive 攻防渗透 / offensive | wshobson |  |
-| wshobson__reverse-engineer | reverse-engineer | reverse-engineer | offensive 攻防渗透 / offensive | wshobson |  |
+| wshobson__firmware-analyst | 固件分析师 | Firmware Analyst | offensive 攻防渗透 / offensive | wshobson |  |
+| wshobson__malware-analyst | 恶意软件分析师 | Malware Analyst | offensive 攻防渗透 / offensive | wshobson |  |
+| wshobson__reverse-engineer | 逆向工程专家 | Reverse Engineer | offensive 攻防渗透 / offensive | wshobson |  |

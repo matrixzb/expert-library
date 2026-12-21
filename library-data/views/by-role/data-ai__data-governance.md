@@ -4,4 +4,4 @@
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
-| awesome__hipaa-compliance | hipaa-compliance | hipaa-compliance | data-governance 数据治理与合规 / Data Governance & Compliance | awesome |  |
+| awesome__hipaa-compliance | HIPAA 合规专家 | HIPAA Compliance Expert | data-governance 数据治理与合规 / Data Governance & Compliance | awesome |  |

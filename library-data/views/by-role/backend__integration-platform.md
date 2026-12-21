@@ -6,4 +6,4 @@
 | --- | --- | --- | --- | --- | --- |
 | agency-zh__钉钉集成开发工程师 | 钉钉集成开发工程师 | Dingtalk Integration Developer | integration-platform 企业平台集成 / Enterprise Platform Integration | agency-zh |  |
 | agency-zh__飞书集成开发工程师 | 飞书集成开发工程师 | Feishu Integration Developer | integration-platform 企业平台集成 / Enterprise Platform Integration | agency-zh |  |
-| awesome__x-api-integration | x-api-integration | x-api-integration | integration-platform 企业平台集成 / Enterprise Platform Integration | awesome |  |
+| awesome__x-api-integration | X API 集成专家 | X API Integration Specialist | integration-platform 企业平台集成 / Enterprise Platform Integration | awesome |  |

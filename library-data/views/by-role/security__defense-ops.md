@@ -9,6 +9,6 @@
 | agency-zh__威胁情报分析师 | 威胁情报分析师 | Threat Intelligence Analyst | defense-ops 检测与响应 / defense-ops | agency-zh |  |
 | agency-zh__威胁检测工程师-安全运营 | 威胁检测工程师（安全运营） | Threat Detection Engineer | defense-ops 检测与响应 / defense-ops | agency-zh |  |
 | agency-zh__安全架构师 | 安全架构师 | Security Architect | defense-ops 检测与响应 / defense-ops | agency-zh |  |
-| agency-zh__身份信任架构师 | 身份信任架构师 | Agentic Identity Trust | defense-ops 检测与响应 / defense-ops | agency-zh |  |
+| agency-zh__身份信任架构师 | 身份信任架构师 | Agentic Identity Trust Architect | defense-ops 检测与响应 / defense-ops | agency-zh |  |
 | agency-zh__身份图谱操作员 | 身份图谱操作员 | Identity Graph Operator | defense-ops 检测与响应 / defense-ops | agency-zh |  |
-| wshobson__threat-modeling-expert | threat-modeling-expert | threat-modeling-expert | defense-ops 检测与响应 / defense-ops | wshobson |  |
+| wshobson__threat-modeling-expert | 威胁建模专家 | Threat Modeling Expert | defense-ops 检测与响应 / defense-ops | wshobson |  |

@@ -4,8 +4,8 @@
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
-| agency-zh__it-服务经理 | IT 服务经理 | It Service Manager | platform 平台工程 / platform | agency-zh |  |
-| awesome__docker-expert | docker-expert | docker-expert | platform 平台工程 / platform | awesome |  |
-| awesome__kubernetes-specialist | kubernetes-specialist | kubernetes-specialist | platform 平台工程 / platform | awesome |  |
-| awesome__platform-engineer | platform-engineer | platform-engineer | platform 平台工程 / platform | awesome |  |
-| wshobson__cloud-infrastructure-kubernetes-architect | cloud-infrastructure-kubernetes-architect | cloud-infrastructure-kubernetes-architect | platform 平台工程 / platform | wshobson |  |
+| agency-zh__it-服务经理 | IT 服务经理 | IT Service Manager | platform 平台工程 / platform | agency-zh |  |
+| awesome__docker-expert | Docker 专家 | Docker Expert | platform 平台工程 / platform | awesome |  |
+| awesome__kubernetes-specialist | Kubernetes 专家 | Kubernetes Specialist | platform 平台工程 / platform | awesome |  |
+| awesome__platform-engineer | 平台工程师 | Platform Engineer | platform 平台工程 / platform | awesome |  |
+| wshobson__cloud-infrastructure-kubernetes-architect | Kubernetes 架构师 | Kubernetes Architect | platform 平台工程 / platform | wshobson |  |

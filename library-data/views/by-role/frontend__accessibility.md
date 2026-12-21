@@ -4,4 +4,4 @@
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
-| wshobson__accessibility-expert | accessibility-expert | accessibility-expert | accessibility 无障碍 / accessibility | wshobson |  |
+| wshobson__accessibility-expert | 无障碍专家 | Accessibility Expert | accessibility 无障碍 / accessibility | wshobson |  |

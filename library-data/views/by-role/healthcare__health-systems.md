@@ -4,4 +4,4 @@
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
-| agency__sovereign-health-systems-agent | Sovereign Health Systems Agent | Sovereign Health Systems Agent | health-systems 卫生体系与公共卫生 / Health Systems & Public Health | agency |  |
+| agency__sovereign-health-systems-agent | 主权健康系统智能体 | Sovereign Health Systems Agent | health-systems 卫生体系与公共卫生 / Health Systems & Public Health | agency |  |

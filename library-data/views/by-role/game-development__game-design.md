@@ -6,4 +6,4 @@
 | --- | --- | --- | --- | --- | --- |
 | agency-zh__关卡设计师 | 关卡设计师 | Level Designer | game-design 游戏设计 / Game Design | agency-zh |  |
 | agency-zh__游戏设计师 | 游戏设计师 | Game Designer | game-design 游戏设计 / Game Design | agency-zh |  |
-| agency__economy-designer | Economy Designer | Economy Designer | game-design 游戏设计 / Game Design | agency |  |
+| agency__economy-designer | 虚拟经济设计师 | Economy Designer | game-design 游戏设计 / Game Design | agency |  |

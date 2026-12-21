@@ -4,4 +4,4 @@
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
-| agency__data-visualization-engineer | Data Visualization Engineer | Data Visualization Engineer | data-visualization 数据可视化 / Data Visualization Engineering | agency |  |
+| agency__data-visualization-engineer | 数据可视化工程师 | Data Visualization Engineer | data-visualization 数据可视化 / Data Visualization Engineering | agency |  |

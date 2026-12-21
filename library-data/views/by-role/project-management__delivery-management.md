@@ -5,8 +5,8 @@
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
 | agency-zh__会议纪要专家 | 会议纪要专家 | Project Management Meeting Notes Specialist | delivery-management 交付管理 / delivery-management | agency-zh |  |
-| agency-zh__项目牧羊人 | 项目牧羊人 | Project Management Project Shepherd | delivery-management 交付管理 / delivery-management | agency-zh |  |
-| agency-zh__高级项目经理 | 高级项目经理 | Project Manager Senior | delivery-management 交付管理 / delivery-management | agency-zh |  |
-| agency__master-plan-architect | Master Plan Architect | Master Plan Architect | delivery-management 交付管理 / delivery-management | agency |  |
-| core__project-manager | 项目经理（规划） | project-manager | delivery-management 交付管理 / delivery-management | core |  |
-| wshobson__team-lead | team-lead | team-lead | delivery-management 交付管理 / delivery-management | wshobson |  |
+| agency-zh__项目牧羊人 | 项目牧羊人 | Project Shepherd | delivery-management 交付管理 / delivery-management | agency-zh |  |
+| agency-zh__高级项目经理 | 高级项目经理 | Senior Project Manager | delivery-management 交付管理 / delivery-management | agency-zh |  |
+| agency__master-plan-architect | 总体方案架构师 | Master Plan Architect | delivery-management 交付管理 / delivery-management | agency |  |
+| core__project-manager | 项目经理（规划） | Project Manager | delivery-management 交付管理 / delivery-management | core |  |
+| wshobson__team-lead | 团队负责人 | Team Lead | delivery-management 交付管理 / delivery-management | wshobson |  |

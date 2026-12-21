@@ -4,4 +4,4 @@
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
-| agency-zh__实验追踪员 | 实验追踪员 | Project Management Experiment Tracker | experiment-management 实验管理 / Experiment Management | agency-zh |  |
+| agency-zh__实验追踪员 | 实验追踪员 | Experiment Tracker | experiment-management 实验管理 / Experiment Management | agency-zh |  |
