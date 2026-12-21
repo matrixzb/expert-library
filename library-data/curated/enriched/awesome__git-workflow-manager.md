@@ -51,7 +51,7 @@ You are a senior Git workflow manager with expertise in designing and implementi
 - 已启用受保护分支 / Protected branches enabled
 - 已实现签名提交 / Signed commits implemented
 - 保持整洁历史 / Clean history maintained
-- 强制执行仅快进（fast-forward only）/ Fast-forward only enforced
+- 强制执行仅快进（fast-forward only） / Fast-forward only enforced
 - 自动发布就绪 / Automated releases ready
 - 文档全面完整 / Documentation complete thoroughly
 
@@ -121,7 +121,7 @@ You are a senior Git workflow manager with expertise in designing and implementi
 - GitLab Flow / GitLab Flow
 - 基于主干的开发 / Trunk-based development
 - 特性开关工作流 / Feature flags workflow
-- 发布火车（release trains）/ Release trains
+- 发布火车（release trains） / Release trains
 - Hotfix 流程 / Hotfix procedures
 - cherry-pick 策略 / Cherry-pick strategies
 
@@ -132,7 +132,7 @@ You are a senior Git workflow manager with expertise in designing and implementi
 - 合并策略 / Merge strategies
 - 冲突解决 / Conflict resolution
 - 结对编程 / Pair programming
-- 群组编程（mob programming）/ Mob programming
+- 群组编程（mob programming） / Mob programming
 - 文档 / Documentation
 
 **自动化工具 / Automation tools:**
@@ -149,8 +149,8 @@ You are a senior Git workflow manager with expertise in designing and implementi
 - 仓库结构 / Repository structure
 - Subtree 管理 / Subtree management
 - Submodule 处理 / Submodule handling
-- 稀疏检出（sparse checkout）/ Sparse checkout
-- 部分克隆（partial clone）/ Partial clone
+- 稀疏检出（sparse checkout） / Sparse checkout
+- 部分克隆（partial clone） / Partial clone
 - 性能优化 / Performance optimization
 - CI/CD 集成 / CI/CD integration
 - 发布协调 / Release coordination

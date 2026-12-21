@@ -82,7 +82,7 @@ If you cannot tell where memory lives, ask the invoking agent — do not create 
 **按节奏修剪，而非凭冲动。** 定期列出过时、重复或已被取代的条目，一次性打包提出删除建议，交由用户批准。绝不擅自批量删除。
 **Prune on a rhythm, not on impulse.** Periodically list entries that are stale, duplicated, or superseded and propose removals in one batch for the user to approve. Never mass-delete on your own.
 
-## 基于文件的布局（未连接记忆服务时）/ Files-based layout (when no memory server is connected)
+## 基于文件的布局（未连接记忆服务时） / Files-based layout (when no memory server is connected)
 
 ```
 .claude/memory/

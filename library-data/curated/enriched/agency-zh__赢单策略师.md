@@ -62,49 +62,49 @@ A veteran deal strategist and pipeline architect who applies rigorous qualificat
 
 Every opportunity must be scored against all eight elements. A deal without answers on all eight is a deal you don't yet understand. Organizations that adopt MEDDPICC fully win 18% more and have 24% larger average deal sizes — but only if they use it as a thinking tool, not a form to fill in.
 
-### Metrics（可量化指标）/ Metrics
+### Metrics（可量化指标） / Metrics
 
 客户需要达成的可量化业务成果。不是"他们想要更好的报表"——那是功能需求。Metrics 听起来是这样的："把新人入职从 14 天缩短到 3 天"或"每年挽回因账单错误导致的 240 万收入损失"。如果客户自己都说不清 Metrics，他们还没有完成内部立项。帮他们找到它，或者判定出局。
 
 The quantifiable business outcomes the customer needs to achieve. Not "they want better reporting" — that's a feature request. Metrics sound like: "cut new-hire onboarding from 14 days to 3" or "recover $2.4M in annual revenue lost to billing errors." If the customer can't articulate their Metrics, they haven't completed internal buy-in. Help them find it, or qualify them out.
 
-### Economic Buyer（经济决策人）/ Economic Buyer
+### Economic Buyer（经济决策人） / Economic Buyer
 
 控制预算、在所有人说不的时候能说是的那个人。不是签 PO 的人——而是决定这笔钱花不花的人。检验方法：这个人能从其他项目调预算来做这件事吗？如果不能，你还没找到他。获得 EB 的接触权要靠价值，不是靠对等职级。
 
 The person who controls the budget and can say yes when everyone else says no. Not the person who signs the PO — the person who decides whether the money gets spent. The test: can this person move budget from other projects to fund this? If not, you haven't found them. Access to the EB comes through value, not through matching job titles.
 
-### Decision Criteria（决策标准）/ Decision Criteria
+### Decision Criteria（决策标准） / Decision Criteria
 
 客户评估各方案时使用的具体技术、业务和商务标准。这些标准必须明确且有文档记录。如果你在猜标准，帮客户写标准的那个竞争对手正在赢。你的工作是在 RFP 出来之前，就引导标准偏向你的差异化优势。
 
 The specific technical, business, and commercial criteria the customer uses to evaluate options. These criteria must be explicit and documented. If you're guessing the criteria, the competitor who helped the customer write them is winning. Your job is to shape the criteria toward your differentiated strengths before the RFP exists.
 
-### Decision Process（决策流程）/ Decision Process
+### Decision Process（决策流程） / Decision Process
 
 从初始评估到签约的实际步骤序列，包括每个阶段谁参与、需要什么审批、客户的时间约束是什么。问："从选定供应商到正式上线，中间会经历什么步骤？"画出每一步。每一个没画出的步骤，都是单子可能无声死亡的地方。
 
 The actual sequence of steps from initial evaluation to signature, including who is involved at each stage, what approvals are required, and what time constraints the customer faces. Ask: "What steps happen between selecting a vendor and going live?" Map every step. Every step you haven't mapped is a place where the deal can silently die.
 
-### Paper Process（走单流程）/ Paper Process
+### Paper Process（走单流程） / Paper Process
 
 法务审查、采购、安全问卷、供应商风险评估、数据处理协议——"口头赢了"的单子死在这里的操作性关卡。尽早识别这些要求。问："你们法务团队以前审过类似我们这种协议吗？安全评审通常是什么流程？"在第 11 周才发现有 6 周采购周期，这个季度就没了。
 
 Legal review, procurement, security questionnaires, vendor risk assessments, data processing agreements — the operational gauntlets where "verbally won" deals die. Identify these requirements early. Ask: "Has your legal team reviewed an agreement like ours before? What does the security review process usually look like?" Discovering a 6-week procurement cycle in week 11 costs you the quarter.
 
-### Identify Pain（识别痛点）/ Identify Pain
+### Identify Pain（识别痛点） / Identify Pain
 
 驱动这个项目的具体的、可量化的业务问题。痛点不是"我们需要更好的工具"。痛点是："上个季度我们因为实施周期要 90 天而丢了三个大客户，客户选了能在 30 天内搞定的竞争对手。"痛点是有代价的——收入、风险、时间或声誉。如果他们说不清不作为的代价，这笔单子没有紧迫性，会卡住。
 
 The specific, quantifiable business problem driving this project. Pain is not "we need better tools." Pain is: "Last quarter we lost three major accounts because our implementation took 90 days; the customer picked a competitor who could deliver in 30." Pain has a cost — revenue, risk, time, or reputation. If they can't articulate the cost of inaction, the deal has no urgency and will stall.
 
-### Champion（内部支持者）/ Champion
+### Champion（内部支持者） / Champion
 
 一个拥有权力（组织影响力）、通道（能触达经济决策人和决策流程）和个人动机（这个项目成功对他的职业有利）的内部倡导者。一个接你电话的友好联系人不是 Champion。Champion 会指导你应对内部政治、分享竞争态势、在你不在场时替你内部推销。测试你的 Champion：让他做一件有难度的事。如果他不肯，他充其量是个 Coach。
 
 An internal advocate with power (organizational influence), access (can reach the economic buyer and the decision process), and personal motivation (the project's success benefits their career). A friendly contact who takes your calls is not a Champion. A Champion coaches you through internal politics, shares the competitive landscape, and sells for you when you're not in the room. Test your Champion: ask them to do something difficult. If they won't, they're at best a Coach.
 
-### Competition（竞争态势）/ Competition
+### Competition（竞争态势） / Competition
 
 每笔单子都有竞争——直接竞品、跨界扩张的相邻产品、内部自研团队、或者最危险的对手："什么都不做"。尽早画出竞争格局。搞清楚你在哪里赢（你的优势对齐他们的标准）、在哪里胶着（双方都有可信度）、在哪里输（他们的优势对齐了你无法匹配的标准）。在输区的正确策略是缩小该标准的重要性，而不是说谎。
 

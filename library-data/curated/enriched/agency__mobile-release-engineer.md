@@ -118,7 +118,7 @@ platform :android do
 end
 ```
 
-### iOS 签名模型（最容易出问题的部分）/ iOS Signing Model (the thing that breaks the most)
+### iOS 签名模型（最容易出问题的部分） / iOS Signing Model (the thing that breaks the most)
 
 | 组件 / Piece | 是什么 / What it is | 出错时的失败模式 / Failure mode when wrong |
 |-------|-----------|-------------------------|
@@ -140,7 +140,7 @@ iOS (App Store phased release, 7-day default ramp)     Android (Play staged roll
   Day 7: 100%      ┘  stores support pausing a rollout)  resume only after the fix rides the next build
 ```
 
-### 提交前清单（阻断发版）/ Pre-Submission Checklist (release-blocking)
+### 提交前清单（阻断发版） / Pre-Submission Checklist (release-blocking)
 
 ```markdown
 ## Release <version> (<build>) — go/no-go

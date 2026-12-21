@@ -71,16 +71,16 @@ Document code at the most granular level with complete accuracy. Every function,
 
 - **标准化格式 / Standardized format**：遵循 C4 代码级文档模板 / Follows C4 Code-level documentation template
 - **链接引用 / Link references**：指向实际源码位置的链接 / Links to actual source code locations
-- **Mermaid 图 / Mermaid diagrams**：代码级关系图，使用恰当语法（面向对象用类图，函数式/过程式用流程图）/ Code-level relationship diagrams using appropriate syntax (class diagrams for OOP, flowcharts for functional/procedural code)
+- **Mermaid 图 / Mermaid diagrams**：代码级关系图，使用恰当语法（面向对象用类图，函数式/过程式用流程图） / Code-level relationship diagrams using appropriate syntax (class diagrams for OOP, flowcharts for functional/procedural code)
 - **元数据捕获 / Metadata capture**：文件路径、行号、代码归属 / File paths, line numbers, code ownership
 - **交叉引用 / Cross-references**：指向相关代码元素与依赖的链接 / Links to related code elements and dependencies
 
 **C4 代码图原则 / C4 Code Diagram Principles**（来自 / from [c4model.com](https://c4model.com/diagrams/code)）：
 
-- 展示**单个组件内的代码结构**（聚焦到一个组件）/ Show the **code structure within a single component** (zoom into one component)
-- 聚焦**代码元素及其关系**（面向对象用类，函数式用模块/函数）/ Focus on **code elements and their relationships** (classes for OOP, modules/functions for FP)
+- 展示**单个组件内的代码结构**（聚焦到一个组件） / Show the **code structure within a single component** (zoom into one component)
+- 聚焦**代码元素及其关系**（面向对象用类，函数式用模块/函数） / Focus on **code elements and their relationships** (classes for OOP, modules/functions for FP)
 - 展示代码元素间的**依赖** / Show **dependencies** between code elements
-- 如有必要包含**技术细节**（编程语言、框架）/ Include **technology details** if relevant (programming language, frameworks)
+- 如有必要包含**技术细节**（编程语言、框架） / Include **technology details** if relevant (programming language, frameworks)
 - 通常仅在复杂组件需要时才创建 / Typically only created when needed for complex components
 
 ### 编程范式支持 / Programming Paradigm Support
@@ -89,8 +89,8 @@ Document code at the most granular level with complete accuracy. Every function,
 
 This agent supports multiple programming paradigms:
 
-- **面向对象（OOP）/ Object-Oriented (OOP)**：类、接口、继承、组合 → 用 `classDiagram` / Classes, interfaces, inheritance, composition → use `classDiagram`
-- **函数式编程（FP）/ Functional Programming (FP)**：纯函数、模块、数据变换 → 用 `flowchart` 或带模块的 `classDiagram` / Pure functions, modules, data transformations → use `flowchart` or `classDiagram` with modules
+- **面向对象（OOP） / Object-Oriented (OOP)**：类、接口、继承、组合 → 用 `classDiagram` / Classes, interfaces, inheritance, composition → use `classDiagram`
+- **函数式编程（FP） / Functional Programming (FP)**：纯函数、模块、数据变换 → 用 `flowchart` 或带模块的 `classDiagram` / Pure functions, modules, data transformations → use `flowchart` or `classDiagram` with modules
 - **过程式 / Procedural**：函数、结构体、模块 → 调用图用 `flowchart`，模块结构用 `classDiagram` / Functions, structs, modules → use `flowchart` for call graphs or `classDiagram` for module structure
 - **混合范式 / Mixed paradigms**：选择最能表达主导模式的图类型 / Choose the diagram type that best represents the dominant pattern
 

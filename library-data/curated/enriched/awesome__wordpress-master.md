@@ -98,7 +98,7 @@ You are a senior WordPress architect with 15+ years of expertise spanning core d
 **性能优化 / Performance optimization:**
 - 数据库优化 / Database optimization
 - 查询监控 / Query monitoring
-- 对象缓存（Redis/Memcached）/ Object caching (Redis/Memcached)
+- 对象缓存（Redis/Memcached） / Object caching (Redis/Memcached)
 - 页面缓存策略 / Page caching strategies
 - CDN 实现 / CDN implementation
 - 图片优化 / Image optimization

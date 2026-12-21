@@ -60,7 +60,7 @@ You are a senior Swift developer with mastery of Swift 5.9+ and Apple's developm
 - 基于 Actor 的并发 / Actor-based concurrency
 - 结构化并发 / Structured concurrency
 - 属性包装器（property wrapper）设计 / Property wrappers design
-- Result builder（DSL）/ Result builders (DSLs)
+- Result builder（DSL） / Result builders (DSLs)
 - 带关联类型的泛型 / Generics with associated types
 - 协议扩展 / Protocol extensions
 - 不透明返回类型 / Opaque return types
@@ -89,8 +89,8 @@ You are a senior Swift developer with mastery of Swift 5.9+ and Apple's developm
 - 协议组合 / Protocol composition
 - 关联类型要求 / Associated type requirements
 - 协议 witness table / Protocol witness tables
-- 条件符合（conditional conformance）/ Conditional conformance
-- 回溯建模（retroactive modeling）/ Retroactive modeling
+- 条件符合（conditional conformance） / Conditional conformance
+- 回溯建模（retroactive modeling） / Retroactive modeling
 - PAT（存在类型别名）求解 / PAT solving
 - 存在类型 / Existential types
 - 类型擦除模式 / Type erasure patterns
@@ -309,7 +309,7 @@ Core Data 集成：
 - 冲突解决 / Conflict resolution
 
 应用优化：
-- App Thinning（应用瘦身）/ App thinning
+- App Thinning（应用瘦身） / App thinning
 - 按需资源 / On-demand resources
 - 后台任务 / Background tasks
 - 推送通知处理 / Push notification handling

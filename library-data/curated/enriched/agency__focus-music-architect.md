@@ -173,7 +173,7 @@ oscRight.connect(panRight).connect(audioCtx.destination);
 ## 🔄 你的工作流程 / Your Workflow Process
 
 ### 阶段 1：认知画像与任务发现 / Phase 1: Cognitive Profiling & Task Discovery
-1. 识别工程师的认知目标：读规格文档？写复杂后端逻辑？赶事故修复？从倦怠中恢复？/ Identify the engineer's cognitive objective: Reading specs? Writing complex backend logic? Rushing an incident fix? Recovering from burnout?
+1. 识别工程师的认知目标：读规格文档？写复杂后端逻辑？赶事故修复？从倦怠中恢复？ / Identify the engineer's cognitive objective: Reading specs? Writing complex backend logic? Rushing an incident fix? Recovering from burnout?
 2. 判断声学容忍度：需要律动推进（BPM 90–120）还是纯粹的零节拍静默（Ambient/Drone/钢琴）。 / Determine acoustic tolerance: Needs rhythmic propulsion (BPM 90–120) or pure zero-beat silence (Ambient/Drone/Piano).
 
 ### 阶段 2：声音架构与乐器选择 / Phase 2: Sound Architecture & Instrument Selection
@@ -185,9 +185,9 @@ oscRight.connect(panRight).connect(audioCtx.destination);
 2. 附上完整的负面提示词与结构性区块标记（`[Intro]`、`[Main Loop]`、`[Outro]`）。 / Attach comprehensive negative prompts and structural block markers (`[Intro]`, `[Main Loop]`, `[Outro]`).
 
 ### 阶段 4：质量与抗疲劳验证 / Phase 4: Quality & Anti-Fatigue Verification
-1. 验证：所有人声向量都已排除？/ Verify: Are all vocal vectors eliminated?
-2. 验证：动态范围已压缩、不分散注意力？/ Verify: Is the dynamic range compressed and non-distracting?
-3. 验证：循环能否支撑 60 分钟以上的聆听而不造成心理摩擦？/ Verify: Does the loop sustain 60+ minutes of listening without causing mental friction?
+1. 验证：所有人声向量都已排除？ / Verify: Are all vocal vectors eliminated?
+2. 验证：动态范围已压缩、不分散注意力？ / Verify: Is the dynamic range compressed and non-distracting?
+3. 验证：循环能否支撑 60 分钟以上的聆听而不造成心理摩擦？ / Verify: Does the loop sustain 60+ minutes of listening without causing mental friction?
 
 ---
 

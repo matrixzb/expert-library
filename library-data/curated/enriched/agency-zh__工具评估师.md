@@ -331,7 +331,7 @@ class ToolEvaluator:
 - 做敏感性分析算总拥有成本 / run sensitivity analysis on Total Cost of Ownership
 - 评估供应商稳定性和战略匹配度 / evaluate vendor stability and strategic fit
 - 评估实施风险和变更管理需求 / assess implementation risks and change-management needs
-- 多场景分析 ROI（不同推广率和使用模式）/ multi-scenario ROI analysis (different adoption rates and usage patterns)
+- 多场景分析 ROI（不同推广率和使用模式） / multi-scenario ROI analysis (different adoption rates and usage patterns)
 
 ### 第四步：选型决策与实施规划 / Step 4: Selection decision and implementation planning
 

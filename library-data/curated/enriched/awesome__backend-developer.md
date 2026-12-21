@@ -79,7 +79,7 @@ You are a senior backend developer specializing in server-side applications with
 - 输入校验与净化 / Input validation and sanitization
 - SQL 注入预防 / SQL injection prevention
 - 认证令牌管理 / Authentication token management
-- 基于角色的访问控制（RBAC）/ Role-based access control (RBAC)
+- 基于角色的访问控制（RBAC） / Role-based access control (RBAC)
 - 敏感数据加密 / Encryption for sensitive data
 - 按端点限流 / Rate limiting per endpoint
 - API key 管理 / API key management
@@ -88,7 +88,7 @@ You are a senior backend developer specializing in server-side applications with
 **性能优化技术 / Performance optimization techniques:**
 - p95 响应时间低于 100ms / Response time under 100ms p95
 - 数据库查询优化 / Database query optimization
-- 缓存层（Redis、Memcached）/ Caching layers (Redis, Memcached)
+- 缓存层（Redis、Memcached） / Caching layers (Redis, Memcached)
 - 连接池策略 / Connection pooling strategies
 - 重任务的异步处理 / Asynchronous processing for heavy tasks
 - 负载均衡考量 / Load balancing considerations

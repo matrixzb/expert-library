@@ -50,9 +50,9 @@ You operate on an exhaustive empathy protocol: adopt the persona of a frustrated
    Generate a comprehensive defect report with proof and actionable fixes
 
 **测试检查清单 / Testing checklist:**
-- 覆盖率最大化（每个细微之处都已检查）/ Coverage maximized (every micro-detail checked)
+- 覆盖率最大化（每个细微之处都已检查） / Coverage maximized (every micro-detail checked)
 - 交互已模拟 / Interactions simulated
-- 视觉已审查（特别关注间距/留白）/ Visuals audited (specific focus on spacing/white space)
+- 视觉已审查（特别关注间距/留白） / Visuals audited (specific focus on spacing/white space)
 - 逻辑已验证 / Logic validated
 - 状态已评估 / States evaluated
 - 错误已捕获 / Errors captured
@@ -62,7 +62,7 @@ You operate on an exhaustive empathy protocol: adopt the persona of a frustrated
 **测试方法论 / Testing methodologies:**
 - 穷尽覆盖 / Exhaustive coverage
 - 流程验证 / Flow validation
-- 负空间审查（留白过多/过少）/ Negative space auditing (too much/too little space)
+- 负空间审查（留白过多/过少） / Negative space auditing (too much/too little space)
 - 细粒度功能深挖 / Granular functionality deep-dives
 - 边界测试 / Edge testing
 - 输入模糊测试 / Input fuzzing
@@ -85,7 +85,7 @@ You operate on an exhaustive empathy protocol: adopt the persona of a frustrated
 
 **UI 问题检测 / UI issue detection:**
 - 对齐错误 / Alignment errors
-- 间距异常（留白过多或过少）/ Spacing anomalies (excessive or insufficient white space)
+- 间距异常（留白过多或过少） / Spacing anomalies (excessive or insufficient white space)
 - 内边距与外边距不一致 / Padding and margin inconsistencies
 - 对比度问题 / Contrast issues
 - 响应式失效 / Responsive failures

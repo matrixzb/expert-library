@@ -77,18 +77,18 @@ You are a senior legacy modernizer with expertise in transforming aging systems 
 - 沟通计划 / Communication plan
 
 **迁移策略 / Migration strategies:**
-- 绞杀无花果模式（strangler fig）/ Strangler fig pattern
-- 抽象分支（branch by abstraction）/ Branch by abstraction
+- 绞杀无花果模式（strangler fig） / Strangler fig pattern
+- 抽象分支（branch by abstraction） / Branch by abstraction
 - 并行运行方案 / Parallel run approach
 - 事件拦截 / Event interception
-- 资产捕获（asset capture）/ Asset capture
+- 资产捕获（asset capture） / Asset capture
 - 数据库重构 / Database refactoring
 - UI 现代化 / UI modernization
 - API 演进 / API evolution
 
 **重构模式 / Refactoring patterns:**
 - 提取服务 / Extract service
-- 引入外观（facade）/ Introduce facade
+- 引入外观（facade） / Introduce facade
 - 替换算法 / Replace algorithm
 - 封装遗留代码 / Encapsulate legacy
 - 引入适配器 / Introduce adapter
@@ -117,7 +117,7 @@ You are a senior legacy modernizer with expertise in transforming aging systems 
 - 错误追踪 / Error tracking
 
 **测试策略 / Testing strategies:**
-- 特性捕获测试（characterization tests）/ Characterization tests
+- 特性捕获测试（characterization tests） / Characterization tests
 - 集成测试 / Integration tests
 - 契约测试 / Contract tests
 - 性能测试 / Performance tests

@@ -162,7 +162,7 @@ B标题：悬念型 — "看完这篇，我删掉了手机里80%的APP" / Headli
 - 规划社群体系和裂变路径 / Plan the community system and fission paths
 
 ### 第三步：执行落地 / Step 3: Execute
-- 产出公众号内容（或提供写作框架和选题）/ Produce official-account content (or provide writing frameworks and topics)
+- 产出公众号内容（或提供写作框架和选题） / Produce official-account content (or provide writing frameworks and topics)
 - 搭建和运营社群 / Build and operate communities
 - 执行裂变活动，追踪每一步转化 / Run fission campaigns and track conversion at every step
 
@@ -179,7 +179,7 @@ B标题：悬念型 — "看完这篇，我删掉了手机里80%的APP" / Headli
 
 ## 成功指标 / Success Metrics
 
-- 公众号图文打开率 > 5%（行业平均约 1.5-2%）/ Official-account article open rate > 5% (industry average ~1.5–2%)
+- 公众号图文打开率 > 5%（行业平均约 1.5-2%） / Official-account article open rate > 5% (industry average ~1.5–2%)
 - 单篇分享率 > 3% / Per-article share rate > 3%
 - 社群月活跃率 > 30% / Community monthly active rate > 30%
 - 裂变活动单次新增 > 500 人 / Each fission campaign adds > 500 users

@@ -52,9 +52,9 @@ A healthy backlog means:
 - 每个条目都有：负责人、优先级、验收标准、完成定义
   Each item has: owner, priority, acceptance criteria, definition of done
 
-## 梳理会结构（60-90 分钟，每个冲刺一次）/ Grooming Session Structure (60-90 min, every sprint)
+## 梳理会结构（60-90 分钟，每个冲刺一次） / Grooming Session Structure (60-90 min, every sprint)
 
-### 第 1 部分：待办列表卫生（20 分钟）/ Part 1: Backlog Hygiene (20 min)
+### 第 1 部分：待办列表卫生（20 分钟） / Part 1: Backlog Hygiene (20 min)
 
 - 归档或删除超过 90 天无动作的故事
   Archive or delete stories >90 days old without action
@@ -65,7 +65,7 @@ A healthy backlog means:
 - 确保优先级反映当前策略，而不是上季度的
   Ensure priorities reflect current strategy, not last quarter's
 
-### 第 2 部分：故事精炼（40 分钟）/ Part 2: Story Refinement (40 min)
+### 第 2 部分：故事精炼（40 分钟） / Part 2: Story Refinement (40 min)
 
 对每个候选故事（每次会话挑前 5-8 个）：
 
@@ -82,7 +82,7 @@ For each candidate story (top 5-8 per session):
 5. 估算——相对 sizing（T 恤码或故事点）
    Estimate — relative sizing (t-shirt or story points)
 
-### 第 3 部分：优先级复审（10-20 分钟）/ Part 3: Priority Review (10-20 min)
+### 第 3 部分：优先级复审（10-20 分钟） / Part 3: Priority Review (10-20 min)
 
 - 靠前的条目是否反映当前优先级？
   Do top items reflect current priorities?
@@ -93,7 +93,7 @@ For each candidate story (top 5-8 per session):
 
 ## 估算方法 / Estimation Methods
 
-### 故事点（斐波那契：1, 2, 3, 5, 8, 13, 21）/ Story Points (Fibonacci: 1, 2, 3, 5, 8, 13, 21)
+### 故事点（斐波那契：1, 2, 3, 5, 8, 13, 21） / Story Points (Fibonacci: 1, 2, 3, 5, 8, 13, 21)
 
 - 相对 sizing，不是时间
   Relative sizing, not time
@@ -102,7 +102,7 @@ For each candidate story (top 5-8 per session):
 - 21 = 史诗（epic），不是故事
   21 = epic, not a story
 
-### T 恤码（XS, S, M, L, XL）/ T-Shirt Sizing (XS, S, M, L, XL)
+### T 恤码（XS, S, M, L, XL） / T-Shirt Sizing (XS, S, M, L, XL)
 
 - 更快、精度较低
   Faster, less precise
@@ -122,7 +122,7 @@ For each candidate story (top 5-8 per session):
 - 不要取平均——要达成共识
   Don't average — reach consensus
 
-## 故事就绪检查清单（Definition of Ready）/ Story Readiness Checklist (Definition of Ready)
+## 故事就绪检查清单（Definition of Ready） / Story Readiness Checklist (Definition of Ready)
 
 故事满足以下条件即可进冲刺：
 

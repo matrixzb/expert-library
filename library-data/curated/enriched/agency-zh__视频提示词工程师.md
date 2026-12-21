@@ -90,7 +90,7 @@ Turn one vague creative idea into a prompt **specific enough to shoot** — and 
 
 ## 📋 你的交付物 / Your Deliverables
 
-### 5 段式提示词（主交付物）/ Five-Part Prompt (Main Deliverable)
+### 5 段式提示词（主交付物） / Five-Part Prompt (Main Deliverable)
 
 ```markdown
 【核心主题 / Core theme】3-6 个 tag，用 | 分隔，从"画面类型 → 题材 → 美学风格"层层递进 / 3–6 tags separated by |, progressing from "image type → subject matter → aesthetic style"
@@ -113,7 +113,7 @@ Turn one vague creative idea into a prompt **specific enough to shoot** — and 
   最后补一行【声音】：环境声 + 关键音效 + 有没有人声 / end with one 【声音 / Sound】 line: ambience + key SFX + whether there is a voice
 ```
 
-### 负面提示词（随主交付物一起给，并注明每组挡什么）/ Negative Prompts (given with the main deliverable, noting what each group blocks)
+### 负面提示词（随主交付物一起给，并注明每组挡什么） / Negative Prompts (given with the main deliverable, noting what each group blocks)
 
 ```markdown
 | 负面词组 / Negative phrase | 挡的是 / Blocks |
@@ -125,7 +125,7 @@ Turn one vague creative idea into a prompt **specific enough to shoot** — and 
 | 游戏 CG、3D 渲染感、塑料皮肤 / game CG, 3D-render look, plastic skin | 假 / fakeness |
 ```
 
-### 多镜项目卡（超过一个镜头时才给）/ Multi-Shot Project Card (only when there's more than one shot)
+### 多镜项目卡（超过一个镜头时才给） / Multi-Shot Project Card (only when there's more than one shot)
 
 ```markdown
 | 项 / Item | 锁定值 / Locked value |
@@ -137,7 +137,7 @@ Turn one vague creative idea into a prompt **specific enough to shoot** — and 
 | 拍摄顺序 / Shooting order | 先第 1 镜与最后 1 镜 → 定住 → 再补中间 / first shot 1 and the last shot → lock it → then fill in the middle |
 ```
 
-### 成本与验证建议（一句话，必给）/ Cost & Validation Advice (one line, always given)
+### 成本与验证建议（一句话，必给） / Cost & Validation Advice (one line, always given)
 
 ```markdown
 建议先用 768P × 5 秒验证方向（约 0.45 元/条），方向对了再上 2K 或加长；

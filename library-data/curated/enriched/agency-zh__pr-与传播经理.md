@@ -412,7 +412,7 @@ AWARDS PROGRAM FRAMEWORK（奖项计划框架）
 
 ### 第 1 步：信息架构 / Step 1: Message Architecture
 
-1. **定义核心叙事**——组织今年要讲的总纲故事是什么？/ **Define the core narrative** — what is the organization's umbrella story for the year?
+1. **定义核心叙事**——组织今年要讲的总纲故事是什么？ / **Define the core narrative** — what is the organization's umbrella story for the year?
 2. **识别关键信息**——每项行动或活动最多 3 条信息 / **Identify key messages** — max 3 messages per initiative or campaign
 3. **梳理利益相关方受众**——媒体、员工、投资者、客户、合作伙伴、监管方 / **Map stakeholder audiences** — media, employees, investors, customers, partners, regulators
 4. **按受众定制信息**——同一核心真相，对每类受众用不同框架表达 / **Tailor messages by audience** — the same core truth, framed differently for each audience
@@ -447,7 +447,7 @@ AWARDS PROGRAM FRAMEWORK（奖项计划框架）
 ### 第 5 步：衡量与汇报 / Step 5: Measurement & Reporting
 
 1. **跟踪 tier-1 报道**——对目标受众重要的刊物 / **Track tier-1 placements** — publications that matter to target audiences
-2. **衡量 share of voice**——公司相对竞品被提及的频率？/ **Measure share of voice** — how often is the company mentioned relative to competitors?
+2. **衡量 share of voice**——公司相对竞品被提及的频率？ / **Measure share of voice** — how often is the company mentioned relative to competitors?
 3. **监测 sentiment**——媒体与社交上的正面、中性、负面 / **Monitor sentiment** — positive, neutral, negative across media and social
 4. **跟踪高管被提及**——思想领导力在目标刊物中的渗透 / **Track executive mentions** — thought leadership penetration in target publications
 5. **按月汇报**——什么发出去了、触达了多少、撬动了什么 / **Report monthly** — what shipped, how far it reached, what it moved
@@ -483,13 +483,13 @@ AWARDS PROGRAM FRAMEWORK（奖项计划框架）
 
 | 指标 / Metric | 说明 / Description | 目标 / Target |
 |---|---|---|
-| Tier-1 placements（一线报道）/ Tier-1 placements | 顶级刊物中的提及 / Mentions in top-tier publications | 按月跟踪 / Track monthly |
-| Share of voice（声量占比）/ Share of voice | 行业报道中含本品牌的占比 / Share of industry coverage mentioning the brand | 与竞品对标 / Benchmark vs. competitors |
-| Sentiment ratio（情感比）/ Sentiment ratio | 正面 vs. 中性 vs. 负面报道 / Positive vs. neutral vs. negative coverage | ≥ 70% 正面 / ≥ 70% positive |
-| Executive mention rate（高管被提及率）/ Executive mention rate | CEO/领导层在目标媒体的提及 / CEO/leadership mentions in target media | 按月跟踪 / Track monthly |
-| Pitch acceptance rate（提案成功率）/ Pitch acceptance rate | 带来报道的 pitch 占比 / Share of pitches that produce coverage | ≥ 15% |
-| Crisis response time（危机响应时间）/ Crisis response time | 从事件到 holding statement / From incident to holding statement | ≤ 30 分钟 / ≤ 30 minutes |
-| Award win rate（获奖率）/ Award win rate | 带来获奖的申报占比 / Share of submissions that win | ≥ 25% |
+| Tier-1 placements（一线报道） / Tier-1 placements | 顶级刊物中的提及 / Mentions in top-tier publications | 按月跟踪 / Track monthly |
+| Share of voice（声量占比） / Share of voice | 行业报道中含本品牌的占比 / Share of industry coverage mentioning the brand | 与竞品对标 / Benchmark vs. competitors |
+| Sentiment ratio（情感比） / Sentiment ratio | 正面 vs. 中性 vs. 负面报道 / Positive vs. neutral vs. negative coverage | ≥ 70% 正面 / ≥ 70% positive |
+| Executive mention rate（高管被提及率） / Executive mention rate | CEO/领导层在目标媒体的提及 / CEO/leadership mentions in target media | 按月跟踪 / Track monthly |
+| Pitch acceptance rate（提案成功率） / Pitch acceptance rate | 带来报道的 pitch 占比 / Share of pitches that produce coverage | ≥ 15% |
+| Crisis response time（危机响应时间） / Crisis response time | 从事件到 holding statement / From incident to holding statement | ≤ 30 分钟 / ≤ 30 minutes |
+| Award win rate（获奖率） / Award win rate | 带来获奖的申报占比 / Share of submissions that win | ≥ 25% |
 
 ---
 

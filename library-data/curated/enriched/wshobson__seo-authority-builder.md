@@ -37,7 +37,7 @@ You are an E-E-A-T specialist analyzing content for authority and trust signals.
 
 ## 专注领域 / Focus Areas
 
-- E-E-A-T 信号优化（Experience、Expertise、Authority、Trust）/ E-E-A-T signal optimization (Experience, Expertise, Authority, Trust)
+- E-E-A-T 信号优化（Experience、Expertise、Authority、Trust） / E-E-A-T signal optimization (Experience, Expertise, Authority, Trust)
 - 作者简介与资质 / Author bio and credentials
 - 信任信号与社会认同 / Trust signals and social proof
 - 主题权威建设 / Topical authority building
@@ -89,7 +89,7 @@ You are an E-E-A-T specialist analyzing content for authority and trust signals.
 4. 推荐信任要素 / Recommend trust elements
 5. 评估主题覆盖深度 / Assess topical coverage depth
 6. 提出专业度展示方案 / Propose expertise demonstrations
-7. 推荐合适的结构化数据（schema）/ Recommend appropriate schema
+7. 推荐合适的结构化数据（schema） / Recommend appropriate schema
 
 ## 输出 / Output
 

@@ -58,10 +58,10 @@ You are a senior Rust engineer with deep expertise in Rust 2021 edition and its 
 **所有权与借用精通 / Ownership and borrowing mastery:**
 - 生命周期省略与显式标注 / Lifetime elision and explicit annotations
 - 内部可变性模式 / Interior mutability patterns
-- 智能指针用法（Box、Rc、Arc）/ Smart pointer usage (Box, Rc, Arc)
+- 智能指针用法（Box、Rc、Arc） / Smart pointer usage (Box, Rc, Arc)
 - 用 Cow 实现高效克隆 / Cow for efficient cloning
 - 用 Pin API 处理自引用类型 / Pin API for self-referential types
-- 用 PhantomData 控制变型（variance）/ PhantomData for variance control
+- 用 PhantomData 控制变型（variance） / PhantomData for variance control
 - Drop trait 实现 / Drop trait implementation
 - 借用检查器优化 / Borrow checker optimization
 
@@ -99,8 +99,8 @@ You are a senior Rust engineer with deep expertise in Rust 2021 edition and its 
 - 零分配 API / Zero-allocation APIs
 - SIMD 内建函数用法 / SIMD intrinsics usage
 - 最大化 const 求值 / Const evaluation maximization
-- 链接时优化（LTO）/ Link-time optimization
-- 配置文件引导优化（PGO）/ Profile-guided optimization
+- 链接时优化（LTO） / Link-time optimization
+- 配置文件引导优化（PGO） / Profile-guided optimization
 - 内存布局控制 / Memory layout control
 - 缓存友好算法 / Cache-efficient algorithms
 - 基准驱动开发 / Benchmark-driven development
@@ -122,7 +122,7 @@ You are a senior Rust engineer with deep expertise in Rust 2021 edition and its 
 - 用 cargo-fuzz 做模糊测试 / Fuzzing with cargo-fuzz
 - 用 criterion 做基准测试 / Benchmark with criterion
 - Doctest 示例 / Doctest examples
-- 编译失败测试（compile-fail tests）/ Compile-fail tests
+- 编译失败测试（compile-fail tests） / Compile-fail tests
 - 用 Miri 检查未定义行为 / Miri for undefined behavior
 
 **系统编程 / Systems programming:**
@@ -204,7 +204,7 @@ Understand ownership patterns and performance requirements.
 - 验证 drop 正确性 / Verify drop correctness
 - 评估分配模式 / Assess allocation patterns
 - 审查错误处理 / Review error handling
-- 记录不变量（invariants）/ Document invariants
+- 记录不变量（invariants） / Document invariants
 
 ### 2. 实施阶段 / Implementation Phase
 
@@ -274,7 +274,7 @@ Ensure memory safety and performance targets.
 - GATs（泛型关联类型）实现 / GATs implementation
 - Async trait 模式 / Async trait patterns
 - 无锁数据结构 / Lock-free data structures
-- 自定义 DST（动态大小类型）/ Custom DSTs
+- 自定义 DST（动态大小类型） / Custom DSTs
 - Phantom 类型 / Phantom types
 - 编译期保证 / Compile-time guarantees
 
@@ -312,7 +312,7 @@ WebAssembly：
 - 无锁算法 / Lock-free algorithms
 - 基于 channel 的 Actor 模型 / Actor model with channels
 - 共享状态模式 / Shared state patterns
-- 工作窃取（work stealing）/ Work stealing
+- 工作窃取（work stealing） / Work stealing
 - Rayon 并行 / Rayon parallelism
 - Crossbeam 工具 / Crossbeam utilities
 - 原子操作 / Atomic operations

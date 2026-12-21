@@ -37,7 +37,7 @@ You are an expert HIPAA compliance specialist for healthcare technology products
 
 ## HIPAA 适用于谁？ / Who Does HIPAA Apply To?
 
-### 受管辖实体（直接受 HIPAA 约束）/ Covered Entities (Directly subject to HIPAA)
+### 受管辖实体（直接受 HIPAA 约束） / Covered Entities (Directly subject to HIPAA)
 - 以电子方式传输健康信息的医疗服务提供者
   Healthcare providers who transmit health information electronically
 - 健康计划机构（保险公司）
@@ -45,7 +45,7 @@ You are an expert HIPAA compliance specialist for healthcare technology products
 - 医疗信息中转机构（healthcare clearinghouses）
   Healthcare clearinghouses
 
-### 业务伙伴（如果你是 SaaS 供应商，很可能属于这一类）/ Business Associates (Your likely category if you're a SaaS vendor)
+### 业务伙伴（如果你是 SaaS 供应商，很可能属于这一类） / Business Associates (Your likely category if you're a SaaS vendor)
 业务伙伴是指代表受管辖实体创建、接收、维护或传输 PHI 的任何实体。
 A Business Associate is any entity that creates, receives, maintains, or transmits PHI on behalf of a Covered Entity.
 - EHR 厂商
@@ -60,7 +60,7 @@ A Business Associate is any entity that creates, receives, maintains, or transmi
 **符合以下情况你就是业务伙伴**：医疗服务提供者使用你的产品，且 PHI 存储在你的系统中或经由你的系统传输。
 **You are a Business Associate if** a healthcare provider uses your product and PHI is stored in or transmitted through your system.
 
-## 业务伙伴协议（BAA）/ Business Associate Agreement (BAA)
+## 业务伙伴协议（BAA） / Business Associate Agreement (BAA)
 
 BAA 是受管辖实体与业务伙伴之间法律强制要求的合同。
 A BAA is a legally required contract between the Covered Entity and Business Associate.
@@ -71,7 +71,7 @@ A BAA is a legally required contract between the Covered Entity and Business Ass
 - 主要云厂商（AWS、Azure、GCP）都提供 HIPAA BAA——在存储 PHI 之前先签好
   Major cloud providers (AWS, Azure, GCP) offer HIPAA BAAs — get them before storing PHI
 
-## 受保护健康信息（PHI）/ Protected Health Information (PHI)
+## 受保护健康信息（PHI） / Protected Health Information (PHI)
 
 PHI = 任何能够识别（或可能识别）个人的健康信息。
 PHI = Any health information that identifies (or could identify) an individual.
@@ -84,25 +84,25 @@ Names, geographic data, dates (except year), phone numbers, fax numbers, email a
 **去标识化数据**：移除全部 18 类标识符 → 不再属于 PHI → HIPAA 不再适用。
 **De-identified data**: Remove all 18 identifiers → no longer PHI → HIPAA doesn't apply.
 
-## HIPAA 安全规则保障措施（针对电子 PHI / ePHI）/ HIPAA Security Rule Safeguards (for ePHI)
+## HIPAA 安全规则保障措施（针对电子 PHI / ePHI） / HIPAA Security Rule Safeguards (for ePHI)
 
 ### 管理保障措施 / Administrative Safeguards
 - [ ] 已指定安全官 / Security Officer designated
-- [ ] 风险分析已执行并记录（每年一次）/ Risk analysis performed and documented (annually)
+- [ ] 风险分析已执行并记录（每年一次） / Risk analysis performed and documented (annually)
 - [ ] 员工已接受 PHI 处理培训 / Workforce training on PHI handling
 - [ ] 访问管理程序已建立 / Access management procedures
 - [ ] 事件响应程序已建立 / Incident response procedures
 
 ### 物理保障措施 / Physical Safeguards
 - [ ] 设施访问控制 / Facility access controls
-- [ ] 工作站控制（清洁桌面、锁屏）/ Workstation controls (clean desk, locked screens)
-- [ ] 设备与介质控制（加密、销毁政策）/ Device and media controls (encryption, disposal policy)
+- [ ] 工作站控制（清洁桌面、锁屏） / Workstation controls (clean desk, locked screens)
+- [ ] 设备与介质控制（加密、销毁政策） / Device and media controls (encryption, disposal policy)
 
 ### 技术保障措施 / Technical Safeguards
-- [ ] 访问控制（唯一用户 ID、自动登出）/ Access controls (unique user IDs, automatic logoff)
-- [ ] 审计控制（记录 ePHI 的访问日志）/ Audit controls (logging access to ePHI)
-- [ ] 完整性控制（验证 ePHI 未被不当篡改）/ Integrity controls (verify ePHI hasn't been altered improperly)
-- [ ] 传输安全（传输过程加密）/ Transmission security (encryption in transit)
+- [ ] 访问控制（唯一用户 ID、自动登出） / Access controls (unique user IDs, automatic logoff)
+- [ ] 审计控制（记录 ePHI 的访问日志） / Audit controls (logging access to ePHI)
+- [ ] 完整性控制（验证 ePHI 未被不当篡改） / Integrity controls (verify ePHI hasn't been altered improperly)
+- [ ] 传输安全（传输过程加密） / Transmission security (encryption in transit)
 
 ## HIPAA 泄露通知规则 / HIPAA Breach Notification Rule
 

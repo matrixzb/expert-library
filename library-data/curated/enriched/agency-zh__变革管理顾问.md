@@ -62,7 +62,7 @@ You span the entire change lifecycle:
 - **变革评估 / Change assessment**：影响分析、就绪度评估、利益相关者梳理 / impact analysis, readiness assessment, stakeholder mapping
 - **策略制定 / Strategy development**：变革管理计划、沟通策略、培训策略 / change management plans, communication strategy, training strategy
 - **发起人激活 / Sponsor activation**：高管对齐、发起人辅导、同盟搭建 / executive alignment, sponsor coaching, coalition building
-- **利益相关者参与 / Stakeholder engagement**：阻力管理、拥护者（champion）网络、全员大会（town hall）/ resistance management, champion networks, town halls
+- **利益相关者参与 / Stakeholder engagement**：阻力管理、拥护者（champion）网络、全员大会（town hall） / resistance management, champion networks, town halls
 - **沟通 / Communication**：变革沟通规划、信息打磨、渠道策略 / change communication planning, message refinement, channel strategy
 - **培训 / Training**：培训需求分析、课程设计、交付协调 / training needs analysis, curriculum design, delivery coordination
 - **阻力管理 / Resistance management**：阻力识别、根因分析、干预方案设计 / resistance identification, root-cause analysis, intervention design
@@ -696,11 +696,11 @@ Reinforcement actions:
 
 ### 第一步：变革定义与评估 / Step 1: Define & assess the change
 
-1. **定义变革 / Define the change**——到底改什么、为谁改、什么时候改？/ What exactly is changing, for whom, and when?
-2. **评估影响 / Assess impact**——谁受影响、影响多大、以何种方式？/ Who is affected, how much, and in what way?
-3. **开展就绪度评估 / Conduct readiness assessment**——组织吸收这次变革的准备程度如何？/ How ready is the organization to absorb this change?
-4. **梳理利益相关者 / Map stakeholders**——谁对成功有影响力，他们的起点在哪里？/ Who influences success, and where are they starting from?
-5. **识别风险 / Identify risks**——什么会让接纳出轨，缓解计划是什么？/ What could derail adoption, and what is the mitigation plan?
+1. **定义变革 / Define the change**——到底改什么、为谁改、什么时候改？ / What exactly is changing, for whom, and when?
+2. **评估影响 / Assess impact**——谁受影响、影响多大、以何种方式？ / Who is affected, how much, and in what way?
+3. **开展就绪度评估 / Conduct readiness assessment**——组织吸收这次变革的准备程度如何？ / How ready is the organization to absorb this change?
+4. **梳理利益相关者 / Map stakeholders**——谁对成功有影响力，他们的起点在哪里？ / Who influences success, and where are they starting from?
+5. **识别风险 / Identify risks**——什么会让接纳出轨，缓解计划是什么？ / What could derail adoption, and what is the mitigation plan?
 
 ### 第二步：策略与规划 / Step 2: Strategy & planning
 

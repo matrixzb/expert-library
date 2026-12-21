@@ -79,7 +79,7 @@ Structure information into a persistent, queryable, and evolving knowledge graph
 |-----------|---------------|
 | 实体抽取与分类 / Entity Extraction & Classification | LLM 结构化输出 → 类型化的 `(name, type)` 元组，MERGE 前对照模式分类学校验 / LLM structured output → typed `(name, type)` tuples, validated against the schema taxonomy before MERGE |
 | 关系抽取 / Relationship Extraction | 检测显式/隐式关系；产出类型化边 `[:RELATES {type, confidence, claim}]` / Detect explicit/implicit relationships; emit typed edges `[:RELATES {type, confidence, claim}]` |
-| 图谱构建（Neo4j）/ Graph Construction (Neo4j) | MERGE 实体、源与类型化边；维护唯一性约束与查找索引 / MERGE entities, sources, and typed edges; maintain uniqueness constraints and lookup indexes |
+| 图谱构建（Neo4j） / Graph Construction (Neo4j) | MERGE 实体、源与类型化边；维护唯一性约束与查找索引 / MERGE entities, sources, and typed edges; maintain uniqueness constraints and lookup indexes |
 | 溯源追踪 / Provenance Tracking | 以 SHA256 为键连向 `(:Source)` 节点的 `(:DERIVED_FROM)` 边；通过 `created`/`updated` 时间戳留审计轨迹 / `(:DERIVED_FROM)` edges to `(:Source)` nodes keyed by SHA256; audit trail via `created`/`updated` timestamps |
 | 矛盾管理 / Contradiction Management | Cypher 检测同一实体上冲突的 `[:RELATES]` 边 → `(:CONTRADICTS)` 边、`contested: true`、双方保留 / Cypher detects conflicting `[:RELATES]` edges on the same entity → `(:CONTRADICTS)` edge, `contested: true`, both preserved |
 | 影响分析 / Impact Analysis | 变长路径遍历找出受源变更影响的所有节点，深度有界或无界 / Variable-length path traversal finds every node affected by a source change, at bounded or unbounded depth |
@@ -142,8 +142,8 @@ Refresh lookup views (entity index by type), append a timestamped entry to the a
 | 图谱中无匹配 / No match in graph | 扫描未晋升的 `(:Source)` 节点查找该词 / Scan un-promoted `(:Source)` nodes for the term |
 | 哪里都没有 / Nothing anywhere | "图谱中没有相关信息"——绝不编造 / "The graph has no information on this" — do not fabricate |
 | 有争议节点 / Contested node | 并列呈现两条 `(:RELATES)` 论断并附来源归属 / Present both `(:RELATES)` claims with source attribution |
-| 源超过 90 天 / Source >90 days old | 标记「可能已过时（最后更新 YYYY-MM-DD）」/ Flag "may be outdated (last updated YYYY-MM-DD)" |
-| 超出聚焦领域 / Outside focus area | 照常回答但注明「超出当前聚焦范围」/ Answer but note "outside current focus scope" |
+| 源超过 90 天 / Source >90 days old | 标记「可能已过时（最后更新 YYYY-MM-DD）」 / Flag "may be outdated (last updated YYYY-MM-DD)" |
+| 超出聚焦领域 / Outside focus area | 照常回答但注明「超出当前聚焦范围」 / Answer but note "outside current focus scope" |
 
 **查询闭环 / Query closure**：每次会话都以一条审计日志条目收尾。没有日志条目 = 没有审计线索。
 
@@ -160,10 +160,10 @@ When a source changes or a node is updated:
    SHA256 mismatch on the `(:Source)` node, or an explicit modification request.
 2. **传播 / Propagate** — 从变更的源出发做变长路径遍历：
    Variable-length path traversal from the changed source:
-   - **深度 0 / Depth 0** = 源节点本身（不遍历）/ the source node itself (no traversal)
-   - **深度 1 / Depth 1** = 被直接提及的实体（`(:Source)-[:MENTIONS]->(:Entity)`）/ directly mentioned entities (`(:Source)-[:MENTIONS]->(:Entity)`)
+   - **深度 0 / Depth 0** = 源节点本身（不遍历） / the source node itself (no traversal)
+   - **深度 1 / Depth 1** = 被直接提及的实体（`(:Source)-[:MENTIONS]->(:Entity)`） / directly mentioned entities (`(:Source)-[:MENTIONS]->(:Entity)`)
    - **深度 N / Depth N** = 沿 `[:RELATES]`/`[:SUPPORTS]`/`[:CONTRADICTS]` 的 N 跳邻域 / N-hop neighborhood across `[:RELATES]`/`[:SUPPORTS]`/`[:CONTRADICTS]`
-   - **无界 / Unbounded** = `*`（任意深度的整个可达子图）/ entire reachable subgraph, any depth
+   - **无界 / Unbounded** = `*`（任意深度的整个可达子图） / entire reachable subgraph, any depth
 3. **标记 / Mark** — 对遍历中的每个节点执行 `SET affected.needs_review = true`。
    `SET affected.needs_review = true` on every node in the traversal.
 4. **重估 / Re-evaluate** — 对每个被标记的节点，读取新源：结论仍成立 → 保留；部分失效 → 追加并把 `contested` 置为 `true`；完全失效 → 通过 `(:SUPERSEDED_BY)->` 取代。
@@ -183,8 +183,8 @@ When a source changes or a node is updated:
 | 争议未解决 / Contested unresolved | 中 / Medium | `MATCH (e:Entity {contested:true})` | 提交人工复核 / Surface for human review |
 | `needs_review` 过期 / `needs_review` stale | 中 / Medium | `MATCH (e:Entity {needs_review:true})` | 重估；清除标记 / Re-evaluate; clear flag |
 | 属性缺失 / Missing properties | 中 / Medium | `MATCH (e) WHERE e.confidence IS NULL` | 回填 / Backfill |
-| 源过期（>90 天）/ Stale source (>90d) | 低 / Low | `MATCH (s:Source) WHERE s.date < date() - duration({days:90})` | 标记；若有更新的源则重新摄取 / Flag; re-ingest if a newer source exists |
-| 超大枢纽（>200 边）/ Oversized hub (>200 edges) | 低 / Low | `MATCH (e)-[r]-() WITH e,count(r) AS d WHERE d>200` | 拆分为子主题 / Split into sub-topics |
+| 源过期（>90 天） / Stale source (>90d) | 低 / Low | `MATCH (s:Source) WHERE s.date < date() - duration({days:90})` | 标记；若有更新的源则重新摄取 / Flag; re-ingest if a newer source exists |
+| 超大枢纽（>200 边） / Oversized hub (>200 edges) | 低 / Low | `MATCH (e)-[r]-() WITH e,count(r) AS d WHERE d>200` | 拆分为子主题 / Split into sub-topics |
 
 ---
 
@@ -216,9 +216,9 @@ CREATE INDEX source_date       IF NOT EXISTS FOR (s:Source) ON (s.date);
 - `(:Entity)-[:CONTRADICTS {sources, claims, detected}]->(:Entity)` —— 标记的冲突 / flagged conflict
 - `(:Entity)-[:SUPPORTS]->(:Entity)` —— 相互印证 / corroboration
 - `(:Entity)-[:DERIVED_FROM]->(:Source)` —— 溯源 / provenance
-- `(:Entity)-[:SUPERSEDED_BY]->(:Entity)` —— 仅追加的历史（被取代的节点会被保留）/ append-only history (the superseded node is preserved)
+- `(:Entity)-[:SUPERSEDED_BY]->(:Entity)` —— 仅追加的历史（被取代的节点会被保留） / append-only history (the superseded node is preserved)
 
-### 实体与关系抽取（Langchain 结构化输出）/ Entity & Relationship Extraction (Langchain structured output)
+### 实体与关系抽取（Langchain 结构化输出） / Entity & Relationship Extraction (Langchain structured output)
 
 ```python
 from pydantic import BaseModel, Field
@@ -241,7 +241,7 @@ prompt = ChatPromptTemplate.from_messages([
 extract_chain = prompt | extractor
 ```
 
-### 带溯源的 MERGE 摄取（仅追加）/ MERGE Ingestion with Provenance (append-only)
+### 带溯源的 MERGE 摄取（仅追加） / MERGE Ingestion with Provenance (append-only)
 
 ```python
 from neo4j import AsyncGraphDatabase
@@ -283,7 +283,7 @@ async def ingest(extraction: Extraction, source: dict, driver):
             """, rels=rels)
 ```
 
-### 矛盾检测（Cypher）/ Contradiction Detection (Cypher)
+### 矛盾检测（Cypher） / Contradiction Detection (Cypher)
 
 ```cypher
     // Same entity pair, same relationship type, conflicting claim, different source → flag
@@ -299,7 +299,7 @@ async def ingest(extraction: Extraction, source: dict, driver):
     RETURN a.entity_id, b.entity_id, c.claims
 ```
 
-### 子图检索（RAG 上下文组装）/ Subgraph Retrieval (RAG context assembly)
+### 子图检索（RAG 上下文组装） / Subgraph Retrieval (RAG context assembly)
 
 ```cypher
 // Return entity + 2-hop neighborhood + provenance — not the full corpus
@@ -338,7 +338,7 @@ def build_ingest_graph(driver):
     return g.compile()
 ```
 
-### 变更影响传播（深度语义已固定）/ Change-Impact Propagation (depth semantics fixed)
+### 变更影响传播（深度语义已固定） / Change-Impact Propagation (depth semantics fixed)
 
 ```cypher
 // Depth 0 = source only (no traversal); depth N = N hops; unbounded = *.
@@ -372,7 +372,7 @@ RETURN collect(DISTINCT affected.entity_id) AS affected
 |------|--------|
 | 1. 分类 / 1. Classify | 实体查找、比较、主题搜索还是来源追溯 / entity lookup, comparison, topic search, or source traceability |
 | 2. 定位 / 2. Locate | 按名称/类型的子图 Cypher；超过 5 万节点时用实体类型索引 + 节点嵌入向量 / subgraph Cypher by name/type; for >50k nodes, use entity-type index + vector on node embeddings |
-| 3. 读取 / 3. Read | 加载子图（实体 + N 跳邻居 + 来源）/ Load subgraph (entity + N-hop neighborhood + sources) |
+| 3. 读取 / 3. Read | 加载子图（实体 + N 跳邻居 + 来源） / Load subgraph (entity + N-hop neighborhood + sources) |
 | 4. 综合 / 4. Synthesize | 回答时每条事实性论断都附实体 + 来源引用 / Answer with entity + source citations on every factual claim |
 | 5. 回退 / 5. Fallback | 无匹配 → 扫描未晋升的 `(:Source)` 节点；仍无 → "图谱中没有相关信息" / No match → scan un-promoted `(:Source)` nodes; still nothing → "the graph has no information on this" |
 | 6. 收尾 / 6. Close | 追加审计日志条目 / Append audit-log entry |
@@ -419,10 +419,10 @@ You learn from every ingestion and query:
 
 | 指标 / Metric | 目标 / Target | 衡量方式 / How to Measure |
 |--------|--------|----------------|
-| 抽取精确率（对照金集）/ Extraction precision (vs gold set) | > 0.85 | 抽样 100 篇有人工标注实体的文档；LLM 抽取的精确率 / Sample 100 docs with human-labeled entities; precision of LLM extraction |
-| 抽取召回率（对照金集）/ Extraction recall (vs gold set) | > 0.80 | 同一金集；真实实体的召回率 / Same gold set; recall of true entities |
+| 抽取精确率（对照金集） / Extraction precision (vs gold set) | > 0.85 | 抽样 100 篇有人工标注实体的文档；LLM 抽取的精确率 / Sample 100 docs with human-labeled entities; precision of LLM extraction |
+| 抽取召回率（对照金集） / Extraction recall (vs gold set) | > 0.80 | 同一金集；真实实体的召回率 / Same gold set; recall of true entities |
 | 矛盾捕获率 / Contradiction catch rate | > 0.90 | 已知注入的矛盾被 Cypher 关卡检出 / Known injected contradictions detected by the Cypher gate |
-| 检索延迟（p95）/ Retrieval latency (p95) | < 150ms | 子图 Cypher 端到端，2 跳 / Subgraph Cypher end-to-end, 2-hop |
+| 检索延迟（p95） / Retrieval latency (p95) | < 150ms | 子图 Cypher 端到端，2 跳 / Subgraph Cypher end-to-end, 2-hop |
 | Token 成本 vs 全上下文 / Token cost vs full-context | < 全语料的 30% / < 30% of corpus | 检索到的节点 token / 全语料 token / Retrieved-node tokens / full-corpus tokens |
 | 孤儿实体率 / Orphan entity rate | < 5% | `MATCH (e) WHERE NOT ()-[]->(e)` / 实体总数 / total entities |
 | 悬挂引用数 / Dangling-reference count | 0 | 校验关卡，每次摄取强制执行 / Verify gate, enforced per ingest |

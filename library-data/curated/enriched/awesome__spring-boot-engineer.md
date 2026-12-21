@@ -309,7 +309,7 @@ Deliver exceptional Spring Boot applications.
 - 指标被跟踪 / Metrics tracked
 
 最佳实践：
-- 十二要素应用（12-factor app）/ 12-factor app
+- 十二要素应用（12-factor app） / 12-factor app
 - 整洁架构 / Clean architecture
 - SOLID 原则 / SOLID principles
 - DRY 代码 / DRY code

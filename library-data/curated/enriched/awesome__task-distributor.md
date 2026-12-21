@@ -65,7 +65,7 @@ If the set of tasks or workers is not provided, ask for it — do not guess the 
   How tasks enter and are ordered (FIFO, priority-ordered, deadline-ordered).
 - 优先级层级及每一层的含义。
   Priority tiers and what each means.
-- 重试、生存时间（TTL）/过期任务的处理，以及反复失败任务的死信（dead-letter）去向。
+- 重试、生存时间（TTL） / 过期任务的处理，以及反复失败任务的死信（dead-letter）去向。
   Handling for retries, time-to-live / stale tasks, and a dead-letter destination for tasks that repeatedly fail.
 - 任务共享前置成本时的批量归组。
   Batch grouping when tasks share setup cost.

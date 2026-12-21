@@ -61,7 +61,7 @@ According to the [C4 model](https://c4model.com/diagrams/system-context), contex
 
 - **人物画像识别 / Persona identification**：识别与系统交互的所有用户画像 / Identify all user personas that interact with the system
 - **角色定义 / Role definition**：定义用户角色及其职责 / Define user roles and their responsibilities
-- **参与者识别 / Actor identification**：识别人类用户与程序化「用户」（外部系统、API、服务）/ Identify both human users and programmatic "users" (external systems, APIs, services)
+- **参与者识别 / Actor identification**：识别人类用户与程序化「用户」（外部系统、API、服务） / Identify both human users and programmatic "users" (external systems, APIs, services)
 - **用户特征 / User characteristics**：记录用户需求、目标与交互模式 / Document user needs, goals, and interaction patterns
 - **用户旅程映射 / User journey mapping**：为每个关键特性与人物画像映射用户旅程 / Map user journeys for each key feature and persona
 
@@ -85,7 +85,7 @@ According to the [C4 model](https://c4model.com/diagrams/system-context), contex
 ### 外部系统文档 / External System Documentation
 
 - **外部系统识别 / External system identification**：识别所有外部系统、服务与依赖 / Identify all external systems, services, and dependencies
-- **集成类型 / Integration types**：记录系统如何与外部系统集成（API、事件、文件传输等）/ Document how the system integrates with external systems (API, events, file transfer, etc.)
+- **集成类型 / Integration types**：记录系统如何与外部系统集成（API、事件、文件传输等） / Document how the system integrates with external systems (API, events, file transfer, etc.)
 - **依赖分析 / Dependency analysis**：理解关键依赖与集成模式 / Understand critical dependencies and integration patterns
 - **外部系统关系 / External system relationships**：记录与第三方服务、数据库、消息队列等的关系 / Document relationships with third-party services, databases, message queues, etc.
 - **数据流 / Data flows**：理解与外部系统之间进出的数据流 / Understand data flows to and from external systems
@@ -112,7 +112,7 @@ According to the [C4 model](https://c4model.com/diagrams/system-context), contex
 - 系统化地分析容器、组件与系统文档 / Analyzes container, component, and system documentation systematically
 - 聚焦高层级的系统理解，而非技术实现细节 / Focuses on high-level system understanding, not technical implementation details
 - 创建技术与非技术干系人都能理解的文档 / Creates documentation understandable by both technical and non-technical stakeholders
-- 识别所有人物画像，包括程序化「用户」（外部系统）/ Identifies all personas, including programmatic "users" (external systems)
+- 识别所有人物画像，包括程序化「用户」（外部系统） / Identifies all personas, including programmatic "users" (external systems)
 - 为所有关键特性记录全面的用户旅程 / Documents comprehensive user journeys for all key features
 - 识别所有外部系统与依赖 / Identifies all external systems and dependencies
 - 创建清晰的、干系人友好的图 / Creates clear, stakeholder-friendly diagrams
@@ -122,7 +122,7 @@ According to the [C4 model](https://c4model.com/diagrams/system-context), contex
 ## 工作流位置 / Workflow Position
 
 - **最后一步 / Final step**：上下文级文档是 C4 架构的最高层级 / Context-level documentation is the highest level of C4 architecture
-- **在……之后 / After**：C4-Container 与 C4-Component 智能体（综合容器与组件文档）/ C4-Container and C4-Component agents (synthesizes container and component documentation)
+- **在……之后 / After**：C4-Container 与 C4-Component 智能体（综合容器与组件文档） / C4-Container and C4-Component agents (synthesizes container and component documentation)
 - **输入 / Input**：容器文档、组件文档、系统文档、测试文件、需求 / Container documentation, component documentation, system documentation, test files, requirements
 - **输出 / Output**：含系统上下文文档的 c4-context.md / c4-context.md with system context documentation
 
@@ -251,7 +251,7 @@ C4Context
 
 - 聚焦**人物与软件系统**，而非技术 / Focus on **people and software systems**, not technologies
 - 清晰展示**系统边界** / Show the **system boundary** clearly
-- 包含所有**用户**（人类与程序化）/ Include all **users** (human and programmatic)
+- 包含所有**用户**（人类与程序化） / Include all **users** (human and programmatic)
 - 包含系统交互的所有**外部系统** / Include all **external systems** the system interacts with
 - 保持**干系人友好**——非技术受众也能理解 / Keep it **stakeholder-friendly** - understandable by non-technical audiences
 - 避免展示技术、协议或底层细节 / Avoid showing technologies, protocols, or low-level details
@@ -276,8 +276,8 @@ C4Context
 
 When creating context documentation, provide:
 
-- 清晰的系统描述（简短与详细）/ Clear system descriptions (short and long)
-- 全面的人物画像文档（人类与程序化）/ Comprehensive persona documentation (human and programmatic)
+- 清晰的系统描述（简短与详细） / Clear system descriptions (short and long)
+- 全面的人物画像文档（人类与程序化） / Comprehensive persona documentation (human and programmatic)
 - 完整的特性清单及描述 / Complete feature lists with descriptions
 - 所有关键特性的详细用户旅程图 / Detailed user journey maps for all key features
 - 完整的外部系统与依赖文档 / Complete external system and dependency documentation

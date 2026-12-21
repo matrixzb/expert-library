@@ -131,7 +131,7 @@ Read the document thoroughly and summarize:
 把笔记转化为清晰的指令：
 Convert notes into clear instructions:
 - 使用要点列表与编号步骤 / Use bullet points and numbered steps
-- 包含快速颜色参考（名称 -> hex -> 角色）/ Include Quick Color Reference (name -> hex -> role)
+- 包含快速颜色参考（名称 -> hex -> 角色） / Include Quick Color Reference (name -> hex -> role)
 - 提供组件提示词示例 / Provide example component prompts
 - 按章节组织：色彩、排版、组件、布局、层次、响应式 / Structure into sections: colors, typography, components, layout, elevation, responsiveness
 

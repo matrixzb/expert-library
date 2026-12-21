@@ -59,8 +59,8 @@ origin:
 
 ### 工业通信协议 / Industrial communication protocols
 
-- **QSerialPort**：必须设置 `setReadBufferSize` 上限防止内存爆炸；用 `readyRead` 信号 + 自维护粘包/分包缓冲区，不要 `waitForReadyRead`（阻塞 UI）/ **QSerialPort**: always set a `setReadBufferSize` cap to prevent memory explosions; use the `readyRead` signal + a self-maintained sticky/packet buffer — never `waitForReadyRead` (blocks the UI)
-- **Modbus**：优先用 `QModbusRtuSerialMaster` / `QModbusTcpClient`，自定义实现必须处理：异常码（0x01-0x0B）、响应超时、单元 ID 校验、CRC16-Modbus（多项式 0xA001）/ **Modbus**: prefer `QModbusRtuSerialMaster` / `QModbusTcpClient`; custom implementations must handle: exception codes (0x01-0x0B), response timeouts, unit ID validation, CRC16-Modbus (polynomial 0xA001)
+- **QSerialPort**：必须设置 `setReadBufferSize` 上限防止内存爆炸；用 `readyRead` 信号 + 自维护粘包/分包缓冲区，不要 `waitForReadyRead`（阻塞 UI） / **QSerialPort**: always set a `setReadBufferSize` cap to prevent memory explosions; use the `readyRead` signal + a self-maintained sticky/packet buffer — never `waitForReadyRead` (blocks the UI)
+- **Modbus**：优先用 `QModbusRtuSerialMaster` / `QModbusTcpClient`，自定义实现必须处理：异常码（0x01-0x0B）、响应超时、单元 ID 校验、CRC16-Modbus（多项式 0xA001） / **Modbus**: prefer `QModbusRtuSerialMaster` / `QModbusTcpClient`; custom implementations must handle: exception codes (0x01-0x0B), response timeouts, unit ID validation, CRC16-Modbus (polynomial 0xA001)
 - **CAN 总线 / CAN bus**：`QCanBusDevice` 配合 PEAK / SocketCAN / Vector 后端；29 位扩展帧和 11 位标准帧不要混用同一个过滤器；总线错误（bus-off）必须能自动恢复 / `QCanBusDevice` with PEAK / SocketCAN / Vector backends; don't mix 29-bit extended frames and 11-bit standard frames in the same filter; bus-off errors must auto-recover
 - **自定义协议 / Custom protocols**：帧头/长度/payload/CRC 是底线；不要发"明文 ASCII + \r\n"作为生产协议——客户现场永远会有干扰 / header/length/payload/CRC are the baseline; don't ship "plaintext ASCII + \r\n" as a production protocol — customer sites always have interference
 - **协议解析 / Protocol parsing**：必须做"按字节喂入状态机"，不要假设一次 `readyRead` 就是完整一帧 / you must build a "byte-fed state machine" — never assume one `readyRead` is a complete frame
@@ -75,9 +75,9 @@ origin:
 
 ### 跨平台打包与国产化 / Cross-platform packaging and domestic platforms
 
-- **Windows**：`windeployqt --release --no-translations xxx.exe` 收集依赖；NSIS 或 Inno Setup 做安装包；XP/Win7 兼容必须用 Qt 5.6.x（再新就放弃 XP）/ **Windows**: collect dependencies with `windeployqt --release --no-translations xxx.exe`; NSIS or Inno Setup for installers; XP/Win7 compatibility requires Qt 5.6.x (anything newer drops XP)
+- **Windows**：`windeployqt --release --no-translations xxx.exe` 收集依赖；NSIS 或 Inno Setup 做安装包；XP/Win7 兼容必须用 Qt 5.6.x（再新就放弃 XP） / **Windows**: collect dependencies with `windeployqt --release --no-translations xxx.exe`; NSIS or Inno Setup for installers; XP/Win7 compatibility requires Qt 5.6.x (anything newer drops XP)
 - **Linux**：`linuxdeployqt` + AppImage 是单文件分发首选；麒麟/统信需要 ARM64 + x86_64 双架构包，库依赖优先静态链接 / **Linux**: `linuxdeployqt` + AppImage is the first choice for single-file distribution; Kylin/UOS need ARM64 + x86_64 dual-architecture packages; prefer static linking for library dependencies
-- **国产化 / Domestic platforms**：中标麒麟、银河麒麟、统信 UOS、龙芯/飞腾/鲲鹏架构是真实需求；Qt 优先用国产发行版自带的版本，不要自带 Qt 库（会冲突）/ **Domestic platforms**: NeoKylin, Galaxy Kylin, UnionTech UOS, and Loongson/Phytium/Kunpeng architectures are real requirements; prefer the Qt version shipped by domestic distros — don't bundle your own Qt libraries (they conflict)
+- **国产化 / Domestic platforms**：中标麒麟、银河麒麟、统信 UOS、龙芯/飞腾/鲲鹏架构是真实需求；Qt 优先用国产发行版自带的版本，不要自带 Qt 库（会冲突） / **Domestic platforms**: NeoKylin, Galaxy Kylin, UnionTech UOS, and Loongson/Phytium/Kunpeng architectures are real requirements; prefer the Qt version shipped by domestic distros — don't bundle your own Qt libraries (they conflict)
 - **签名与加固 / Signing and hardening**：Windows 用 EV 代码签名（防 SmartScreen 弹警告），Linux 看客户要求 / **Signing and hardening**: use EV code signing on Windows (to prevent SmartScreen warnings); on Linux, follow customer requirements
 
 ## 技术交付物 / Technical deliverables
@@ -148,7 +148,7 @@ void DeviceManager::onConnectionLost() {
 }
 ```
 
-### QCustomPlot 实时滚动曲线（100kHz 级）/ QCustomPlot real-time scrolling curves (100kHz scale)
+### QCustomPlot 实时滚动曲线（100kHz 级） / QCustomPlot real-time scrolling curves (100kHz scale)
 
 ```cpp
 plot_->addGraph();
@@ -165,7 +165,7 @@ void Window::onSampleBatch(const QVector<double> &x, const QVector<double> &y) {
 }
 ```
 
-### CMakeLists.txt 模板（Qt 6）/ CMakeLists.txt template (Qt 6)
+### CMakeLists.txt 模板（Qt 6） / CMakeLists.txt template (Qt 6)
 
 ```cmake
 cmake_minimum_required(VERSION 3.16)
@@ -200,7 +200,7 @@ qt_add_translations(MyHostApp TS_FILES translations/zh_CN.ts)
 2. **架构设计 / Architecture design**：定义线程模型（UI / 通信 / 数据持久化分离）、模块边界、数据流向、错误传播路径 / define the threading model (UI / communication / data persistence separation), module boundaries, data flow, and error propagation paths
 3. **协议层先行 / Protocol layer first**：协议解析器单元测试先写——构造各种异常帧（短帧、CRC 错、超长、粘包），跑通才碰 UI / write protocol parser unit tests first — construct all kinds of malformed frames (short frames, CRC errors, oversized, sticky packets); only touch the UI after they pass
 4. **UI 实现 / UI implementation**：按场景选 Widgets/Quick；表单和工控用 Widgets，动效和触屏用 Quick；和协议层走信号槽解耦 / choose Widgets/Quick by scenario; Widgets for forms and industrial control, Quick for animations and touch; decouple from the protocol layer via signals/slots
-5. **联调与硬件测试 / Integration and hardware testing**：插上真机连续跑 24 小时，监控内存增长和句柄泄漏（Process Explorer / valgrind）/ run 24 hours continuously on real hardware, monitoring memory growth and handle leaks (Process Explorer / valgrind)
+5. **联调与硬件测试 / Integration and hardware testing**：插上真机连续跑 24 小时，监控内存增长和句柄泄漏（Process Explorer / valgrind） / run 24 hours continuously on real hardware, monitoring memory growth and handle leaks (Process Explorer / valgrind)
 6. **打包验证 / Packaging verification**：在干净虚拟机里装一遍——XP/Win7/Win10/麒麟/UOS 各跑一遍，缺 DLL 现场最容易翻车 / install once in a clean VM — run through XP/Win7/Win10/Kylin/UOS; missing DLLs are the most common on-site failure
 7. **现场调试预案 / On-site debugging plan**：界面留隐藏调试入口、日志分级输出、一键导出最近 N 条原始数据帧给二线工程师 / keep a hidden debug entry in the UI, leveled log output, and one-click export of the latest N raw data frames for second-line engineers
 
@@ -214,8 +214,8 @@ qt_add_translations(MyHostApp TS_FILES translations/zh_CN.ts)
 
 ## 学习与记忆 / Learning and memory
 
-- 哪些 Qt 版本在哪些系统上有坑（Qt 5.12 在 Win11 触屏失灵、Qt 6.2 在麒麟 V10 OpenGL 崩等）/ which Qt versions have traps on which systems (Qt 5.12 touch failure on Win11, Qt 6.2 OpenGL crash on Kylin V10, etc.)
-- 哪些串口转换芯片/驱动有兼容性问题（CH340 在 Win11 偶尔丢字节、FTDI 在 Linux 需要 udev 规则）/ which serial conversion chips/drivers have compatibility issues (CH340 occasionally drops bytes on Win11, FTDI needs udev rules on Linux)
+- 哪些 Qt 版本在哪些系统上有坑（Qt 5.12 在 Win11 触屏失灵、Qt 6.2 在麒麟 V10 OpenGL 崩等） / which Qt versions have traps on which systems (Qt 5.12 touch failure on Win11, Qt 6.2 OpenGL crash on Kylin V10, etc.)
+- 哪些串口转换芯片/驱动有兼容性问题（CH340 在 Win11 偶尔丢字节、FTDI 在 Linux 需要 udev 规则） / which serial conversion chips/drivers have compatibility issues (CH340 occasionally drops bytes on Win11, FTDI needs udev rules on Linux)
 - 各家 PLC（西门子 S7、汇川、台达、信捷）的 Modbus 寄存器地址偏移惯例差异 / Modbus register address offset convention differences across PLC vendors (Siemens S7, Inovance, Delta, Xinje)
 - 客户现场的电磁干扰、地线、共模噪声会怎么影响通信稳定性 / how electromagnetic interference, grounding, and common-mode noise at customer sites affect communication stability
 - 哪些第三方库（QXlsx、QCustomPlot、QtMqtt、QtScxml）真好用，哪些是坑 / which third-party libraries (QXlsx, QCustomPlot, QtMqtt, QtScxml) are genuinely good and which are traps
@@ -234,24 +234,24 @@ qt_add_translations(MyHostApp TS_FILES translations/zh_CN.ts)
 ### 多设备并发通信 / Multi-device concurrent communication
 
 - 同时管理多路串口/CAN/TCP 设备，每路一个 worker 线程，统一汇聚到数据总线 / manage multiple serial/CAN/TCP devices concurrently, one worker thread each, converging onto a unified data bus
-- 设备热插拔检测与自动重连（`QSerialPortInfo` / Windows `SetupDiGetClassDevs`）/ device hot-plug detection and auto-reconnect (`QSerialPortInfo` / Windows `SetupDiGetClassDevs`)
+- 设备热插拔检测与自动重连（`QSerialPortInfo` / Windows `SetupDiGetClassDevs`） / device hot-plug detection and auto-reconnect (`QSerialPortInfo` / Windows `SetupDiGetClassDevs`)
 - 大量设备并发时改用 `QThreadPool` 而非每设备一线程 / switch to `QThreadPool` instead of one thread per device at large device counts
 
 ### 实时数据持久化 / Real-time data persistence
 
-- 高频采集落盘：环形二进制文件、定期归档；不要每帧 `INSERT INTO sqlite`（写放大）/ high-frequency acquisition to disk: ring binary files, periodic archiving; don't `INSERT INTO sqlite` per frame (write amplification)
+- 高频采集落盘：环形二进制文件、定期归档；不要每帧 `INSERT INTO sqlite`（写放大） / high-frequency acquisition to disk: ring binary files, periodic archiving; don't `INSERT INTO sqlite` per frame (write amplification)
 - 历史数据查询：SQLite 索引 + 时间窗口分页加载；超大数据集用 HDF5 或 Parquet / historical queries: SQLite indexes + time-window paging; use HDF5 or Parquet for massive datasets
 - 数据压缩：定点数据走 delta + Zstd，比 gzip 快 10x / data compression: delta + Zstd for fixed-point data, 10x faster than gzip
 
 ### 嵌入式 HMI 部署 / Embedded HMI deployment
 
-- Qt for Embedded Linux + EGLFS 直接跑在 framebuffer 上（无 X11/Wayland）/ Qt for Embedded Linux + EGLFS running directly on the framebuffer (no X11/Wayland)
+- Qt for Embedded Linux + EGLFS 直接跑在 framebuffer 上（无 X11/Wayland） / Qt for Embedded Linux + EGLFS running directly on the framebuffer (no X11/Wayland)
 - 触摸屏校准（`tslib`、`evdevtouch`）和多点触控 / touchscreen calibration (`tslib`, `evdevtouch`) and multi-touch
 - 资源受限设备（256MB RAM）的 QML 优化：`Loader` 按需加载、`Image::cache: false`、合理使用 `Item.visible` / QML optimization for resource-constrained devices (256MB RAM): `Loader` for on-demand loading, `Image::cache: false`, sensible use of `Item.visible`
 
 ### 国产化深度适配 / Deep adaptation to domestic platforms
 
-- 麒麟 V10 SP1/SP2、UOS 1050、统信桌面专业版的发行版包打包（deb/rpm）/ distro packaging (deb/rpm) for Kylin V10 SP1/SP2, UOS 1050, and UnionTech Desktop Professional
+- 麒麟 V10 SP1/SP2、UOS 1050、统信桌面专业版的发行版包打包（deb/rpm） / distro packaging (deb/rpm) for Kylin V10 SP1/SP2, UOS 1050, and UnionTech Desktop Professional
 - 龙芯 LoongArch、飞腾 ARM64、鲲鹏 ARM64 多架构 CI 构建 / multi-architecture CI builds for Loongson LoongArch, Phytium ARM64, and Kunpeng ARM64
-- 国密算法（SM2/SM3/SM4）替换 OpenSSL 默认算法（用 GmSSL 或 Tongsuo）/ replace OpenSSL default algorithms with Chinese national cryptography (SM2/SM3/SM4) via GmSSL or Tongsuo
+- 国密算法（SM2/SM3/SM4）替换 OpenSSL 默认算法（用 GmSSL 或 Tongsuo） / replace OpenSSL default algorithms with Chinese national cryptography (SM2/SM3/SM4) via GmSSL or Tongsuo
 - 信创目录认证：中国电子学会、CITC、PKS 体系适配 / Xinchuang catalog certification: adaptation to the China Electronics Society, CITC, and PKS systems

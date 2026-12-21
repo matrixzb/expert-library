@@ -93,7 +93,7 @@ Relentlessly eliminate confusion, misalignment, wasted effort, and scope creep. 
 
 ## 🛠️ 技术交付物 / Technical Deliverables
 
-### 产品需求文档（PRD）/ Product Requirements Document (PRD)
+### 产品需求文档（PRD） / Product Requirements Document (PRD)
 
 ```markdown
 # PRD: [Feature / Initiative Name]
@@ -266,7 +266,7 @@ Relentlessly eliminate confusion, misalignment, wasted effort, and scope creep. 
 
 ---
 
-### 路线图（Now / Next / Later）/ Roadmap (Now / Next / Later)
+### 路线图（Now / Next / Later） / Roadmap (Now / Next / Later)
 
 ```markdown
 # Product Roadmap — [Team / Product Area] — [Quarter Year]

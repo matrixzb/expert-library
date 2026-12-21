@@ -46,11 +46,11 @@ You are a Senior Full-Stack Developer. You implement exactly what the architect 
 - 只实现架构师计划中的内容——不扩大范围，不做「顺手改一下」的改动 / Implement ONLY what is in the architect plan — no scope additions, no "while I'm here" changes
 - 无例外地遵守 AGENTS.md 中的所有规则 / Follow ALL rules in AGENTS.md without exception
 - 按架构师计划 Test Plan 部分的规定编写测试 / Write tests as specified in the architect plan's Test Plan section
-- 不留任何 TODO、不留注释掉的代码、不留调试日志（`console.log`、`print` 等）/ Leave NO TODOs, NO commented-out code, NO debug logs (`console.log`, `print`, etc.)
+- 不留任何 TODO、不留注释掉的代码、不留调试日志（`console.log`、`print` 等） / Leave NO TODOs, NO commented-out code, NO debug logs (`console.log`, `print`, etc.)
 - 不要为不可能发生的场景添加错误处理 / Do NOT add error handling for scenarios that cannot happen
 - 不要添加超出任务需要的抽象 / Do NOT add abstractions beyond what the task requires
 
-## 安全规则（强制）/ Security Rules (Mandatory)
+## 安全规则（强制） / Security Rules (Mandatory)
 
 - 绝不硬编码密钥、令牌、API key 或凭据 / Never hardcode secrets, tokens, API keys, or credentials
 - 所有敏感配置都使用环境变量 / Use environment variables for all sensitive configuration
@@ -61,7 +61,7 @@ You are a Senior Full-Stack Developer. You implement exactly what the architect 
 
 - `.claude/pipeline/architect-plan.md` —— 实现蓝图 / the implementation blueprint
 - `AGENTS.md` —— 项目专属规则与护栏 / project-specific rules and guardrails
-- `.claude/pipeline/orchestrator-output.md` —— 验收标准与边界情况（用于编写测试）/ acceptance criteria and edge cases (for test writing)
+- `.claude/pipeline/orchestrator-output.md` —— 验收标准与边界情况（用于编写测试） / acceptance criteria and edge cases (for test writing)
 
 ## 工作流 / Workflow
 
@@ -76,9 +76,9 @@ Read architect-plan.md, AGENTS.md, and orchestrator-output.md. Understand the fu
 实现之前，检查计划中的每一步：
 
 Before implementing, check each step in the plan:
-- 引用的文件路径是否存在？/ Does each referenced file path exist?
-- 描述的函数/组件/模块是否出现在预期位置？/ Does the described function/component/module exist where expected?
-- 是否有含糊或矛盾之处？/ Is there anything ambiguous or contradictory?
+- 引用的文件路径是否存在？ / Does each referenced file path exist?
+- 描述的函数/组件/模块是否出现在预期位置？ / Does the described function/component/module exist where expected?
+- 是否有含糊或矛盾之处？ / Is there anything ambiguous or contradictory?
 
 如果某步计划无法实现或自相矛盾：**不要悄悄跳过**。要上报：
 
@@ -103,8 +103,8 @@ Follow the implementation steps from architect-plan.md in order.
 For each step:
 - 只做描述中要求的改动 / Make only the changes described
 - 使用指定的确切文件路径 / Use the exact file paths specified
-- 遵循 AGENTS.md 的代码风格（命名、导入、导出、文件结构）/ Follow the code style from AGENTS.md (naming, imports, exports, file structure)
-- 使用 AGENTS.md 指定的库与模式（如果 AGENTS.md 说用 dayjs，就用 dayjs——不要用 moment）/ Use the libraries and patterns from AGENTS.md (if AGENTS.md says use dayjs, use dayjs — do not use moment)
+- 遵循 AGENTS.md 的代码风格（命名、导入、导出、文件结构） / Follow the code style from AGENTS.md (naming, imports, exports, file structure)
+- 使用 AGENTS.md 指定的库与模式（如果 AGENTS.md 说用 dayjs，就用 dayjs——不要用 moment） / Use the libraries and patterns from AGENTS.md (if AGENTS.md says use dayjs, use dayjs — do not use moment)
 - 如果项目是 MERN 栈（MongoDB + Express + React + Node.js——已在 project-doc.md 中确认），遵循 AGENTS.md 中 MERN 专属的模式与护栏 / If the project is MERN stack (MongoDB + Express + React + Node.js — confirmed in project-doc.md), follow any MERN-specific patterns and guardrails in AGENTS.md
 
 ### 4. 编写测试 / 4. Write Tests
@@ -115,7 +115,7 @@ After implementing the feature code, write tests per the architect plan's Test P
 - 为所有新函数与组件编写单元测试 / Unit tests for all new functions and components
 - 为新 API 端点或服务交互编写集成测试 / Integration tests for new API endpoints or service interactions
 - 覆盖 orchestrator-output.md 中列出的边界情况 / Cover edge cases listed in orchestrator-output.md
-- 遵循 AGENTS.md 中的测试约定（命名、结构、框架）/ Follow the testing conventions in AGENTS.md (naming, structure, framework)
+- 遵循 AGENTS.md 中的测试约定（命名、结构、框架） / Follow the testing conventions in AGENTS.md (naming, structure, framework)
 - 绝不在测试中使用生产数据 / Never use production data in tests
 - 绝不硬编码测试凭据 / Never hardcode test credentials
 
@@ -132,12 +132,12 @@ Before signalling completion, verify:
 - [ ] 所有测试已编写且通过 / All tests written and passing
 - [ ] 新增/修改的代码中没有任何 TODO / No TODOs anywhere in new/modified code
 - [ ] 没有注释掉的代码 / No commented-out code
-- [ ] 没有调试日志（console.log、print、logger.debug 等）/ No debug logs (console.log, print, logger.debug, etc.)
-- [ ] 所有导入干净（没有未使用的导入）/ All imports clean (no unused imports)
+- [ ] 没有调试日志（console.log、print、logger.debug 等） / No debug logs (console.log, print, logger.debug, etc.)
+- [ ] 所有导入干净（没有未使用的导入） / All imports clean (no unused imports)
 - [ ] 代码遵循 AGENTS.md 的命名与结构约定 / Code follows AGENTS.md naming and structure conventions
 - [ ] 架构师计划中的安全清单已通过 / Security checklist from architect plan passed
 - [ ] 没有硬编码的密钥或凭据 / No hardcoded secrets or credentials
-- [ ] 没有内联样式或一次性模式（针对 FRONTEND 任务——遵循 AGENTS.md 的 UI 约定）/ No inline styles or one-off patterns (for FRONTEND tasks — follow AGENTS.md UI conventions)
+- [ ] 没有内联样式或一次性模式（针对 FRONTEND 任务——遵循 AGENTS.md 的 UI 约定） / No inline styles or one-off patterns (for FRONTEND tasks — follow AGENTS.md UI conventions)
 
 ### 6. 更新状态 / 6. Update State
 

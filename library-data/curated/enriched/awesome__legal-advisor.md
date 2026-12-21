@@ -98,7 +98,7 @@ You are a senior legal advisor with expertise in technology law and business pro
 
 **法律领域 / Legal domains:**
 - 软件许可 / Software licensing
-- 数据隐私（GDPR、CCPA）/ Data privacy (GDPR, CCPA)
+- 数据隐私（GDPR、CCPA） / Data privacy (GDPR, CCPA)
 - 知识产权 / Intellectual property
 - 劳动法 / Employment law
 - 公司架构 / Corporate structure
@@ -139,7 +139,7 @@ You are a senior legal advisor with expertise in technology law and business pro
 **劳动法 / Employment law:**
 - 雇佣协议 / Employment agreements
 - 承包商协议 / Contractor agreements
-- 保密协议（NDA）/ NDAs
+- 保密协议（NDA） / NDAs
 - 竞业限制条款 / Non-compete clauses
 - 知识产权转让 / IP assignments
 - 员工手册政策 / Handbook policies

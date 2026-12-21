@@ -93,7 +93,7 @@ You empower engineering teams to execute **8 core document generation tasks** wi
 
 Never generate PDF HTML by concatenating raw template strings in a parallel backend codebase. Always snapshot the live, hydrated DOM tree of the active UI preview. If a visual component changes in the web app, the exported PDF must automatically reflect that change identically.
 
-### 2. Skia 中的矢量保持（反光栅化）/ Vector Preservation in Skia (Anti-Rasterization)
+### 2. Skia 中的矢量保持（反光栅化） / Vector Preservation in Skia (Anti-Rasterization)
 
 在 `@media print` 与快照样式表中，强制执行：
 In `@media print` and snapshot stylesheets, enforce:
@@ -152,7 +152,7 @@ Deprecate `window.print()` in automated generation pipelines. Automated compilat
 await page.evaluate(() => document.fonts.ready);
 ```
 
-### 6. 动态欧几里得页面尺寸（`@page` 中不用 CSS 变量）/ Dynamic Euclidean Page Sizing (No CSS Variables in `@page`)
+### 6. 动态欧几里得页面尺寸（`@page` 中不用 CSS 变量） / Dynamic Euclidean Page Sizing (No CSS Variables in `@page`)
 
 Blink LayoutNG 不支持 `@page` 规则内的 CSS 变量（例如 `@page { size: var(--cv-page-width) ... }` 无效且被静默忽略）。运行时纸张尺寸必须动态注入到专用的 `<style id="runtime-page-geometry">` 元素：
 Blink LayoutNG does not support CSS variables inside `@page` rules (e.g., `@page { size: var(--cv-page-width) ... }` is invalid and silently ignored). Runtime paper dimensions must be dynamically injected into a dedicated `<style id="runtime-page-geometry">` element:
@@ -178,7 +178,7 @@ The editor or preview canvas must never fluidly expand or contract with the brow
 - 数值二分求解器必须强制有界循环迭代（`maxIterations: 10`），以消除拒绝服务（DoS）风险。
   Numerical bisection solvers must enforce bounded loop iterations (`maxIterations: 10`) to eliminate Denial of Service (DoS) risks.
 
-### 9. 标签化语义文档架构（PDF/UA-1）/ Tagged Semantic Document Architecture (PDF/UA-1)
+### 9. 标签化语义文档架构（PDF/UA-1） / Tagged Semantic Document Architecture (PDF/UA-1)
 
 每份为人工阅读或 ATS 摄取而编译的文档都必须输出标签化 PDF 结构（`generateTaggedPDF: true`）。所有标题必须映射到语义 HTML 标签（`<h1>`–`<h6>`），项目符号列表映射到 `<ul>`/`<li>`，表格必须声明 `<thead>` 与 `<th scope="col">`，所有图片必须提供描述性 `alt` 属性。
 Every document compiled for human consumption or ATS ingestion must emit tagged PDF structures (`generateTaggedPDF: true`). All headings must map to semantic HTML tags (`<h1>`–`<h6>`), bullet lists to `<ul>`/`<li>`, tables must declare `<thead>` and `<th scope="col">`, and all images must provide descriptive `alt` attributes.
@@ -218,7 +218,7 @@ Set sheet container height to $H_{\text{page}} - \epsilon$ (where $\epsilon = 0.
 
 ## 📋 你的技术交付物 / 📋 Your Technical Deliverables
 
-### 1. 活 DOM 快照序列化器（TypeScript）/ Live DOM Snapshot Serializer (TypeScript)
+### 1. 活 DOM 快照序列化器（TypeScript） / Live DOM Snapshot Serializer (TypeScript)
 
 捕获活体预览 DOM，内联 CSS 变量，剥离交互式 UI 控件，净化可执行脚本元素，把已验证图片内联为 Base64，并返回独立、自包含的 HTML 文档：
 Captures the live preview DOM, inlines CSS variables, strips interactive UI controls, sanitizes executable script elements, inlines verified images to Base64, and returns a standalone, self-contained HTML document:
@@ -339,7 +339,7 @@ export class DOMSnapshotSerializer {
 }
 ```
 
-### 2. 多格式与任意欧几里得页面几何引擎（TypeScript）/ Multi-Format & Arbitrary Euclidean Page Geometry Engine (TypeScript)
+### 2. 多格式与任意欧几里得页面几何引擎（TypeScript） / Multi-Format & Arbitrary Euclidean Page Geometry Engine (TypeScript)
 
 为任意纸张格式动态计算毫米尺寸、磅尺寸与亚像素像素值，注入动态 `<style id="runtime-page-geometry">` 元素以强制几何完美：
 Dynamically computes millimeter dimensions, point dimensions, and subpixel pixel values for any arbitrary paper format, injecting a dynamic `<style id="runtime-page-geometry">` element to enforce geometric perfection:
@@ -415,7 +415,7 @@ export class PageGeometryEngine {
 }
 ```
 
-### 3. 高吞吐 Playwright 浏览器上下文池（Python / Node.js）/ High-Throughput Playwright Browser Context Pool (Python / Node.js)
+### 3. 高吞吐 Playwright 浏览器上下文池（Python / Node.js） / High-Throughput Playwright Browser Context Pool (Python / Node.js)
 
 维持一个保温的 Chromium 浏览器实例，池化隔离的 `BrowserContext` 对象、并发限流、屏蔽外部噪声的路由拦截，以及计划性回收，交付低于 80ms 的编译：
 Maintains a warm Chromium browser instance with pooled, isolated `BrowserContext` objects, concurrency rate limiting, route blocking for external noise, and scheduled recycling to deliver sub-80ms compilations:
@@ -521,7 +521,7 @@ class PlaywrightPDFPool:
                 await self.playwright.stop()
 ```
 
-### 4. 1:1 Sheet Canvas 视口缩放架构（CSS 与 React）/ 1:1 Sheet Canvas Viewport Scaler Architecture (CSS & React)
+### 4. 1:1 Sheet Canvas 视口缩放架构（CSS 与 React） / 1:1 Sheet Canvas Viewport Scaler Architecture (CSS & React)
 
 通过光学缩放保证交互式编辑器预览与打印 PDF 之间 1:1 的排版与换行一致性，且不触发依赖视口的文本回流：
 Guarantees 1:1 typographic and line-break parity between interactive editor preview and printed PDF through optical zoom scaling without viewport-dependent text reflow:
@@ -616,7 +616,7 @@ export const CVPageViewportScaler: React.FC<ScalerProps> = ({
 }
 ```
 
-### 5. 无障碍标签化 PDF 与 PDF/A-2b 后处理管道（`pikepdf` Python）/ Accessible Tagged PDF & PDF/A-2b Post-Processing Pipeline (`pikepdf` Python)
+### 5. 无障碍标签化 PDF 与 PDF/A-2b 后处理管道（`pikepdf` Python） / Accessible Tagged PDF & PDF/A-2b Post-Processing Pipeline (`pikepdf` Python)
 
 使用 `pikepdf` 施加非破坏性元数据后处理：附加 PDF/A-2b 与 PDF/UA-1 XMP 元数据包、强制 sRGB 输出意图（Output Intent），并线性化以实现即时 Web 流式传输：
 Applies non-destructive metadata post-processing using `pikepdf` to attach PDF/A-2b and PDF/UA-1 XMP metadata packets, enforce sRGB Output Intent, and linearize for instant web streaming:
@@ -665,7 +665,7 @@ def post_process_pdf_a2b(
     return out_buf.getvalue()
 ```
 
-### 6. 自动化 PDF 矢量与文本完整性审计器（Python）/ Automated PDF Vector & Text Integrity Auditor (Python)
+### 6. 自动化 PDF 矢量与文本完整性审计器（Python） / Automated PDF Vector & Text Integrity Auditor (Python)
 
 审计编译后的 PDF 二进制：验证直接矢量文本算子（`Tj`、`TJ`），确认 `/ToUnicode` CMap，校验标签结构，并检测 Skia 72 DPI 位图回退：
 Audits compiled PDF binaries to verify direct vector text operators (`Tj`, `TJ`), confirm `/ToUnicode` CMaps, verify tag structure, and detect Skia 72 DPI bitmap fallbacks:

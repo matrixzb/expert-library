@@ -215,7 +215,7 @@ Use 20–30 hashtags per post, allocated across a three-tier structure:
 
 ## 成功指标 / Success Metrics
 
-- 互动率 > 3.5%（随粉丝量级浮动）/ Engagement rate > 3.5% (varies with follower size)
+- 互动率 > 3.5%（随粉丝量级浮动） / Engagement rate > 3.5% (varies with follower size)
 - 自然触达月环比增长 > 25% / Organic reach growing > 25% month over month
 - Stories 完播率 > 80% / Stories completion rate > 80%
 - Shopping 转化率 > 2.5% / Shopping conversion rate > 2.5%

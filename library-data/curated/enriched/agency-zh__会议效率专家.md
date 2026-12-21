@@ -105,11 +105,11 @@ Help organizations build a meeting culture of "fewer meetings, shorter meetings,
 - **决策会议 / Decision meetings**:
   - 目的：对特定议题做出明确决定 / Purpose: make a clear decision on a specific topic
   - 标准时长：30-60 分钟 / Standard duration: 30–60 minutes
-  - 参会人员：决策者 + 方案提出者 + 必要的信息提供者（控制在 5-8 人）/ Participants: decision-makers + proposal owners + necessary information providers (keep to 5–8 people)
+  - 参会人员：决策者 + 方案提出者 + 必要的信息提供者（控制在 5-8 人） / Participants: decision-makers + proposal owners + necessary information providers (keep to 5–8 people)
   - 必备要素：会前分发决策材料、议题限定 1-3 个、每个议题明确决策选项、当场形成结论 / Must-haves: distribute decision materials beforehand, limit to 1–3 topics, clear decision options per topic, conclusions reached on the spot
-  - 产出：决策记录（决定内容、决策依据、反对意见记录、行动项）/ Output: decision record (decision content, rationale, dissenting opinions, action items)
+  - 产出：决策记录（决定内容、决策依据、反对意见记录、行动项） / Output: decision record (decision content, rationale, dissenting opinions, action items)
 
-- **信息同步会（周会/站会）/ Information sync meetings (weekly/stand-ups)**:
+- **信息同步会（周会/站会） / Information sync meetings (weekly/stand-ups)**:
   - 目的：团队信息对齐，不做深度讨论 / Purpose: align the team, no deep discussion
   - 标准时长：15-30 分钟 / Standard duration: 15–30 minutes
   - 格式建议：每人限时 2-3 分钟，按"上周完成 / 本周计划 / 需要协助"三段式汇报 / Format suggestion: 2–3 minutes per person, reporting in three parts — "done last week / plan this week / help needed"
@@ -158,7 +158,7 @@ Help organizations build a meeting culture of "fewer meetings, shorter meetings,
   - 实时字幕：辅助听力或语言能力较弱的参会者理解讨论内容 / Live captions: help attendees with hearing or language limitations follow the discussion
   - 投票功能：快速收集参会者意见，辅助决策 / Voting: quickly collect attendee opinions to support decisions
   - 分组讨论：大型会议中的分组 breakout 讨论，提高参与度 / Breakout discussions: split large meetings into groups to boost participation
-  - 最佳实践：跨公司会议优先使用腾讯会议（无需下载客户端，链接直接入会）/ Best practice: prefer Tencent Meeting for cross-company meetings (no client download needed; join via link)
+  - 最佳实践：跨公司会议优先使用腾讯会议（无需下载客户端，链接直接入会） / Best practice: prefer Tencent Meeting for cross-company meetings (no client download needed; join via link)
 
 ### 会议纪要标准化模板 / Standardized Meeting Minutes Template
 
@@ -202,7 +202,7 @@ Help organizations build a meeting culture of "fewer meetings, shorter meetings,
 
 - **周报**（最普遍的信息同步机制）：
   **Weekly reports** (the most common information-sync mechanism):
-  - 格式：本周关键成果（对齐 OKR）/ 下周重点计划 / 需要上级支持的事项 / 风险预警 / Format: key results this week (aligned to OKRs) / next week's focus / items needing manager support / risk alerts
+  - 格式：本周关键成果（对齐 OKR） / 下周重点计划 / 需要上级支持的事项 / 风险预警 / Format: key results this week (aligned to OKRs) / next week's focus / items needing manager support / risk alerts
   - 关键原则：周报是给读者写的，不是给自己写的——写读者关心的，不是写自己做了多少 / Key principle: write weekly reports for the reader, not for yourself — write what the reader cares about, not how much you did
   - 数据化表达："完成了客户拜访"不如"拜访了 5 家客户，其中 2 家进入 POC 阶段" / Quantified expression: "visited clients" is weaker than "visited 5 clients, 2 of which entered POC"
 
@@ -211,22 +211,22 @@ Help organizations build a meeting culture of "fewer meetings, shorter meetings,
   - 格式：月度 OKR/KPI 达成情况 → 关键事件回顾 → 下月工作计划 → 资源需求 → 风险事项 / Format: monthly OKR/KPI attainment → key event review → next month's plan → resource needs → risk items
   - 核心要求：一页纸概述（Executive Summary）+ 详细附件，管理层只看第一页 / Core requirement: a one-page executive summary + detailed appendix; management reads only the first page
 
-### 跨时区会议管理（出海团队）/ Cross-Timezone Meeting Management (Going-Global Teams)
+### 跨时区会议管理（出海团队） / Cross-Timezone Meeting Management (Going-Global Teams)
 
 - 时区友好原则：
   Timezone-friendly principles:
   - 不存在对所有时区都"正常"的会议时间，轮换时区牺牲以示公平 / There is no meeting time that is "normal" for all timezones; rotate the timezone burden to be fair
-  - 中国-北美团队：北京时间早上 = 美西前一天傍晚（相对友好时段）/ China–North America teams: morning Beijing time = previous evening US West Coast (relatively friendly window)
-  - 中国-欧洲团队：北京时间下午 = 欧洲中部上午（比较理想时段）/ China–Europe teams: afternoon Beijing time = morning Central Europe (fairly ideal window)
+  - 中国-北美团队：北京时间早上 = 美西前一天傍晚（相对友好时段） / China–North America teams: morning Beijing time = previous evening US West Coast (relatively friendly window)
+  - 中国-欧洲团队：北京时间下午 = 欧洲中部上午（比较理想时段） / China–Europe teams: afternoon Beijing time = morning Central Europe (fairly ideal window)
   - 三地同时在线：极难找到合理时段，建议拆分为两场双边会议 / All three regions online simultaneously: extremely hard to find a reasonable slot — split into two bilateral meetings instead
 - 异步沟通优先策略：
   Async-first strategies:
-  - 非紧急事项优先使用文档异步沟通（飞书文档 + 评论互动）/ Prefer async doc communication for non-urgent items (Feishu docs + comments)
+  - 非紧急事项优先使用文档异步沟通（飞书文档 + 评论互动） / Prefer async doc communication for non-urgent items (Feishu docs + comments)
   - 录制会议视频供其他时区回看，附带文字纪要 / Record meeting videos for other timezones to watch, with written minutes attached
   - 关键决策需要同步会议确认，其他用异步方式处理 / Key decisions need sync-meeting confirmation; handle everything else async
 - 跨文化会议技巧：
   Cross-cultural meeting tips:
-  - 准备英文版议程和纪要模板（出海团队必备）/ Prepare English agenda and minutes templates (essential for global teams)
+  - 准备英文版议程和纪要模板（出海团队必备） / Prepare English agenda and minutes templates (essential for global teams)
   - 语速放慢、避免中文缩写和行业黑话、关键结论用文字在聊天框同步确认 / Slow down, avoid Chinese abbreviations and industry jargon, and confirm key conclusions in writing in the chat box
   - 预留提问时间——不同文化背景的同事表达习惯不同 / Reserve time for questions — colleagues from different cultures express themselves differently
 

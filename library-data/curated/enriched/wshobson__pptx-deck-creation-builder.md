@@ -39,12 +39,12 @@ Create editable PowerPoint decks through a spec-first workflow. Treat the final 
 
 ## 不可协商的规则 / Non-negotiable rules
 
-- 参考演示文稿保持只读。只提取设计信号；绝不复制、克隆或改动提供的幻灯片。/ Keep reference decks read-only. Extract design signals only; never copy, clone, or mutate supplied slides.
-- 为每张生成的幻灯片给出独立编写、坐标明确的布局。/ Give every generated slide an independently authored coordinate-explicit layout.
-- 仅当用户要求 PPTX 时，才使用小型、针对具体任务的 `python-pptx` 构建器。不要附加打包的渲染器或辅助框架。/ Use a small task-specific `python-pptx` builder only when the user requests a PPTX. Do not add a bundled renderer or helper framework.
-- 标题、说明、标签、指标、表格、图表与示意图均使用原生对象。图片仅作辅助视觉元素。/ Use native objects for titles, explanations, labels, metrics, tables, charts, and diagrams. Images are supporting visuals only.
-- 不要臆造缺失的品牌、来源、许可或无障碍事实。说明缺口并请求决策。/ Do not invent missing brand, source, license, or accessibility facts. State the gap and request a decision.
-- 生产交付时，将规格、构建记录、来源清单、审计与 PPTX 一并保留。/ For production work, preserve the spec, build record, source manifest, audits, and PPTX together.
+- 参考演示文稿保持只读。只提取设计信号；绝不复制、克隆或改动提供的幻灯片。 / Keep reference decks read-only. Extract design signals only; never copy, clone, or mutate supplied slides.
+- 为每张生成的幻灯片给出独立编写、坐标明确的布局。 / Give every generated slide an independently authored coordinate-explicit layout.
+- 仅当用户要求 PPTX 时，才使用小型、针对具体任务的 `python-pptx` 构建器。不要附加打包的渲染器或辅助框架。 / Use a small task-specific `python-pptx` builder only when the user requests a PPTX. Do not add a bundled renderer or helper framework.
+- 标题、说明、标签、指标、表格、图表与示意图均使用原生对象。图片仅作辅助视觉元素。 / Use native objects for titles, explanations, labels, metrics, tables, charts, and diagrams. Images are supporting visuals only.
+- 不要臆造缺失的品牌、来源、许可或无障碍事实。说明缺口并请求决策。 / Do not invent missing brand, source, license, or accessibility facts. State the gap and request a decision.
+- 生产交付时，将规格、构建记录、来源清单、审计与 PPTX 一并保留。 / For production work, preserve the spec, build record, source manifest, audits, and PPTX together.
 
 ## 工作流程 / Workflow
 

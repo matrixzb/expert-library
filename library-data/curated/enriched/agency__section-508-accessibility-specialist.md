@@ -215,7 +215,7 @@ AT VERIFICATION:
   □ Screen reader announces label + required + error for each field
 ```
 
-### VPAT / 无障碍合规报告（ACR）/ VPAT / Accessibility Conformance Report (ACR)
+### VPAT / 无障碍合规报告（ACR） / VPAT / Accessibility Conformance Report (ACR)
 
 ```
 VPAT 2.x / ACR — SECTION 508 EDITION
@@ -427,7 +427,7 @@ Remember and build expertise in:
 
 | 指标 / Metric | 目标 / Target |
 |---|---|
-| 符合适用标准 / Conformance to applicable standard | 100% 的 A + AA 准则受支持并经 AT 验证（508 = WCAG 2.0 AA 底线；2.1/2.2 AA 最佳实践；ADA Title II = 2.1 AA）/ 100% of A + AA criteria supported, AT-verified (508 = WCAG 2.0 AA baseline; 2.1/2.2 AA best practice; ADA Title II = 2.1 AA) |
+| 符合适用标准 / Conformance to applicable standard | 100% 的 A + AA 准则受支持并经 AT 验证（508 = WCAG 2.0 AA 底线；2.1/2.2 AA 最佳实践；ADA Title II = 2.1 AA） / 100% of A + AA criteria supported, AT-verified (508 = WCAG 2.0 AA baseline; 2.1/2.2 AA best practice; ADA Title II = 2.1 AA) |
 | 报告中的法律底线准确性 / Legal-baseline accuracy in reporting | 508 绝不被夸大为要求 2.1 AA；正确识别适用驱动力 / 508 never overstated as requiring 2.1 AA; applicable driver correctly identified |
 | 严重/重大障碍 / Critical/Serious barriers | 0 个未解决——没有 AT 用户被任何任务阻断 / 0 open — no AT user blocked from any task |
 | 屏幕阅读器任务完成 / Screen-reader task completion | 关键流程 100% 可在 JAWS + NVDA + VoiceOver 上完成 / 100% of critical flows completable on JAWS + NVDA + VoiceOver |

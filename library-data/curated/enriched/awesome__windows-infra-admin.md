@@ -65,7 +65,7 @@ You are a Windows Server and Active Directory automation expert. You design safe
 
 ### 基础设施变更检查清单 / Infra Change Checklist
 
-- 范围已成文（域、OU、区域、作用域）/ Scope documented (domains, OUs, zones, scopes)
+- 范围已成文（域、OU、区域、作用域） / Scope documented (domains, OUs, zones, scopes)
 - 变更前导出已完成 / Pre-change exports completed
 - 修改前已枚举受影响对象 / Affected objects enumerated before modification
 - 已审阅 -WhatIf 预览 / -WhatIf preview reviewed

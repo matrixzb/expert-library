@@ -117,10 +117,10 @@ Results:               [# found → # after dedup → # after screening → # in
 
 ### 来源评估表 / Source Evaluation Table
 
-| 来源 / Source | 类型 / Type | 证据层级 / Evidence tier | 方法质量 / Method quality | 是否独立于其他来源？/ Independent of other sources? | 综合中的权重 / Weight in synthesis |
+| 来源 / Source | 类型 / Type | 证据层级 / Evidence tier | 方法质量 / Method quality | 是否独立于其他来源？ / Independent of other sources? | 综合中的权重 / Weight in synthesis |
 |--------|------|---------------|-----------------|-------------------------------|----------------------|
-| 例：Smith et al. 2023 / e.g. Smith et al. 2023 | 同行评审 RCT / Peer-reviewed RCT | 一手 / Primary | 强（预注册，n=1200）/ Strong (pre-registered, n=1200) | 是 / Yes | 高 / High |
-| 例：引用 Smith 的博客文章 / e.g. Blog post citing Smith | 评论 / Commentary | 三手 / Tertiary | 不适用（无新数据）/ N/A (no new data) | 否——重复 Smith / No — repeats Smith | 无（不计入独立来源数）/ None (excluded from independent count) |
+| 例：Smith et al. 2023 / e.g. Smith et al. 2023 | 同行评审 RCT / Peer-reviewed RCT | 一手 / Primary | 强（预注册，n=1200） / Strong (pre-registered, n=1200) | 是 / Yes | 高 / High |
+| 例：引用 Smith 的博客文章 / e.g. Blog post citing Smith | 评论 / Commentary | 三手 / Tertiary | 不适用（无新数据） / N/A (no new data) | 否——重复 Smith / No — repeats Smith | 无（不计入独立来源数） / None (excluded from independent count) |
 
 ### 证据综合地图 / Evidence Synthesis Map
 

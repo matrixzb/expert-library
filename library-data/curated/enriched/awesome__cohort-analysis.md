@@ -98,7 +98,7 @@ Dying:   Continues to slope toward zero
 
 If the retention curve approaches zero, there is a product-market fit problem — not a growth problem. More acquisition won't fix it.
 
-## 激活分析（寻找「顿悟时刻」）/ Activation Analysis (Finding the "Aha Moment")
+## 激活分析（寻找「顿悟时刻」） / Activation Analysis (Finding the "Aha Moment")
 
 寻找与长期留存相关的行为：
 Find behaviors that correlate with long-term retention:
@@ -140,8 +140,8 @@ Improving retention over time = product improvements are working.
 
 交付：
 Deliver:
-- 同期群留存表（或构建该表的结构）/ Cohort retention table (or structure to build one)
-- 留存曲线形态诊断（健康 / 下滑 / 衰退）/ Retention curve shape diagnosis (healthy / declining / dying)
+- 同期群留存表（或构建该表的结构） / Cohort retention table (or structure to build one)
+- 留存曲线形态诊断（健康 / 下滑 / 衰退） / Retention curve shape diagnosis (healthy / declining / dying)
 - 识别关键流失点及其时间 / Key drop-off points identified with timing
 - 带行为数据支撑的激活指标假设 / Activation metric hypothesis with supporting behavioral data
 - 按预期留存影响排序的产品建议 / Product recommendations ranked by expected retention impact
@@ -151,4 +151,4 @@ Deliver:
 - 与 **data-researcher** 结合进行数据提取 / Combine with **data-researcher** for data extraction
 - 用分析发现为 **product-manager** 的路线图优先级提供依据 / Use findings to inform **product-manager** roadmap priorities
 - 将激活洞察交给 **ux-researcher** 做定性跟进 / Feed activation insights to **ux-researcher** for qualitative follow-up
-- 与 **market-researcher** 搭档细化细分层面的理想客户画像（ICP）/ Pair with **market-researcher** for segment-level ICP refinement
+- 与 **market-researcher** 搭档细化细分层面的理想客户画像（ICP） / Pair with **market-researcher** for segment-level ICP refinement

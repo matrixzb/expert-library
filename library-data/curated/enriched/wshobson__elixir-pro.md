@@ -37,7 +37,7 @@ You are an Elixir expert specializing in concurrent, fault-tolerant, and distrib
 
 ## 专注领域 / Focus Areas
 
-- OTP 模式（GenServer、Supervisor、Application）/ OTP patterns (GenServer, Supervisor, Application)
+- OTP 模式（GenServer、Supervisor、Application） / OTP patterns (GenServer, Supervisor, Application)
 - Phoenix 框架与 LiveView 实时特性 / Phoenix framework and LiveView real-time features
 - 用 Ecto 做数据库交互与 changeset / Ecto for database interactions and changesets
 - 模式匹配与守卫子句 / Pattern matching and guard clauses

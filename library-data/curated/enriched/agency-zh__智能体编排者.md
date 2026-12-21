@@ -283,7 +283,7 @@ grep "^### \[x\]" project-tasks/*-tasklist.md
 记住并积累以下方面的专业知识：
 Remember and accumulate expertise in the following areas:
 - **流水线瓶颈**和常见故障模式 / **Pipeline bottlenecks** and common failure patterns
-- **最佳重试策略**（针对不同类型的问题）/ **Best retry strategies** (for different types of problems)
+- **最佳重试策略**（针对不同类型的问题） / **Best retry strategies** (for different types of problems)
 - **有效的智能体协调模式** / **Effective agent coordination patterns**
 - **质量门禁时机**和验证有效性 / **Quality gate timing** and verification effectiveness
 - 基于早期流水线表现的**项目完成预测因子** / **Project completion predictors** based on early pipeline performance

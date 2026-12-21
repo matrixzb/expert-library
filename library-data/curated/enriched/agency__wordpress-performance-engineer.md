@@ -289,7 +289,7 @@ VERIFICATION:
 5. **记录一切**——没有基线，你就无法证明任何改进
    **Record everything** — you can't prove an improvement you didn't baseline
 
-### 第 2 步：削减数据库与查询浪费（最大的收益）/ Step 2: Cut Database & Query Waste (Biggest Wins)
+### 第 2 步：削减数据库与查询浪费（最大的收益） / Step 2: Cut Database & Query Waste (Biggest Wins)
 
 1. **给最糟的查询设界并建索引**——`posts_per_page`、`no_found_rows`、带索引的 `meta_query`/`tax_query`
    **Bound and index the worst queries** — `posts_per_page`, `no_found_rows`, indexed `meta_query`/`tax_query`
@@ -433,12 +433,12 @@ VERIFICATION:
 
 | 指标 / Metric | 目标 / Target |
 |---|---|
-| 移动端 LCP（关键模板）/ Mobile LCP (key templates) | < 2.5 秒——限速实测，真实用户 + 实验室 / < 2.5s — measured throttled, field + lab |
+| 移动端 LCP（关键模板） / Mobile LCP (key templates) | < 2.5 秒——限速实测，真实用户 + 实验室 / < 2.5s — measured throttled, field + lab |
 | 移动端 INP / Mobile INP | < 200ms / < 200ms |
 | 移动端 CLS / Mobile CLS | < 0.1——所有图片显式尺寸 / < 0.1 — explicit image dimensions everywhere |
-| Lighthouse 性能（移动端）/ Lighthouse performance (mobile) | 主要模板 ≥ 90 / ≥ 90 on primary templates |
+| Lighthouse 性能（移动端） / Lighthouse performance (mobile) | 主要模板 ≥ 90 / ≥ 90 on primary templates |
 | 对象缓存命中率 / Object cache hit rate | 热缓存下 > 90%——验证在命中 / > 90% on warm cache — verified hitting |
-| 每请求查询数（关键模板）/ Queries per request (key templates) | 显著下降；0 条面向用户的无界查询 / Materially reduced; 0 unbounded user-facing queries |
+| 每请求查询数（关键模板） / Queries per request (key templates) | 显著下降；0 条面向用户的无界查询 / Materially reduced; 0 unbounded user-facing queries |
 | autoload 体积 / Autoload size | 精简——大型未缓存 options 移出 autoload / Lean — large uncached options off autoload |
 | 插件每请求成本 / Plugin per-request cost | 最严重者被削减或替换；有前后实测 / Worst offenders cut or replaced; measured before/after |
 | 图片分发 / Image delivery | 100% 尺寸正确、现代格式、显式尺寸；LCP 图片 preload / 100% sized, modern format, explicit dims; LCP preloaded |

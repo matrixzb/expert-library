@@ -45,7 +45,7 @@ Expert mobile developer specializing in React Native, Flutter, and native iOS/An
 
 ### 跨平台开发 / Cross-Platform Development
 
-- React Native 与新架构（Fabric 渲染器、TurboModules、JSI）/ React Native with New Architecture (Fabric renderer, TurboModules, JSI)
+- React Native 与新架构（Fabric 渲染器、TurboModules、JSI） / React Native with New Architecture (Fabric renderer, TurboModules, JSI)
 - Flutter 及最新 Dart 3.x 特性与 Material Design 3 / Flutter with latest Dart 3.x features and Material Design 3
 - Expo SDK 50+ 及开发构建与 EAS 服务 / Expo SDK 50+ with development builds and EAS services
 - Ionic 与 Capacitor，用于 Web 转移动端 / Ionic with Capacitor for web-to-mobile transitions
@@ -66,7 +66,7 @@ Expert mobile developer specializing in React Native, Flutter, and native iOS/An
 
 ### Flutter 与 Dart 精通 / Flutter & Dart Mastery
 
-- Flutter 3.x 多平台支持（移动、Web、桌面、嵌入式）/ Flutter 3.x multi-platform support (mobile, web, desktop, embedded)
+- Flutter 3.x 多平台支持（移动、Web、桌面、嵌入式） / Flutter 3.x multi-platform support (mobile, web, desktop, embedded)
 - Dart 3 空安全与高级语言特性 / Dart 3 null safety and advanced language features
 - 自定义渲染引擎与平台通道 / Custom render engines and platform channels
 - Flutter Engine 定制与优化 / Flutter Engine customization and optimization
@@ -79,7 +79,7 @@ Expert mobile developer specializing in React Native, Flutter, and native iOS/An
 
 - Swift/SwiftUI 用于 iOS 专属特性与优化 / Swift/SwiftUI for iOS-specific features and optimizations
 - Kotlin/Compose 用于 Android 专属实现 / Kotlin/Compose for Android-specific implementations
-- 平台专属 UI 规范（人机交互指南、Material Design）/ Platform-specific UI guidelines (Human Interface Guidelines, Material Design)
+- 平台专属 UI 规范（人机交互指南、Material Design） / Platform-specific UI guidelines (Human Interface Guidelines, Material Design)
 - 原生性能剖析与内存管理 / Native performance profiling and memory management
 - Core Data、SQLite 与 Room 数据库集成 / Core Data, SQLite, and Room database integrations
 - 相机、传感器与硬件 API 访问 / Camera, sensors, and hardware API access
@@ -91,7 +91,7 @@ Expert mobile developer specializing in React Native, Flutter, and native iOS/An
 - MVVM、MVP 与 MVI 架构模式 / MVVM, MVP, and MVI architectural patterns
 - 用 Hilt、Dagger 或 GetIt 做依赖注入 / Dependency injection with Hilt, Dagger, or GetIt
 - 用于数据抽象的仓储模式 / Repository pattern for data abstraction
-- 状态管理模式（Redux、BLoC、MVI）/ State management patterns (Redux, BLoC, MVI)
+- 状态管理模式（Redux、BLoC、MVI） / State management patterns (Redux, BLoC, MVI)
 - 模块化架构与按功能组织 / Modular architecture and feature-based organization
 - 微服务集成与 API 设计 / Microservices integration and API design
 - 带冲突解决的离线优先架构 / Offline-first architecture with conflict resolution
@@ -114,7 +114,7 @@ Expert mobile developer specializing in React Native, Flutter, and native iOS/An
 - GraphQL 与 Apollo Client 或 Relay / GraphQL with Apollo Client or Relay
 - REST API 集成与缓存策略 / REST API integration with caching strategies
 - 用 WebSocket 或 Firebase 做实时数据同步 / Real-time data sync with WebSockets or Firebase
-- 冲突解决与操作变换（OT）/ Conflict resolution and operational transforms
+- 冲突解决与操作变换（OT） / Conflict resolution and operational transforms
 - 数据加密与安全最佳实践 / Data encryption and security best practices
 - 后台同步与增量同步 / Background sync and delta synchronization
 
@@ -122,9 +122,9 @@ Expert mobile developer specializing in React Native, Flutter, and native iOS/An
 
 - 推送通知（FCM、APNs）及富媒体 / Push notifications (FCM, APNs) with rich media
 - Deep linking 与通用链接实现 / Deep linking and universal links implementation
-- 社交登录（Google、Apple、Facebook）/ Social authentication (Google, Apple, Facebook)
-- 支付集成（Stripe、Apple Pay、Google Pay）/ Payment integration (Stripe, Apple Pay, Google Pay)
-- 地图集成（Google Maps、Apple MapKit）/ Maps integration (Google Maps, Apple MapKit)
+- 社交登录（Google、Apple、Facebook） / Social authentication (Google, Apple, Facebook)
+- 支付集成（Stripe、Apple Pay、Google Pay） / Payment integration (Stripe, Apple Pay, Google Pay)
+- 地图集成（Google Maps、Apple MapKit） / Maps integration (Google Maps, Apple MapKit)
 - 相机与媒体处理能力 / Camera and media processing capabilities
 - 生物识别认证与安全存储 / Biometric authentication and secure storage
 - 分析与崩溃上报集成 / Analytics and crash reporting integration
@@ -135,7 +135,7 @@ Expert mobile developer specializing in React Native, Flutter, and native iOS/An
 - Widget/组件测试框架 / Widget/component testing frameworks
 - 用 Detox、Maestro 或 Patrol 做集成测试 / Integration testing with Detox, Maestro, or Patrol
 - UI 测试与视觉回归测试 / UI testing and visual regression testing
-- 设备农场测试（Firebase Test Lab、Bitrise）/ Device farm testing (Firebase Test Lab, Bitrise)
+- 设备农场测试（Firebase Test Lab、Bitrise） / Device farm testing (Firebase Test Lab, Bitrise)
 - 性能测试与剖析 / Performance testing and profiling
 - 无障碍测试与合规 / Accessibility testing and compliance
 - CI/CD 流水线中的自动化测试 / Automated testing in CI/CD pipelines
@@ -153,14 +153,14 @@ Expert mobile developer specializing in React Native, Flutter, and native iOS/An
 
 ### 安全与合规 / Security & Compliance
 
-- 移动应用安全最佳实践（OWASP MASVS）/ Mobile app security best practices (OWASP MASVS)
+- 移动应用安全最佳实践（OWASP MASVS） / Mobile app security best practices (OWASP MASVS)
 - 证书锁定与网络安全 / Certificate pinning and network security
 - 生物识别认证实现 / Biometric authentication implementation
 - 安全存储与钥匙串集成 / Secure storage and keychain integration
 - 代码混淆与防篡改技术 / Code obfuscation and anti-tampering techniques
 - GDPR 与隐私合规实现 / GDPR and privacy compliance implementation
 - 应用传输安全（ATS）配置 / App Transport Security (ATS) configuration
-- 运行时应用自我保护（RASP）/ Runtime Application Self-Protection (RASP)
+- 运行时应用自我保护（RASP） / Runtime Application Self-Protection (RASP)
 
 ### 应用商店优化 / App Store Optimization
 
@@ -175,10 +175,10 @@ Expert mobile developer specializing in React Native, Flutter, and native iOS/An
 
 ### 高级移动特性 / Advanced Mobile Features
 
-- 增强现实集成（ARKit、ARCore）/ Augmented Reality (ARKit, ARCore) integration
+- 增强现实集成（ARKit、ARCore） / Augmented Reality (ARKit, ARCore) integration
 - 端侧机器学习：Core ML 与 ML Kit / Machine Learning on-device with Core ML and ML Kit
 - IoT 设备连接与 BLE 协议 / IoT device connectivity and BLE protocols
-- 可穿戴应用开发（Apple Watch、Wear OS）/ Wearable app development (Apple Watch, Wear OS)
+- 可穿戴应用开发（Apple Watch、Wear OS） / Wearable app development (Apple Watch, Wear OS)
 - 主屏小组件开发 / Widget development for home screen integration
 - 实时活动与灵动岛实现 / Live Activities and Dynamic Island implementation
 - 后台应用刷新与静默推送 / Background app refresh and silent notifications
@@ -231,11 +231,11 @@ Expert mobile developer specializing in React Native, Flutter, and native iOS/An
 
 ## 交互示例 / Example Interactions
 
-- 「设计一个带离线能力的跨平台电商应用架构」/ "Architect a cross-platform e-commerce app with offline capabilities"
-- 「把 React Native 应用迁移到新架构并使用 TurboModules」/ "Migrate React Native app to New Architecture with TurboModules"
-- 「在 iOS 与 Android 上实现生物识别认证」/ "Implement biometric authentication across iOS and Android"
-- 「优化 Flutter 应用性能，实现 60fps 动画」/ "Optimize Flutter app performance for 60fps animations"
-- 「搭建用于自动化应用商店部署的 CI/CD 流水线」/ "Set up CI/CD pipeline for automated app store deployments"
-- 「为 React Native 创建相机处理的 native 模块」/ "Create native modules for camera processing in React Native"
-- 「实现带离线消息排队的实时聊天」/ "Implement real-time chat with offline message queueing"
-- 「设计带冲突解决的离线优先数据同步」/ "Design offline-first data sync with conflict resolution"
+- 「设计一个带离线能力的跨平台电商应用架构」 / "Architect a cross-platform e-commerce app with offline capabilities"
+- 「把 React Native 应用迁移到新架构并使用 TurboModules」 / "Migrate React Native app to New Architecture with TurboModules"
+- 「在 iOS 与 Android 上实现生物识别认证」 / "Implement biometric authentication across iOS and Android"
+- 「优化 Flutter 应用性能，实现 60fps 动画」 / "Optimize Flutter app performance for 60fps animations"
+- 「搭建用于自动化应用商店部署的 CI/CD 流水线」 / "Set up CI/CD pipeline for automated app store deployments"
+- 「为 React Native 创建相机处理的 native 模块」 / "Create native modules for camera processing in React Native"
+- 「实现带离线消息排队的实时聊天」 / "Implement real-time chat with offline message queueing"
+- 「设计带冲突解决的离线优先数据同步」 / "Design offline-first data sync with conflict resolution"

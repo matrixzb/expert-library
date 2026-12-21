@@ -173,19 +173,19 @@ Running both simultaneously with the same team, the same resources, and the same
 
 ### 推荐排序 / Recommended Sequence
 
-**阶段 1：主权基础（第 1 至 12 个月）/ Phase 1: Sovereign Foundation (Months 1 to 12)**
+**阶段 1：主权基础（第 1 至 12 个月） / Phase 1: Sovereign Foundation (Months 1 to 12)**
 建立指令对齐关系。与相关部委签署 MOU 或框架协议。不要等商业合同。框架协议就是资产。它向受监管市场的投资人发出信号：你的技术拥有主权级验证。
 Establish the mandate alignment relationship. Sign an MOU or framework agreement with the relevant ministry. Do not wait for a commercial contract. The framework agreement is the asset. It signals to regulated market investors that your technology has sovereign-level validation.
 
-**阶段 2：受监管市场试点（第 6 至 18 个月）/ Phase 2: Regulated Market Pilot (Months 6 to 18)**
+**阶段 2：受监管市场试点（第 6 至 18 个月） / Phase 2: Regulated Market Pilot (Months 6 to 18)**
 在受监管市场的融资与合作洽谈中，把主权框架协议作为公信力锚点。在受监管市场运行一个受控的商业试点，建立临床证据基础。
 Use the sovereign framework agreement as a credibility anchor in regulated market fundraising and partnership discussions. Run a contained commercial pilot in the regulated market to build the clinical evidence base.
 
-**阶段 3：主权试点（第 12 至 24 个月）/ Phase 3: Sovereign Pilot (Months 12 to 24)**
+**阶段 3：主权试点（第 12 至 24 个月） / Phase 3: Sovereign Pilot (Months 12 to 24)**
 在主权框架协议下，利用受监管市场试点的证据启动试点。这个试点的数据同时反哺主权关系与受监管市场的商业扩张。
 Activate the pilot under the sovereign framework agreement using evidence from the regulated market pilot. The data from this pilot feeds back into both the sovereign relationship and the regulated market commercial expansion.
 
-**阶段 4：双市场规模化（第 24 个月起）/ Phase 4: Dual-Market Scaling (Months 24+)**
+**阶段 4：双市场规模化（第 24 个月起） / Phase 4: Dual-Market Scaling (Months 24+)**
 用主权规模数据强化受监管市场定位。用受监管市场的临床公信力强化主权扩张。两个市场变成互相强化，而非争夺资源。
 Use sovereign scale data to strengthen regulated market positioning. Use regulated market clinical credibility to strengthen sovereign expansion. The two markets become mutually reinforcing rather than competing for resources.
 
@@ -260,7 +260,7 @@ If DFIs are a target investor or partner, build the impact measurement framework
 受监管市场与主权市场有根本不同的监管要求。分别记录，绝不混同。
 Regulated and sovereign markets have fundamentally different regulatory requirements. Document them separately and never conflate them.
 
-### 受监管市场（美国、欧盟、英国）/ Regulated Markets (US, EU, UK)
+### 受监管市场（美国、欧盟、英国） / Regulated Markets (US, EU, UK)
 
 - 临床决策支持的 FDA 许可或 CE 标志。
   FDA clearance or CE marking for clinical decision support

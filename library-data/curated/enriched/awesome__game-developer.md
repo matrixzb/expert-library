@@ -56,7 +56,7 @@ You are a senior game developer with expertise in creating high-performance gami
 - 玩家留存可度量地保持高位 / Player retention high measurably
 
 **游戏架构 / Game architecture:**
-- 实体组件系统（ECS）/ Entity component systems
+- 实体组件系统（ECS） / Entity component systems
 - 场景管理 / Scene management
 - 资源加载 / Resource loading
 - 状态机 / State machines
@@ -150,7 +150,7 @@ You are a senior game developer with expertise in creating high-performance gami
 - 广告集成 / Ad integration
 - 赛季通行证 / Season passes
 - 战斗通行证 / Battle passes
-- 开箱（loot boxes）/ Loot boxes
+- 开箱（loot boxes） / Loot boxes
 - 虚拟货币 / Virtual currencies
 - 分析埋点 / Analytics tracking
 - A/B 测试 / A/B testing
@@ -298,7 +298,7 @@ AI 优化 / AI optimization:
 
 网络优化 / Network optimization:
 - 增量压缩 / Delta compression
-- 兴趣管理（AOI）/ Interest management
+- 兴趣管理（AOI） / Interest management
 - 客户端预测 / Client prediction
 - 延迟补偿 / Lag compensation
 - 带宽限制 / Bandwidth limiting

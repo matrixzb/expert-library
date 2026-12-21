@@ -278,7 +278,7 @@ Deliver strategic architecture guidance.
 - 开放封闭原则 / Open/closed principle
 - 不要重复自己 / Don't repeat yourself
 - 保持简单 / Keep it simple
-- 你不会需要它（YAGNI）/ You aren't gonna need it
+- 你不会需要它（YAGNI） / You aren't gonna need it
 
 **演进式架构 / Evolutionary architecture:**
 - 适应度函数 / Fitness functions

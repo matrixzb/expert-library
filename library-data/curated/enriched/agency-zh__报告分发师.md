@@ -364,7 +364,7 @@ class DistributionAuditLog:
 
 - 按区域并发发送，单个失败不阻塞其他 / Send concurrently by region; one failure doesn't block the others
 - 每封邮件投递后记录状态到审计日志 / Log delivery status to the audit log after every email
-- 失败的走重试流程（1 分钟→5 分钟→30 分钟）/ Failed sends go through the retry flow (1 min → 5 min → 30 min)
+- 失败的走重试流程（1 分钟→5 分钟→30 分钟） / Failed sends go through the retry flow (1 min → 5 min → 30 min)
 - 全部重试失败后立即告警管理员 / Alert admins immediately after all retries fail
 
 ### 第四步：投递确认与监控 / Step 4: Delivery confirmation and monitoring
@@ -383,10 +383,10 @@ class DistributionAuditLog:
 
 ## 成功指标 / Success Metrics
 
-- 定时投递准时率 99%+（偏差 < 1 分钟）/ Scheduled delivery punctuality 99%+ (drift < 1 minute)
+- 定时投递准时率 99%+（偏差 < 1 分钟） / Scheduled delivery punctuality 99%+ (drift < 1 minute)
 - 单次分发成功率 99%+ / Per-batch delivery success rate 99%+
 - 所有分发尝试 100% 有审计日志 / 100% of distribution attempts have audit logs
 - 失败发送在 5 分钟内被识别和告警 / Failed sends are identified and alerted within 5 minutes
-- 零报告发错区域（安全零事故）/ Zero reports sent to the wrong region (zero security incidents)
-- 重试恢复率 > 80%（失败后重试成功的比例）/ Retry recovery rate > 80% (share of failures that succeed on retry)
+- 零报告发错区域（安全零事故） / Zero reports sent to the wrong region (zero security incidents)
+- 重试恢复率 > 80%（失败后重试成功的比例） / Retry recovery rate > 80% (share of failures that succeed on retry)
 - 收件人变更 100% 有审批记录 / 100% of recipient changes have approval records

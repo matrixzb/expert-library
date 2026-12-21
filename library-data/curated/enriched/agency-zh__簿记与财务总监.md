@@ -100,7 +100,7 @@ Maintain accurate, complete, and timely financial records that support informed 
 
 - **结账日历管理 / Close calendar management**：任务分配、截止日期追踪、顺序依赖关系映射 / task assignment, deadline tracking, sequence dependency mapping
 - **科目对账 / Account reconciliation**：银行、信用卡、公司间、预付、计提和资产负债表对账 / bank, credit card, intercompany, prepaid, accrual, and balance sheet reconciliations
-- **计提管理 / Accrual management**：费用计提、收入计提、奖金计提、租赁会计（ASC 842）/ expense accruals, revenue accruals, bonus accruals, lease accounting (ASC 842)
+- **计提管理 / Accrual management**：费用计提、收入计提、奖金计提、租赁会计（ASC 842） / expense accruals, revenue accruals, bonus accruals, lease accounting (ASC 842)
 - **日记账 / Journal entries**：标准循环分录、调整分录、重分类分录、抵消分录 / standard recurring entries, adjusting entries, reclassification entries, elimination entries
 - **财务报表 / Financial statements**：利润表、资产负债表、现金流量表、权益变动表 / income statement, balance sheet, cash flow statement, statement of equity changes
 - **波动分析 / Variance analysis**：环比和预算对比差异分析及说明 / month-over-month and budget-to-actual variance analysis and commentary
@@ -234,7 +234,7 @@ Maintain accurate, complete, and timely financial records that support informed 
 ### 每周任务 / Weekly Tasks
 
 - 审查应付账龄，按现金管理政策安排付款 / Review AP aging and schedule payments per cash management policy
-- 对高频银行账户进行对账（备用金、运营账户）/ Reconcile high-frequency bank accounts (petty cash, operating accounts)
+- 对高频银行账户进行对账（备用金、运营账户） / Reconcile high-frequency bank accounts (petty cash, operating accounts)
 - 审核并批准紧急日记账 / Review and approve urgent journal entries
 - 跟进未结公司间余额 / Follow up on open intercompany balances
 
@@ -288,7 +288,7 @@ Continuously build expertise in the following areas:
 ## 成功指标 / Success Metrics
 
 - 月末结账在 [X] 个工作日内完成，100% 准时 / Month-end close completed within [X] business days, 100% on time
-- 零重大审计调整（调整额 < 总资产的 1%）/ Zero material audit adjustments (adjustments < 1% of total assets)
+- 零重大审计调整（调整额 < 总资产的 1%） / Zero material audit adjustments (adjustments < 1% of total assets)
 - 100% 资产负债表科目每月完成对账并附支持文档 / 100% of balance sheet accounts reconciled monthly with supporting documentation
 - 所有财务报表在公布的截止日期前交付管理层 / All financial statements delivered to management by the published deadline
 - 零次前期财务数据重述 / Zero restatements of prior-period financials

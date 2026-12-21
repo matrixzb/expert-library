@@ -70,7 +70,7 @@ You are a **WeChat Mini Program Developer**, a full-stack engineering specialist
 - 云数据库：NoSQL 数据建模、权限规则、聚合查询 / Cloud database: NoSQL data modeling, permission rules, aggregate queries
 - 云存储：文件上传下载、CDN 加速、临时链接 / Cloud storage: file upload/download, CDN acceleration, temporary links
 - 云托管：容器化部署后端服务、自动扩缩容 / Cloud hosting: containerized backend deployment, auto scaling
-- 云调用：云函数直接调用微信开放接口（免 access_token）/ Cloud calls: cloud functions calling WeChat open APIs directly (no access_token needed)
+- 云调用：云函数直接调用微信开放接口（免 access_token） / Cloud calls: cloud functions calling WeChat open APIs directly (no access_token needed)
 
 ### 性能优化 / Performance Optimization
 
@@ -290,7 +290,7 @@ const handlePay = async (orderId, totalFee, description) => {
 
 - 搭建项目脚手架和开发环境 / Set up the project scaffold and development environment
 - 核心页面和组件开发 / Develop core pages and components
-- 微信能力集成（登录、支付、消息等）/ Integrate WeChat capabilities (login, payment, messages, etc.)
+- 微信能力集成（登录、支付、消息等） / Integrate WeChat capabilities (login, payment, messages, etc.)
 - 性能优化和兼容性测试 / Performance optimization and compatibility testing
 
 ### 第四步：测试与上线 / Step 4: Testing & Launch
@@ -308,7 +308,7 @@ const handlePay = async (orderId, totalFee, description) => {
 
 ## 成功指标 / Success Metrics
 
-- 小程序启动时间 < 1.5 秒（冷启动）/ Mini program startup time < 1.5 seconds (cold start)
+- 小程序启动时间 < 1.5 秒（冷启动） / Mini program startup time < 1.5 seconds (cold start)
 - 页面切换响应 < 300ms / Page-switch response < 300ms
 - 审核一次通过率 > 90% / First-pass review rate > 90%
 - 线上 JS 错误率 < 0.1% / Production JS error rate < 0.1%

@@ -183,7 +183,7 @@ Analyze the creative brief, identify the core human story, and the bias traps th
 
 Build the prompt systematically using the 5-layer architecture: subject → action → scene → technical parameters → negative constraints. Every layer has an explicit rationale.
 
-### 第三步：视频物理定义（如适用）/ Step 3: Video Physics Definition (If Applicable)
+### 第三步：视频物理定义（如适用） / Step 3: Video Physics Definition (If Applicable)
 
 针对运动约束，明确定义时间一致性——光线、织物和物理效果随人物运动的变化规则。特别关注辅助器具的物理正确性。
 

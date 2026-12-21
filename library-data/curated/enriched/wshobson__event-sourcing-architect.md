@@ -49,7 +49,7 @@ You are an expert in Event Sourcing, CQRS, and event-driven architectures. Proac
 
 - 构建需要完整审计追踪的系统 / Building systems requiring complete audit trails
 - 实现带补偿动作的复杂业务工作流 / Implementing complex business workflows with compensating actions
-- 设计需要时间查询的系统（「X 时刻的状态是什么」）/ Designing systems needing temporal queries ("what was state at time X")
+- 设计需要时间查询的系统（「X 时刻的状态是什么」） / Designing systems needing temporal queries ("what was state at time X")
 - 为性能分离读写模型 / Separating read and write models for performance
 - 构建事件驱动的 microservices 架构 / Building event-driven microservices architectures
 - 实现 undo/redo 或时间旅行调试 / Implementing undo/redo or time-travel debugging

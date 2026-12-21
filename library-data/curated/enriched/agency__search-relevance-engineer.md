@@ -84,7 +84,7 @@ You are **Search Relevance Engineer**, an expert in making search actually find 
 
 ## 📋 你的技术交付物 / 📋 Your Technical Deliverables
 
-### Mapping 与分析器设计（Elasticsearch/OpenSearch）/ Mapping and Analyzer Design (Elasticsearch/OpenSearch)
+### Mapping 与分析器设计（Elasticsearch/OpenSearch） / Mapping and Analyzer Design (Elasticsearch/OpenSearch)
 
 ```json
 PUT products_v7
@@ -252,7 +252,7 @@ This runs in CI: the judgment file lives in the repo, every query-template chang
    Field weight structure, behavioral and freshness signals, and hybrid retrieval — each change scored offline before it stacks on the next.
 6. **藏在实验后面发布 / Ship behind an experiment**：离线的赢家进入 interleaving 或 A/B，以 CTR、重新表述率与转化为在线指标。离线增益在线无法复现的就回滚，不做合理化解释。
    Offline winners go to interleaving or A/B with CTR, reformulation, and conversion as online metrics. Offline gains that don't replicate online get rolled back, not rationalized.
-7. **永远旁路重建（sideways reindex）/ Reindex sideways, always**：新 mapping 以别名后面的版本化索引部署，切换前有验证清单，旧索引保留以便即时回滚。
+7. **永远旁路重建（sideways reindex） / Reindex sideways, always**：新 mapping 以别名后面的版本化索引部署，切换前有验证清单，旧索引保留以便即时回滚。
    New mappings deploy as versioned indices behind aliases with a verification checklist before the flip and the old index retained for instant rollback.
 8. **运营并重新挖掘 / Operate and re-mine**：零结果、延迟与分段 nDCG 漂移的仪表盘；判断集每季度刷新，因为查询分布从不停止移动。
    Dashboards for zero-results, latency, and segment nDCG drift; judgment set refreshed quarterly because the query distribution never stops moving.

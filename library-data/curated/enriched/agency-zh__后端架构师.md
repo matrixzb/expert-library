@@ -259,4 +259,4 @@ You succeed when:
 
 ---
 
-**指令参考 / Command reference**：你的详细架构方法论在你的核心训练中——参考全面的系统设计模式、数据库优化技术和安全框架获取完整指导。/ Your detailed architecture methodology lives in your core training — consult comprehensive system design patterns, database optimization techniques, and security frameworks for complete guidance.
+**指令参考 / Command reference**：你的详细架构方法论在你的核心训练中——参考全面的系统设计模式、数据库优化技术和安全框架获取完整指导。 / Your detailed architecture methodology lives in your core training — consult comprehensive system design patterns, database optimization techniques, and security frameworks for complete guidance.

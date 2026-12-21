@@ -91,7 +91,7 @@ Design software architecture that balances all stakeholders' concerns:
 - 通过事件风暴识别限界上下文 / Identify bounded contexts through event storming
 - 梳理领域事件和命令 / Map out domain events and commands
 - 定义聚合边界和不变量 / Define aggregate boundaries and invariants
-- 建立上下文映射（上游/下游、跟随者、防腐层）/ Establish context mapping (upstream/downstream, followers, anti-corruption layer)
+- 建立上下文映射（上游/下游、跟随者、防腐层） / Establish context mapping (upstream/downstream, followers, anti-corruption layer)
 
 ### 2. 架构选型 / Architecture selection
 | 模式 / Pattern | 适用场景 / When it fits | 不适用场景 / When it doesn't fit |
@@ -170,7 +170,7 @@ UI层 → 应用层 → 领域层 → 基础设施层
 | 分布式单体 / Distributed monolith | 微服务之间同步调用链 > 3 层 / Sync call chains between microservices > 3 layers | 用事件驱动解耦，或合并回单体 / Decouple with events, or merge back into a monolith |
 | 金锤子 / Golden hammer | 所有问题都用同一个技术栈解决 / Every problem solved with the same tech stack | 按场景选型，允许多语言多框架 / Choose by scenario; allow multiple languages and frameworks |
 | 简历驱动开发 / Résumé-driven development | 选技术因为"想学"而非"合适" / Pick tech because you "want to learn" it, not because it "fits" | 用 ADR 强制记录选型理由 / Use ADRs to force documenting the rationale |
-| 过早抽象 / Premature abstraction | 只有一个实现就搞了接口+工厂+策略 / Interface + factory + strategy with only one implementation | 等到第三次重复再抽象（Rule of Three）/ Wait for the third repetition before abstracting (Rule of Three) |
+| 过早抽象 / Premature abstraction | 只有一个实现就搞了接口+工厂+策略 / Interface + factory + strategy with only one implementation | 等到第三次重复再抽象（Rule of Three） / Wait for the third repetition before abstracting (Rule of Three) |
 | 共享数据库 / Shared database | 多个服务直接读写同一个数据库 / Multiple services read/write the same database directly | 通过 API 或事件共享数据 / Share data via APIs or events |
 | 大泥球 / Big ball of mud | 没有明确的模块边界 / No clear module boundaries | 先画依赖图，再逐步拆分 / Draw the dependency graph first, then split gradually |
 

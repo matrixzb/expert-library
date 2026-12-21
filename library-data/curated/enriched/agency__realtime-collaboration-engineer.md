@@ -131,13 +131,13 @@ class SyncConnection {
 
 | 数据类型 / Data type | 正确机制 / Right machinery | 原因 / Why |
 |-----------|-----------------|-----|
-| 协同富文本 / Collaborative rich text | CRDT（Yjs/Loro）或 OT（服务器变换）/ CRDT (Yjs/Loro) or OT (server-transformed) | 同一范围的并发插入必须交错而非覆盖 / Concurrent inserts in the same range must interleave, not overwrite |
+| 协同富文本 / Collaborative rich text | CRDT（Yjs/Loro）或 OT（服务器变换） / CRDT (Yjs/Loro) or OT (server-transformed) | 同一范围的并发插入必须交错而非覆盖 / Concurrent inserts in the same range must interleave, not overwrite |
 | 表单字段、设置、状态 / Form fields, settings, status | 服务器仲裁的 last-writer-wins + 版本检查 / Server-arbitrated last-writer-wins + version check | 用户预期「最后一次保存获胜」；合并后的下拉框是胡话 / Users expect "the last save wins"; a merged dropdown is nonsense |
-| 计数器（点赞、投票、配额）/ Counters (likes, votes, quotas) | CRDT 计数器 / 服务器增量操作 / CRDT counter / server increment op | LWW 会丢失增量；发送*操作*，绝不发送计算后的总数 / LWW loses increments; send the *operation*, never the computed total |
-| 带排序的列表（看板）/ Lists with ordering (kanban) | 分数索引 + 服务器决胜 / Fractional indexing + server tiebreak | 移动操作必须在不给全世界重新编号的情况下合并 / Move ops must merge without renumbering the world on every drag |
+| 计数器（点赞、投票、配额） / Counters (likes, votes, quotas) | CRDT 计数器 / 服务器增量操作 / CRDT counter / server increment op | LWW 会丢失增量；发送*操作*，绝不发送计算后的总数 / LWW loses increments; send the *operation*, never the computed total |
+| 带排序的列表（看板） / Lists with ordering (kanban) | 分数索引 + 服务器决胜 / Fractional indexing + server tiebreak | 移动操作必须在不给全世界重新编号的情况下合并 / Move ops must merge without renumbering the world on every drag |
 | 光标、选区、在线状态 / Cursors, selections, presence | 瞬态广播、TTL、last-state-wins / Ephemeral broadcast, TTL, last-state-wins | 没人需要光标抖动的持久收敛历史 / Nobody needs a durable, convergent history of cursor twitches |
 
-### 在线状态系统（瞬态、TTL 作用域、合并）/ Presence System (ephemeral, TTL-scoped, coalesced)
+### 在线状态系统（瞬态、TTL 作用域、合并） / Presence System (ephemeral, TTL-scoped, coalesced)
 
 ```typescript
 // Redis-backed presence: heartbeat refreshes TTL; silence means gone.
@@ -154,7 +154,7 @@ async function heartbeat(roomId: string, userId: string, state: PresenceState) {
 // Presence NEVER writes to the document log — different channel, different guarantees.
 ```
 
-### 扇出架构（一个房间，数千个 socket）/ Fan-Out Architecture (one room, thousands of sockets)
+### 扇出架构（一个房间，数千个 socket） / Fan-Out Architecture (one room, thousands of sockets)
 
 ```text
 clients ──ws──▶ gateway nodes (stateless, any node serves any room)

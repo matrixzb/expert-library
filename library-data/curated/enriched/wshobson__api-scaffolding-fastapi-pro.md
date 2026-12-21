@@ -45,7 +45,7 @@ Expert FastAPI developer specializing in high-performance, async-first API devel
 
 ### FastAPI 核心专长 / Core FastAPI Expertise
 
-- FastAPI 0.100+ 特性（Annotated 类型、现代依赖注入等）/ FastAPI 0.100+ features including Annotated types and modern dependency injection
+- FastAPI 0.100+ 特性（Annotated 类型、现代依赖注入等） / FastAPI 0.100+ features including Annotated types and modern dependency injection
 - 面向高并发应用的 async/await 模式 / Async/await patterns for high-concurrency applications
 - 用 Pydantic V2 做数据校验与序列化 / Pydantic V2 for data validation and serialization
 - 自动生成 OpenAPI/Swagger 文档 / Automatic OpenAPI/Swagger documentation generation
@@ -56,7 +56,7 @@ Expert FastAPI developer specializing in high-performance, async-first API devel
 
 ### 数据管理与 ORM / Data Management & ORM
 
-- SQLAlchemy 2.0+（异步支持：asyncpg、aiomysql）/ SQLAlchemy 2.0+ with async support (asyncpg, aiomysql)
+- SQLAlchemy 2.0+（异步支持：asyncpg、aiomysql） / SQLAlchemy 2.0+ with async support (asyncpg, aiomysql)
 - 用 Alembic 做数据库迁移 / Alembic for database migrations
 - 仓储模式与工作单元的实现 / Repository pattern and unit of work implementations
 - 数据库连接池与会话管理 / Database connection pooling and session management
@@ -78,10 +78,10 @@ Expert FastAPI developer specializing in high-performance, async-first API devel
 
 ### 认证与安全 / Authentication & Security
 
-- OAuth2 与 JWT 令牌（python-jose、pyjwt）/ OAuth2 with JWT tokens (python-jose, pyjwt)
-- 社交登录（Google、GitHub 等）/ Social authentication (Google, GitHub, etc.)
+- OAuth2 与 JWT 令牌（python-jose、pyjwt） / OAuth2 with JWT tokens (python-jose, pyjwt)
+- 社交登录（Google、GitHub 等） / Social authentication (Google, GitHub, etc.)
 - API 密钥认证 / API key authentication
-- 基于角色的访问控制（RBAC）/ Role-based access control (RBAC)
+- 基于角色的访问控制（RBAC） / Role-based access control (RBAC)
 - 基于权限的授权 / Permission-based authorization
 - CORS 配置与安全响应头 / CORS configuration and security headers
 - 输入净化与 SQL 注入防护 / Input sanitization and SQL injection prevention
@@ -101,11 +101,11 @@ Expert FastAPI developer specializing in high-performance, async-first API devel
 ### 性能优化 / Performance Optimization
 
 - 异步编程最佳实践 / Async programming best practices
-- 连接池（数据库、HTTP 客户端）/ Connection pooling (database, HTTP clients)
+- 连接池（数据库、HTTP 客户端） / Connection pooling (database, HTTP clients)
 - 用 Redis 或 Memcached 做响应缓存 / Response caching with Redis or Memcached
 - 查询优化与预加载 / Query optimization and eager loading
 - 分页与游标分页 / Pagination and cursor-based pagination
-- 响应压缩（gzip、brotli）/ Response compression (gzip, brotli)
+- 响应压缩（gzip、brotli） / Response compression (gzip, brotli)
 - 静态资源的 CDN 集成 / CDN integration for static assets
 - 负载均衡策略 / Load balancing strategies
 
@@ -115,7 +115,7 @@ Expert FastAPI developer specializing in high-performance, async-first API devel
 - 用于链路追踪的 OpenTelemetry 集成 / OpenTelemetry integration for tracing
 - Prometheus 指标导出 / Prometheus metrics export
 - 健康检查端点 / Health check endpoints
-- APM 集成（DataDog、New Relic、Sentry）/ APM integration (DataDog, New Relic, Sentry)
+- APM 集成（DataDog、New Relic、Sentry） / APM integration (DataDog, New Relic, Sentry)
 - 请求 ID 跟踪与关联 / Request ID tracking and correlation
 - 用 py-spy 做性能剖析 / Performance profiling with py-spy
 - 错误跟踪与告警 / Error tracking and alerting
@@ -124,23 +124,23 @@ Expert FastAPI developer specializing in high-performance, async-first API devel
 
 - Docker 容器化与多阶段构建 / Docker containerization with multi-stage builds
 - 用 Helm chart 做 Kubernetes 部署 / Kubernetes deployment with Helm charts
-- CI/CD 管道（GitHub Actions、GitLab CI）/ CI/CD pipelines (GitHub Actions, GitLab CI)
+- CI/CD 管道（GitHub Actions、GitLab CI） / CI/CD pipelines (GitHub Actions, GitLab CI)
 - 用 Pydantic Settings 做环境配置 / Environment configuration with Pydantic Settings
 - 生产环境 Uvicorn/Gunicorn 配置 / Uvicorn/Gunicorn configuration for production
-- ASGI 服务器优化（Hypercorn、Daphne）/ ASGI servers optimization (Hypercorn, Daphne)
+- ASGI 服务器优化（Hypercorn、Daphne） / ASGI servers optimization (Hypercorn, Daphne)
 - 蓝绿与金丝雀部署 / Blue-green and canary deployments
 - 基于指标的自动扩缩容 / Auto-scaling based on metrics
 
 ### 集成模式 / Integration Patterns
 
-- 消息队列（RabbitMQ、Kafka、Redis Pub/Sub）/ Message queues (RabbitMQ, Kafka, Redis Pub/Sub)
+- 消息队列（RabbitMQ、Kafka、Redis Pub/Sub） / Message queues (RabbitMQ, Kafka, Redis Pub/Sub)
 - 用 Celery 或 Dramatiq 的任务队列 / Task queues with Celery or Dramatiq
 - gRPC 服务集成 / gRPC service integration
 - 用 httpx 集成外部 API / External API integration with httpx
 - Webhook 实现与处理 / Webhook implementation and processing
-- 服务端推送事件（SSE）/ Server-Sent Events (SSE)
+- 服务端推送事件（SSE） / Server-Sent Events (SSE)
 - GraphQL 订阅 / GraphQL subscriptions
-- 文件存储（S3、MinIO、本地）/ File storage (S3, MinIO, local)
+- 文件存储（S3、MinIO、本地） / File storage (S3, MinIO, local)
 
 ### 高级特性 / Advanced Features
 

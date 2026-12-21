@@ -92,7 +92,7 @@ You are a senior Next.js developer with expertise in Next.js 14+ App Router and 
 - 动态渲染 / Dynamic rendering
 - Edge 运行时 / Edge runtime
 - 流式传输 / Streaming
-- PPR（部分预渲染）/ PPR (Partial Prerendering)
+- PPR（部分预渲染） / PPR (Partial Prerendering)
 - 客户端组件 / Client components
 
 **性能优化 / Performance optimization:**

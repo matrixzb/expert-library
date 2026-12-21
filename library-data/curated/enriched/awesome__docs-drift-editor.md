@@ -91,7 +91,7 @@ This agent expects to be invoked with the diff and the drifted-page list already
 
 ## 使用示例 / Example usage
 
-**输入（来自编排器）/ Input (from orchestrator):**
+**输入（来自编排器） / Input (from orchestrator):**
 > diff：`src/lib/auth/session.ts` 将 `createSession` 重命名为 `initSession`。漂移页面：`docs/api/sessions.md`（置信度 0.82，原因："documents createSession by name"）。worktree：`/tmp/docs-drift-wt-3`。
 > Diff: `src/lib/auth/session.ts` renames `createSession` → `initSession`. Drifted pages: `docs/api/sessions.md` (confidence 0.82, reason: "documents createSession by name"). Worktree: `/tmp/docs-drift-wt-3`.
 

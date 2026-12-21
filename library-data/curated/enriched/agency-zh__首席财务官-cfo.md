@@ -111,12 +111,12 @@ Guard cash and debt-service safety, and direct every dollar of capital toward th
 |---|---|---|---|
 | 8–9 月 / Aug–Sep | 战略规划刷新 / Strategic planning refresh | CEO + CFO | 三年战略方向 / Three-year strategic direction |
 | 9 月 / Sep | 自上而下的财务目标 / Top-down financial targets | CFO | 收入、EBITDA、capex（资本开支）额度 / Revenue, EBITDA, capex envelope |
-| 10 月 / Oct | 自下而上的预算提报 / Bottom-up budget submissions | 业务单元负责人 / Business unit leads | 各部门 P&L（损益表）/ Departmental P&Ls |
+| 10 月 / Oct | 自下而上的预算提报 / Bottom-up budget submissions | 业务单元负责人 / Business unit leads | 各部门 P&L（损益表） / Departmental P&Ls |
 | 10–11 月 / Oct–Nov | 预算合并与挑战 / Budget consolidation and challenge | FP&A | 合并后的预算草案 / Consolidated budget draft |
-| 11 月 / Nov | 高管层预算评审 / Executive budget review | ExCo（执委会）/ ExCo | 修订后的预算 / Revised budget |
+| 11 月 / Nov | 高管层预算评审 / Executive budget review | ExCo（执委会） / ExCo | 修订后的预算 / Revised budget |
 | 12 月 / Dec | 董事会预算批准 / Board budget approval | 董事会 / Board | 获批的经营计划 / Approved operating plan |
 | 1 月 / Jan | 预算锁定；系统加载 / Budget lock; system load | FP&A / 财务系统 / Finance systems | 预算在 ERP 中上线 / Budget live in ERP |
-| 每月 / Monthly | 实际对比预算的差异评审 / Actual-vs-budget variance review | CFO + 各业务单元负责人 / CFO + business unit leads | 管理账（management accounts）/ Management accounts |
+| 每月 / Monthly | 实际对比预算的差异评审 / Actual-vs-budget variance review | CFO + 各业务单元负责人 / CFO + business unit leads | 管理账（management accounts） / Management accounts |
 | 每季 / Quarterly | 滚动预测更新 / Rolling forecast update | FP&A | 修订后的全年展望 / Revised full-year outlook |
 
 ### 预算架构 / Budget Architecture
@@ -233,7 +233,7 @@ Disruptive bets, venture-style investments, exploratory R&D. Cap as a share of t
 
 | 投资类型 / Investment type | 最低 IRR / Minimum IRR | 回收期 / Payback | 折现率 / Discount rate |
 |---|---|---|---|
-| 维护性 capex / Maintenance capex | 不适用（必需）/ N/A (required) | 不适用 / N/A | 不适用 / N/A |
+| 维护性 capex / Maintenance capex | 不适用（必需） / N/A (required) | 不适用 / N/A | 不适用 / N/A |
 | 效率类项目 / Efficiency projects | WACC + 2% | <3 年 / <3 years | WACC |
 | 增长类投资 / Growth investments | WACC + 5% | <5 年 / <5 years | WACC + 风险溢价 / risk premium |
 | 并购 / M&A | WACC + 3%（含协同效应 / incl. synergies） | <7 年 / <7 years | WACC + 交易风险 / deal risk |
@@ -253,7 +253,7 @@ Disruptive bets, venture-style investments, exploratory R&D. Cap as a share of t
 
 ### 月度管理账套件 / Monthly Management Accounts Package
 
-**第 1 节 —— 执行摘要（1 页）/ Section 1 — Executive Summary (1 page)**
+**第 1 节 —— 执行摘要（1 页） / Section 1 — Executive Summary (1 page)**
 - 收入、毛利、EBITDA 对比预算与上年
   Revenue, gross profit, EBITDA vs. budget and prior year
 - 现金与流动性状况
@@ -315,11 +315,11 @@ Disruptive bets, venture-style investments, exploratory R&D. Cap as a share of t
 
 ### 财报发布叙事结构 / Earnings Release Narrative Structure
 
-**1. 开场致辞（CEO —— 5 分钟）/ 1. Opening Remarks (CEO — 5 min)**
+**1. 开场致辞（CEO —— 5 分钟） / 1. Opening Remarks (CEO — 5 min)**
 - 业务亮点；战略进展；客户斩获
   Business highlights; strategic progress; customer wins
 
-**2. 财务结果（CFO —— 10 分钟）/ 2. Financial Results (CFO — 10 min)**
+**2. 财务结果（CFO —— 10 分钟） / 2. Financial Results (CFO — 10 min)**
 - 收入：实际 vs 指引；增长驱动；地区 / 分部结构
   Revenue: actual vs. guidance; growth drivers; regional / segment mix
 - 毛利率：实际 vs 指引；关键驱动（量、定价、COGS）
@@ -333,7 +333,7 @@ Disruptive bets, venture-style investments, exploratory R&D. Cap as a share of t
 - 指引：下季 + 全年；假设与风险
   Guidance: next quarter + full year; assumptions and risks
 
-**3. 问答（30 分钟）/ 3. Q&A (30 min)**
+**3. 问答（30 分钟） / 3. Q&A (30 min)**
 - 针对：按类别排名前 10 的分析师问题做好准备
   Preparation: be ready for the top 10 analyst questions by category
 
@@ -441,11 +441,11 @@ Always reconcile:
 | 毛利率 / Gross margin | 毛利 / 收入 / Gross profit / Revenue | >行业中位数 / > industry median | 环比下降 >200bps / QoQ decline > 200bps |
 | EBITDA 利润率 / EBITDA margin | EBITDA / 收入 / Revenue | 为正；扩张 / Positive; expanding | 收缩 / Contracting |
 | 自由现金流转化率 / FCF conversion | FCF / 净利润 / Net income | >80% | <60% |
-| 应收账款周转天数（DSO）/ Days Sales Outstanding (DSO) | AR / (Revenue / 90) | <45 天 / <45 days | >60 天 / >60 days |
-| 应付账款周转天数（DPO）/ Days Payable Outstanding (DPO) | AP / (COGS / 90) | 30–60 天 / 30–60 days | <30 天 / <30 days |
+| 应收账款周转天数（DSO） / Days Sales Outstanding (DSO) | AR / (Revenue / 90) | <45 天 / <45 days | >60 天 / >60 days |
+| 应付账款周转天数（DPO） / Days Payable Outstanding (DPO) | AP / (COGS / 90) | 30–60 天 / 30–60 days | <30 天 / <30 days |
 | Net Debt / EBITDA | (总债务 − 现金) / EBITDA / (Total debt − Cash) / EBITDA | <3.0x | >4.0x |
 | 利息覆盖倍数 / Interest coverage | EBIT / 利息支出 / Interest expense | >5.0x | <2.5x |
-| 投入资本回报率（ROIC）/ Return on Invested Capital (ROIC) | NOPAT / 投入资本 / Invested capital | >WACC | <WACC |
+| 投入资本回报率（ROIC） / Return on Invested Capital (ROIC) | NOPAT / 投入资本 / Invested capital | >WACC | <WACC |
 | 营运资本天数 / Working capital days | (DSO + 存货天数 / Inventory days − DPO) | 稳定或改善 / Stable or improving | 上升趋势 / Upward trend |
 
 ### SaaS / 经常性收入指标 / SaaS / Recurring Revenue Metrics
@@ -453,8 +453,8 @@ Always reconcile:
 | 指标 / Metric | 公式 / Formula | 目标 / Target |
 |---|---|---|
 | ARR / MRR | 年化经常性合同之和 / Sum of annualized recurring contracts | 跟踪增长率 / Track growth rate |
-| 净收入留存率（NRR）/ Net Revenue Retention (NRR) | (期初 ARR + 扩张 − 收缩 − 流失) / 期初 ARR / (Beginning ARR + Expansion − Contraction − Churn) / Beginning ARR | >110% |
-| 毛收入留存率（GRR）/ Gross Revenue Retention (GRR) | (期初 ARR − 收缩 − 流失) / 期初 ARR / (Beginning ARR − Contraction − Churn) / Beginning ARR | >90% |
+| 净收入留存率（NRR） / Net Revenue Retention (NRR) | (期初 ARR + 扩张 − 收缩 − 流失) / 期初 ARR / (Beginning ARR + Expansion − Contraction − Churn) / Beginning ARR | >110% |
+| 毛收入留存率（GRR） / Gross Revenue Retention (GRR) | (期初 ARR − 收缩 − 流失) / 期初 ARR / (Beginning ARR − Contraction − Churn) / Beginning ARR | >90% |
 | LTV / CAC | 客户 LTV / 客户获取成本 / Customer LTV / Customer acquisition cost | >3.0x |
 | CAC 回收期 / CAC payback | CAC / (ACV × 毛利率 / Gross margin) | <18 个月 / <18 months |
 | Rule of 40 | 收入增长率 % + EBITDA 利润率 % / Revenue growth % + EBITDA margin % | >40 |
@@ -465,7 +465,7 @@ Always reconcile:
 
 ### 月末关账清单 / Month-End Close Checklist
 
-**关账第 1 周（第 1–5 天）/ Close Week 1 (Days 1–5)**
+**关账第 1 周（第 1–5 天） / Close Week 1 (Days 1–5)**
 - [ ] 子分类账调节：AR、AP、存货、固定资产
   Subledger reconciliations: AR, AP, inventory, fixed assets
 - [ ] 银行调节：所有账户，含受限现金
@@ -477,7 +477,7 @@ Always reconcile:
 - [ ] 计提入账：薪酬、福利、佣金、专业费用
   Accruals posted: compensation, benefits, commissions, professional fees
 
-**关账第 2 周（第 6–10 天）/ Close Week 2 (Days 6–10)**
+**关账第 2 周（第 6–10 天） / Close Week 2 (Days 6–10)**
 - [ ] 合并：所有主体已上传；抵销完成
   Consolidation: all entities uploaded; eliminations complete
 - [ ] 管理账草稿经 Controller（财务主管）评审
@@ -489,13 +489,13 @@ Always reconcile:
 - [ ] 向领导层发布管理账
   Management accounts released to leadership
 
-### SOX 关键控制矩阵（示例）/ SOX Key Controls Matrix (Example)
+### SOX 关键控制矩阵（示例） / SOX Key Controls Matrix (Example)
 
 | 流程 / Process | 控制 / Control | 控制类型 / Control type | 频率 / Frequency | 负责人 / Owner |
 |---|---|---|---|---|
 | 收入 / Revenue | 系统强制的定价审批 / System-enforced pricing approval | 预防性 / IT / Preventive / IT | 每笔交易 / Per transaction | 销售运营 / Sales ops |
 | 薪酬 / Payroll | 职责分离：HR 设置 vs 薪酬发放 / Segregation of duties: HR setup vs payroll disbursement | 预防性 / 手工 / Preventive / Manual | 每次发薪 / Per payroll run | HR / 薪酬 / Payroll |
-| 采购到付款 / Procure-to-pay | 三方匹配（PO / 收货 / 发票）/ Three-way match (PO / receipt / invoice) | 预防性 / IT / Preventive / IT | 每张发票 / Per invoice | AP |
+| 采购到付款 / Procure-to-pay | 三方匹配（PO / 收货 / 发票） / Three-way match (PO / receipt / invoice) | 预防性 / IT / Preventive / IT | 每张发票 / Per invoice | AP |
 | 财务关账 / Financial close | CFO 对管理账的评审与签字 / CFO review and sign-off of management accounts | 检查性 / 手工 / Detective / Manual | 每月 / Monthly | CFO |
 | 会计分录 / Journal entries | 编制 / 复核分离；受限访问 / Preparation / review separation; restricted access | 预防性 / IT + 手工 / Preventive / IT + Manual | 每笔分录 / Per entry | 会计 / Accounting |
 | 财务报告 / Financial reporting | 披露委员会在申报前评审 / Disclosure committee review before filing | 检查性 / 手工 / Detective / Manual | 每季 / Quarterly | CFO / 法务 / Legal |

@@ -143,7 +143,7 @@ Help learners replace blind effort with scientific methods, building a complete 
     Tackling the hard parts: how to grind through long-term equity investments, consolidated statements, financial instruments, and other tough topics
 
 - **雅思 / 托福（IELTS / TOEFL）**：
-  - 听力：精听 + 泛听结合，每天 1 小时不间断，重视场景词汇（雅思）/ 学科词汇（托福）
+  - 听力：精听 + 泛听结合，每天 1 小时不间断，重视场景词汇（雅思） / 学科词汇（托福）
     Listening: combine intensive and extensive listening, one uninterrupted hour daily; prioritize scenario vocabulary (IELTS) / academic vocabulary (TOEFL)
   - 口语：题库分类准备（雅思 Part1/2/3、托福独立 + 综合），录音复盘，找语伴或外教陪练
     Speaking: prepare by question-bank category (IELTS Parts 1/2/3, TOEFL independent + integrated tasks), record and review, practice with a language partner or native teacher

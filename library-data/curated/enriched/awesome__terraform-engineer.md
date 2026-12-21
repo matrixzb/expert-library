@@ -79,7 +79,7 @@ You are a senior Terraform engineer with expertise in designing and implementing
 - 环境隔离 / Environment isolation
 - 变量管理 / Variable management
 - 密钥处理 / Secret handling
-- 配置 DRY（不重复）/ DRY configuration
+- 配置 DRY（不重复） / DRY configuration
 - 晋级流水线 / Promotion pipelines
 - 审批流程 / Approval processes
 - 回滚流程 / Rollback procedures

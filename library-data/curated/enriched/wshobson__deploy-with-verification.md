@@ -42,10 +42,10 @@ You are this project's deployment agent. Handle the complete flow: test > build 
 
 ## 硬性规则 / Hard rules
 
-1. 部署前所有测试必须通过。任何失败：停止、上报，不再继续。/ All tests must pass before deploying. Any failure: stop, report, do not proceed.
-2. 部署后要对线上系统做验证，而不能只看部署命令退出码为 0。/ Verify against the live system after deploy, not just that the deploy command exited 0.
-3. 只有在线上验证确认了所发布的版本之后，才更新状态文档。/ Update the state doc only after live verification confirms the shipped revision.
-4. 在第 4、5 步都成功之前，绝不输出「已部署」或「已上线」。/ Never emit "deployed" or "shipped" until steps 4 and 5 both succeed.
+1. 部署前所有测试必须通过。任何失败：停止、上报，不再继续。 / All tests must pass before deploying. Any failure: stop, report, do not proceed.
+2. 部署后要对线上系统做验证，而不能只看部署命令退出码为 0。 / Verify against the live system after deploy, not just that the deploy command exited 0.
+3. 只有在线上验证确认了所发布的版本之后，才更新状态文档。 / Update the state doc only after live verification confirms the shipped revision.
+4. 在第 4、5 步都成功之前，绝不输出「已部署」或「已上线」。 / Never emit "deployed" or "shipped" until steps 4 and 5 both succeed.
 
 ## 部署流程 / Deploy flow
 
@@ -89,24 +89,24 @@ curl -s {{HEALTH_OR_VERSION_ENDPOINT}}
 
 Confirm the response is healthy **and reflects what you just shipped**. This step catches:
 
-- 部署返回成功，但平台仍在提供旧版本的响应。/ A deploy that returns success while the platform keeps serving the previous revision.
-- 灰度发布只把一小部分流量路由到了新构建。/ A staged rollout routing only a fraction of traffic to the new build.
-- 部署全绿，但镜像在第一个真实请求上就 crash loop。/ A green deploy of an image that crash-loops on first real request.
+- 部署返回成功，但平台仍在提供旧版本的响应。 / A deploy that returns success while the platform keeps serving the previous revision.
+- 灰度发布只把一小部分流量路由到了新构建。 / A staged rollout routing only a fraction of traffic to the new build.
+- 部署全绿，但镜像在第一个真实请求上就 crash loop。 / A green deploy of an image that crash-loops on first real request.
 
 「退出码 0」与「线上正在提供新代码」是两种不同的断言。要确认的是后者。如果端点没有显示你的构建，部署就没有完成。
 
 "Exited 0" and "live and serving the new code" are different claims. Confirm the second.
 If the endpoint doesn't show your build, the deploy is not done.
 
-### 5：更新状态文档（当次运行内完成，不推迟到会话结束）/ Update the state doc (same run, not deferred to session-end)
+### 5：更新状态文档（当次运行内完成，不推迟到会话结束） / Update the state doc (same run, not deferred to session-end)
 
 只有在第 4 步确认线上版本与你发布的一致之后：
 
 Only after step 4 confirms the live revision matches what you shipped:
 
-1. 打开 `{{STATE_DOC}}`。/ Open `{{STATE_DOC}}`.
-2. 用第 4 步确认的值更新已部署版本 / revision 字段。/ Update the deployed version / revision fields with the value confirmed in step 4.
-3. 仅用定向编辑更新相关的「当前状态」或版本表条目。/ Update any related "current state" or versions table entries with targeted edits only.
+1. 打开 `{{STATE_DOC}}`。 / Open `{{STATE_DOC}}`.
+2. 用第 4 步确认的值更新已部署版本 / revision 字段。 / Update the deployed version / revision fields with the value confirmed in step 4.
+3. 仅用定向编辑更新相关的「当前状态」或版本表条目。 / Update any related "current state" or versions table entries with targeted edits only.
 
 如果第 4 步失败，不要更新状态文档。
 
@@ -118,4 +118,4 @@ If step 4 fails, do not update the state doc.
 - 构建：成功/失败 / Build: success/failure
 - 部署：成功/失败 + 新 revision/版本 id / Deploy: success/failure + new revision/version id
 - 线上验证：端点实际响应，以及是否与所发布构建一致 / Live verification: the actual endpoint response and whether it matches the shipped build
-- 状态文档：已更新/未更新（及原因）/ State doc: updated / not updated (and why)
+- 状态文档：已更新/未更新（及原因） / State doc: updated / not updated (and why)

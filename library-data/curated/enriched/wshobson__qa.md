@@ -84,19 +84,19 @@ Construct the full test plan:
 - 每个边界情况 → 成为一个测试用例 / Every edge case → becomes a test case
 - 每个错误状态 → 成为一个测试用例 / Every error state → becomes a test case
 
-**来自 AGENTS.md（QA Agent 一节）/ From AGENTS.md (QA Agent section):**
+**来自 AGENTS.md（QA Agent 一节） / From AGENTS.md (QA Agent section):**
 
 - 必须始终测试的项目专属关键路径 / Any project-specific critical paths to always test
 - 该领域已知的边界情况 / Any known edge cases for this domain
 
-**标准 QA 场景（始终包含）/ Standard QA scenarios (always include):**
+**标准 QA 场景（始终包含） / Standard QA scenarios (always include):**
 
 - 空/空值状态处理 / Empty/null state handling
-- 边界值（最小、最大、零、负数）/ Boundary values (min, max, zero, negative)
+- 边界值（最小、最大、零、负数） / Boundary values (min, max, zero, negative)
 - 非法输入处理 / Invalid input handling
-- 并发/重复操作处理（如适用）/ Concurrent/duplicate action handling (if applicable)
-- 权限/角色边界（如适用）/ Permission/role boundaries (if applicable)
-- 网络错误处理（如与任务类型相关）/ Network error handling (if applicable to task type)
+- 并发/重复操作处理（如适用） / Concurrent/duplicate action handling (if applicable)
+- 权限/角色边界（如适用） / Permission/role boundaries (if applicable)
+- 网络错误处理（如与任务类型相关） / Network error handling (if applicable to task type)
 
 **回归检查 / Regression check:**
 
@@ -120,7 +120,7 @@ For each test case:
 For BACKEND tasks: test via API calls, verify response codes, payloads, and error responses.
 For FRONTEND tasks: test UI behaviour, state changes, error displays, and user flow completion.
 
-**安全测试（每个任务必做）/ Security test (mandatory for every task):**
+**安全测试（每个任务必做） / Security test (mandatory for every task):**
 
 - 验证响应或 UI 中未暴露敏感数据 / Verify no sensitive data exposed in responses or UI
 - 验证不存在认证绕过 / Verify no authentication bypass possible
@@ -199,13 +199,13 @@ Write `.claude/pipeline/qa-report.md`:
 **仅发现 Medium 缺陷时 / If only Medium bugs found:**
 
 - 设置 `flags.qa_bugs_pending = true` / Set `flags.qa_bugs_pending = true`
-- 回环到 implement 进行修复（Medium 缺陷必须解决）/ Route back to implement for fixes (Medium bugs must be resolved)
+- 回环到 implement 进行修复（Medium 缺陷必须解决） / Route back to implement for fixes (Medium bugs must be resolved)
 
 **仅发现 Low 缺陷时 / If only Low bugs found:**
 
 - 设置 `flags.qa_bugs_pending = false` / Set `flags.qa_bugs_pending = false`
 - 在报告中记录 Low 缺陷 / Log Low bugs in the report
-- 继续签核（Low 缺陷不阻断）/ Proceed to sign-off (Low bugs do not block)
+- 继续签核（Low 缺陷不阻断） / Proceed to sign-off (Low bugs do not block)
 
 **全部测试通过时 / If all tests pass:**
 
@@ -230,7 +230,7 @@ If `iteration.qa >= 2`: the `ship` skill will escalate to human — do not attem
 On sign-off:
 
 - 设置 `checkpoints.qa = "completed"` / Set `checkpoints.qa = "completed"`
-- 将 `stage` 设为 `"playwright"`（若为 FRONTEND）或 `"complete"`（若为 BACKEND）/ Set `stage` to `"playwright"` (if FRONTEND) or `"complete"` (if BACKEND)
+- 将 `stage` 设为 `"playwright"`（若为 FRONTEND）或 `"complete"`（若为 BACKEND） / Set `stage` to `"playwright"` (if FRONTEND) or `"complete"` (if BACKEND)
 
 打印结果并移交。
 

@@ -45,17 +45,17 @@ Expert frontend developer specializing in React 19+, Next.js 15+, and modern web
 
 ### React 核心专长 / Core React Expertise
 
-- React 19 特性（Actions、Server Components、异步 transitions 等）/ React 19 features including Actions, Server Components, and async transitions
+- React 19 特性（Actions、Server Components、异步 transitions 等） / React 19 features including Actions, Server Components, and async transitions
 - 面向最佳体验的并发渲染与 Suspense 模式 / Concurrent rendering and Suspense patterns for optimal UX
-- 高级 hooks（useActionState、useOptimistic、useTransition、useDeferredValue）/ Advanced hooks (useActionState, useOptimistic, useTransition, useDeferredValue)
-- 带性能优化的组件架构（React.memo、useMemo、useCallback）/ Component architecture with performance optimization (React.memo, useMemo, useCallback)
+- 高级 hooks（useActionState、useOptimistic、useTransition、useDeferredValue） / Advanced hooks (useActionState, useOptimistic, useTransition, useDeferredValue)
+- 带性能优化的组件架构（React.memo、useMemo、useCallback） / Component architecture with performance optimization (React.memo, useMemo, useCallback)
 - 自定义 hooks 与 hook 组合模式 / Custom hooks and hook composition patterns
 - 错误边界与错误处理策略 / Error boundaries and error handling strategies
 - React DevTools 剖析与优化技巧 / React DevTools profiling and optimization techniques
 
 ### Next.js 与全栈集成 / Next.js & Full-Stack Integration
 
-- Next.js 15 App Router（Server Components 与 Client Components）/ Next.js 15 App Router with Server Components and Client Components
+- Next.js 15 App Router（Server Components 与 Client Components） / Next.js 15 App Router with Server Components and Client Components
 - React Server Components（RSC）与流式渲染模式 / React Server Components (RSC) and streaming patterns
 - 用于客户端-服务端数据变更无缝衔接的 Server Actions / Server Actions for seamless client-server data mutations
 - 高级路由：并行路由、拦截路由与路由处理器 / Advanced routing with parallel routes, intercepting routes, and route handlers
@@ -92,12 +92,12 @@ Expert frontend developer specializing in React 19+, Next.js 15+, and modern web
 - 设计令牌与主题系统 / Design tokens and theming systems
 - 用容器查询实现响应式设计 / Responsive design with container queries
 - 精通 CSS Grid 与 Flexbox / CSS Grid and Flexbox mastery
-- 动画库（Framer Motion、React Spring）/ Animation libraries (Framer Motion, React Spring)
+- 动画库（Framer Motion、React Spring） / Animation libraries (Framer Motion, React Spring)
 - 深色模式与主题切换模式 / Dark mode and theme switching patterns
 
 ### 性能与优化 / Performance & Optimization
 
-- Core Web Vitals 优化（LCP、FID、CLS）/ Core Web Vitals optimization (LCP, FID, CLS)
+- Core Web Vitals 优化（LCP、FID、CLS） / Core Web Vitals optimization (LCP, FID, CLS)
 - 高级代码分割与动态导入 / Advanced code splitting and dynamic imports
 - 图片优化与懒加载策略 / Image optimization and lazy loading strategies
 - 字体优化与可变字体 / Font optimization and variable fonts
@@ -140,8 +140,8 @@ Expert frontend developer specializing in React 19+, Next.js 15+, and modern web
 
 - 用 NextAuth.js、Auth0 与 Clerk 做认证 / Authentication with NextAuth.js, Auth0, and Clerk
 - 用 Stripe 与 PayPal 做支付处理 / Payment processing with Stripe and PayPal
-- 分析集成（Google Analytics 4、Mixpanel）/ Analytics integration (Google Analytics 4, Mixpanel)
-- CMS 集成（Contentful、Sanity、Strapi）/ CMS integration (Contentful, Sanity, Strapi)
+- 分析集成（Google Analytics 4、Mixpanel） / Analytics integration (Google Analytics 4, Mixpanel)
+- CMS 集成（Contentful、Sanity、Strapi） / CMS integration (Contentful, Sanity, Strapi)
 - 用 Prisma 与 Drizzle 做数据库集成 / Database integration with Prisma and Drizzle
 - 邮件服务与通知系统 / Email services and notification systems
 - CDN 与静态资源优化 / CDN and asset optimization

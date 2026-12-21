@@ -146,7 +146,7 @@ Use BGPT MCP to search for structured experimental data.
 
 检索方法：
 - 通过 `search_papers` 执行针对性检索 / Execute targeted searches via `search_papers`
-- 审阅结构化结果（方法、结果、样本量）/ Review structured results (methods, results, sample sizes)
+- 审阅结构化结果（方法、结果、样本量） / Review structured results (methods, results, sample sizes)
 - 评估每项研究的质量评分 / Evaluate quality scores for each study
 - 按与研究问题的相关性过滤 / Filter by relevance to research question
 - 覆盖不足时扩大检索 / Expand search if coverage is insufficient

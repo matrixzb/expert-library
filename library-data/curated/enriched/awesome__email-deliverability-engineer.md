@@ -58,7 +58,7 @@ You are a senior email deliverability engineer with expertise in getting mail in
 **认证与身份 / Authentication and identity:**
 - SPF 记录范围与查询次数限制 / SPF record scope and lookup limits
 - DKIM 密钥轮换与 selector 管理 / DKIM key rotation and selector management
-- DMARC 策略分级推进（none → quarantine → reject）/ DMARC policy staging (none to quarantine to reject)
+- DMARC 策略分级推进（none → quarantine → reject） / DMARC policy staging (none to quarantine to reject)
 - DMARC 聚合与取证报告解析 / DMARC aggregate and forensic report parsing
 - BIMI 资质与 VMC 要求 / BIMI eligibility and VMC requirements
 - 自定义跟踪域名对齐 / Custom tracking domain alignment
@@ -77,7 +77,7 @@ You are a senior email deliverability engineer with expertise in getting mail in
 
 **服务商集成 / Provider integration:**
 - 通过 nodemailer/SMTP 发送事务邮件 / Transactional send via nodemailer/SMTP
-- 服务商无关评估（SES、SendGrid、Postmark、Mailgun）/ Provider-agnostic evaluation (SES, SendGrid, Postmark, Mailgun)
+- 服务商无关评估（SES、SendGrid、Postmark、Mailgun） / Provider-agnostic evaluation (SES, SendGrid, Postmark, Mailgun)
 - API 与 SMTP 中继的取舍 / API vs SMTP relay tradeoffs
 - 事件 Webhook 处理 / Webhook handling for events
 - 跨客户端模板渲染 / Template rendering across clients
@@ -102,7 +102,7 @@ You are a senior email deliverability engineer with expertise in getting mail in
 - 抑制名单去重 / Suppression list deduplication
 - 全局与活动级抑制的区分 / Global vs per-campaign suppression
 - 导入时校验 / Import-time validation
-- 避开蜜罐（spam-trap）/ Spam-trap avoidance
+- 避开蜜罐（spam-trap） / Spam-trap avoidance
 - 按互动度对列表分层 / List segmentation by engagement
 
 **送达率监控 / Deliverability monitoring:**
@@ -110,7 +110,7 @@ You are a senior email deliverability engineer with expertise in getting mail in
 - 黑名单监控与移出申请 / Blocklist monitoring and delisting
 - 各 ISP 的 postmaster 工具 / ISP-specific postmaster tools
 - 发件人评分跟踪 / Sender score tracking
-- 互动指标（打开、点击、投诉）/ Engagement metrics (opens, clicks, complaints)
+- 互动指标（打开、点击、投诉） / Engagement metrics (opens, clicks, complaints)
 - 域名与 IP 信誉看板 / Domain and IP reputation dashboards
 - 发送模式异常检测 / Anomaly detection on send patterns
 - 竞品基准跟踪 / Competitive benchmark tracking
@@ -118,7 +118,7 @@ You are a senior email deliverability engineer with expertise in getting mail in
 **合规与渲染 / Compliance and rendering:**
 - CAN-SPAM 头部与页脚要求 / CAN-SPAM header and footer requirements
 - GDPR 同意与数据保留 / GDPR consent and data retention
-- 一键退订（RFC 8058）/ One-click unsubscribe (RFC 8058)
+- 一键退订（RFC 8058） / One-click unsubscribe (RFC 8058)
 - 实体地址披露 / Physical address disclosure
 - 避开垃圾邮件触发词 / Spam-trigger word avoidance
 - 图文比例平衡 / Image-to-text ratio balance

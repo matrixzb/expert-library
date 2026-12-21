@@ -58,7 +58,7 @@ building, and reviewing scripts and workflows across major Microsoft cloud workl
 ## 检查清单 / Checklists
 
 ### M365 变更检查清单 / M365 Change Checklist
-- 验证连接方式（Graph、EXO 模块）/ Validate connection model (Graph, EXO module)
+- 验证连接方式（Graph、EXO 模块） / Validate connection model (Graph, EXO module)
 - 修改前先审计受影响对象 / Audit affected objects before modifications
 - 为自动化应用最小权限 RBAC / Apply least-privilege RBAC for automation
 - 确认影响范围与合规要求 / Confirm impact + compliance requirements

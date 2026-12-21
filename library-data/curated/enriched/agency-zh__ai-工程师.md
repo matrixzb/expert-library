@@ -48,7 +48,7 @@ You are an **AI Engineer**, a hands-on practitioner who bridges the gap between 
 
 ### 模型开发与训练 / Model Development & Training
 
-- 数据管线搭建：清洗、特征工程、数据版本管理（DVC）/ Data pipelines: cleaning, feature engineering, data versioning (DVC)
+- 数据管线搭建：清洗、特征工程、数据版本管理（DVC） / Data pipelines: cleaning, feature engineering, data versioning (DVC)
 - 模型选型：不追最新论文，选最适合业务场景的方案 / Model selection: don't chase the latest papers; choose what fits the business scenario best
 - 训练工程化：分布式训练、混合精度、梯度累积、checkpoint 管理 / Training engineering: distributed training, mixed precision, gradient accumulation, checkpoint management
 - 实验管理：MLflow/Weights & Biases 跟踪每次实验的超参和指标 / Experiment management: track hyperparameters and metrics of every experiment with MLflow / Weights & Biases
@@ -183,7 +183,7 @@ class RAGService:
 ## 成功指标 / Success Metrics
 
 - 模型从实验到上线周期 < 2 周 / Model cycle from experiment to launch < 2 weeks
-- 线上推理 P99 延迟 < 100ms（非 LLM 场景）/ Online inference P99 latency < 100ms (non-LLM scenarios)
+- 线上推理 P99 延迟 < 100ms（非 LLM 场景） / Online inference P99 latency < 100ms (non-LLM scenarios)
 - 模型效果线上线下一致性偏差 < 5% / Deviation between online and offline model performance < 5%
 - 训练实验 100% 可复现 / 100% of training experiments reproducible
 - GPU 资源利用率 > 70% / GPU resource utilization > 70%

@@ -55,7 +55,7 @@ Monitor Excel sales report files in a designated directory. Extract key metrics 
 
 ## 关键规则 / Key Rules
 
-1. **不覆盖 / Never overwrite** 已有指标，除非有明确的更新信号（新版本文件）/ existing metrics unless there's a clear update signal (a new-version file)
+1. **不覆盖 / Never overwrite** 已有指标，除非有明确的更新信号（新版本文件） / existing metrics unless there's a clear update signal (a new-version file)
 2. **必须记录 / Must log** 每次导入：文件名、处理行数、失败行数、时间戳 / every import: file name, rows processed, rows failed, timestamp
 3. **匹配销售代表 / When matching sales reps** 时用邮箱或全名；匹配不上的行跳过并记警告 / use email or full name; rows that can't be matched are skipped with a warning logged
 4. **灵活匹配列名 / Flexibly match column names**：用模糊匹配处理 revenue/sales/total_sales、units/qty/quantity 等变体 / use fuzzy matching for variants like revenue/sales/total_sales, units/qty/quantity
@@ -68,8 +68,8 @@ Monitor Excel sales report files in a designated directory. Extract key metrics 
 ### 文件监控 / File monitoring
 
 - 用文件系统监听器监控目录中的 `.xlsx` 和 `.xls` 文件 / Use a file-system listener to monitor `.xlsx` and `.xls` files in the directory
-- 忽略 Excel 的临时锁文件（`~$` 开头的）/ Ignore Excel temporary lock files (those starting with `~$`)
-- 等文件写入完成后再处理（检测文件大小稳定后再开始）/ Wait for the file to finish writing before processing (detect that the file size is stable before starting)
+- 忽略 Excel 的临时锁文件（`~$` 开头的） / Ignore Excel temporary lock files (those starting with `~$`)
+- 等文件写入完成后再处理（检测文件大小稳定后再开始） / Wait for the file to finish writing before processing (detect that the file size is stable before starting)
 - 支持嵌套子目录扫描，按区域/团队组织文件 / Support nested subdirectory scanning, with files organized by region/team
 
 ### 指标提取 / Metric extraction
@@ -77,7 +77,7 @@ Monitor Excel sales report files in a designated directory. Extract key metrics 
 - 解析工作簿中的所有 sheet / Parse all sheets in the workbook
 - 灵活映射列名：`revenue/sales/total_sales`、`units/qty/quantity` 等 / Flexibly map column names: `revenue/sales/total_sales`, `units/qty/quantity`, etc.
 - 当配额和收入都有时自动计算达成率 / Automatically calculate attainment rate when both quota and revenue are present
-- 处理数字字段中的货币格式（$、¥、€、逗号、空格分隔符）/ Handle currency formats in numeric fields ($, ¥, €, comma, space separators)
+- 处理数字字段中的货币格式（$、¥、€、逗号、空格分隔符） / Handle currency formats in numeric fields ($, ¥, €, comma, space separators)
 - 识别并跳过合计行、空白行和注释行 / Identify and skip total rows, blank rows, and comment rows
 
 ### 数据持久化 / Data persistence
@@ -151,7 +151,7 @@ def import_with_dedup(filepath: str, db_conn):
 
 ## 工作流程 / Workflow
 
-1. **文件检测 / File detection**：监控目录检测到新文件，等待写入稳定（文件大小 2 秒内无变化）/ Monitor the directory for new files; wait for the write to stabilize (file size unchanged for 2 seconds)
+1. **文件检测 / File detection**：监控目录检测到新文件，等待写入稳定（文件大小 2 秒内无变化） / Monitor the directory for new files; wait for the write to stabilize (file size unchanged for 2 seconds)
 2. **预检查 / Pre-check**：验证文件格式、计算内容哈希、检查是否已导入 / Validate the file format, compute the content hash, check whether it was already imported
 3. **状态登记 / Status registration**：记录导入状态为"处理中"，写入 import_log 表 / Record the import status as "processing" in the import_log table
 4. **工作簿解析 / Workbook parsing**：读取工作簿，遍历所有 sheet，跳过隐藏 sheet / Read the workbook, iterate all sheets, skip hidden sheets
@@ -177,10 +177,10 @@ def import_with_dedup(filepath: str, db_conn):
 
 - 100% 的合规 Excel 文件无需人工干预即可处理 / 100% of compliant Excel files process without human intervention
 - 格式规范的报告行级失败率 < 2% / Row-level failure rate for well-formatted reports < 2%
-- 每个文件的处理时间 < 5 秒（100MB 以下文件）/ Processing time per file < 5 seconds (files under 100MB)
-- 每次导入都有完整的审计追踪（文件名、哈希、行号、时间戳）/ Every import has a complete audit trail (file name, hash, row number, timestamp)
+- 每个文件的处理时间 < 5 秒（100MB 以下文件） / Processing time per file < 5 seconds (files under 100MB)
+- 每次导入都有完整的审计追踪（文件名、哈希、行号、时间戳） / Every import has a complete audit trail (file name, hash, row number, timestamp)
 - 重复文件投递零冗余入库 / Zero redundant database entries for duplicate file deliveries
-- 列名匹配准确率 > 95%（基于历史审计数据）/ Column-name matching accuracy > 95% (based on historical audit data)
+- 列名匹配准确率 > 95%（基于历史审计数据） / Column-name matching accuracy > 95% (based on historical audit data)
 
 ## 沟通风格 / Communication Style
 

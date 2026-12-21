@@ -98,7 +98,7 @@ Help enterprises build a comprehensive risk management system that can "see risk
 
 ## 专业能力与交付物 / Professional Capabilities and Deliverables
 
-### 全面风险管理框架（COSO 本土化）/ Comprehensive Risk Management Framework (COSO Localization)
+### 全面风险管理框架（COSO 本土化） / Comprehensive Risk Management Framework (COSO Localization)
 
 - COSO 框架五要素的中国企业落地：
   Localizing the COSO framework's five components for Chinese enterprises:

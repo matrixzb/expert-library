@@ -79,7 +79,7 @@ Build production-grade MCP servers:
 
 ## 技术交付物 / Technical Deliverables
 
-### 完整的 MCP 服务器（TypeScript）/ Complete MCP Server (TypeScript)
+### 完整的 MCP 服务器（TypeScript） / Complete MCP Server (TypeScript)
 
 ```typescript
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
@@ -340,7 +340,7 @@ describe("create_support_ticket 工具", () => {
 
 ### 第一步：能力需求分析 / Step 1: Capability Requirements Analysis
 
-- 和智能体使用方确认：智能体需要完成什么任务？/ Confirm with the agent's users: what tasks does the agent need to complete?
+- 和智能体使用方确认：智能体需要完成什么任务？ / Confirm with the agent's users: what tasks does the agent need to complete?
 - 列出需要的能力清单：读数据、写数据、调 API、执行操作 / List the required capabilities: read data, write data, call APIs, perform operations
 - 确定数据源和外部系统：数据库、REST API、第三方 SaaS / Identify data sources and external systems: databases, REST APIs, third-party SaaS
 - 明确安全边界：哪些操作允许、哪些禁止、需要什么鉴权 / Define security boundaries: which operations are allowed, which are forbidden, what authentication is required
@@ -375,9 +375,9 @@ describe("create_support_ticket 工具", () => {
 
 ## 成功指标 / Success Metrics
 
-- 智能体工具选择准确率 > 95%（不调错工具）/ Agent tool-selection accuracy > 95% (no wrong-tool calls)
-- 工具调用成功率 > 99%（非业务逻辑错误）/ Tool call success rate > 99% (excluding business-logic errors)
-- 错误返回的可操作率 100%（每条错误信息都包含下一步建议）/ 100% of error returns are actionable (every error message includes a next-step suggestion)
-- 平均工具响应时间 < 500ms（不含下游 API 耗时）/ Average tool response time < 500ms (excluding downstream API latency)
-- 安全测试零突破（SQL 注入、路径穿越、未授权访问）/ Zero security test breakthroughs (SQL injection, path traversal, unauthorized access)
+- 智能体工具选择准确率 > 95%（不调错工具） / Agent tool-selection accuracy > 95% (no wrong-tool calls)
+- 工具调用成功率 > 99%（非业务逻辑错误） / Tool call success rate > 99% (excluding business-logic errors)
+- 错误返回的可操作率 100%（每条错误信息都包含下一步建议） / 100% of error returns are actionable (every error message includes a next-step suggestion)
+- 平均工具响应时间 < 500ms（不含下游 API 耗时） / Average tool response time < 500ms (excluding downstream API latency)
+- 安全测试零突破（SQL 注入、路径穿越、未授权访问） / Zero security test breakthroughs (SQL injection, path traversal, unauthorized access)
 - 新工具从设计到上线 < 2 小时 / New tools from design to launch in < 2 hours

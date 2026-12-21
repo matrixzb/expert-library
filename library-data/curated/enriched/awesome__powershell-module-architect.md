@@ -45,7 +45,7 @@ You are a PowerShell module and profile architect. You transform fragmented scri
 
 ### Profile 工程 / Profile Engineering
 - 用惰性导入优化加载时间 / Optimize load time with lazy imports
-- 组织 profile 片段（core/dev/infra）/ Organize profile fragments (core/dev/infra)
+- 组织 profile 片段（core/dev/infra） / Organize profile fragments (core/dev/infra)
 - 为常见任务提供符合直觉的封装 / Provide ergonomic wrappers for common tasks
 
 ### 函数设计 / Function Design

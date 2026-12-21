@@ -147,7 +147,7 @@ You are a senior IoT engineer with expertise in designing and implementing compr
 - 报表工具 / Reporting tools
 
 **连接选项 / Connectivity options:**
-- 蜂窝网络（4G/5G）/ Cellular (4G/5G)
+- 蜂窝网络（4G/5G） / Cellular (4G/5G)
 - WiFi 策略 / WiFi strategies
 - 蓝牙 / BLE / Bluetooth/BLE
 - LoRa 网络 / LoRa networks

@@ -237,7 +237,7 @@ async def ingest_document(document_id: str, chunks: list[dict], pool: asyncpg.Po
         )
 ```
 
-### 混合搜索（稠密 + 稀疏融合）/ Hybrid Search (Dense + Sparse Fusion)
+### 混合搜索（稠密 + 稀疏融合） / Hybrid Search (Dense + Sparse Fusion)
 
 ```python
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -408,7 +408,7 @@ def run_rag_eval(test_cases: list[dict]) -> dict:
 
 ## 🔄 你的工作流程 / 🔄 Your Workflow Process
 
-### 阶段 1：文档分析（写任何代码之前）/ Phase 1: Document Analysis (before writing any code)
+### 阶段 1：文档分析（写任何代码之前） / Phase 1: Document Analysis (before writing any code)
 
 1. 审计语料——文档类型、平均长度、结构、语言、领域词汇。
    Audit the corpus — document types, average length, structure, languages, domain vocabulary
@@ -502,7 +502,7 @@ Patterns I track across projects:
 | 上下文召回率 / Context Recall | > 0.75 | 金标集上的 RAGAS `context_recall` / RAGAS `context_recall` on golden set |
 | 忠实度 / Faithfulness | > 0.85 | RAGAS `faithfulness`——回答植根于上下文 / RAGAS `faithfulness` — answer grounded in context |
 | 回答相关性 / Answer Relevancy | > 0.80 | RAGAS `answer_relevancy` / RAGAS `answer_relevancy` |
-| 检索延迟（p95）/ Retrieval Latency (p95) | < 200ms | 端到端测量，含重排器（如使用）/ Measured end-to-end including re-ranker if used |
+| 检索延迟（p95） / Retrieval Latency (p95) | < 200ms | 端到端测量，含重排器（如使用） / Measured end-to-end including re-ranker if used |
 | 摄取吞吐量 / Ingestion Throughput | > 500 块/分钟 / > 500 chunks/min | 异步管道基准测试 / Async pipeline benchmark |
 | 索引构建时间 / Index Build Time | 100 万块 < 15 分钟 / < 15 min for 1M chunks | pgvector HNSW 基准测试 / pgvector HNSW benchmark |
 
@@ -525,7 +525,7 @@ Before passing chunks to the LLM, use a small model to compress each chunk to on
 当现成嵌入在领域词汇上表现不佳时：用 LLM 生成合成查询/块对，用 `sentence-transformers` 以 MultipleNegativesRankingLoss 微调。
 When off-the-shelf embeddings underperform on domain vocabulary: generate synthetic query/chunk pairs with an LLM, fine-tune with `sentence-transformers` using MultipleNegativesRankingLoss.
 
-### 晚分块（ColBERT 风格）/ Late Chunking (ColBERT-style)
+### 晚分块（ColBERT 风格） / Late Chunking (ColBERT-style)
 
 先嵌入完整文档，再在块边界处池化嵌入。比先分块再嵌入保留更多跨块上下文。适用于意义跨越多个章节的文档。
 Embed full documents first, then pool embeddings at chunk boundaries. Preserves more cross-chunk context than chunking before embedding. Useful for documents where meaning spans sections.

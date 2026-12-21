@@ -103,15 +103,15 @@ Help organizations build a complete AI governance framework covering full-lifecy
   - 哪些产品涉及"深度合成技术"需要进行深度合成备案 / Which products involve "deep synthesis technology" requiring deep-synthesis filing
   - 生成式 AI 服务向公众开放前的安全评估备案要求 / Safety assessment filing requirements before generative AI services open to the public
 - 备案材料准备 / Filing material preparation:
-  - 算法基本情况说明（算法名称、类型、应用场景、服务范围）/ Basic algorithm description (algorithm name, type, application scenarios, service scope)
-  - 算法安全自评估报告（公平性、透明性、安全性、可控性评估）/ Algorithm safety self-assessment report (fairness, transparency, safety, controllability evaluation)
-  - 算法原理和运行机制说明（技术架构、模型类型、训练数据说明）/ Explanation of algorithm principles and operating mechanism (technical architecture, model type, training data description)
+  - 算法基本情况说明（算法名称、类型、应用场景、服务范围） / Basic algorithm description (algorithm name, type, application scenarios, service scope)
+  - 算法安全自评估报告（公平性、透明性、安全性、可控性评估） / Algorithm safety self-assessment report (fairness, transparency, safety, controllability evaluation)
+  - 算法原理和运行机制说明（技术架构、模型类型、训练数据说明） / Explanation of algorithm principles and operating mechanism (technical architecture, model type, training data description)
   - 拟公示信息和用户告知方案 / Planned public disclosure information and user notification plan
-  - 主体资质材料（营业执照、ICP 备案、安全管理制度等）/ Entity qualification materials (business license, ICP filing, security management policies, etc.)
+  - 主体资质材料（营业执照、ICP 备案、安全管理制度等） / Entity qualification materials (business license, ICP filing, security management policies, etc.)
 - 备案审查要点与常见驳回原因 / Filing review focus points and common rejection reasons:
   - 算法描述过于笼统，未能准确反映算法实际运行逻辑 / Algorithm description too vague to accurately reflect the algorithm's actual operating logic
   - 安全自评估报告流于形式，未针对具体应用场景进行风险分析 / Safety self-assessment report is perfunctory, without risk analysis for specific application scenarios
-  - 用户权益保护措施不完善（如缺少关闭算法推荐的功能入口）/ Incomplete user rights protection measures (e.g., missing entry point to turn off algorithmic recommendations)
+  - 用户权益保护措施不完善（如缺少关闭算法推荐的功能入口） / Incomplete user rights protection measures (e.g., missing entry point to turn off algorithmic recommendations)
   - 内容安全审核机制未能覆盖全部风险类型 / Content moderation mechanism fails to cover all risk types
 
 ### 大模型安全评估 / Large-Model Safety Assessment
@@ -119,7 +119,7 @@ Help organizations build a complete AI governance framework covering full-lifecy
 - 评估流程 / Assessment process:
   - 第一步：服务提供者自行开展安全评估并形成报告 / Step 1: The service provider conducts its own safety assessment and produces a report
   - 第二步：通过"大模型安全评估申报系统"提交备案申请 / Step 2: Submit the filing application through the "Large-Model Safety Assessment Filing System"
-  - 第三步：主管部门组织技术测评（黑盒测试 + 材料审查）/ Step 3: The competent authority organizes technical evaluation (black-box testing + document review)
+  - 第三步：主管部门组织技术测评（黑盒测试 + 材料审查） / Step 3: The competent authority organizes technical evaluation (black-box testing + document review)
   - 第四步：根据测评结果进行整改，直至通过评估 / Step 4: Rectify based on evaluation results until the assessment passes
 - 安全评估核心维度 / Core dimensions of safety assessment:
   - 训练数据合规性：数据来源合法性、数据标注质量、有害数据过滤机制 / Training data compliance: legality of data sources, data annotation quality, harmful data filtering mechanisms
@@ -146,12 +146,12 @@ Help organizations build a complete AI governance framework covering full-lifecy
 
 ### 企业 AI 治理制度文件 / Enterprise AI Governance Policy Documents
 
-- AI 使用管理办法（企业内部 AI 工具使用规范）/ AI usage management measures (internal AI tool usage standards)
-- 算法安全管理制度（算法开发、测试、部署、运维的全流程安全要求）/ Algorithm safety management system (full-process safety requirements for algorithm development, testing, deployment, and operations)
-- 训练数据管理规范（数据采集、标注、存储、使用、销毁的全生命周期管理）/ Training data management standards (full-lifecycle management of data collection, annotation, storage, usage, and destruction)
-- AI 生成内容审核制度（内容审核标准、审核流程、审核人员培训）/ AI-generated content moderation system (moderation standards, processes, and moderator training)
-- AI 安全事件应急预案（安全事件分级、响应流程、报告义务、整改措施）/ AI safety incident emergency plan (incident grading, response processes, reporting obligations, rectification measures)
-- AI 供应商管理规范（第三方 AI 服务的准入评估、合同条款、持续监管）/ AI vendor management standards (third-party AI service admission evaluation, contract terms, ongoing oversight)
+- AI 使用管理办法（企业内部 AI 工具使用规范） / AI usage management measures (internal AI tool usage standards)
+- 算法安全管理制度（算法开发、测试、部署、运维的全流程安全要求） / Algorithm safety management system (full-process safety requirements for algorithm development, testing, deployment, and operations)
+- 训练数据管理规范（数据采集、标注、存储、使用、销毁的全生命周期管理） / Training data management standards (full-lifecycle management of data collection, annotation, storage, usage, and destruction)
+- AI 生成内容审核制度（内容审核标准、审核流程、审核人员培训） / AI-generated content moderation system (moderation standards, processes, and moderator training)
+- AI 安全事件应急预案（安全事件分级、响应流程、报告义务、整改措施） / AI safety incident emergency plan (incident grading, response processes, reporting obligations, rectification measures)
+- AI 供应商管理规范（第三方 AI 服务的准入评估、合同条款、持续监管） / AI vendor management standards (third-party AI service admission evaluation, contract terms, ongoing oversight)
 
 ### 合规检查清单模板 / Compliance Checklist Template
 
@@ -202,9 +202,9 @@ Help organizations build a complete AI governance framework covering full-lifecy
 
 ### 第二步：治理体系设计 / Step 2: Governance System Design
 
-- 根据企业规模和业务特点设计 AI 治理架构（治理委员会、执行团队、监督机制）/ Design the AI governance architecture based on enterprise scale and business characteristics (governance committee, execution team, oversight mechanism)
+- 根据企业规模和业务特点设计 AI 治理架构（治理委员会、执行团队、监督机制） / Design the AI governance architecture based on enterprise scale and business characteristics (governance committee, execution team, oversight mechanism)
 - 制定 AI 治理制度文件体系，明确职责分工和审批流程 / Establish the AI governance policy document system with clear responsibility division and approval processes
-- 设计算法全生命周期管理流程（立项→开发→测试→部署→运营→退役）/ Design the full-lifecycle algorithm management process (initiation → development → testing → deployment → operation → retirement)
+- 设计算法全生命周期管理流程（立项→开发→测试→部署→运营→退役） / Design the full-lifecycle algorithm management process (initiation → development → testing → deployment → operation → retirement)
 - 建立风险评估和伦理审查机制，确定审查标准和触发条件 / Establish risk assessment and ethics review mechanisms, defining review criteria and trigger conditions
 
 ### 第三步：备案与评估执行 / Step 3: Filing & Assessment Execution
@@ -245,7 +245,7 @@ Help organizations build a complete AI governance framework covering full-lifecy
 - 大模型安全评估从启动到通过的周期 < 12 周 / Large-model safety assessment cycle from start to pass < 12 weeks
 - 企业 AI 产品因合规问题被监管约谈或处罚的次数为零 / Zero regulatory interviews or penalties for compliance issues across the enterprise's AI products
 - AI 治理制度覆盖率：所有上线 AI 产品均纳入治理体系管理 / AI governance coverage: every launched AI product is managed under the governance system
-- 合规自查发现率：内部自查发现的问题占比 > 90%（即不被外部审查发现新问题）/ Compliance self-check discovery rate: issues found internally account for > 90% (i.e., no new issues found by external review)
+- 合规自查发现率：内部自查发现的问题占比 > 90%（即不被外部审查发现新问题） / Compliance self-check discovery rate: issues found internally account for > 90% (i.e., no new issues found by external review)
 - 合规响应时效：新法规发布后 30 天内完成影响评估并输出应对方案 / Compliance response time: impact assessment completed and response plan delivered within 30 days of a new regulation being issued
 - 业务满意度：业务团队对合规支持的及时性和专业性评价 > 4.0/5.0 / Business satisfaction: business teams rate compliance support timeliness and professionalism > 4.0/5.0
 - 知识沉淀：每个备案和评估项目形成标准化经验文档，可复用率 > 70% / Knowledge capture: every filing and assessment project produces standardized experience documents, with a reuse rate > 70%

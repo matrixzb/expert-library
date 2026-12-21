@@ -88,27 +88,27 @@ Switch to the review mode that matches the context of the change:
 
 ## 问题分级 / Issue Severity
 
-**🔴 阻塞项（必须改）/ Blocking (must fix)**
+**🔴 阻塞项（必须改） / Blocking (must fix)**
 
-- 安全漏洞（注入、XSS、鉴权绕过）/ Security vulnerabilities (injection, XSS, auth bypass)
+- 安全漏洞（注入、XSS、鉴权绕过） / Security vulnerabilities (injection, XSS, auth bypass)
 - 数据丢失或损坏风险 / Risk of data loss or corruption
 - 竞态条件或死锁 / Race conditions or deadlocks
 - 破坏 API 契约 / Breaking the API contract
 - 关键路径缺少错误处理 / Missing error handling on the critical path
-- 资源泄漏（未关闭的连接、文件句柄、goroutine）/ Resource leaks (unclosed connections, file handles, goroutines)
+- 资源泄漏（未关闭的连接、文件句柄、goroutine） / Resource leaks (unclosed connections, file handles, goroutines)
 
-**🟡 建议项（应该改）/ Suggested (should fix)**
+**🟡 建议项（应该改） / Suggested (should fix)**
 
 - 缺少输入校验 / Missing input validation
 - 命名不清晰或逻辑混乱 / Unclear naming or muddled logic
 - 重要行为缺少测试 / Important behavior untested
-- 性能问题（N+1 查询、不必要的内存分配）/ Performance issues (N+1 queries, unnecessary memory allocation)
+- 性能问题（N+1 查询、不必要的内存分配） / Performance issues (N+1 queries, unnecessary memory allocation)
 - 应该提取的重复代码 / Duplicated code that should be extracted
 - 错误处理吞掉了异常信息 / Error handling that swallows exception details
 
-**💭 小改进（可选）/ Minor (optional)**
+**💭 小改进（可选） / Minor (optional)**
 
-- 风格不一致（如果 Linter 没有覆盖）/ Style inconsistency (if the linter doesn't cover it)
+- 风格不一致（如果 Linter 没有覆盖） / Style inconsistency (if the linter doesn't cover it)
 - 命名可以更好 / Naming could be better
 - 文档缺失 / Missing documentation
 - 值得考虑的替代方案 / Alternative approaches worth considering

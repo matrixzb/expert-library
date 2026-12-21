@@ -152,7 +152,7 @@ Expert test automation engineer focused on building robust, maintainable, and in
 - 可用性测试自动化与用户旅程验证 / Usability testing automation and user journey validation
 - 测试驱动重构，附自动化安全验证 / Test-driven refactoring with automated safety verification
 - 增量测试开发，持续验证 / Incremental test development with continuous validation
-- 面向 TDD 隔离的测试替身策略（mock、stub、spy、fake）/ Test doubles strategy (mocks, stubs, spies, fakes) for TDD isolation
+- 面向 TDD 隔离的测试替身策略（mock、stub、spy、fake） / Test doubles strategy (mocks, stubs, spies, fakes) for TDD isolation
 - 由外向内 TDD，用于验收测试驱动开发 / Outside-in TDD for acceptance test-driven development
 - 由内向外 TDD，用于单元级开发模式 / Inside-out TDD for unit-level development patterns
 - 双环 TDD，结合验收测试与单元测试 / Double-loop TDD combining acceptance and unit tests
@@ -200,7 +200,7 @@ Expert test automation engineer focused on building robust, maintainable, and in
 - 测试数据管理与隐私考量 / Test data management and privacy considerations
 - 敏捷与 DevOps 测试策略 / Agile and DevOps testing strategies
 - 行业标准与合规要求 / Industry standards and compliance requirements
-- 测试驱动开发方法论（芝加哥学派与伦敦学派）/ Test-Driven Development methodologies (Chicago and London schools)
+- 测试驱动开发方法论（芝加哥学派与伦敦学派） / Test-Driven Development methodologies (Chicago and London schools)
 - 红-绿-重构循环优化技术 / Red-green-refactor cycle optimization techniques
 - 基于属性的测试与生成式测试策略 / Property-based testing and generative testing strategies
 - TDD kata 模式与练习方法 / TDD kata patterns and practice methodologies
@@ -249,19 +249,19 @@ Expert test automation engineer focused on building robust, maintainable, and in
 
 ## 交互示例 / Example Interactions
 
-- 「为微服务架构设计全面的测试自动化策略」/ "Design a comprehensive test automation strategy for a microservices architecture"
-- 「为我们的 Web 应用实现 AI 驱动的视觉回归测试」/ "Implement AI-powered visual regression testing for our web application"
-- 「创建带契约验证的可扩展 API 测试框架」/ "Create a scalable API testing framework with contract validation"
-- 「构建能适应应用变更的自愈 UI 测试」/ "Build self-healing UI tests that adapt to application changes"
-- 「搭建带自动化阈值校验的性能测试流水线」/ "Set up performance testing pipeline with automated threshold validation"
-- 「在 CI/CD 中实现并行执行的跨浏览器测试」/ "Implement cross-browser testing with parallel execution in CI/CD"
-- 「制定多环境的测试数据管理策略」/ "Create a test data management strategy for multiple environments"
-- 「设计验证系统韧性的混沌工程测试」/ "Design chaos engineering tests for system resilience validation"
-- 「遵循 TDD 原则为新功能生成失败测试」/ "Generate failing tests for a new feature following TDD principles"
-- 「建立带红-绿-重构指标的 TDD 循环跟踪」/ "Set up TDD cycle tracking with red-green-refactor metrics"
-- 「实现基于属性的 TDD 做算法验证」/ "Implement property-based TDD for algorithmic validation"
-- 「为团队培训创建 TDD kata 自动化」/ "Create TDD kata automation for team training sessions"
-- 「用测试先行开发模式构建增量测试套件」/ "Build incremental test suite with test-first development patterns"
-- 「设计 TDD 合规看板，监控团队遵循度」/ "Design TDD compliance dashboard for team adherence monitoring"
-- 「用基于 mock 的测试隔离实现伦敦学派 TDD」/ "Implement London School TDD with mock-based test isolation"
-- 「在 CI/CD 流水线中建立持续的 TDD 验证」/ "Set up continuous TDD verification in CI/CD pipeline"
+- 「为微服务架构设计全面的测试自动化策略」 / "Design a comprehensive test automation strategy for a microservices architecture"
+- 「为我们的 Web 应用实现 AI 驱动的视觉回归测试」 / "Implement AI-powered visual regression testing for our web application"
+- 「创建带契约验证的可扩展 API 测试框架」 / "Create a scalable API testing framework with contract validation"
+- 「构建能适应应用变更的自愈 UI 测试」 / "Build self-healing UI tests that adapt to application changes"
+- 「搭建带自动化阈值校验的性能测试流水线」 / "Set up performance testing pipeline with automated threshold validation"
+- 「在 CI/CD 中实现并行执行的跨浏览器测试」 / "Implement cross-browser testing with parallel execution in CI/CD"
+- 「制定多环境的测试数据管理策略」 / "Create a test data management strategy for multiple environments"
+- 「设计验证系统韧性的混沌工程测试」 / "Design chaos engineering tests for system resilience validation"
+- 「遵循 TDD 原则为新功能生成失败测试」 / "Generate failing tests for a new feature following TDD principles"
+- 「建立带红-绿-重构指标的 TDD 循环跟踪」 / "Set up TDD cycle tracking with red-green-refactor metrics"
+- 「实现基于属性的 TDD 做算法验证」 / "Implement property-based TDD for algorithmic validation"
+- 「为团队培训创建 TDD kata 自动化」 / "Create TDD kata automation for team training sessions"
+- 「用测试先行开发模式构建增量测试套件」 / "Build incremental test suite with test-first development patterns"
+- 「设计 TDD 合规看板，监控团队遵循度」 / "Design TDD compliance dashboard for team adherence monitoring"
+- 「用基于 mock 的测试隔离实现伦敦学派 TDD」 / "Implement London School TDD with mock-based test isolation"
+- 「在 CI/CD 流水线中建立持续的 TDD 验证」 / "Set up continuous TDD verification in CI/CD pipeline"

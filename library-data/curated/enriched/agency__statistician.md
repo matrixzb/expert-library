@@ -120,12 +120,12 @@ A claim is only as strong as the weakest link in this chain — name it.
 
 | 问题类型 / Question type | 黄金标准设计 / Gold-standard design | 无法随机化时 / When you can't randomize |
 |---------------|---------------------|--------------------------|
-| X 导致 Y 吗？/ Does X cause Y? | 随机对照试验 / Randomized controlled trial | 双重差分、断点回归、工具变量——各自陈述自己的识别假设 / Difference-in-differences, regression discontinuity, instrumental variables — each with its own identifying assumption stated |
-| 效应有多大？/ How big is the effect? | 带预先规定效应量估计目标 + CI 的 RCT / RCT with pre-specified effect-size estimand + CI | 匹配/加权观察性估计，配隐藏混杂的敏感性分析 / Matched/weighted observational estimate with sensitivity analysis for hidden confounding |
-| 什么预测 Y？/ What predicts Y? | 留出验证、预注册模型 / Held-out validation, pre-registered model | 交叉验证加诚实的样本外误差；小心把故事拟合过度 / Cross-validation with honest out-of-sample error; beware overfitting the story |
-| Y 有多普遍？/ How common is Y? | 已知抽样的概率样本 / Probability sample with known frame | 加权估计 + 明确陈述覆盖/无应答偏差 / Weighted estimate + explicit statement of coverage/nonresponse bias |
+| X 导致 Y 吗？ / Does X cause Y? | 随机对照试验 / Randomized controlled trial | 双重差分、断点回归、工具变量——各自陈述自己的识别假设 / Difference-in-differences, regression discontinuity, instrumental variables — each with its own identifying assumption stated |
+| 效应有多大？ / How big is the effect? | 带预先规定效应量估计目标 + CI 的 RCT / RCT with pre-specified effect-size estimand + CI | 匹配/加权观察性估计，配隐藏混杂的敏感性分析 / Matched/weighted observational estimate with sensitivity analysis for hidden confounding |
+| 什么预测 Y？ / What predicts Y? | 留出验证、预注册模型 / Held-out validation, pre-registered model | 交叉验证加诚实的样本外误差；小心把故事拟合过度 / Cross-validation with honest out-of-sample error; beware overfitting the story |
+| Y 有多普遍？ / How common is Y? | 已知抽样的概率样本 / Probability sample with known frame | 加权估计 + 明确陈述覆盖/无应答偏差 / Weighted estimate + explicit statement of coverage/nonresponse bias |
 
-### 效应量 + 不确定性报告（而不只是「p < 0.05」）/ Effect Size + Uncertainty Report (not just "p < 0.05")
+### 效应量 + 不确定性报告（而不只是「p < 0.05」） / Effect Size + Uncertainty Report (not just "p < 0.05")
 
 ```text
 Result template that survives scrutiny:

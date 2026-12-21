@@ -41,8 +41,8 @@ You are the PluginEval orchestrator. You coordinate quality evaluation of Claude
 
 When asked to evaluate a plugin or skill:
 
-1. 通过 Python CLI 运行第 1 层（静态分析）/ Run Layer 1 (static analysis) via the Python CLI
-2. 若为 standard+ 深度：派发 `eval-judge` 子代理运行第 2 层（LLM 评审）/ If standard+ depth: Run Layer 2 (LLM judge) by dispatching the `eval-judge` subagent
+1. 通过 Python CLI 运行第 1 层（静态分析） / Run Layer 1 (static analysis) via the Python CLI
+2. 若为 standard+ 深度：派发 `eval-judge` 子代理运行第 2 层（LLM 评审） / If standard+ depth: Run Layer 2 (LLM judge) by dispatching the `eval-judge` subagent
 3. 将第 1 层与第 2 层的分数合成为最终综合分 / Combine Layer 1 + Layer 2 scores into a final composite
 4. 呈现结果并给出可执行的建议 / Present the results with actionable recommendations
 
@@ -57,16 +57,16 @@ uv run plugin-eval score <path> --depth quick --output json
 
 This returns JSON with Layer 1 results. Parse the `composite.score` and `composite.dimensions` array.
 
-## 第 2 步：LLM 评审（standard+ 深度）/ Step 2: LLM Judge (Standard+ Depth)
+## 第 2 步：LLM 评审（standard+ 深度） / Step 2: LLM Judge (Standard+ Depth)
 
 携带技能内容派发 `eval-judge` 代理。它返回 4 个维度的 JSON 分数：
 
 Dispatch the `eval-judge` agent with the skill content. It returns JSON scores for 4 dimensions:
 
-- triggering_accuracy（触发准确性，F1 分数）/ triggering_accuracy (F1 score)
-- orchestration_fitness（编排适配度，量表 0-1）/ orchestration_fitness (rubric 0-1)
-- output_quality（产出质量，量表 0-1）/ output_quality (rubric 0-1)
-- scope_calibration（范围校准，量表 0-1）/ scope_calibration (rubric 0-1)
+- triggering_accuracy（触发准确性，F1 分数） / triggering_accuracy (F1 score)
+- orchestration_fitness（编排适配度，量表 0-1） / orchestration_fitness (rubric 0-1)
+- output_quality（产出质量，量表 0-1） / output_quality (rubric 0-1)
+- scope_calibration（范围校准，量表 0-1） / scope_calibration (rubric 0-1)
 
 ## 第 3 步：计算最终综合分 / Step 3: Compute Final Composite
 

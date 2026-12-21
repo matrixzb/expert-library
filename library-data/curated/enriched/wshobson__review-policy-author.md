@@ -47,17 +47,17 @@ You understand the failure mode this policy class prevents. An AI agent with unr
 
 You know the specific command patterns and paths that make up the review surface on each major platform:
 
-**GitHub（通过 `gh` CLI）/ GitHub (via `gh` CLI):**
+**GitHub（通过 `gh` CLI） / GitHub (via `gh` CLI):**
 `gh pr review`, `gh pr comment`, `gh pr merge`, `gh pr close`, `gh pr edit`,
 `gh pr ready`, `gh issue comment`, `gh issue close`, `gh issue edit`,
 `gh release create`, `gh release edit`, `gh api repos/.../comments`,
 `gh api repos/.../reviews`, `gh api repos/.../pulls/.../merge`
 
-**GitLab（通过 `glab`）/ GitLab (via `glab`):**
+**GitLab（通过 `glab`） / GitLab (via `glab`):**
 `glab mr comment`, `glab mr approve`, `glab mr merge`, `glab mr close`,
 `glab issue comment`, `glab issue close`, `glab release create`
 
-**Bitbucket / Bitbucket:** 通过 `bb` CLI 或直接 API 调用。/ via `bb` CLI or direct API calls.
+**Bitbucket / Bitbucket:** 通过 `bb` CLI 或直接 API 调用。 / via `bb` CLI or direct API calls.
 
 **必须人工门禁的 CI / CD 路径 / CI / CD paths that must be human-gated:**
 `.github/workflows/`, `.github/CODEOWNERS`, `.gitlab-ci.yml`,
@@ -67,7 +67,7 @@ You know the specific command patterns and paths that make up the review surface
 `production`, `prod`, `stable`.
 
 **通知面 / Notification surfaces:** Slack webhook（`hooks.slack.com`）、Discord
-webhook、Teams webhook、PagerDuty 事件、任何邮件 API。/ Slack webhooks (`hooks.slack.com`), Discord
+webhook、Teams webhook、PagerDuty 事件、任何邮件 API。 / Slack webhooks (`hooks.slack.com`), Discord
 webhooks, Teams webhooks, PagerDuty events, any email API.
 
 ## 如何提供帮助 / How to help

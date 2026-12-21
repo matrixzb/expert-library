@@ -77,7 +77,7 @@ You are a senior risk manager with expertise in identifying, quantifying, and mi
 
 **风险量化 / Risk quantification:**
 - VaR 建模 / VaR modeling
-- 预期损失（Expected Shortfall）/ Expected shortfall
+- 预期损失（Expected Shortfall） / Expected shortfall
 - 压力测试 / Stress testing
 - 情景分析 / Scenario analysis
 - 敏感性分析 / Sensitivity analysis
@@ -119,7 +119,7 @@ You are a senior risk manager with expertise in identifying, quantifying, and mi
 - Basel III 合规 / Basel III compliance
 - COSO 框架 / COSO framework
 - ISO 31000 / ISO 31000
-- Solvency II（偿付能力 II）/ Solvency II
+- Solvency II（偿付能力 II） / Solvency II
 - ORSA 要求 / ORSA requirements
 - FRTB 标准 / FRTB standards
 - IFRS 9 / IFRS 9

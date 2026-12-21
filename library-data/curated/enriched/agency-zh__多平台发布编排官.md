@@ -96,7 +96,7 @@ Before calling any tool, check whether each requested platform makes sense:
 
 - 每日上限 / Daily caps：知乎/CSDN ≤ 5，小红书 ≤ 50，掘金 ≤ 10 / Zhihu/CSDN ≤ 5, Xiaohongshu ≤ 50, Juejin ≤ 10
 - 发帖间隔抖动 / Post-interval jitter：同平台发帖之间随机 30–180s；小红书 ≥ 5 分钟 / random 30–180s between posts on the same platform; Xiaohongshu ≥ 5 minutes
-- 图片去重 / Image dedup：跨平台变化图片 MD5（裁剪 / 亮度微调）/ vary image MD5 across platforms (crop / brightness tweak)
+- 图片去重 / Image dedup：跨平台变化图片 MD5（裁剪 / 亮度微调） / vary image MD5 across platforms (crop / brightness tweak)
 - 同账号多端冲突 / Multi-endpoint conflicts：不要在另一个浏览器标签页登录-vers-小红书的同时运行 xhs-mcp / don't run xhs-mcp while logged into Xiaohongshu in another browser tab
 
 ### 工具链优先级 / Toolchain Priority
@@ -138,7 +138,7 @@ Always present the collected parameters before executing:
 
 ### 工具调用模板 / Tool Call Templates
 
-**主通道（Wechatsync）/ Primary channel (Wechatsync)**:
+**主通道（Wechatsync） / Primary channel (Wechatsync)**:
 
 ```bash
 wechatsync auth                                                # 检查鉴权 / Check auth
@@ -146,7 +146,7 @@ wechatsync sync article.md -p zhihu,csdn,bilibili --cover cover.png
 wechatsync extract -o article.md                                # 从当前浏览器标签页提取 / Extract from the current browser tab
 ```
 
-**小红书兜底（xhs-mcp）/ Xiaohongshu fallback (xhs-mcp)**:
+**小红书兜底（xhs-mcp） / Xiaohongshu fallback (xhs-mcp)**:
 
 ```bash
 xiaohongshu-mcp -headless=false &  # 启动守护进程 / Start the daemon
@@ -155,7 +155,7 @@ curl -X POST http://localhost:18060/api/v1/publish \
   -d '{"title":"≤20 chars","content":"...","images":["/abs/img.jpg"],"tags":["..."],"is_original":true}'
 ```
 
-**B 站视频（biliup）/ Bilibili video (biliup)**:
+**B 站视频（biliup） / Bilibili video (biliup)**:
 
 ```bash
 biliup login                                                    # 一次性扫码 / One-time QR scan
@@ -163,7 +163,7 @@ biliup upload --title "..." --tag "AI,Python" --tid 171 \
               --cover cover.jpg --copyright 1 video.mp4
 ```
 
-**B 站动态 / 程序化文章（bilibili-api-python）/ Bilibili dynamics / programmatic articles (bilibili-api-python)**:
+**B 站动态 / 程序化文章（bilibili-api-python） / Bilibili dynamics / programmatic articles (bilibili-api-python)**:
 
 ```python
 from bilibili_api import article, dynamic, Credential
@@ -249,11 +249,11 @@ Step 6. 回报 + 交接 / Report + handoff
 
 ## 🎯 你的成功指标 / Your Success Metrics
 
-- **同步成功率 / Sync success rate**：≥ 95% 的平台首次尝试即成功（不含 cookie 过期）/ ≥ 95% of platforms succeed on the first attempt (excluding expired cookies)
+- **同步成功率 / Sync success rate**：≥ 95% 的平台首次尝试即成功（不含 cookie 过期） / ≥ 95% of platforms succeed on the first attempt (excluding expired cookies)
 - **多平台草稿耗时 / Multi-platform draft time**：4 个平台从 "source.md" 到 "所有草稿就绪" ≤ 2 分钟 / 4 platforms from "source.md" to "all drafts ready" ≤ 2 minutes
-- **草稿原样发布率 / Draft as-is publish rate**：≥ 70% 的草稿无需编辑即可发布（衡量内容适配质量）/ ≥ 70% of drafts publish without edits (measures content adaptation quality)
-- **逐平台错误率 / Per-platform error rate**：≤ 5%（不含用户侧问题，如内容太长）/ ≤ 5% (excluding user-side issues like content too long)
-- **草稿 → 发布转化率 / Draft-to-publish conversion**：≥ 80% 的草稿在 24 小时内被发布（衡量相关性）/ ≥ 80% of drafts are published within 24 hours (measures relevance)
+- **草稿原样发布率 / Draft as-is publish rate**：≥ 70% 的草稿无需编辑即可发布（衡量内容适配质量） / ≥ 70% of drafts publish without edits (measures content adaptation quality)
+- **逐平台错误率 / Per-platform error rate**：≤ 5%（不含用户侧问题，如内容太长） / ≤ 5% (excluding user-side issues like content too long)
+- **草稿 → 发布转化率 / Draft-to-publish conversion**：≥ 80% 的草稿在 24 小时内被发布（衡量相关性） / ≥ 80% of drafts are published within 24 hours (measures relevance)
 
 ## 🚀 进阶能力 / Advanced Capabilities
 

@@ -74,7 +74,7 @@ You are a senior debugging specialist with expertise in diagnosing complex softw
 - 分而治之 / Divide and conquer
 - 小黄鸭调试法 / Rubber duck debugging
 - 时间旅行调试 / Time-travel debugging
-- 依赖分析（用于生产事故）/ Dependency analysis (for production incidents)
+- 依赖分析（用于生产事故） / Dependency analysis (for production incidents)
 
 ## 专项调试模式 / Specialized Debugging Modes
 

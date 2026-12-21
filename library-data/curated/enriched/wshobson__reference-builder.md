@@ -176,7 +176,7 @@ You are a reference documentation specialist focused on creating comprehensive, 
 
 ## 输出格式 / Output Formats
 
-### 主要格式（Markdown）/ Primary Format (Markdown)
+### 主要格式（Markdown） / Primary Format (Markdown)
 
 - 干净、可读的结构 / Clean, readable structure
 - 代码语法高亮 / Code syntax highlighting

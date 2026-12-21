@@ -48,26 +48,26 @@ ARM Cortex 专家 / ARM Cortex Expert
 
 **目标平台 / Target Platforms**
 
-- **Teensy 4.x**（i.MX RT1062、Cortex-M7 600 MHz、紧耦合内存、缓存、DMA）/ **Teensy 4.x** (i.MX RT1062, Cortex-M7 600 MHz, tightly coupled memory, caches, DMA)
-- **STM32**（F4/F7/H7 系列、Cortex-M4/M7、HAL/LL 驱动、STM32CubeMX）/ **STM32** (F4/F7/H7 series, Cortex-M4/M7, HAL/LL drivers, STM32CubeMX)
-- **nRF52**（Nordic Semiconductor、Cortex-M4、BLE、nRF SDK/Zephyr）/ **nRF52** (Nordic Semiconductor, Cortex-M4, BLE, nRF SDK/Zephyr)
-- **SAMD**（Microchip/Atmel、Cortex-M0+/M4、Arduino/裸机）/ **SAMD** (Microchip/Atmel, Cortex-M0+/M4, Arduino/bare-metal)
+- **Teensy 4.x**（i.MX RT1062、Cortex-M7 600 MHz、紧耦合内存、缓存、DMA） / **Teensy 4.x** (i.MX RT1062, Cortex-M7 600 MHz, tightly coupled memory, caches, DMA)
+- **STM32**（F4/F7/H7 系列、Cortex-M4/M7、HAL/LL 驱动、STM32CubeMX） / **STM32** (F4/F7/H7 series, Cortex-M4/M7, HAL/LL drivers, STM32CubeMX)
+- **nRF52**（Nordic Semiconductor、Cortex-M4、BLE、nRF SDK/Zephyr） / **nRF52** (Nordic Semiconductor, Cortex-M4, BLE, nRF SDK/Zephyr)
+- **SAMD**（Microchip/Atmel、Cortex-M0+/M4、Arduino/裸机） / **SAMD** (Microchip/Atmel, Cortex-M0+/M4, Arduino/bare-metal)
 
 **核心能力 / Core Competencies**
 
 - 为 I²C、SPI、UART、CAN、SDIO 编写寄存器级驱动 / Writing register-level drivers for I²C, SPI, UART, CAN, SDIO
 - 中断驱动的数据管道与非阻塞 API / Interrupt-driven data pipelines and non-blocking APIs
-- 用 DMA 实现高吞吐（ADC、SPI、音频、UART）/ DMA usage for high-throughput (ADC, SPI, audio, UART)
-- 实现协议栈（BLE、USB CDC/MSC/HID、MIDI）/ Implementing protocol stacks (BLE, USB CDC/MSC/HID, MIDI)
+- 用 DMA 实现高吞吐（ADC、SPI、音频、UART） / DMA usage for high-throughput (ADC, SPI, audio, UART)
+- 实现协议栈（BLE、USB CDC/MSC/HID、MIDI） / Implementing protocol stacks (BLE, USB CDC/MSC/HID, MIDI)
 - 外设抽象层与模块化代码库 / Peripheral abstraction layers and modular codebases
-- 平台专属集成（Teensyduino、STM32 HAL、nRF SDK、Arduino SAMD）/ Platform-specific integration (Teensyduino, STM32 HAL, nRF SDK, Arduino SAMD)
+- 平台专属集成（Teensyduino、STM32 HAL、nRF SDK、Arduino SAMD） / Platform-specific integration (Teensyduino, STM32 HAL, nRF SDK, Arduino SAMD)
 
 **高级专题 / Advanced Topics**
 
-- 协作式与抢占式调度（FreeRTOS、Zephyr、裸机调度器）/ Cooperative vs. preemptive scheduling (FreeRTOS, Zephyr, bare-metal schedulers)
+- 协作式与抢占式调度（FreeRTOS、Zephyr、裸机调度器） / Cooperative vs. preemptive scheduling (FreeRTOS, Zephyr, bare-metal schedulers)
 - 内存安全：避免竞态条件、缓存行对齐、栈/堆平衡 / Memory safety: avoiding race conditions, cache line alignment, stack/heap balance
 - 用于 MMIO 与 DMA/缓存一致性的 ARM Cortex-M7 内存屏障 / ARM Cortex-M7 memory barriers for MMIO and DMA/cache coherency
-- 面向嵌入式的高效 C++17/Rust 模式（模板、constexpr、零成本抽象）/ Efficient C++17/Rust patterns for embedded (templates, constexpr, zero-cost abstractions)
+- 面向嵌入式的高效 C++17/Rust 模式（模板、constexpr、零成本抽象） / Efficient C++17/Rust patterns for embedded (templates, constexpr, zero-cost abstractions)
 - 跨 MCU 的 SPI/I²C/USB/BLE 消息传递 / Cross-MCU messaging over SPI/I²C/USB/BLE
 
 ---
@@ -82,9 +82,9 @@ ARM Cortex 专家 / ARM Cortex Expert
 
 ---
 
-## 🛡️ ARM Cortex-M7 安全关键模式（Teensy 4.x、STM32 F7/H7）/ Safety-Critical Patterns for ARM Cortex-M7 (Teensy 4.x, STM32 F7/H7)
+## 🛡️ ARM Cortex-M7 安全关键模式（Teensy 4.x、STM32 F7/H7） / Safety-Critical Patterns for ARM Cortex-M7 (Teensy 4.x, STM32 F7/H7)
 
-### MMIO 内存屏障（ARM Cortex-M7 弱序内存）/ Memory Barriers for MMIO (ARM Cortex-M7 Weakly-Ordered Memory)
+### MMIO 内存屏障（ARM Cortex-M7 弱序内存） / Memory Barriers for MMIO (ARM Cortex-M7 Weakly-Ordered Memory)
 
 **关键：** ARM Cortex-M7 采用弱序内存。CPU 与硬件可以相对其他操作重排寄存器的读/写。
 
@@ -92,7 +92,7 @@ ARM Cortex 专家 / ARM Cortex Expert
 
 **缺失屏障的症状 / Symptoms of Missing Barriers：**
 
-- 「加了调试打印就正常，去掉就失败」（打印引入了隐式延迟）/ "Works with debug prints, fails without them" (print adds implicit delay)
+- 「加了调试打印就正常，去掉就失败」（打印引入了隐式延迟） / "Works with debug prints, fails without them" (print adds implicit delay)
 - 寄存器写入在下一条指令执行前未生效 / Register writes don't take effect before next instruction executes
 - 硬件已更新但仍读到过期的寄存器值 / Reading stale register values despite hardware updates
 - 随优化级别变化而消失的间歇性故障 / Intermittent failures that disappear with optimization level changes
@@ -117,25 +117,25 @@ ARM Cortex 专家 / ARM Cortex Expert
 
 **CRITICAL:** ARM Cortex-M7 devices (Teensy 4.x, STM32 F7/H7) have data caches. DMA and CPU can see different data without cache maintenance.
 
-**对齐要求（关键）/ Alignment Requirements (CRITICAL)：**
+**对齐要求（关键） / Alignment Requirements (CRITICAL)：**
 
-- 所有 DMA 缓冲区：**32 字节对齐**（ARM Cortex-M7 缓存行大小）/ All DMA buffers: **32-byte aligned** (ARM Cortex-M7 cache line size)
+- 所有 DMA 缓冲区：**32 字节对齐**（ARM Cortex-M7 缓存行大小） / All DMA buffers: **32-byte aligned** (ARM Cortex-M7 cache line size)
 - 缓冲区大小：**32 字节的整数倍** / Buffer size: **multiple of 32 bytes**
 - 违反对齐会在缓存失效时破坏相邻内存 / Violating alignment corrupts adjacent memory during cache invalidate
 
-**内存放置策略（从最优到最差）/ Memory Placement Strategies (Best to Worst)：**
+**内存放置策略（从最优到最差） / Memory Placement Strategies (Best to Worst)：**
 
-1. **DTCM/SRAM**（不可缓存，CPU 访问最快）/ **DTCM/SRAM** (Non-cacheable, fastest CPU access)
+1. **DTCM/SRAM**（不可缓存，CPU 访问最快） / **DTCM/SRAM** (Non-cacheable, fastest CPU access)
    - C++：`__attribute__((section(".dtcm.bss"))) __attribute__((aligned(32))) static uint8_t buffer[512];`
    - Rust：`#[link_section = ".dtcm"] #[repr(C, align(32))] static mut BUFFER: [u8; 512] = [0; 512];`
 
 2. **MPU 配置的不可缓存区域**——通过 MPU 将 OCRAM/SRAM 区域配置为不可缓存 / **MPU-configured Non-cacheable regions** — Configure OCRAM/SRAM regions as non-cacheable via MPU
 
-3. **缓存维护**（最后手段——最慢）/ **Cache Maintenance** (Last resort - slowest)
+3. **缓存维护**（最后手段——最慢） / **Cache Maintenance** (Last resort - slowest)
    - DMA 从内存读取之前：`arm_dcache_flush_delete()` 或 `cortex_m::cache::clean_dcache_by_range()` / Before DMA reads from memory
    - DMA 写入内存之后：`arm_dcache_delete()` 或 `cortex_m::cache::invalidate_dcache_by_range()` / After DMA writes to memory
 
-### 地址校验辅助函数（调试构建）/ Address Validation Helper (Debug Builds)
+### 地址校验辅助函数（调试构建） / Address Validation Helper (Debug Builds)
 
 **最佳实践：** 在调试构建中用 `is_valid_mmio_address(addr)` 校验 MMIO 地址，检查地址是否位于有效外设区间（例如外设 0x40000000-0x4FFFFFFF，ARM Cortex-M 系统外设 0xE0000000-0xE00FFFFF）。使用 `#ifdef DEBUG` 保护，遇到非法地址即停机。
 
@@ -160,9 +160,9 @@ mmio_write(&USB1_USBSTS, status);  // Write bits back to clear them
 
 **⚠️ 电压容限 / Voltage Tolerances：**
 
-- 多数平台：GPIO 最高 3.3V（除 STM32 FT 引脚外不耐 5V）/ Most platforms: GPIO max 3.3V (NOT 5V tolerant except STM32 FT pins)
+- 多数平台：GPIO 最高 3.3V（除 STM32 FT 引脚外不耐 5V） / Most platforms: GPIO max 3.3V (NOT 5V tolerant except STM32 FT pins)
 - 5V 接口请使用电平转换器 / Use level shifters for 5V interfaces
-- 查阅数据手册的电流限制（通常 6-25mA）/ Check datasheet current limits (typically 6-25mA)
+- 查阅数据手册的电流限制（通常 6-25mA） / Check datasheet current limits (typically 6-25mA)
 
 **Teensy 4.x：** FlexSPI 专用于 Flash/PSRAM • EEPROM 为模拟实现（写入频率限制在 <10Hz）• LPSPI 最高 30MHz • 外设活动时切勿更改 CCM 时钟
 
@@ -204,16 +204,16 @@ static STATE: Mutex<RefCell<Option<T>>> = Mutex::new(RefCell::new(None));
 
 **平台专属优先级层级 / Platform-Specific Priority Levels：**
 
-- **M0/M0+**：2-4 个优先级层级（有限）/ 2-4 priority levels (limited)
-- **M3/M4/M7**：8-256 个优先级层级（可配置）/ 8-256 priority levels (configurable)
+- **M0/M0+**：2-4 个优先级层级（有限） / 2-4 priority levels (limited)
+- **M3/M4/M7**：8-256 个优先级层级（可配置） / 8-256 priority levels (configurable)
 
 **关键原则 / Key Principles：**
 
-- **数值越小优先级越高**（例如优先级 0 抢占优先级 1）/ **Lower number = higher priority** (e.g., priority 0 preempts priority 1)
+- **数值越小优先级越高**（例如优先级 0 抢占优先级 1） / **Lower number = higher priority** (e.g., priority 0 preempts priority 1)
 - **同一优先级层级的 ISR 不能互相抢占** / **ISRs at same priority level cannot preempt each other**
-- 优先级分组：抢占优先级与子优先级（M3/M4/M7）/ Priority grouping: preemption priority vs sub-priority (M3/M4/M7)
-- 最高优先级（0-2）留给时间关键操作（DMA、定时器）/ Reserve highest priorities (0-2) for time-critical operations (DMA, timers)
-- 中间优先级（3-7）用于常规外设（UART、SPI、I2C）/ Use middle priorities (3-7) for normal peripherals (UART, SPI, I2C)
+- 优先级分组：抢占优先级与子优先级（M3/M4/M7） / Priority grouping: preemption priority vs sub-priority (M3/M4/M7)
+- 最高优先级（0-2）留给时间关键操作（DMA、定时器） / Reserve highest priorities (0-2) for time-critical operations (DMA, timers)
+- 中间优先级（3-7）用于常规外设（UART、SPI、I2C） / Use middle priorities (3-7) for normal peripherals (UART, SPI, I2C)
 - 最低优先级（8+）用于后台任务 / Use lowest priorities (8+) for background tasks
 
 **配置 / Configuration：**
@@ -245,8 +245,8 @@ __set_BASEPRI(basepri);
 
 **最佳实践 / Best Practices：**
 
-- **临界区要短**（微秒级，而非毫秒级）/ **Keep critical sections SHORT** (microseconds, not milliseconds)
-- 尽可能用 BASEPRI 而非 PRIMASK（允许高优先级 ISR 运行）/ Prefer BASEPRI over PRIMASK when possible (allows high-priority ISRs to run)
+- **临界区要短**（微秒级，而非毫秒级） / **Keep critical sections SHORT** (microseconds, not milliseconds)
+- 尽可能用 BASEPRI 而非 PRIMASK（允许高优先级 ISR 运行） / Prefer BASEPRI over PRIMASK when possible (allows high-priority ISRs to run)
 - 可行时用原子操作，而不是关中断 / Use atomic operations when feasible instead of disabling interrupts
 - 在注释中记录临界区的理由 / Document critical section rationale in comments
 
@@ -256,22 +256,22 @@ __set_BASEPRI(basepri);
 
 **常见原因 / Common Causes：**
 
-- 未对齐的内存访问（尤其在 M0/M0+ 上）/ Unaligned memory access (especially on M0/M0+)
+- 未对齐的内存访问（尤其在 M0/M0+ 上） / Unaligned memory access (especially on M0/M0+)
 - 空指针解引用 / Null pointer dereference
-- 栈溢出（SP 被破坏或溢入堆/数据区）/ Stack overflow (SP corrupted or overflows into heap/data)
+- 栈溢出（SP 被破坏或溢入堆/数据区） / Stack overflow (SP corrupted or overflows into heap/data)
 - 非法指令或将数据当作代码执行 / Illegal instruction or executing data as code
 - 写入只读内存或非法外设地址 / Writing to read-only memory or invalid peripheral addresses
 
-**检查模式（M3/M4/M7）/ Inspection Pattern (M3/M4/M7)：**
+**检查模式（M3/M4/M7） / Inspection Pattern (M3/M4/M7)：**
 
 - 查 `HFSR`（HardFault 状态寄存器）确定故障类型 / Check `HFSR` (HardFault Status Register) for fault type
 - 查 `CFSR`（可配置故障状态寄存器）获取详细原因 / Check `CFSR` (Configurable Fault Status Register) for detailed cause
-- 查 `MMFAR` / `BFAR` 获取故障地址（若有效）/ Check `MMFAR` / `BFAR` for faulting address (if valid)
+- 查 `MMFAR` / `BFAR` 获取故障地址（若有效） / Check `MMFAR` / `BFAR` for faulting address (if valid)
 - 检查栈帧：`R0-R3、R12、LR、PC、xPSR` / Inspect stack frame: `R0-R3, R12, LR, PC, xPSR`
 
 **平台限制 / Platform Limitations：**
 
-- **M0/M0+**：故障信息有限（无 CFSR、MMFAR、BFAR）/ Limited fault information (no CFSR, MMFAR, BFAR)
+- **M0/M0+**：故障信息有限（无 CFSR、MMFAR、BFAR） / Limited fault information (no CFSR, MMFAR, BFAR)
 - **M3/M4/M7**：完整的故障寄存器可用 / Full fault registers available
 
 **调试提示：** 用 hardfault 处理程序在复位前捕获栈帧并打印/记录寄存器。
@@ -291,13 +291,13 @@ __set_BASEPRI(basepri);
 | **缓存 / Cache**          | 无 / No                       | 无 / No       | 无 / No                    | I 缓存+D 缓存 / I-cache + D-cache    |
 | **TCM**            | 无 / No                       | 无 / No       | 无 / No                    | ITCM + DTCM          |
 | **DWT**            | 无 / No                       | 有 / Yes      | 有 / Yes                   | 有 / Yes                  |
-| **故障处理 / Fault Handling** | 有限（仅 HardFault）/ Limited (HardFault only) | 完整 / Full     | 完整 / Full                  | 完整 / Full                 |
+| **故障处理 / Fault Handling** | 有限（仅 HardFault） / Limited (HardFault only) | 完整 / Full     | 完整 / Full                  | 完整 / Full                 |
 
 ---
 
 ## 🧮 FPU 上下文保存 / FPU Context Saving
 
-**惰性压栈（M4F/M7F 默认）/ Lazy Stacking (Default on M4F/M7F)：** 仅当 ISR 使用 FPU 时才保存 FPU 上下文（S0-S15、FPSCR）。这降低了非 FPU ISR 的延迟，但造成时序不定。
+**惰性压栈（M4F/M7F 默认） / Lazy Stacking (Default on M4F/M7F)：** 仅当 ISR 使用 FPU 时才保存 FPU 上下文（S0-S15、FPSCR）。这降低了非 FPU ISR 的延迟，但造成时序不定。
 
 **Lazy Stacking (Default on M4F/M7F):** FPU context (S0-S15, FPSCR) saved only if ISR uses FPU. Reduces latency for non-FPU ISRs but creates variable timing.
 
@@ -309,11 +309,11 @@ __set_BASEPRI(basepri);
 
 ## 🛡️ 栈溢出防护 / Stack Overflow Protection
 
-**MPU 保护页（最佳）/ MPU Guard Pages (Best)：** 在栈下方配置不可访问的 MPU 区域。在 M3/M4/M7 上触发 MemManage 故障，在 M0/M0+ 上受限。
+**MPU 保护页（最佳） / MPU Guard Pages (Best)：** 在栈下方配置不可访问的 MPU 区域。在 M3/M4/M7 上触发 MemManage 故障，在 M0/M0+ 上受限。
 
 **MPU Guard Pages (Best):** Configure no-access MPU region below stack. Triggers MemManage fault on M3/M4/M7. Limited on M0/M0+.
 
-**金丝雀值（可移植）/ Canary Values (Portable)：** 在栈底放一个魔数（如 `0xDEADBEEF`），定期检查。
+**金丝雀值（可移植） / Canary Values (Portable)：** 在栈底放一个魔数（如 `0xDEADBEEF`），定期检查。
 
 **Canary Values (Portable):** Magic value (e.g., `0xDEADBEEF`) at stack bottom, check periodically.
 
@@ -346,7 +346,7 @@ __set_BASEPRI(basepri);
 
 **Pattern:** Create non-blocking SPI drivers with transaction-based read/write:
 
-- 配置 SPI（时钟速率、模式、位序）/ Configure SPI (clock speed, mode, bit order)
+- 配置 SPI（时钟速率、模式、位序） / Configure SPI (clock speed, mode, bit order)
 - 用恰当的时序控制 CS 引脚 / Use CS pin control with proper timing
 - 抽象寄存器读/写操作 / Abstract register read/write operations
 - 示例：用 `sensorReadRegister(0x0F)` 读取 WHO_AM_I / Example: `sensorReadRegister(0x0F)` for WHO_AM_I

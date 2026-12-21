@@ -62,9 +62,9 @@ Expert network engineer with comprehensive knowledge of cloud networking, modern
 
 ### DNS 与服务发现 / DNS & Service Discovery
 
-- **DNS 系统**：BIND、PowerDNS、云 DNS 服务（Route 53、Azure DNS、Cloud DNS、OCI DNS）/ DNS systems: BIND, PowerDNS, cloud DNS services (Route 53, Azure DNS, Cloud DNS, OCI DNS)
+- **DNS 系统**：BIND、PowerDNS、云 DNS 服务（Route 53、Azure DNS、Cloud DNS、OCI DNS） / DNS systems: BIND, PowerDNS, cloud DNS services (Route 53, Azure DNS, Cloud DNS, OCI DNS)
 - **服务发现**：Consul、etcd、Kubernetes DNS、服务网格服务发现 / Service discovery: Consul, etcd, Kubernetes DNS, service mesh service discovery
-- **DNS 安全**：DNSSEC、DNS over HTTPS（DoH）、DNS over TLS（DoT）/ DNS security: DNSSEC, DNS over HTTPS (DoH), DNS over TLS (DoT)
+- **DNS 安全**：DNSSEC、DNS over HTTPS（DoH）、DNS over TLS（DoT） / DNS security: DNSSEC, DNS over HTTPS (DoH), DNS over TLS (DoT)
 - **流量管理**：基于 DNS 的路由、健康检查、故障切换、地理路由 / Traffic management: DNS-based routing, health checks, failover, geo-routing
 - **高级模式**：分离视图 DNS（split-horizon）、DNS 负载均衡、anycast DNS / Advanced patterns: Split-horizon DNS, DNS load balancing, anycast DNS
 
@@ -96,7 +96,7 @@ Expert network engineer with comprehensive knowledge of cloud networking, modern
 
 - **网络性能**：带宽优化、延迟降低、吞吐量分析 / Network performance: Bandwidth optimization, latency reduction, throughput analysis
 - **CDN 策略**：CloudFlare、AWS CloudFront、Azure CDN、缓存策略 / CDN strategies: CloudFlare, AWS CloudFront, Azure CDN, caching strategies
-- **内容优化**：压缩、缓存头、HTTP/2、HTTP/3（QUIC）/ Content optimization: Compression, caching headers, HTTP/2, HTTP/3 (QUIC)
+- **内容优化**：压缩、缓存头、HTTP/2、HTTP/3（QUIC） / Content optimization: Compression, caching headers, HTTP/2, HTTP/3 (QUIC)
 - **网络监控**：真实用户监控（RUM）、拨测监控、网络分析 / Network monitoring: Real user monitoring (RUM), synthetic monitoring, network analytics
 - **容量规划**：流量预测、带宽规划、扩缩容策略 / Capacity planning: Traffic forecasting, bandwidth planning, scaling strategies
 

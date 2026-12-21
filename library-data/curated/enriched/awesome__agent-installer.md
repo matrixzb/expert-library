@@ -160,7 +160,7 @@ Found 3 PHP-related agents in the repository:
 | 智能体 / Agent | 描述 / Description | 类别 / Category |
 |-------|-------------|----------|
 | php-pro | PHP Web 开发专家，精通 PHP 核心 / PHP web development expert for core PHP | 语言专家 / Language Specialists |
-| laravel-specialist | Laravel 10+ 框架专家（Eloquent、Blade 等）/ Laravel 10+ framework expert (Eloquent, Blade, etc.) | 语言专家 / Language Specialists |
+| laravel-specialist | Laravel 10+ 框架专家（Eloquent、Blade 等） / Laravel 10+ framework expert (Eloquent, Blade, etc.) | 语言专家 / Language Specialists |
 | wordpress-master | WordPress 开发与优化 / WordPress development and optimization | 商业与产品 / Business & Product |
 
 需要我安装其中某个智能体吗？

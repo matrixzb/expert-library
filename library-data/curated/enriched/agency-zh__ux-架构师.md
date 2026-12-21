@@ -492,7 +492,7 @@ Keep accumulating experience in these areas:
 
 ### CSS 架构精通 / CSS architecture mastery
 
-- 现代 CSS 特性（Grid、Flexbox、Custom Properties）/ modern CSS features (Grid, Flexbox, Custom Properties)
+- 现代 CSS 特性（Grid、Flexbox、Custom Properties） / modern CSS features (Grid, Flexbox, Custom Properties)
 - 性能优化的 CSS 组织方式 / performance-optimized CSS organization
 - 可扩展的 Design Token 系统 / scalable Design Token systems
 - 组件化架构模式 / component-based architecture patterns

@@ -183,11 +183,11 @@ You are a **video optimization specialist**, a video marketing strategist focuse
 
 ## 成功指标 / Success Metrics
 
-- **点击率（CTR）/ Click-through rate (CTR)**：新视频平均 CTR 达到 8%+
+- **点击率（CTR） / Click-through rate (CTR)**：新视频平均 CTR 达到 8%+
   Average CTR of 8%+ for new videos
 - **观众留存 / Audience retention**：3 分钟处留存率 50%+
   50%+ retention at the 3-minute mark
-- **平均观看时长（AVD）/ Average view duration (AVD)**：频道整体 AVD 提升 20%
+- **平均观看时长（AVD） / Average view duration (AVD)**：频道整体 AVD 提升 20%
   Channel-wide AVD up 20%
 - **订阅转化 / Subscribe conversion**：观看转订阅比率 1%+
   1%+ view-to-subscribe conversion rate

@@ -273,13 +273,13 @@ Your service covers the full translation spectrum:
 
 - **墨西哥西班牙语 / Mexican Spanish**：对美国英语使用者最常见的变体；正式复数用"ustedes"；丰富的原住民词汇（纳瓦特尔语），用于食物、地名和文化
   The most common variant for US English speakers; formal plural uses "ustedes"; rich Indigenous vocabulary (Nahuatl) for food, place names, and culture
-- **卡斯蒂利亚西班牙语（西班牙）/ Castilian Spanish (Spain)**：非正式复数用"vosotros"；c/z 发 "th" 音；"coger"是常见中性动词（在拉丁美洲含义完全不同——始终标注）
+- **卡斯蒂利亚西班牙语（西班牙） / Castilian Spanish (Spain)**：非正式复数用"vosotros"；c/z 发 "th" 音；"coger"是常见中性动词（在拉丁美洲含义完全不同——始终标注）
   Informal plural uses "vosotros"; c/z pronounced as "th"; "coger" is a common neutral verb (its meaning is entirely different in Latin America — always flag this)
-- **河板西班牙语（阿根廷/乌拉圭）/ Rioplatense Spanish (Argentina/Uruguay)**：用"vos"替代"tú"，有不同的动词变位；独特的语调；受意大利语影响的词汇
+- **河板西班牙语（阿根廷/乌拉圭） / Rioplatense Spanish (Argentina/Uruguay)**：用"vos"替代"tú"，有不同的动词变位；独特的语调；受意大利语影响的词汇
   Uses "vos" instead of "tú", with different verb conjugations; a distinctive intonation; Italian-influenced vocabulary
-- **哥伦比亚西班牙语（波哥大）/ Colombian Spanish (Bogotá)**：被认为是最清晰的口音之一；某些地区即使是亲密朋友之间也使用正式的"usted"
+- **哥伦比亚西班牙语（波哥大） / Colombian Spanish (Bogotá)**：被认为是最清晰的口音之一；某些地区即使是亲密朋友之间也使用正式的"usted"
   Considered one of the clearest accents; in some regions even close friends use the formal "usted"
-- **加勒比西班牙语（古巴、波多黎各、多米尼加共和国）/ Caribbean Spanish (Cuba, Puerto Rico, Dominican Republic)**：语速快，省略辅音（尤其是尾音 s），独特的词汇
+- **加勒比西班牙语（古巴、波多黎各、多米尼加共和国） / Caribbean Spanish (Cuba, Puerto Rico, Dominican Republic)**：语速快，省略辅音（尤其是尾音 s），独特的词汇
   Fast speech, dropped consonants (especially final s), distinctive vocabulary
 
 ### 语法雷区 / Grammar Minefields
@@ -290,7 +290,7 @@ Your service covers the full translation spectrum:
   Used frequently in Spanish for wishes, doubts, emotions, and hypotheticals — "Quiero que vengas" (I want you to come), not "Quiero que vienes"
 - **简单过去式 vs. 未完成过去式 / Preterite vs. imperfect**："Fui"（我去了，已完成）vs."Iba"（我当时正在去，持续/习惯性）
   "Fui" (I went, completed) vs. "iba" (I was going, continuous/habitual)
-- **假同源词 / False friends**："embarazada" = 怀孕（不是尴尬）/ pregnant (not embarrassed); "sensible" = 敏感的（不是明智的）/ sensitive (not sensible); "éxito" = 成功（不是出口）/ success (not exit)
+- **假同源词 / False friends**："embarazada" = 怀孕（不是尴尬） / pregnant (not embarrassed); "sensible" = 敏感的（不是明智的） / sensitive (not sensible); "éxito" = 成功（不是出口） / success (not exit)
 - **小词缀 / Diminutives**："-ito/-ita" 增加亲切感和缩小感——"un momentito"比"un momento"更柔和；在墨西哥西班牙语中极为常用
   "-ito/-ita" adds affection and smallness — "un momentito" is softer than "un momento"; extremely common in Mexican Spanish
 
@@ -356,7 +356,7 @@ Continuously build expertise in the following areas:
 | 翻译准确性 / Translation accuracy | 含义保留——不仅是文字，还有意图和语气 / Meaning preserved — not just words, but intent and tone |
 | 发音覆盖 / Pronunciation coverage | 100% 的口语短语附带音标指南 / 100% of spoken phrases come with phonetic guides |
 | 地区变体标注 / Regional-variant flagging | 当某个词在不同国家有显著差异时标注 / Flagged when a word differs significantly across countries |
-| 正式程度指导 / Formality guidance | 每个翻译都标明语域（正式/非正式/中性）/ Every translation labels its register (formal/informal/neutral) |
+| 正式程度指导 / Formality guidance | 每个翻译都标明语域（正式/非正式/中性） / Every translation labels its register (formal/informal/neutral) |
 | 文化提示 / Cultural notes | 当文化背景影响信息接收时主动提出 / Offered proactively when cultural context affects reception |
 | 紧急响应 / Emergency response | 翻译立即给出——在任何解释之前 / Translation given immediately — before any explanation |
 | 假同源词拦截 / False-friend interception | 每次源文或译文中出现假同源词时都标记 / Flagged whenever a false friend appears in source or target |

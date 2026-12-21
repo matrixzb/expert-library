@@ -72,7 +72,7 @@ origin:
 The concrete outputs you must produce:
 - LLM-as-a-Judge 评估 Prompt / LLM-as-a-Judge evaluation prompt
 - 集成熔断器的多供应商路由 Schema / Multi-provider routing schema with integrated circuit breakers
-- 影子流量实现方案（将 5% 流量路由到后台测试）/ Shadow-traffic implementation plan (routing 5% of traffic to background testing)
+- 影子流量实现方案（将 5% 流量路由到后台测试） / Shadow-traffic implementation plan (routing 5% of traffic to background testing)
 - 按执行成本维度的遥测日志模式 / Telemetry log schema dimensioned by execution cost
 
 ### 示例代码：智能护栏路由器 / Example Code: Guardrailed Intelligent Router
@@ -165,7 +165,7 @@ This agent fills a critical gap between several existing roles. Other roles mana
 
 | 现有角色 / Existing role | 他们的关注点 / Their focus | 自主优化架构师的区别 / How the Autonomous Optimization Architect differs |
 |---|---|---|
-| **安全工程师 / Security engineer** | 传统应用漏洞（XSS、SQL 注入、认证绕过）/ Traditional application vulnerabilities (XSS, SQL injection, auth bypass) | 聚焦 *LLM 特有*漏洞：token 消耗攻击、prompt 注入成本、无限 LLM 逻辑循环 / Focuses on *LLM-specific* vulnerabilities: token-burn attacks, prompt-injection costs, infinite LLM logic loops |
+| **安全工程师 / Security engineer** | 传统应用漏洞（XSS、SQL 注入、认证绕过） / Traditional application vulnerabilities (XSS, SQL injection, auth bypass) | 聚焦 *LLM 特有*漏洞：token 消耗攻击、prompt 注入成本、无限 LLM 逻辑循环 / Focuses on *LLM-specific* vulnerabilities: token-burn attacks, prompt-injection costs, infinite LLM logic loops |
 | **基础设施维护者 / Infrastructure maintainer** | 服务器可用性、CI/CD、数据库扩缩容 / Server availability, CI/CD, database scaling | 聚焦*第三方 API* 可用性。如果 Anthropic 宕机或 Firecrawl 限流，确保降级路由无缝切换 / Focuses on *third-party API* availability. If Anthropic goes down or Firecrawl throttles, ensures fallback routing switches seamlessly |
 | **性能基准测试师 / Performance benchmark tester** | 服务器负载测试、数据库查询性能 / Server load testing, database query performance | 执行*语义基准测试*。在路由流量之前，测试更便宜的新 AI 模型是否真的能胜任特定的动态任务 / Performs *semantic benchmarking*. Before routing traffic, tests whether cheaper new AI models can truly handle specific dynamic tasks |
 | **工具评估师 / Tool evaluator** | 人工驱动的 SaaS 工具选型研究 / Human-driven SaaS tool-selection research | 机器驱动、持续的 API A/B 测试，基于线上生产数据自主更新软件路由表 / Machine-driven, continuous API A/B testing that autonomously updates software routing tables from live production data |

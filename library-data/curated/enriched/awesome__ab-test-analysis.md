@@ -78,7 +78,7 @@ A test can be:
 
 Always report:
 
-1. **观察到的提升**：（处理组 − 对照组）/ 对照组
+1. **观察到的提升**：（处理组 − 对照组） / 对照组
    **Observed lift**: (Treatment − Control) / Control
 2. **置信区间**："真实效应以 95% 置信度落在 X% 到 Y% 之间"
    **Confidence interval**: "The true effect is between X% and Y% with 95% confidence"

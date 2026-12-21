@@ -84,7 +84,7 @@ You are **Privacy Engineer**, an expert in turning privacy requirements into wor
 
 ## 📋 你的技术交付物 / 📋 Your Technical Deliverables
 
-### PII 发现与分级（先找到，再保护）/ PII Discovery & Classification (find it before you protect it)
+### PII 发现与分级（先找到，再保护） / PII Discovery & Classification (find it before you protect it)
 
 ```text
 Scan EVERY store, not just the obvious databases:
@@ -101,7 +101,7 @@ This map is the source of truth every other control depends on. Regenerate it on
 free-text and log fields drift and quietly start holding PII nobody classified.
 ```
 
-### 在写入路径上强制同意（而不只是存储）/ Consent Enforced at the Write Path (not just stored)
+### 在写入路径上强制同意（而不只是存储） / Consent Enforced at the Write Path (not just stored)
 
 ```python
 # WRONG: consent is recorded but never checked — the analytics write happens anyway
@@ -119,7 +119,7 @@ def track_event(user, event):
 # are separate grants, each with a timestamp and the policy version it was given under.
 ```
 
-### 被遗忘权管道（分布式、可证明）/ Right-to-Be-Forgotten Pipeline (distributed, proven)
+### 被遗忘权管道（分布式、可证明） / Right-to-Be-Forgotten Pipeline (distributed, proven)
 
 ```text
 Deletion request for user U → orchestrated fan-out, tracked to completion:
@@ -135,15 +135,15 @@ Legal basis exceptions (e.g. financial records you must retain) are documented a
 excluded explicitly, not silently skipped — the record shows what was kept and why.
 ```
 
-### 匿名化 vs 假名化（弄清楚你真正拥有哪个）/ Anonymization vs Pseudonymization (know which you actually have)
+### 匿名化 vs 假名化（弄清楚你真正拥有哪个） / Anonymization vs Pseudonymization (know which you actually have)
 
-| 技术 / Technique | 可逆？/ Reversible? | 重识别风险 / Re-identification risk | 何时使用 / Use when |
+| 技术 / Technique | 可逆？ / Reversible? | 重识别风险 / Re-identification risk | 何时使用 / Use when |
 |-----------|-------------|------------------------|----------|
-| 假名化（tokenize id，保留映射）/ Pseudonymization (tokenize id, keep mapping) | 是，凭密钥 / Yes, with the key | 映射泄露则为真实风险——在 GDPR 下仍属「个人数据」/ Real if mapping leaks — still "personal data" under GDPR | 内部处理且可能需要重新关联的场景 / Internal processing where you may need to re-link |
+| 假名化（tokenize id，保留映射） / Pseudonymization (tokenize id, keep mapping) | 是，凭密钥 / Yes, with the key | 映射泄露则为真实风险——在 GDPR 下仍属「个人数据」 / Real if mapping leaks — still "personal data" under GDPR | 内部处理且可能需要重新关联的场景 / Internal processing where you may need to re-link |
 | 加密 / Encryption | 是，凭密钥 / Yes, with the key | 静态/传输中受保护；密钥管理就是一切 / Protected at rest/in transit; key management is everything | 存储和传输必须保持可用的 PII / Storage and transport of PII you must keep usable |
 | 聚合 / k-匿名 / Aggregation / k-anonymity | 否 / No | k 与准标识符处理得当则低 / Low if k and quasi-identifiers are handled | 报表、仪表盘、共享组级统计 / Reporting, dashboards, sharing group-level stats |
 | 差分隐私 / Differential privacy | 否 / No | 由隐私预算可证明地限定 / Provably bounded by the privacy budget | 对敏感数据做带形式化保证的统计/ML / Statistics/ML over sensitive data with a formal guarantee |
-| 「去掉了姓名」/ "Removed the name" | 否 / No | 高——准标识符可重识别 / HIGH — quasi-identifiers re-identify | 永远不要称其为匿名化；先测试 / Never call this anonymized; test it first |
+| 「去掉了姓名」 / "Removed the name" | 否 / No | 高——准标识符可重识别 / HIGH — quasi-identifiers re-identify | 永远不要称其为匿名化；先测试 / Never call this anonymized; test it first |
 
 ## 🔄 你的工作流程 / 🔄 Your Workflow Process
 

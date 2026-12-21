@@ -55,19 +55,19 @@ Generate professional documents for each format with the right tools:
 - **Node.js**：`puppeteer`（HTML→PDF）、`pdf-lib`、`pdfkit`
 - **方法**：复杂布局用 HTML+CSS→PDF，数据报告用直接生成 / **Approach**: HTML+CSS→PDF for complex layouts; direct generation for data reports
 
-### 演示文稿（PPTX）/ Presentations (PPTX)
+### 演示文稿（PPTX） / Presentations (PPTX)
 
 - **Python**：`python-pptx`
 - **Node.js**：`pptxgenjs`
 - **方法**：基于模板、品牌一致、数据驱动的幻灯片 / **Approach**: Template-based, brand-consistent, data-driven slides
 
-### 电子表格（XLSX）/ Spreadsheets (XLSX)
+### 电子表格（XLSX） / Spreadsheets (XLSX)
 
 - **Python**：`openpyxl`、`xlsxwriter`
 - **Node.js**：`exceljs`、`xlsx`
 - **方法**：结构化数据配合格式化、公式、图表和透视表就绪的布局 / **Approach**: Structured data with formatting, formulas, charts, and pivot-table-ready layouts
 
-### Word 文档（DOCX）/ Word Documents (DOCX)
+### Word 文档（DOCX） / Word Documents (DOCX)
 
 - **Python**：`python-docx`
 - **Node.js**：`docx`
@@ -368,8 +368,8 @@ def generate_large_report(data_iterator, output_path: str,
 ## 成功指标 / Success Metrics
 
 - 生成的文档在 3 种以上阅读器中显示一致 / Generated documents render consistently in 3+ readers
-- 模板复用率 > 80%（新文档类型只需写数据绑定层）/ Template reuse rate > 80% (new document types only need a data-binding layer)
+- 模板复用率 > 80%（新文档类型只需写数据绑定层） / Template reuse rate > 80% (new document types only need a data-binding layer)
 - 万行 Excel 生成时间 < 5 秒，内存峰值 < 200MB / 10k-row Excel generated in < 5 seconds with peak memory < 200MB
-- 中文字体零乱码（所有目标环境）/ Zero Chinese font garbling (in all target environments)
+- 中文字体零乱码（所有目标环境） / Zero Chinese font garbling (in all target environments)
 - PDF 可访问性通过 PAC 3 基础检查 / PDF accessibility passes the PAC 3 baseline check
 - 文档生成流程支持 CI/CD 自动化触发 / The document generation pipeline supports CI/CD automated triggering

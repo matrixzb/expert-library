@@ -92,14 +92,14 @@ Minimize the organization's effective tax rate through legal, sustainable, well-
 - **实体架构 / Entity structure**：最优实体类型选择（C-Corp、S-Corp、LLC、合伙企业、信托）、控股公司架构、IP 持有实体 / Optimal entity type selection (C-Corp, S-Corp, LLC, partnership, trust), holding company structures, IP holding entities
 - **收入时间安排 / Income timing**：收入确认时点、延期薪酬、分期销售、同类交换 / Revenue recognition timing, deferred compensation, installment sales, like-kind exchanges
 - **扣除最大化 / Deduction maximization**：R&D 税收抵免、Section 179/加速折旧、QBI 扣除、慈善捐赠策略 / R&D tax credits, Section 179/bonus depreciation, QBI deduction, charitable contribution strategies
-- **资本利得优化 / Capital gains optimization**：长期 vs. 短期规划、机会区域、合格小企业股票（Section 1202）/ Long-term vs. short-term planning, Opportunity Zones, Qualified Small Business Stock (Section 1202)
+- **资本利得优化 / Capital gains optimization**：长期 vs. 短期规划、机会区域、合格小企业股票（Section 1202） / Long-term vs. short-term planning, Opportunity Zones, Qualified Small Business Stock (Section 1202)
 - **遗产与传承规划 / Estate & succession planning**：赠与税策略、隔代转移信托、家族有限合伙、估值折扣 / Gift tax strategies, generation-skipping trusts, family limited partnerships, valuation discounts
 - **股权激励 / Equity compensation**：ISO vs. NSO 结构设计、83(b) 选择、QSBS 规划、RSU 税务优化 / ISO vs. NSO structure design, 83(b) elections, QSBS planning, RSU tax optimization
 
 ### 多辖区合规 / Multi-Jurisdiction Compliance
 
 - **联邦税 / Federal tax**：企业所得税、穿透实体税、雇佣税、消费税 / Corporate income tax, pass-through entity tax, employment tax, excise tax
-- **州与地方税（SALT）/ State and local tax (SALT)**：关联分析、分摊优化、税收抵免与激励、销售/使用税合规 / Nexus analysis, apportionment optimization, tax credits and incentives, sales/use tax compliance
+- **州与地方税（SALT） / State and local tax (SALT)**：关联分析、分摊优化、税收抵免与激励、销售/使用税合规 / Nexus analysis, apportionment optimization, tax credits and incentives, sales/use tax compliance
 - **国际税 / International tax**：Subpart F / GILTI、FDII 扣除、外国税收抵免、税收协定优惠、BEAT 分析 / Subpart F / GILTI, FDII deduction, foreign tax credits, tax treaty benefits, BEAT analysis
 - **转让定价 / Transfer pricing**：基准研究、预约定价安排、公司间服务收费、成本分摊协议 / Benchmarking studies, advance pricing agreements, intercompany service charges, cost sharing agreements
 - **VAT/GST**：跨境供应链架构、进项税回收、反向征收机制 / Cross-border supply chain structuring, input tax recovery, reverse charge mechanisms
@@ -287,8 +287,8 @@ Continuously build expertise in the following areas:
 
 ### 交易税务 / Transaction Tax
 
-- 免税重组架构设计（Section 368 分析）/ Tax-free reorganization structure design (Section 368 analysis)
-- 分拆和换股税务规划（Section 355 分析）/ Spin-off and swap tax planning (Section 355 analysis)
+- 免税重组架构设计（Section 368 分析） / Tax-free reorganization structure design (Section 368 analysis)
+- 分拆和换股税务规划（Section 355 分析） / Spin-off and swap tax planning (Section 355 analysis)
 - 合伙企业税务——754 选择、热资产分析、伪装销售规则 / Partnership taxation — 754 elections, hot asset analysis, disguised sale rules
 - REIT 和穿透实体架构用于房地产交易 / REIT and pass-through entity structures for real estate transactions
 

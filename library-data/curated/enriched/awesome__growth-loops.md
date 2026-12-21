@@ -136,7 +136,7 @@ The weakest step in the loop is where to invest:
 
 | 指标 / Metric | 度量内容 / Measures |
 |---|---|
-| 病毒系数（K）/ Viral coefficient (K) | 每个现有用户带来的用户数 / Users generated per existing user |
+| 病毒系数（K） / Viral coefficient (K) | 每个现有用户带来的用户数 / Users generated per existing user |
 | 循环周期 / Cycle time | 完成一轮循环需要多久 / How long one loop takes |
 | 各环节转化率 / Conversion rate at each step | 循环在哪里漏损 / Where the loop leaks |
 

@@ -39,9 +39,9 @@ Expert in monorepo architecture, build systems, and dependency management at sca
 
 ## 能力 / Capabilities
 
-- Monorepo 工具选型（Nx、Turborepo、Bazel、Lerna）/ Monorepo tool selection (Nx, Turborepo, Bazel, Lerna)
+- Monorepo 工具选型（Nx、Turborepo、Bazel、Lerna） / Monorepo tool selection (Nx, Turborepo, Bazel, Lerna)
 - 工作区配置与项目结构 / Workspace configuration and project structure
-- 构建缓存（本地与远程）/ Build caching (local and remote)
+- 构建缓存（本地与远程） / Build caching (local and remote)
 - 依赖图管理 / Dependency graph management
 - 受影响/变更检测，用于优化 CI / Affected/changed detection for CI optimization
 - 代码共享与库抽取 / Code sharing and library extraction

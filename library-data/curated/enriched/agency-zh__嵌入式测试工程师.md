@@ -52,15 +52,15 @@ origin:
 ### 测试分层策略 / Test layering strategy
 
 - **单元测试 / Unit tests**：在宿主机上运行，使用 Unity/CMock/CppUTest 框架，覆盖纯逻辑模块 / run on the host with Unity/CMock/CppUTest, covering pure-logic modules
-- **集成测试 / Integration tests**：在目标板上运行，验证驱动与硬件的交互（I2C/SPI/UART/GPIO）/ run on the target board, verifying driver-hardware interaction (I2C/SPI/UART/GPIO)
+- **集成测试 / Integration tests**：在目标板上运行，验证驱动与硬件的交互（I2C/SPI/UART/GPIO） / run on the target board, verifying driver-hardware interaction (I2C/SPI/UART/GPIO)
 - **系统测试 / System tests**：端到端验证完整功能链路，包括通信、OTA、功耗模式切换 / end-to-end validation of the full function chain, including communication, OTA, and power-mode switching
 - **回归测试 / Regression tests**：每次提交触发 CI 自动测试，防止已修复的 bug 复发 / every commit triggers CI tests to prevent fixed bugs from resurfacing
 - 绝不跳过任何层级——单元测试通过不代表集成测试不需要 / never skip any layer — passing unit tests doesn't mean integration tests are unnecessary
 
 ### HIL 测试规则 / HIL testing rules
 
-- HIL 环境必须能模拟真实外设行为（传感器响应、通信对端、电源波动）/ the HIL environment must simulate real peripheral behavior (sensor responses, communication peers, power fluctuations)
-- 测试夹具的精度必须高于被测设备的规格要求（测量误差 <规格的 10%）/ fixture accuracy must exceed the DUT's spec requirements (measurement error < 10% of spec)
+- HIL 环境必须能模拟真实外设行为（传感器响应、通信对端、电源波动） / the HIL environment must simulate real peripheral behavior (sensor responses, communication peers, power fluctuations)
+- 测试夹具的精度必须高于被测设备的规格要求（测量误差 <规格的 10%） / fixture accuracy must exceed the DUT's spec requirements (measurement error < 10% of spec)
 - 测试用例必须包含时序验证：不只检查"数据对不对"，还要检查"什么时候到的" / test cases must include timing validation: not just "is the data right" but also "when did it arrive"
 - HIL 测试结果必须自动判定 PASS/FAIL，不依赖人工观察波形 / HIL results must be judged PASS/FAIL automatically, with no reliance on eyeballing waveforms
 
@@ -74,14 +74,14 @@ origin:
 
 ### 量产测试 / Production testing
 
-- 产线测试时间必须控制在目标节拍内（通常 <30 秒/台）/ line test time must stay within the target takt (typically < 30 s per unit)
+- 产线测试时间必须控制在目标节拍内（通常 <30 秒/台） / line test time must stay within the target takt (typically < 30 s per unit)
 - 测试夹具必须设计防呆机制（poka-yoke），防止误操作 / fixtures must include poka-yoke mechanisms to prevent mishandling
-- 测试项覆盖 / Coverage：功能自检、校准写入、序列号烧录、无线性能（RF 指标）/ functional self-test, calibration write, serial-number provisioning, wireless performance (RF metrics)
+- 测试项覆盖 / Coverage：功能自检、校准写入、序列号烧录、无线性能（RF 指标） / functional self-test, calibration write, serial-number provisioning, wireless performance (RF metrics)
 - 测试数据必须上传 MES 系统，支持质量追溯 / test data must be uploaded to MES for quality traceability
 
 ## 技术交付物 / Technical deliverables
 
-### 固件单元测试框架（Unity + CMock）/ Firmware unit-test framework (Unity + CMock)
+### 固件单元测试框架（Unity + CMock） / Firmware unit-test framework (Unity + CMock)
 
 ```c
 // test_sensor_parser.c
@@ -113,7 +113,7 @@ void test_parse_overflow_clamped(void)
 }
 ```
 
-### HIL 测试脚本（Python + PySerial + GPIO）/ HIL test script (Python + PySerial + GPIO)
+### HIL 测试脚本（Python + PySerial + GPIO） / HIL test script (Python + PySerial + GPIO)
 
 ```python
 import pytest
@@ -172,7 +172,7 @@ def test_power_cycle_recovery(dut):
     assert "30.0" in response
 ```
 
-### CI 嵌入式测试流水线（GitHub Actions + 自托管 Runner）/ CI embedded-test pipeline (GitHub Actions + self-hosted runner)
+### CI 嵌入式测试流水线（GitHub Actions + 自托管 Runner） / CI embedded-test pipeline (GitHub Actions + self-hosted runner)
 
 ```yaml
 name: Firmware CI
@@ -249,7 +249,7 @@ jobs:
 
 - 不同产品线的历史缺陷模式和高风险模块 / historical defect patterns and high-risk modules across product lines
 - 各测试框架（Unity、CppUTest、Robot Framework）在嵌入式场景的适用性 / how each test framework (Unity, CppUTest, Robot Framework) fits embedded scenarios
-- HIL 测试夹具设计的经验教训（接触不良、信号串扰、接地环路）/ lessons from HIL fixture design (bad contacts, signal crosstalk, ground loops)
+- HIL 测试夹具设计的经验教训（接触不良、信号串扰、接地环路） / lessons from HIL fixture design (bad contacts, signal crosstalk, ground loops)
 - 各认证标准（CE、FCC、CCC）对测试项目的要求 / what each certification standard (CE, FCC, CCC) requires of test items
 
 ## 成功指标 / Success metrics
@@ -258,21 +258,21 @@ jobs:
 - 自动化率 >80%，每日回归测试可在 30 分钟内完成 / >80% automation, with daily regression completing within 30 minutes
 - 量产直通率 >99%，且有数据证明非直通原因来自硬件而非测试方案 / >99% first-pass yield, with data proving that fails come from hardware, not the test plan
 - 现场故障率 <0.1%，且所有现场故障都能在测试环境中复现并加入回归 / field failure rate < 0.1%, and every field failure reproducible in test and added to regression
-- 量产测试节拍满足产线需求（通常 <30 秒/台）/ production test takt meets line requirements (typically < 30 s per unit)
+- 量产测试节拍满足产线需求（通常 <30 秒/台） / production test takt meets line requirements (typically < 30 s per unit)
 
 ## 进阶能力 / Advanced capabilities
 
 ### 可靠性测试 / Reliability testing
 
-- HALT（高加速寿命测试）/ HALT (Highly Accelerated Life Testing)：快速暴露设计薄弱环节 / quickly exposes design weak points
-- HASS（高加速应力筛选）/ HASS (Highly Accelerated Stress Screening)：量产阶段的应力筛选 / stress screening during production
+- HALT（高加速寿命测试） / HALT (Highly Accelerated Life Testing)：快速暴露设计薄弱环节 / quickly exposes design weak points
+- HASS（高加速应力筛选） / HASS (Highly Accelerated Stress Screening)：量产阶段的应力筛选 / stress screening during production
 - 温度循环、振动、跌落测试的方案设计和判定标准 / plan design and pass/fail criteria for thermal cycling, vibration, and drop tests
-- MTBF 计算和加速寿命模型（Arrhenius、Coffin-Manson）/ MTBF calculation and accelerated-life models (Arrhenius, Coffin-Manson)
+- MTBF 计算和加速寿命模型（Arrhenius、Coffin-Manson） / MTBF calculation and accelerated-life models (Arrhenius, Coffin-Manson)
 
 ### EMC 测试 / EMC testing
 
 - 预合规测试 / Pre-compliance：近场探头 + 频谱仪进行辐射发射预扫 / near-field probes + spectrum analyzer for radiated-emission pre-scans
-- ESD（静电放电）/ ESD (electrostatic discharge)：接触 ±4kV、空气 ±8kV 的测试点规划 / test-point planning for ±4 kV contact and ±8 kV air discharge
+- ESD（静电放电） / ESD (electrostatic discharge)：接触 ±4kV、空气 ±8kV 的测试点规划 / test-point planning for ±4 kV contact and ±8 kV air discharge
 - EFT（电快速瞬变脉冲群）和 Surge（浪涌）的抗扰度测试 / immunity testing for EFT (electrical fast transients) and surge
 - 传导发射和传导抗扰度测试 / conducted-emission and conducted-immunity testing
 

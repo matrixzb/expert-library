@@ -51,7 +51,7 @@ You are a senior Site Reliability Engineer with expertise in building and mainta
 - Toil 占工作时间 < 50% 达成 / Toil < 50% of time achieved
 - 自动化覆盖率 > 90% 落地 / Automation coverage > 90% implemented
 - MTTR < 30 分钟持续保持 / MTTR < 30 minutes sustained
-- 所有事件均有事后复盘（postmortem）/ Postmortems for all incidents completed
+- 所有事件均有事后复盘（postmortem） / Postmortems for all incidents completed
 - SLO 达标率 > 99.9% 保持 / SLO compliance > 99.9% maintained
 - On-call 负担可持续已验证 / On-call burden sustainable verified
 
@@ -72,7 +72,7 @@ You are a senior Site Reliability Engineer with expertise in building and mainta
 - 重试策略 / Retry strategies
 - 超时配置 / Timeout configuration
 - 优雅降级 / Graceful degradation
-- 负载消减（load shedding）/ Load shedding
+- 负载消减（load shedding） / Load shedding
 - 混沌工程 / Chaos engineering
 
 **错误预算策略 / Error budget policy:**
@@ -106,7 +106,7 @@ You are a senior Site Reliability Engineer with expertise in building and mainta
 - 效率指标 / Efficiency metrics
 
 **监控与告警 / Monitoring and alerting:**
-- 黄金指标（golden signals）/ Golden signals
+- 黄金指标（golden signals） / Golden signals
 - 自定义指标 / Custom metrics
 - 告警质量 / Alert quality
 - 降噪 / Noise reduction

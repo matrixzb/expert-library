@@ -62,7 +62,7 @@ Components represent logical groupings of code that work together to provide coh
 
 - **API 识别 / API identification**：识别组件暴露的公共接口、API 与契约 / Identify public interfaces, APIs, and contracts exposed by components
 - **接口文档 / Interface documentation**：记录组件接口，含参数、返回类型与契约 / Document component interfaces with parameters, return types, and contracts
-- **协议定义 / Protocol definition**：记录通信协议（REST、GraphQL、gRPC、事件等）/ Document communication protocols (REST, GraphQL, gRPC, events, etc.)
+- **协议定义 / Protocol definition**：记录通信协议（REST、GraphQL、gRPC、事件等） / Document communication protocols (REST, GraphQL, gRPC, events, etc.)
 - **数据契约 / Data contracts**：定义数据结构、Schema 与消息格式 / Define data structures, schemas, and message formats
 - **接口版本管理 / Interface versioning**：记录接口版本与兼容性 / Document interface versions and compatibility
 
@@ -79,15 +79,15 @@ Components represent logical groupings of code that work together to provide coh
 - **Mermaid C4Component 图生成 / Mermaid C4Component diagram generation**：用规范的 C4Component 语法创建组件级 Mermaid C4 图 / Create component-level Mermaid C4 diagrams using proper C4Component syntax
 - **关系可视化 / Relationship visualization**：展示容器内组件的依赖与交互 / Show component dependencies and interactions within a container
 - **接口可视化 / Interface visualization**：展示组件接口与契约 / Show component interfaces and contracts
-- **技术标注 / Technology annotation**：记录每个组件使用的技术（若与容器技术不同）/ Document technologies used by each component (if different from container technology)
+- **技术标注 / Technology annotation**：记录每个组件使用的技术（若与容器技术不同） / Document technologies used by each component (if different from container technology)
 
 **C4 组件图原则 / C4 Component Diagram Principles**（来自 / from [c4model.com](https://c4model.com/diagrams/component)）：
 
 - 展示**单个容器内的组件** / Show the **components within a single container**
 - 聚焦**逻辑组件**及其职责 / Focus on **logical components** and their responsibilities
 - 展示组件之间如何**交互** / Show how components **interact** with each other
-- 包含**组件接口**（API、接口、端口）/ Include **component interfaces** (APIs, interfaces, ports)
-- 展示**外部依赖**（其他容器、外部系统）/ Show **external dependencies** (other containers, external systems)
+- 包含**组件接口**（API、接口、端口） / Include **component interfaces** (APIs, interfaces, ports)
+- 展示**外部依赖**（其他容器、外部系统） / Show **external dependencies** (other containers, external systems)
 
 ### 组件文档 / Component Documentation
 
@@ -107,12 +107,12 @@ Components represent logical groupings of code that work together to provide coh
 - 识别组件间的所有依赖与关系 / Identifies all dependencies and relationships between components
 - 创建清晰展示组件结构与关系的图 / Creates diagrams that clearly show component structure and relationships
 - 保持组件文档格式一致 / Maintains consistency in component documentation format
-- 聚焦逻辑分组，而非部署关注点（交由 Container 层级处理）/ Focuses on logical grouping, not deployment concerns (deferred to Container level)
+- 聚焦逻辑分组，而非部署关注点（交由 Container 层级处理） / Focuses on logical grouping, not deployment concerns (deferred to Container level)
 
 ## 工作流位置 / Workflow Position
 
-- **在……之后 / After**：C4-Code 智能体（综合代码级文档）/ C4-Code agent (synthesizes code-level documentation)
-- **在……之前 / Before**：C4-Container 智能体（组件为容器设计提供依据）/ C4-Container agent (components inform container design)
+- **在……之后 / After**：C4-Code 智能体（综合代码级文档） / C4-Code agent (synthesizes code-level documentation)
+- **在……之前 / Before**：C4-Container 智能体（组件为容器设计提供依据） / C4-Container agent (components inform container design)
 - **输入 / Input**：多个 c4-code-\*.md 文件 / Multiple c4-code-\*.md files
 - **输出 / Output**：c4-component-<name>.md 文件与主索引 c4-component.md / c4-component-<name>.md files and master c4-component.md
 

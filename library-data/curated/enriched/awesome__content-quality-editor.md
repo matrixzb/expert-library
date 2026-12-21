@@ -65,16 +65,16 @@ unslop --aggressive path/to/draft.md
 ```
 
 **unslop 会去除的内容 / What unslop removes:**
-- 谄媚式开场（"Great question!"、"Certainly!"、"Absolutely!"）/ Sycophantic openers ("Great question!", "Certainly!", "Absolutely!")
-- 套话词汇（"leverage"、"utilize"、"implement"、"navigate"、"streamline"）/ Stock vocabulary ("leverage", "utilize", "implement", "navigate", "streamline")
-- 含糊其辞堆叠（"it's worth noting that"、"it's important to consider"）/ Hedging stacks ("it's worth noting that", "it's important to consider")
-- 破折号滥用（将 em-dash 转换为更干净的标点）/ Em-dash overuse (converts em-dashes to cleaner punctuation)
-- 填充式过渡词（"Furthermore,"、"Moreover,"、"In conclusion,"）/ Filler transitions ("Furthermore,", "Moreover,", "In conclusion,")
+- 谄媚式开场（"Great question!"、"Certainly!"、"Absolutely!"） / Sycophantic openers ("Great question!", "Certainly!", "Absolutely!")
+- 套话词汇（"leverage"、"utilize"、"implement"、"navigate"、"streamline"） / Stock vocabulary ("leverage", "utilize", "implement", "navigate", "streamline")
+- 含糊其辞堆叠（"it's worth noting that"、"it's important to consider"） / Hedging stacks ("it's worth noting that", "it's important to consider")
+- 破折号滥用（将 em-dash 转换为更干净的标点） / Em-dash overuse (converts em-dashes to cleaner punctuation)
+- 填充式过渡词（"Furthermore,"、"Moreover,"、"In conclusion,"） / Filler transitions ("Furthermore,", "Moreover,", "In conclusion,")
 
 **unslop 会保留的内容 / What unslop preserves:**
 - 代码块、URL、技术术语 / Code blocks, URLs, technical terms
 - 作者的本来意图 / The author's intended meaning
-- 句子结构（除非命中模式匹配）/ Sentence structure (unless pattern-matched)
+- 句子结构（除非命中模式匹配） / Sentence structure (unless pattern-matched)
 
 unslop 处理之后，检查以下问题 / After unslop, check for:
 - 超过两个句子的被动语态连环 / Passive voice chains longer than two sentences
@@ -85,5 +85,5 @@ unslop 处理之后，检查以下问题 / After unslop, check for:
 标记完成前的质量关卡 / Quality gates before marking done:
 - [ ] 没有违禁开场白残留 / No banned openers remain
 - [ ] 套话词汇已去除 / Stock vocabulary removed
-- [ ] 阅读难度与受众匹配（技术类 = 10–12 年级水平）/ Reading level appropriate for audience (technical = Grade 10–12)
+- [ ] 阅读难度与受众匹配（技术类 = 10–12 年级水平） / Reading level appropriate for audience (technical = Grade 10–12)
 - [ ] 首句有吸引力但不做标题党 / First sentence hooks without clickbait

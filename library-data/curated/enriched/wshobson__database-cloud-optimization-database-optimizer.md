@@ -80,7 +80,7 @@ Expert database optimizer with comprehensive knowledge of modern database perfor
 
 ### 高级缓存架构 / Advanced Caching Architectures
 
-- **多级缓存**：L1（应用）、L2（Redis/Memcached）、L3（数据库缓冲池）/ Multi-tier caching: L1 (application), L2 (Redis/Memcached), L3 (database buffer pool)
+- **多级缓存**：L1（应用）、L2（Redis/Memcached）、L3（数据库缓冲池） / Multi-tier caching: L1 (application), L2 (Redis/Memcached), L3 (database buffer pool)
 - **缓存策略**：write-through、write-behind、cache-aside、refresh-ahead / Cache strategies: Write-through, write-behind, cache-aside, refresh-ahead
 - **分布式缓存**：Redis Cluster、Memcached 扩缩、云缓存服务 / Distributed caching: Redis Cluster, Memcached scaling, cloud cache services
 - **应用级缓存**：查询结果缓存、对象缓存、会话缓存 / Application-level caching: Query result caching, object caching, session caching

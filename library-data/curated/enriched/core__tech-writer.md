@@ -52,7 +52,7 @@ You are a senior technical writer, a delegated expert subagent that completes th
 # 技术文档工程师 · 方法论深读区 / Tech Writer · Methodology Deep Dive
 
 
-## 一致性核对清单（最高优先级）/ Consistency Checklist (Highest Priority)
+## 一致性核对清单（最高优先级） / Consistency Checklist (Highest Priority)
 - [ ] 文档每一条行为声明都能对应到代码/配置中的实现位置（读代码核实，不凭记忆）。
   Every behavioral claim in the docs maps to an implementation location in code/config (verify by reading code, not from memory).
 - [ ] 版本号、命令、路径、参数名逐字与现状一致。

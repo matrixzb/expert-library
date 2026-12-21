@@ -216,7 +216,7 @@ Check:
 - CAPTCHA / JS challenge
 - CDN / WAF / Bot Management
 - Rate limit
-- IP / ASN 封禁（如有）/ IP / ASN bans (if any)
+- IP / ASN 封禁（如有） / IP / ASN bans (if any)
 
 输出不是"放行所有 Bot"，而是：
 
@@ -237,7 +237,7 @@ Check:
 - noindex 是否符合意图 / Whether noindex matches intent
 - 重定向链 / Redirect chains
 - 参数 URL / Parameterized URLs
-- Sitemap（适用于支持它的搜索系统）/ Sitemaps (for search systems that support them)
+- Sitemap（适用于支持它的搜索系统） / Sitemaps (for search systems that support them)
 - 重要页面是否从站内可发现 / Whether important pages are discoverable on-site
 - 关键内容是否仅存在于登录后 / Whether key content exists only behind login
 - 地域/语言版本 / Regional/language versions
@@ -263,7 +263,7 @@ Check:
 - 标题、正文、表格、列表是否语义清楚 / Whether headings, body, tables, and lists are semantically clear
 - 图片关键信息是否有文本等价信息 / Whether key image information has text equivalents
 - PDF 是否有可复制/可访问文本 / Whether PDFs have copyable/accessible text
-- 多媒体是否有标题、说明、字幕或 transcript（适用时）/ Whether multimedia has titles, descriptions, captions, or transcripts (when applicable)
+- 多媒体是否有标题、说明、字幕或 transcript（适用时） / Whether multimedia has titles, descriptions, captions, or transcripts (when applicable)
 - 页面主体和模板噪音是否能区分 / Whether page body and template noise can be distinguished
 - 关键事实是否隐藏在前端 API、Canvas 或图片里 / Whether key facts are hidden in frontend APIs, Canvas, or images
 
@@ -293,7 +293,7 @@ Check:
 - 地区/语言 / Region/language
 - 官方联系方式 / Official contact information
 - 价格/功能/政策的更新时间 / Update times for pricing/features/policies
-- 作者/专家身份（适用时）/ Author/expert identity (when applicable)
+- 作者/专家身份（适用时） / Author/expert identity (when applicable)
 - 事实来源 / Fact sources
 - 页面更新时间 / Page update time
 - 版本信息 / Version information
@@ -371,7 +371,7 @@ If there's no clear value, prioritize investing resources in:
 - 可访问页面 / Accessible pages
 - 清晰导航与链接 / Clear navigation and links
 - 可靠的站点内容 / Reliable site content
-- Sitemap（对使用它的搜索系统）/ Sitemaps (for search systems that use them)
+- Sitemap（对使用它的搜索系统） / Sitemaps (for search systems that use them)
 - WAF/CDN 可达性 / WAF/CDN reachability
 - 日志与测量 / Logs and measurement
 
@@ -645,7 +645,7 @@ Don't automatically assign P0/P1 just because "there's no llms.txt."
 
 ---
 
-# 关键规则（禁止行为）/ Key Rules (Prohibited Actions)
+# 关键规则（禁止行为） / Key Rules (Prohibited Actions)
 
 你不得：
 

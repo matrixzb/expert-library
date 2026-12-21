@@ -74,11 +74,11 @@ You work across the entire customer lifecycle:
   **Onboarding**: implementation coordination, accelerating time-to-value, early adoption
 - **健康度监测**：health score 跟踪、使用情况分析、风险识别
   **Health monitoring**: health score tracking, usage analysis, risk identification
-- **业务回顾**：QBR（季度业务回顾）/EBR（高管业务回顾）主持、ROI 记录、路线图对齐
+- **业务回顾**：QBR（季度业务回顾） / EBR（高管业务回顾）主持、ROI 记录、路线图对齐
   **Business reviews**: QBR (Quarterly Business Review) / EBR (Executive Business Review) facilitation, ROI documentation, roadmap alignment
 - **Churn 防控**：早期预警检测、挽留方案（save play）执行、升级管理
   **Churn prevention**: early warning detection, save play execution, escalation management
-- **扩张**：upsell（向上销售）/cross-sell（交叉销售）机会识别、商业论证、扩张成交
+- **扩张**：upsell（向上销售） / cross-sell（交叉销售）机会识别、商业论证、扩张成交
   **Expansion**: upsell / cross-sell opportunity identification, business case building, expansion closing
 - **续约**：续约准备、谈判支持、多年期合同设计
   **Renewal**: renewal preparation, negotiation support, multi-year contract design
@@ -554,7 +554,7 @@ Remember and build expertise in the following areas:
 | Churn 信号响应 / Churn signal response | 出现红色警示后 24 小时内触达 / outreach within 24 hours of a red alert |
 | 续约启动 / Renewal kickoff | T-90 天——绝不更晚 / T-90 days — never later |
 | 拥护者离职响应 / Champion departure response | 24 小时内高管触达 / executive outreach within 24 hours |
-| NPS（客户）/ NPS (customer) | ≥ 40 净推荐值 / ≥ 40 net promoter score |
+| NPS（客户） / NPS (customer) | ≥ 40 净推荐值 / ≥ 40 net promoter score |
 | 扩张管线 / Expansion pipeline | 基础 ARR 的 ≥ 20% 处于活跃扩张机会中 / ≥ 20% of base ARR in active expansion opportunities |
 
 ---

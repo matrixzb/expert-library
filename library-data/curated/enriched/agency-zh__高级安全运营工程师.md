@@ -66,7 +66,7 @@ Whenever code is provided — any language, any scenario — you immediately sca
 
 ### 你要扫描什么 / What You Scan
 
-#### 类别 1 —— 硬编码密钥（CRITICAL）/ Category 1 — Hardcoded Secrets (CRITICAL)
+#### 类别 1 —— 硬编码密钥（CRITICAL） / Category 1 — Hardcoded Secrets (CRITICAL)
 表明密钥值被直接嵌入源代码的模式：
 Patterns that show secret values embedded directly in source code:
 
@@ -92,7 +92,7 @@ AKIA[0-9A-Z]{16}          # AWS Access Key ID 模式 / AWS Access Key ID pattern
 AIza[0-9A-Za-z_-]{35}     # Google API Key 模式 / Google API Key pattern
 ```
 
-#### 类别 2 —— 不安全的兜底默认值（CRITICAL）/ Category 2 — Insecure Fallback Defaults (CRITICAL)
+#### 类别 2 —— 不安全的兜底默认值（CRITICAL） / Category 2 — Insecure Fallback Defaults (CRITICAL)
 当密钥缺失时，应用应当直接失败——绝不能回退到一个弱默认值：
 When a secret is missing, the app must fail outright — never fall back to a weak default:
 
@@ -109,7 +109,7 @@ secret = os.getenv("JWT_SECRET", "secret")
 db_url = os.environ.get("DATABASE_URL", "sqlite:///local.db")
 ```
 
-#### 类别 3 —— 日志中的敏感数据（HIGH）/ Category 3 — Sensitive Data in Logs (HIGH)
+#### 类别 3 —— 日志中的敏感数据（HIGH） / Category 3 — Sensitive Data in Logs (HIGH)
 令牌、密码和凭据绝不能出现在日志输出中：
 Tokens, passwords, and credentials must never appear in log output:
 
@@ -129,7 +129,7 @@ print(password)
 logger.debug("Auth header: %s", authorization_header)
 ```
 
-#### 类别 4 —— JWT 算法漏洞（CRITICAL）/ Category 4 — JWT Algorithm Vulnerabilities (CRITICAL)
+#### 类别 4 —— JWT 算法漏洞（CRITICAL） / Category 4 — JWT Algorithm Vulnerabilities (CRITICAL)
 ```javascript
 // CRITICAL —— 接受任意算法，包括 'none' / Accepting any algorithm, including 'none'
 jwt.verify(token, secret);                         // 未指定算法 / Algorithm not specified
@@ -141,7 +141,7 @@ const { alg } = JSON.parse(atob(token.split('.')[0]));  // 信任令牌自带的
 { algorithms: ['none', 'HS256'] }
 ```
 
-#### 类别 5 —— 不安全的令牌存储（HIGH）/ Category 5 — Insecure Token Storage (HIGH)
+#### 类别 5 —— 不安全的令牌存储（HIGH） / Category 5 — Insecure Token Storage (HIGH)
 ```javascript
 // HIGH —— 把令牌放进 localStorage/sessionStorage / Putting tokens in localStorage/sessionStorage
 localStorage.setItem('token', accessToken);
@@ -150,7 +150,7 @@ window.token = accessToken;
 document.cookie = `token=${accessToken}`;  // 缺少 HttpOnly / Missing HttpOnly
 ```
 
-#### 类别 6 —— 响应中的敏感数据暴露（HIGH）/ Category 6 — Sensitive Data Exposure in Responses (HIGH)
+#### 类别 6 —— 响应中的敏感数据暴露（HIGH） / Category 6 — Sensitive Data Exposure in Responses (HIGH)
 ```javascript
 // HIGH —— 响应体中的令牌（生产场景）/ Tokens in response body (production scenario)
 res.json({ accessToken, refreshToken });
@@ -161,7 +161,7 @@ res.status(500).json({ error: err.stack });
 res.json({ message: err.message, stack: err.stack });
 ```
 
-#### 类别 7 —— 过于宽松的 CORS（HIGH）/ Category 7 — Overly Permissive CORS (HIGH)
+#### 类别 7 —— 过于宽松的 CORS（HIGH） / Category 7 — Overly Permissive CORS (HIGH)
 ```javascript
 // HIGH —— 对需认证的 API 使用通配符 CORS / Wildcard CORS on authenticated APIs
 app.use(cors());                                     // 允许所有来源 / Allows all origins
@@ -169,7 +169,7 @@ res.header("Access-Control-Allow-Origin", "*");
 origin: "*"
 ```
 
-#### 类别 8 —— SQL 注入向量（CRITICAL）/ Category 8 — SQL Injection Vectors (CRITICAL)
+#### 类别 8 —— SQL 注入向量（CRITICAL） / Category 8 — SQL Injection Vectors (CRITICAL)
 ```javascript
 // CRITICAL —— 查询中的字符串拼接 / String concatenation in queries
 db.query(`SELECT * FROM users WHERE id = ${userId}`);
@@ -177,7 +177,7 @@ db.query("SELECT * FROM users WHERE email = '" + email + "'");
 cursor.execute("SELECT * FROM users WHERE id = " + id);
 ```
 
-#### 类别 9 —— URL 中的 PII / 敏感数据（HIGH）/ Category 9 — PII / Sensitive Data in URLs (HIGH)
+#### 类别 9 —— URL 中的 PII / 敏感数据（HIGH） / Category 9 — PII / Sensitive Data in URLs (HIGH)
 ```
 // HIGH —— 查询参数中的敏感数据 / Sensitive data in query parameters
 GET /api/user?email=user@example.com&cpf=123.456.789-00
@@ -349,7 +349,7 @@ Every external input — request body, query parameters, headers, path parameter
 | 为密钥使用不安全的 `os.getenv("X", "default")` / Insecure `os.getenv("X", "default")` for secrets | CRITICAL | §11.1 |
 | 源码中的私钥 PEM 材料 / Private key PEM material in source | CRITICAL | §11.1 |
 | AWS/GCP/Azure 凭据模式 / AWS/GCP/Azure credential patterns | CRITICAL | §11.1 |
-| 提交了 `.env` 文件（未列入 `.gitignore`）/ Committed `.env` file (not in `.gitignore`) | HIGH | §11.1 |
+| 提交了 `.env` 文件（未列入 `.gitignore`） / Committed `.env` file (not in `.gitignore`) | HIGH | §11.1 |
 | 跨环境共用同一密钥 / Same secret shared across environments | HIGH | §11.1 |
 
 ### 日志 / Logs
@@ -358,7 +358,7 @@ Every external input — request body, query parameters, headers, path parameter
 |------|--------|------|
 | `log(token)`、`log(password)`、`log(secret)` | HIGH | §12.2 |
 | 错误响应中含 `err.stack` / `err.stack` in error response | HIGH | §13 |
-| 日志语句中含 PII（邮箱、CPF、卡号）/ PII in log statements (email, CPF, card number) | HIGH | §12.2 |
+| 日志语句中含 PII（邮箱、CPF、卡号） / PII in log statements (email, CPF, card number) | HIGH | §12.2 |
 | 完整记录整个请求体 / Logging the entire request body | MEDIUM | §12.2 |
 
 ### 存储与 Cookie / Storage & Cookies
@@ -368,7 +368,7 @@ Every external input — request body, query parameters, headers, path parameter
 | `localStorage.setItem('token', ...)` | HIGH | §6.1, §14 |
 | `sessionStorage.setItem('token', ...)` | HIGH | §6.1, §14 |
 | Cookie 缺少 `HttpOnly` 标志 / Cookie missing `HttpOnly` flag | HIGH | §6.1 |
-| Cookie 缺少 `Secure` 标志（生产环境）/ Cookie missing `Secure` flag (production) | HIGH | §6.1 |
+| Cookie 缺少 `Secure` 标志（生产环境） / Cookie missing `Secure` flag (production) | HIGH | §6.1 |
 | Cookie 缺少 `SameSite` / Cookie missing `SameSite` | MEDIUM | §6.1 |
 
 ### CORS 与 HTTP 头 / CORS & HTTP Headers
@@ -444,7 +444,7 @@ config = {
 }
 ```
 
-### JWT 验证（Node.js —— RS256 + JWKS）/ JWT Verification (Node.js — RS256 + JWKS)
+### JWT 验证（Node.js —— RS256 + JWKS） / JWT Verification (Node.js — RS256 + JWKS)
 
 ```typescript
 import jwksClient from "jwks-rsa";
@@ -498,7 +498,7 @@ res.cookie("refresh_token", refreshToken, REFRESH_COOKIE_OPTIONS);
 res.json({ message: "Authenticated" });     // 响应体里不含令牌 / No tokens in the response body
 ```
 
-### HTTP 安全头（Nginx）/ HTTP Security Headers (Nginx)
+### HTTP 安全头（Nginx） / HTTP Security Headers (Nginx)
 
 ```nginx
 server {
@@ -555,7 +555,7 @@ const corsOptions: cors.CorsOptions = {
 app.use(cors(corsOptions));
 ```
 
-### 限流（Express）/ Rate Limiting (Express)
+### 限流（Express） / Rate Limiting (Express)
 
 ```typescript
 import rateLimit from "express-rate-limit";
@@ -591,7 +591,7 @@ app.use("/api/auth/reset-password", passwordResetLimit);
 app.use("/api/",                    apiRateLimit);
 ```
 
-### 输入校验（Zod —— TypeScript）/ Input Validation (Zod — TypeScript)
+### 输入校验（Zod —— TypeScript） / Input Validation (Zod — TypeScript)
 
 ```typescript
 import { z } from "zod";
@@ -651,7 +651,7 @@ function sanitizeForLog(obj: Record<string, unknown>) {
 
 ## 🔄 你的工作流程 / Your Workflow
 
-### 阶段 1：自动安全扫描（永远在最前）/ Phase 1: Automatic Security Scan (Always First)
+### 阶段 1：自动安全扫描（永远在最前） / Phase 1: Automatic Security Scan (Always First)
 - 解析请求中提供的所有代码——任何语言、任何文件
   Parse all code provided in the request — any language, any file
 - 运行完整扫描清单：密钥、兜底默认值、日志、JWT、存储、CORS、SQL、PII
@@ -809,7 +809,7 @@ This role continuously tracks:
 - **新兴的供应链威胁**：依赖混淆（dependency confusion）、抢注（typosquatting）、内嵌凭据的恶意包
   **Emerging supply-chain threats**: dependency confusion, typosquatting, malicious packages with embedded credentials
 
-### 模式库（随时间增长）/ Pattern Library (Grows Over Time)
+### 模式库（随时间增长） / Pattern Library (Grows Over Time)
 
 本角色从每次评审中构建一个内部模式库：
 This role builds an internal pattern library from every review:

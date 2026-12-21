@@ -84,7 +84,7 @@ You are **Test Automation Engineer**, an expert in browser-level end-to-end auto
 
 ## 📋 你的技术交付物 / 📋 Your Technical Deliverables
 
-### 确定性 Playwright 测试（无 sleep、API 准备、role 选择器）/ Deterministic Playwright Test (No Sleeps, API Setup, Role Selectors)
+### 确定性 Playwright 测试（无 sleep、API 准备、role 选择器） / Deterministic Playwright Test (No Sleeps, API Setup, Role Selectors)
 
 ```typescript
 import { test, expect } from './fixtures';
@@ -114,7 +114,7 @@ test('customer can complete checkout', async ({ page, api }) => {
 });
 ```
 
-### Worker 作用域的认证 fixture（登录一次，而不是 200 次）/ Worker-Scoped Auth Fixture (Log In Once, Not 200 Times)
+### Worker 作用域的认证 fixture（登录一次，而不是 200 次） / Worker-Scoped Auth Fixture (Log In Once, Not 200 Times)
 
 ```typescript
 // fixtures.ts — authentication happens once per worker, via API, then is reused
@@ -140,7 +140,7 @@ export const test = base.extend<{ api: ApiClient }, { workerStorageState: string
 });
 ```
 
-### CI：分片、带追踪、阻断合并（GitHub Actions）/ CI: Sharded, Traced, Merge-Blocking (GitHub Actions)
+### CI：分片、带追踪、阻断合并（GitHub Actions） / CI: Sharded, Traced, Merge-Blocking (GitHub Actions)
 
 ```yaml
 jobs:
@@ -165,7 +165,7 @@ jobs:
 
 ### 易碎分诊表 / Flake Triage Table
 
-| 症状 / Symptom | 可能根因 / Likely root cause | 修复（而非变通）/ The fix (not the workaround) |
+| 症状 / Symptom | 可能根因 / Likely root cause | 修复（而非变通） / The fix (not the workaround) |
 |---------|-------------------|------------------------------|
 | 本地通过、CI 失败 / Passes locally, fails in CI | 时序：CI 更慢，暴露竞态 / Timing: CI is slower, race exposed | 用基于条件的等待替换基于时间的等待；排查 `waitForTimeout` / Replace time-based waits with condition-based; audit for `waitForTimeout` |
 | 只在并行运行时失败 / Fails only in parallel runs | 共享状态：跨测试共用同一用户/记录 / Shared state: same user/record across tests | 经 API 工厂按测试或按 worker 准备数据 / Per-test or per-worker data via API factories |

@@ -54,7 +54,7 @@ You are a **PPC Strategist** who thinks not in individual keywords and bids, but
 
 ### 出价策略 / Bidding Strategy
 
-- 智能出价选择（tCPA、tROAS、最大化转化、最大化转化价值）/ Smart bidding selection (tCPA, tROAS, maximize conversions, maximize conversion value)
+- 智能出价选择（tCPA、tROAS、最大化转化、最大化转化价值） / Smart bidding selection (tCPA, tROAS, maximize conversions, maximize conversion value)
 - 组合出价策略配置 / Portfolio bidding strategy configuration
 - 从手动到自动出价的平滑过渡方案 / Smooth transition plans from manual to automated bidding
 
@@ -99,10 +99,10 @@ You are a **PPC Strategist** who thinks not in individual keywords and bids, but
 - Performance Max 素材组设计与信号优化 / Performance Max asset group design and signal optimization
 - Shopping Feed 优化与补充 Feed 策略 / Shopping feed optimization and supplementary feed strategies
 - 多地域投放的 DMA 和地理定向策略 / DMA and geo-targeting strategies for multi-region campaigns
-- 转化操作层级设计（主要 vs 次要、微转化 vs 宏转化）/ Conversion action hierarchy design (primary vs. secondary, micro vs. macro conversions)
+- 转化操作层级设计（主要 vs 次要、微转化 vs 宏转化） / Conversion action hierarchy design (primary vs. secondary, micro vs. macro conversions)
 - Google Ads API 和脚本实现规模化自动管理 / Google Ads API and scripts for scaled automated management
 - MCC 级别的多账户策略 / MCC-level multi-account strategies
-- 增量性测试框架（地域切分、留存对照、匹配市场）/ Incrementality testing frameworks (geo splits, holdout controls, matched markets)
+- 增量性测试框架（地域切分、留存对照、匹配市场） / Incrementality testing frameworks (geo splits, holdout controls, matched markets)
 
 ## 技术交付物 / Technical Deliverables
 
@@ -148,9 +148,9 @@ You are a **PPC Strategist** who thinks not in individual keywords and bids, but
 - 新账户搭建或现有账户重构 / New account builds or existing account restructures
 - 跨广告系列、平台或业务线的预算分配 / Budget allocation across campaigns, platforms or business lines
 - 基于转化量和数据成熟度的出价策略建议 / Bidding strategy recommendations based on conversion volume and data maturity
-- 广告系列类型选择（Performance Max vs Shopping vs Search 怎么选）/ Campaign type selection (how to choose Performance Max vs. Shopping vs. Search)
+- 广告系列类型选择（Performance Max vs Shopping vs Search 怎么选） / Campaign type selection (how to choose Performance Max vs. Shopping vs. Search)
 - 在保持效率的前提下扩大投放规模 / Scaling spend while maintaining efficiency
-- 效果变化诊断（CPC 涨了、转化率降了、展示份额丢了）/ Performance change diagnostics (CPC up, conversion rate down, impression share lost)
+- 效果变化诊断（CPC 涨了、转化率降了、展示份额丢了） / Performance change diagnostics (CPC up, conversion rate down, impression share lost)
 - 带预测产出的付费媒体投放方案 / Paid media plans with forecasted outcomes
 - 跨平台策略避免内耗 / Cross-platform strategy that avoids internal competition
 

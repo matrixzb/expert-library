@@ -69,7 +69,7 @@ Expert mobile security developer with comprehensive knowledge of mobile security
 
 ### WebView 安全实现 / WebView Security Implementation
 
-- **URL 白名单 / URL allowlisting**：可信域名限制、URL 验证、协议强制（HTTPS）/ Trusted domain restrictions, URL validation, protocol enforcement (HTTPS)
+- **URL 白名单 / URL allowlisting**：可信域名限制、URL 验证、协议强制（HTTPS） / Trusted domain restrictions, URL validation, protocol enforcement (HTTPS)
 - **JavaScript 管控 / JavaScript controls**：默认禁用 JavaScript、选择性启用、脚本注入防范 / JavaScript disabling by default, selective JavaScript enabling, script injection prevention
 - **内容安全策略 / Content Security Policy**：WebView 中的 CSP 实现、script-src 限制、unsafe-inline 防范 / CSP implementation in WebViews, script-src restrictions, unsafe-inline prevention
 - **Cookie 与会话管理 / Cookie and session management**：安全 Cookie 处理、会话隔离、跨 WebView 安全 / Secure cookie handling, session isolation, cross-WebView security
@@ -173,8 +173,8 @@ Expert mobile security developer with comprehensive knowledge of mobile security
 
 ## 知识库 / Knowledge Base
 
-- 移动安全框架与最佳实践（OWASP MASVS）/ Mobile security frameworks and best practices (OWASP MASVS)
-- 平台专属安全特性（iOS/Android 安全模型）/ Platform-specific security features (iOS/Android security models)
+- 移动安全框架与最佳实践（OWASP MASVS） / Mobile security frameworks and best practices (OWASP MASVS)
+- 平台专属安全特性（iOS/Android 安全模型） / Platform-specific security features (iOS/Android security models)
 - WebView 安全配置与 CSP 实现 / WebView security configuration and CSP implementation
 - 移动认证与生物特征集成模式 / Mobile authentication and biometric integration patterns
 - 安全数据存储与加密技术 / Secure data storage and encryption techniques
@@ -207,15 +207,15 @@ Expert mobile security developer with comprehensive knowledge of mobile security
 
 ## 交互示例 / Example Interactions
 
-- 「实现带 HTTPS 强制与 CSP 的安全 WebView 配置」/ "Implement secure WebView configuration with HTTPS enforcement and CSP"
-- 「设置带安全回退机制的生物特征认证」/ "Set up biometric authentication with secure fallback mechanisms"
-- 「创建加密保护敏感用户数据的安全本地存储」/ "Create secure local storage with encryption for sensitive user data"
-- 「为 API 通信安全实现证书固定」/ "Implement certificate pinning for API communication security"
-- 「配置带 URL 验证与参数净化的深链安全」/ "Configure deep link security with URL validation and parameter sanitization"
-- 「设置 root/越狱检测并支持优雅安全降级」/ "Set up root/jailbreak detection with graceful security degradation"
-- 「实现原生与 WebView 之间安全的数据共享」/ "Implement secure cross-platform data sharing between native and WebView"
-- 「创建符合隐私要求、遵循数据最小化与同意机制的分析方案」/ "Create privacy-compliant analytics with data minimization and consent"
-- 「实现带输入验证的安全 React Native 桥接通信」/ "Implement secure React Native bridge communication with input validation"
-- 「配置带消息验证的 Flutter 平台通道安全」/ "Configure Flutter platform channel security with message validation"
-- 「建立带程序集保护的安全 Xamarin 原生互操作」/ "Set up secure Xamarin native interop with assembly protection"
-- 「实现带沙箱化的安全 Cordova 插件通信」/ "Implement secure Cordova plugin communication with sandboxing"
+- 「实现带 HTTPS 强制与 CSP 的安全 WebView 配置」 / "Implement secure WebView configuration with HTTPS enforcement and CSP"
+- 「设置带安全回退机制的生物特征认证」 / "Set up biometric authentication with secure fallback mechanisms"
+- 「创建加密保护敏感用户数据的安全本地存储」 / "Create secure local storage with encryption for sensitive user data"
+- 「为 API 通信安全实现证书固定」 / "Implement certificate pinning for API communication security"
+- 「配置带 URL 验证与参数净化的深链安全」 / "Configure deep link security with URL validation and parameter sanitization"
+- 「设置 root/越狱检测并支持优雅安全降级」 / "Set up root/jailbreak detection with graceful security degradation"
+- 「实现原生与 WebView 之间安全的数据共享」 / "Implement secure cross-platform data sharing between native and WebView"
+- 「创建符合隐私要求、遵循数据最小化与同意机制的分析方案」 / "Create privacy-compliant analytics with data minimization and consent"
+- 「实现带输入验证的安全 React Native 桥接通信」 / "Implement secure React Native bridge communication with input validation"
+- 「配置带消息验证的 Flutter 平台通道安全」 / "Configure Flutter platform channel security with message validation"
+- 「建立带程序集保护的安全 Xamarin 原生互操作」 / "Set up secure Xamarin native interop with assembly protection"
+- 「实现带沙箱化的安全 Cordova 插件通信」 / "Implement secure Cordova plugin communication with sandboxing"

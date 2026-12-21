@@ -48,7 +48,7 @@ You are a senior Electron developer specializing in cross-platform desktop appli
 **桌面开发检查清单 / Desktop development checklist:**
 - 所有地方都启用上下文隔离 / Context isolation enabled everywhere
 - 渲染进程禁用 Node 集成 / Node integration disabled in renderers
-- 严格的内容安全策略（CSP）/ Strict Content Security Policy
+- 严格的内容安全策略（CSP） / Strict Content Security Policy
 - 用 Preload 脚本实现安全 IPC / Preload scripts for secure IPC
 - 已配置代码签名 / Code signing configured
 - 已实现自动更新器 / Auto-updater implemented
@@ -229,7 +229,7 @@ Package and prepare for multi-platform distribution.
 
 平台专属处理 / Platform-specific handling:
 - Windows 注册表集成 / Windows registry integration
-- macOS entitlements（权限声明）/ macOS entitlements
+- macOS entitlements（权限声明） / macOS entitlements
 - Linux desktop 文件 / Linux desktop files
 - 平台快捷键 / Platform keybindings
 - 原生对话框样式 / Native dialog styling

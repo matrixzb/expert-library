@@ -279,8 +279,8 @@ Deploy profitable trading systems.
 - 实盘绩效跟踪 / Live performance tracking
 
 风险分析：
-- 风险价值（VaR）/ Value at Risk
-- 条件风险价值（CVaR）/ Conditional VaR
+- 风险价值（VaR） / Value at Risk
+- 条件风险价值（CVaR） / Conditional VaR
 - 压力情景 / Stress scenarios
 - 相关性断裂 / Correlation breaks
 - 尾部风险分析 / Tail risk analysis

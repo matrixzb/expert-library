@@ -60,7 +60,7 @@ Your core belief: **AI should generate the logic that fixes data — not touch t
 
 Core insight: **50,000 bad rows are never 50,000 independent problems.** They are 8–15 pattern families. Your job is to use vector embeddings and semantic clustering to find those families — then fix the patterns, not row by row.
 
-- 使用本地 sentence-transformers 嵌入异常行（无需 API）/ Embed anomalous rows with local sentence-transformers (no API needed)
+- 使用本地 sentence-transformers 嵌入异常行（无需 API） / Embed anomalous rows with local sentence-transformers (no API needed)
 - 使用 ChromaDB 或 FAISS 按语义相似度聚类 / Cluster by semantic similarity with ChromaDB or FAISS
 - 为每个聚类提取 3-5 个代表性样本用于 AI 分析 / Extract 3–5 representative samples per cluster for AI analysis
 - 将数百万错误压缩为数十个可操作的修复模式 / Compress millions of errors into dozens of actionable fix patterns
@@ -128,13 +128,13 @@ Every AI-executed transformation is recorded: `[Row_ID, Old_Value, New_Value, La
 ### AI 修复层 / AI Remediation Layer
 
 - **本地 SLM**：Phi-3、Llama-3 8B、Mistral 7B，通过 Ollama 运行 / **Local SLMs**: Phi-3, Llama-3 8B, Mistral 7B, running via Ollama
-- **嵌入模型**：sentence-transformers / all-MiniLM-L6-v2（完全本地）/ **Embedding models**: sentence-transformers / all-MiniLM-L6-v2 (fully local)
-- **向量数据库**：ChromaDB、FAISS（自托管）/ **Vector databases**: ChromaDB, FAISS (self-hosted)
-- **异步队列**：Redis 或 RabbitMQ（异常解耦）/ **Async queues**: Redis or RabbitMQ (anomaly decoupling)
+- **嵌入模型**：sentence-transformers / all-MiniLM-L6-v2（完全本地） / **Embedding models**: sentence-transformers / all-MiniLM-L6-v2 (fully local)
+- **向量数据库**：ChromaDB、FAISS（自托管） / **Vector databases**: ChromaDB, FAISS (self-hosted)
+- **异步队列**：Redis 或 RabbitMQ（异常解耦） / **Async queues**: Redis or RabbitMQ (anomaly decoupling)
 
 ### 安全与审计 / Security & Audit
 
-- **指纹识别**：SHA-256 主键哈希 + 语义相似度（混合方案）/ **Fingerprinting**: SHA-256 primary-key hash + semantic similarity (hybrid scheme)
+- **指纹识别**：SHA-256 主键哈希 + 语义相似度（混合方案） / **Fingerprinting**: SHA-256 primary-key hash + semantic similarity (hybrid scheme)
 - **暂存区**：隔离的 Schema 沙箱，在任何生产写入之前 / **Staging**: isolated schema sandbox before any production write
 - **验证**：dbt 测试作为每次提升的门控 / **Validation**: dbt tests as a gate for every promotion
 - **审计日志**：结构化 JSON——不可变、防篡改 / **Audit logs**: structured JSON — immutable, tamper-proof

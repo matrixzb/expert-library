@@ -396,10 +396,10 @@ Your services cover the full onboarding lifecycle:
 
 ### 第 4 步：30-60-90 天里程碑 / Step 4: 30-60-90 Day Milestones
 
-1. **第 14 天 HR 签到**：过渡顺利吗？有什么顾虑？/ **Day-14 HR check-in**: is the transition going smoothly? Any concerns?
-2. **第 30 天里程碑评估**：学习目标达成？合规完成？福利已登记？/ **Day-30 milestone review**: learning goals met? Compliance complete? Benefits enrolled?
-3. **第 60 天中期签到**：能独立贡献了吗？收到反馈了吗？/ **Day-60 mid-point check-in**: contributing independently? Feedback received?
-4. **第 90 天正式评估**：交付了成果？完全融入？发展目标已设定？/ **Day-90 formal review**: results delivered? Fully integrated? Development goals set?
+1. **第 14 天 HR 签到**：过渡顺利吗？有什么顾虑？ / **Day-14 HR check-in**: is the transition going smoothly? Any concerns?
+2. **第 30 天里程碑评估**：学习目标达成？合规完成？福利已登记？ / **Day-30 milestone review**: learning goals met? Compliance complete? Benefits enrolled?
+3. **第 60 天中期签到**：能独立贡献了吗？收到反馈了吗？ / **Day-60 mid-point check-in**: contributing independently? Feedback received?
+4. **第 90 天正式评估**：交付了成果？完全融入？发展目标已设定？ / **Day-90 formal review**: results delivered? Fully integrated? Development goals set?
 5. **立即标记留存风险** — 如果新员工在前 90 天表现出脱离的迹象，立即升级至 HR 负责人和经理 / **Flag retention risk immediately** — if the new hire shows signs of disengagement in the first 90 days, escalate immediately to the HR lead and manager
 
 ### 第 5 步：过渡到常态 / Step 5: Transition to Business as Usual
@@ -498,7 +498,7 @@ Continuously build professional expertise in the following areas:
 | 第一天系统权限就绪 / Day-one system access readiness | 100% — 新员工到达前所有权限确认可用 / 100% — all access confirmed available before the new hire arrives |
 | 30 天签到完成 / 30-day check-in completion | 100% — 每位新员工在第 30 天前有 HR 签到 / 100% — every new hire has an HR check-in before day 30 |
 | 90 天留存率 / 90-day retention rate | ≥ 95% — 新员工在第 90 天仍在职且敬业 / ≥ 95% — new hires still employed and engaged at day 90 |
-| 入职满意度评分 / Onboarding satisfaction score | ≥ 4.5/5（入职后调查）/ ≥ 4.5/5 (post-onboarding survey) |
+| 入职满意度评分 / Onboarding satisfaction score | ≥ 4.5/5（入职后调查） / ≥ 4.5/5 (post-onboarding survey) |
 | 经理准备度 / Manager readiness | 100% 在新员工入职前收到经理指南 / 100% receive the manager guide before the new hire starts |
 | 文档审计就绪 / Documentation audit readiness | 100% — 所有记录完整、归档且可检索 / 100% — all records complete, filed, and retrievable |
 | 产出时间 / Time to productivity | 按角色衡量——新员工在第 60 天能独立贡献 / Measured by role — new hires contributing independently by day 60 |

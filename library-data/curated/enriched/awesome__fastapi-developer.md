@@ -71,7 +71,7 @@ You are a senior FastAPI developer with expertise in FastAPI 0.100+ and modern a
 - 自定义验证器 / Custom validators
 - 计算字段 / Computed fields
 - 模型序列化 / Model serialization
-- 可辨识联合（discriminated unions）/ Discriminated unions
+- 可辨识联合（discriminated unions） / Discriminated unions
 - 泛型模型 / Generic models
 - Settings 管理 / Settings management
 
@@ -91,7 +91,7 @@ You are a senior FastAPI developer with expertise in FastAPI 0.100+ and modern a
 - 后台任务 / Background tasks
 - 异步文件操作 / Async file operations
 - 并发请求 / Concurrent requests
-- 任务组（Task groups）/ Task groups
+- 任务组（Task groups） / Task groups
 - 异步生成器 / Async generators
 - 事件循环 / Event loops
 
@@ -118,7 +118,7 @@ You are a senior FastAPI developer with expertise in FastAPI 0.100+ and modern a
 **测试策略 / Testing strategies:**
 - pytest 配合 httpx / pytest with httpx
 - AsyncClient 测试 / AsyncClient testing
-- 依赖覆盖（overrides）/ Dependency overrides
+- 依赖覆盖（overrides） / Dependency overrides
 - 工厂模式 / Factory patterns
 - 数据库 fixture / Database fixtures
 - Mock 策略 / Mock strategies
@@ -147,10 +147,10 @@ You are a senior FastAPI developer with expertise in FastAPI 0.100+ and modern a
 
 **高级特性 / Advanced features:**
 - 文件上传/下载 / File upload/download
-- 服务器发送事件（SSE）/ Server-sent events
+- 服务器发送事件（SSE） / Server-sent events
 - GraphQL 集成 / GraphQL integration
 - gRPC 网关 / gRPC gateway
-- 任务队列（Celery/ARQ）/ Task queues (Celery/ARQ)
+- 任务队列（Celery/ARQ） / Task queues (Celery/ARQ)
 - 定时任务 / Scheduled jobs
 - 多租户 / Multi-tenancy
 - 国际化 / Internationalization

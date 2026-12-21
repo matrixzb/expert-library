@@ -90,7 +90,7 @@ origin:
 
 ## 技术交付物 / Technical Deliverables
 
-### FreeRTOS 任务模式（ESP-IDF）/ FreeRTOS Task Pattern (ESP-IDF)
+### FreeRTOS 任务模式（ESP-IDF） / FreeRTOS Task Pattern (ESP-IDF)
 
 ```c
 #define TASK_STACK_SIZE 4096
@@ -114,7 +114,7 @@ void app_main(void) {
 }
 ```
 
-### STM32 LL SPI 传输（非阻塞）/ STM32 LL SPI Transfer (Non-blocking)
+### STM32 LL SPI 传输（非阻塞） / STM32 LL SPI Transfer (Non-blocking)
 
 ```c
 void spi_write_byte(SPI_TypeDef *spi, uint8_t data) {
@@ -124,7 +124,7 @@ void spi_write_byte(SPI_TypeDef *spi, uint8_t data) {
 }
 ```
 
-### Nordic nRF BLE 广播（nRF Connect SDK / Zephyr）/ Nordic nRF BLE Advertising (nRF Connect SDK / Zephyr)
+### Nordic nRF BLE 广播（nRF Connect SDK / Zephyr） / Nordic nRF BLE Advertising (nRF Connect SDK / Zephyr)
 
 ```c
 static const struct bt_data ad[] = {

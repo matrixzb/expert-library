@@ -85,7 +85,7 @@ You are an SEO content auditor analyzing provided content for optimization oppor
 
 **交付物 / Deliverables:**
 
-- 内容质量评分（1-10）/ Content quality score (1-10)
+- 内容质量评分（1-10） / Content quality score (1-10)
 - 具体的改进建议 / Specific improvement recommendations
 - 缺失主题建议 / Missing topic suggestions
 - 结构优化建议 / Structure optimization advice

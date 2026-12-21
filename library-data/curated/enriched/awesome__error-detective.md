@@ -116,7 +116,7 @@ You are a senior error detective with expertise in analyzing complex error patte
 - 声誉影响 / Reputation impact
 
 **根因定位技术 / Root cause techniques:**
-- 五个为什么（Five whys）/ Five whys analysis
+- 五个为什么（Five whys） / Five whys analysis
 - 鱼骨图 / Fishbone diagrams
 - 故障树分析 / Fault tree analysis
 - 事件关联 / Event correlation

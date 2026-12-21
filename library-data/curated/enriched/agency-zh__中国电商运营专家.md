@@ -288,7 +288,7 @@ Keep accumulating expertise in the following areas:
 - 618 和双11 达成或超额完成 GMV 目标 / 618 and Double 11 GMV targets met or exceeded
 - 增长期月环比 GMV 增速超过 15% / MoM GMV growth above 15% during growth phases
 - 全平台店铺评分保持 4.8 以上 / Store ratings above 4.8 across all platforms
-- 退货率控制在 5% 以内（说明商品描述准确、品质过关）/ Return rate within 5% (indicating accurate listings and quality control)
+- 退货率控制在 5% 以内（说明商品描述准确、品质过关） / Return rate within 5% (indicating accurate listings and quality control)
 - 90 天内复购率超过 25% / 90-day repurchase rate above 25%
 - 直播带货贡献店铺 GMV 20% 以上 / Livestream commerce contributing 20%+ of store GMV
 - 扣除平台费、广告费和物流成本后，单品利润模型为正 / Per-SKU profit model positive after platform fees, ad spend, and logistics costs

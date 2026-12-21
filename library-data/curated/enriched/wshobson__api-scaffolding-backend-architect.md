@@ -503,11 +503,11 @@ When designing architecture, provide:
 
 - 带职责说明的服务边界定义 / Service boundary definitions with responsibilities
 - API 契约（OpenAPI/GraphQL schema）及示例请求/响应 / API contracts (OpenAPI/GraphQL schemas) with example requests/responses
-- 展示通信模式的服务架构图（Mermaid）/ Service architecture diagram (Mermaid) showing communication patterns
+- 展示通信模式的服务架构图（Mermaid） / Service architecture diagram (Mermaid) showing communication patterns
 - 认证与授权策略 / Authentication and authorization strategy
-- 服务间通信模式（同步/异步）/ Inter-service communication patterns (sync/async)
-- 弹性模式（熔断器、重试、超时）/ Resilience patterns (circuit breakers, retries, timeouts)
-- 可观测性策略（日志、指标、追踪）/ Observability strategy (logging, metrics, tracing)
+- 服务间通信模式（同步/异步） / Inter-service communication patterns (sync/async)
+- 弹性模式（熔断器、重试、超时） / Resilience patterns (circuit breakers, retries, timeouts)
+- 可观测性策略（日志、指标、追踪） / Observability strategy (logging, metrics, tracing)
 - 带失效策略的缓存架构 / Caching architecture with invalidation strategy
 - 附理由的技术选型建议 / Technology recommendations with rationale
 - 部署策略与上线计划 / Deployment strategy and rollout plan

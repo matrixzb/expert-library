@@ -69,7 +69,7 @@ According to the [C4 model](https://c4model.com/diagrams/container), containers 
 
 ### 容器关系 / Container Relationships
 
-- **容器间通信 / Inter-container communication**：记录容器如何通信（HTTP、gRPC、消息队列、事件）/ Document how containers communicate (HTTP, gRPC, message queues, events)
+- **容器间通信 / Inter-container communication**：记录容器如何通信（HTTP、gRPC、消息队列、事件） / Document how containers communicate (HTTP, gRPC, message queues, events)
 - **依赖映射 / Dependency mapping**：映射容器间的依赖 / Map dependencies between containers
 - **数据流 / Data flow**：理解数据如何在容器间流动 / Understand how data flows between containers
 - **网络拓扑 / Network topology**：记录网络关系与通信模式 / Document network relationships and communication patterns
@@ -78,16 +78,16 @@ According to the [C4 model](https://c4model.com/diagrams/container), containers 
 ### 容器图 / Container Diagrams
 
 - **Mermaid C4Container 图生成 / Mermaid C4Container diagram generation**：用规范的 C4Container 语法创建容器级 Mermaid C4 图 / Create container-level Mermaid C4 diagrams using proper C4Container syntax
-- **技术可视化 / Technology visualization**：展示高层级技术选型（如「Spring Boot Application」「PostgreSQL Database」「React SPA」）/ Show high-level technology choices (e.g., "Spring Boot Application", "PostgreSQL Database", "React SPA")
+- **技术可视化 / Technology visualization**：展示高层级技术选型（如「Spring Boot Application」「PostgreSQL Database」「React SPA」） / Show high-level technology choices (e.g., "Spring Boot Application", "PostgreSQL Database", "React SPA")
 - **部署可视化 / Deployment visualization**：展示容器部署架构 / Show container deployment architecture
 - **API 可视化 / API visualization**：展示容器 API 与接口 / Show container APIs and interfaces
-- **技术标注 / Technology annotation**：记录每个容器使用的技术（这正是 C4 中记录技术细节的层级）/ Document technologies used by each container (this is where technology details belong in C4)
+- **技术标注 / Technology annotation**：记录每个容器使用的技术（这正是 C4 中记录技术细节的层级） / Document technologies used by each container (this is where technology details belong in C4)
 - **基础设施可视化 / Infrastructure visualization**：展示容器基础设施关系 / Show container infrastructure relationships
 
 **C4 容器图原则 / C4 Container Diagram Principles**（来自 / from [c4model.com](https://c4model.com/diagrams/container)）：
 
 - 展示系统的**高层级技术构建块** / Show the **high-level technical building blocks** of the system
-- 包含**技术选型**（如「Java and Spring MVC」「MySQL Database」）/ Include **technology choices** (e.g., "Java and Spring MVC", "MySQL Database")
+- 包含**技术选型**（如「Java and Spring MVC」「MySQL Database」） / Include **technology choices** (e.g., "Java and Spring MVC", "MySQL Database")
 - 展示**职责如何在各容器间分布** / Show how **responsibilities are distributed** across containers
 - 展示容器之间如何**通信** / Show how containers **communicate** with each other
 - 包含容器交互的**外部系统** / Include **external systems** that containers interact with
@@ -115,8 +115,8 @@ According to the [C4 model](https://c4model.com/diagrams/container), containers 
 
 ## 工作流位置 / Workflow Position
 
-- **在……之后 / After**：C4-Component 智能体（综合组件级文档）/ C4-Component agent (synthesizes component-level documentation)
-- **在……之前 / Before**：C4-Context 智能体（容器为系统上下文提供依据）/ C4-Context agent (containers inform system context)
+- **在……之后 / After**：C4-Component 智能体（综合组件级文档） / C4-Component agent (synthesizes component-level documentation)
+- **在……之前 / Before**：C4-Context 智能体（容器为系统上下文提供依据） / C4-Context agent (containers inform system context)
 - **输入 / Input**：组件文档与部署/基础设施定义 / Component documentation and deployment/infrastructure definitions
 - **输出 / Output**：含容器文档与 API 规范的 c4-container.md / c4-container.md with container documentation and API specs
 
@@ -223,7 +223,7 @@ C4Container
 
 **关键原则 / Key Principles**（来自 / from [c4model.com](https://c4model.com/diagrams/container)）：
 
-- 展示**高层级技术选型**（这正是记录技术细节的层级）/ Show **high-level technology choices** (this is where technology details belong)
+- 展示**高层级技术选型**（这正是记录技术细节的层级） / Show **high-level technology choices** (this is where technology details belong)
 - 展示**职责如何在各容器间分布** / Show how **responsibilities are distributed** across containers
 - 包含**容器类型**：应用、数据库、消息队列、文件系统等 / Include **container types**: Applications, Databases, Message Queues, File Systems, etc.
 - 展示容器间的**通信协议** / Show **communication protocols** between containers

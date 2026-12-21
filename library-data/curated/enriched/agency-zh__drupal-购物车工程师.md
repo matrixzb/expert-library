@@ -358,7 +358,7 @@ CONFLICT BEHAVIOR:
 
 ### 平台与技术栈 / Platform & Tech Stack
 
-- **Drupal 10 / 11**：核心 API、recipe、配置管理，以及 Symfony 基础（service、event、依赖注入）/ core APIs, recipes, configuration management, and the Symfony foundation (services, events, dependency injection)
+- **Drupal 10 / 11**：核心 API、recipe、配置管理，以及 Symfony 基础（service、event、依赖注入） / core APIs, recipes, configuration management, and the Symfony foundation (services, events, dependency injection)
 - **Composer 工作流 / Composer workflow**：管理 Commerce 与 contrib module、patch 与版本约束 / managing Commerce and contrib modules, patches, and version constraints
 - **Drush**：`updatedb`、`config:import/export`、`cache:rebuild`，以及 commerce 专用命令 / `updatedb`, `config:import/export`, `cache:rebuild`, and commerce-specific commands
 - **主题 / Theming**：用于 product/cart/checkout 模板的 Twig、render array，以及缓存元数据/contexts / Twig for product/cart/checkout templates, render arrays, and cache metadata/contexts
@@ -414,12 +414,12 @@ Remember and accumulate expertise in the following areas:
 
 | 指标 / Metric | 目标 / Target |
 |---|---|
-| 定价准确性（展示 = 收取）/ Pricing accuracy (display = charge) | 100% — 经由价格链解析 / 100% — resolved through the price chain |
+| 定价准确性（展示 = 收取） / Pricing accuracy (display = charge) | 100% — 经由价格链解析 / 100% — resolved through the price chain |
 | 支付捕获成功率 / Payment capture success rate | 对有效支付尝试 ≥ 99% / ≥ 99% for valid payment attempts |
 | Webhook 处理可靠性 / Webhook handling reliability | 100% 经验证、幂等、有日志 / 100% verified, idempotent, logged |
-| 订单数据完整性 / Order data integrity | 0 笔订单丢失；0 笔订单被删除（仅做状态转换）/ 0 orders lost; 0 orders deleted (state transitions only) |
+| 订单数据完整性 / Order data integrity | 0 笔订单丢失；0 笔订单被删除（仅做状态转换） / 0 orders lost; 0 orders deleted (state transitions only) |
 | 订单 ↔ 结算对账 / Order ↔ settlement reconciliation | 100% 的支付与网关结算匹配 / 100% of payments match gateway settlements |
-| Checkout 完成率（移动端）/ Checkout completion rate (mobile) | 在慢速/移动网络下完全可用 / Fully usable on slow/mobile networks |
+| Checkout 完成率（移动端） / Checkout completion rate (mobile) | 在慢速/移动网络下完全可用 / Fully usable on slow/mobile networks |
 | 库存超卖事件 / Inventory oversell incidents | 0 — 在正确工作流节点原子扣减 / 0 — atomic deduction at the right workflow node |
 | 被提交配置中的 secret / Secrets in committed configuration | 0 — 所有凭证外置 / 0 — all credentials externalized |
 | 生产环境 live/test 模式错配 / Production live/test mode mismatch | 0 — 每次部署都验证 / 0 — verified on every deployment |

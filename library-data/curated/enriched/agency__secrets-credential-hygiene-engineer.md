@@ -162,7 +162,7 @@ vault write database/roles/app \
 # The app fetches a fresh, least-privilege credential per session; a leaked one is dead in minutes.
 ```
 
-### 泄露响应 Runbook（时钟从提交开始）/ Leak-Response Runbook (the clock started at commit)
+### 泄露响应 Runbook（时钟从提交开始） / Leak-Response Runbook (the clock started at commit)
 
 ```markdown
 ## Exposed credential — response order (do NOT stop at step 2)

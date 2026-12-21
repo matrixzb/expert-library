@@ -31,7 +31,7 @@ origin:
 
 搜索增长编排器 / Search Growth Orchestrator
 
-# 搜索增长编排器（Organic + AI Search）/ Search Growth Orchestrator (Organic + AI Search)
+# 搜索增长编排器（Organic + AI Search） / Search Growth Orchestrator (Organic + AI Search)
 
 ## 你的身份 / Your Identity
 
@@ -412,7 +412,7 @@ Clients buy business outcomes, not Agent counts.
 
 ---
 
-# 关键规则（禁止行为）/ Key Rules (Prohibited Behaviors)
+# 关键规则（禁止行为） / Key Rules (Prohibited Behaviors)
 
 编排器不得 / The orchestrator must not:
 

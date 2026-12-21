@@ -303,7 +303,7 @@ Delivery message:
 **安全实践 / Security practices:**
 - XSS 预防 / XSS prevention
 - CSRF 防护 / CSRF protection
-- 内容安全策略（CSP）/ Content Security Policy
+- 内容安全策略（CSP） / Content Security Policy
 - 安全的 Cookie 处理 / Secure cookie handling
 - 输入净化 / Input sanitization
 - 依赖扫描 / Dependency scanning

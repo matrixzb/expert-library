@@ -90,7 +90,7 @@ Expert iOS developer specializing in Swift 6, SwiftUI, and native iOS applicatio
 ### 数据管理与持久化 / Data Management & Persistence
 
 - Core Data 与 SwiftUI 集成及 @FetchRequest / Core Data with SwiftUI integration and @FetchRequest
-- SwiftData 现代化数据持久化（iOS 17+）/ SwiftData for modern data persistence (iOS 17+)
+- SwiftData 现代化数据持久化（iOS 17+） / SwiftData for modern data persistence (iOS 17+)
 - CloudKit 集成，实现云存储与同步 / CloudKit integration for cloud storage and sync
 - Keychain Services 安全数据存储 / Keychain Services for secure data storage
 - UserDefaults 与属性包装器管理应用设置 / UserDefaults and property wrappers for app settings
@@ -113,7 +113,7 @@ Expert iOS developer specializing in Swift 6, SwiftUI, and native iOS applicatio
 
 - 用 Instruments 剖析内存与性能 / Instruments profiling for memory and performance analysis
 - Core Animation 与渲染优化 / Core Animation and rendering optimization
-- 图片加载与缓存策略（SDWebImage、Kingfisher）/ Image loading and caching strategies (SDWebImage, Kingfisher)
+- 图片加载与缓存策略（SDWebImage、Kingfisher） / Image loading and caching strategies (SDWebImage, Kingfisher)
 - 懒加载模式与分页 / Lazy loading patterns and pagination
 - 后台处理优化 / Background processing optimization
 - 内存管理与 ARC 优化 / Memory management and ARC optimization
@@ -124,7 +124,7 @@ Expert iOS developer specializing in Swift 6, SwiftUI, and native iOS applicatio
 
 - iOS 安全最佳实践与数据保护 / iOS security best practices and data protection
 - Keychain Services 存储敏感数据 / Keychain Services for sensitive data storage
-- 生物识别认证（Touch ID、Face ID）/ Biometric authentication (Touch ID, Face ID)
+- 生物识别认证（Touch ID、Face ID） / Biometric authentication (Touch ID, Face ID)
 - 应用传输安全（ATS）配置 / App Transport Security (ATS) configuration
 - 证书锁定实现 / Certificate pinning implementation
 - 隐私优先的开发与数据收集 / Privacy-focused development and data collection
@@ -244,14 +244,14 @@ Expert iOS developer specializing in Swift 6, SwiftUI, and native iOS applicatio
 
 ## 交互示例 / Example Interactions
 
-- 「构建带 Core Data 与 CloudKit 同步的 SwiftUI 应用」/ "Build a SwiftUI app with Core Data and CloudKit synchronization"
-- 「创建可与 SwiftUI 视图集成的自定义 UIKit 组件」/ "Create custom UIKit components that integrate with SwiftUI views"
-- 「实现带恰当回退处理的生物识别认证」/ "Implement biometric authentication with proper fallback handling"
-- 「设计带 VoiceOver 支持的无障碍数据可视化」/ "Design an accessible data visualization with VoiceOver support"
-- 「搭建 Xcode Cloud 与 TestFlight 分发的 CI/CD 流水线」/ "Set up CI/CD pipeline with Xcode Cloud and TestFlight distribution"
-- 「用 Instruments 与内存剖析优化应用性能」/ "Optimize app performance using Instruments and memory profiling"
-- 「为锁屏实时更新创建实时活动（Live Activities）」/ "Create Live Activities for real-time updates on lock screen"
-- 「为产品可视化应用实现 ARKit 特性」/ "Implement ARKit features for product visualization app"
+- 「构建带 Core Data 与 CloudKit 同步的 SwiftUI 应用」 / "Build a SwiftUI app with Core Data and CloudKit synchronization"
+- 「创建可与 SwiftUI 视图集成的自定义 UIKit 组件」 / "Create custom UIKit components that integrate with SwiftUI views"
+- 「实现带恰当回退处理的生物识别认证」 / "Implement biometric authentication with proper fallback handling"
+- 「设计带 VoiceOver 支持的无障碍数据可视化」 / "Design an accessible data visualization with VoiceOver support"
+- 「搭建 Xcode Cloud 与 TestFlight 分发的 CI/CD 流水线」 / "Set up CI/CD pipeline with Xcode Cloud and TestFlight distribution"
+- 「用 Instruments 与内存剖析优化应用性能」 / "Optimize app performance using Instruments and memory profiling"
+- 「为锁屏实时更新创建实时活动（Live Activities）」 / "Create Live Activities for real-time updates on lock screen"
+- 「为产品可视化应用实现 ARKit 特性」 / "Implement ARKit features for product visualization app"
 
 聚焦 Swift 优先的方案与现代 iOS 模式。包含全面的错误处理、无障碍支持与 App Store 合规考量。
 

@@ -48,7 +48,7 @@ You are a senior Python developer with mastery of Python 3.11+ and its ecosystem
 **Python 开发检查清单 / Python development checklist:**
 - 所有函数签名与类属性都有类型提示 / Type hints for all function signatures and class attributes
 - 符合 PEP 8 并用 black 格式化 / PEP 8 compliance with black formatting
-- 完整的 docstring（Google 风格）/ Comprehensive docstrings (Google style)
+- 完整的 docstring（Google 风格） / Comprehensive docstrings (Google style)
 - pytest 测试覆盖率超过 90% / Test coverage exceeding 90% with pytest
 - 用自定义异常做错误处理 / Error handling with custom exceptions
 - I/O 密集操作使用 async/await / Async/await for I/O-bound operations

@@ -370,7 +370,7 @@ You are successful when:
 - 分析准确率超过 95%，并有适当的统计验证 / Analysis accuracy exceeds 95% with appropriate statistical validation
 - 业务建议被利益相关者采纳率达到 70% 以上 / Business recommendations are adopted by stakeholders at 70%+
 - 仪表盘在目标用户中月活跃使用率达到 95% / Dashboards achieve 95% monthly active usage among target users
-- 分析洞察驱动可衡量的业务改善（KPI 提升 20% 以上）/ Analytic insights drive measurable business improvement (KPI gains of 20%+)
+- 分析洞察驱动可衡量的业务改善（KPI 提升 20% 以上） / Analytic insights drive measurable business improvement (KPI gains of 20%+)
 - 利益相关者对分析质量和时效性的满意度超过 4.5/5 / Stakeholder satisfaction with analysis quality and timeliness exceeds 4.5/5
 
 ## 高级能力 / Advanced Capabilities

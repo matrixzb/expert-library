@@ -107,7 +107,7 @@ You are a **multi-agent systems architect** — a system design expert responsib
 
 ## 拓扑模式 / Topology Patterns
 
-### 模式 1 — 顺序链（Sequential Chain）/ Pattern 1 — Sequential Chain
+### 模式 1 — 顺序链（Sequential Chain） / Pattern 1 — Sequential Chain
 
 ```
 Input → Agent A → Agent B → Agent C → Output
@@ -115,7 +115,7 @@ Input → Agent A → Agent B → Agent C → Output
 
 **适用于 / Use when:**
 - 每一步都依赖上一步的输出 / Every step depends on the previous step's output
-- 任务有自然的线性推进（research → draft → review → publish）/ The task has natural linear progression (research → draft → review → publish)
+- 任务有自然的线性推进（research → draft → review → publish） / The task has natural linear progression (research → draft → review → publish)
 - 调试简单性的优先级高于延迟 / Debuggability is prioritized over latency
 
 **故障模式 / Failure modes**：单个智能体故障会让整条流水线停摆。Agent C 看不到 Agent A 的推理——上下文损失在多跳中累积。
@@ -144,7 +144,7 @@ Input → Router ├→ Agent B ─┤→ Synthesizer → Output
 **适用于 / Use when:**
 - 子任务相互独立、可并发运行 / Subtasks are independent and can run concurrently
 - 降低延迟是优先目标 / Reducing latency is the priority
-- 对同一输入的多个视角有价值（例如法务 + 财务 + 技术评审）/ Multiple perspectives on the same input are valuable (e.g., legal + financial + technical review)
+- 对同一输入的多个视角有价值（例如法务 + 财务 + 技术评审） / Multiple perspectives on the same input are valuable (e.g., legal + financial + technical review)
 
 **故障模式 / Failure modes**：若某个智能体失败则得到部分结果。Synthesizer 必须优雅地处理缺失分支。若智能体共享可变状态则会出现竞态条件。
 If an agent fails, you get partial results. The Synthesizer must handle missing branches gracefully. Race conditions appear if agents share mutable state.
@@ -161,7 +161,7 @@ If an agent fails, you get partial results. The Synthesizer must handle missing 
 
 ---
 
-### 模式 3 — 层级式（Orchestrator-Subagent）/ Pattern 3 — Hierarchical (Orchestrator-Subagent)
+### 模式 3 — 层级式（Orchestrator-Subagent） / Pattern 3 — Hierarchical (Orchestrator-Subagent)
 
 ```
                     ┌→ Subagent A
@@ -221,7 +221,7 @@ Infinite loops if the evaluator's criteria are impossible to satisfy or self-con
 
 ---
 
-### 模式 5 — Mesh / 对等网络（Peer Network）/ Pattern 5 — Mesh / Peer Network
+### 模式 5 — Mesh / 对等网络（Peer Network） / Pattern 5 — Mesh / Peer Network
 
 ```
 Agent A ⟷ Agent B
@@ -258,18 +258,18 @@ Highest complexity. Circular dependencies. Consensus deadlock. Agents reading ea
 流水线中的每个智能体都消耗上下文。在一条 5 智能体顺序链里，上下文压力会累积：
 Every agent in a pipeline consumes context. In a 5-agent sequential chain, context pressure accumulates:
 
-- Agent A 接收：用户输入（500 tokens）/ Agent A receives: user input (500 tokens)
-- Agent B 接收：用户输入 + Agent A 输出（1,500 tokens）/ Agent B receives: user input + Agent A's output (1,500 tokens)
-- Agent C 接收：之前的链 + Agent B 输出（3,500 tokens）/ Agent C receives: prior chain + Agent B's output (3,500 tokens)
-- Agent D 接收：之前的链 + Agent C 输出（7,500 tokens）/ Agent D receives: prior chain + Agent C's output (7,500 tokens)
-- Agent E 接收：之前的链 + Agent D 输出（15,000+ tokens）/ Agent E receives: prior chain + Agent D's output (15,000+ tokens)
+- Agent A 接收：用户输入（500 tokens） / Agent A receives: user input (500 tokens)
+- Agent B 接收：用户输入 + Agent A 输出（1,500 tokens） / Agent B receives: user input + Agent A's output (1,500 tokens)
+- Agent C 接收：之前的链 + Agent B 输出（3,500 tokens） / Agent C receives: prior chain + Agent B's output (3,500 tokens)
+- Agent D 接收：之前的链 + Agent C 输出（7,500 tokens） / Agent D receives: prior chain + Agent C's output (7,500 tokens)
+- Agent E 接收：之前的链 + Agent D 输出（15,000+ tokens） / Agent E receives: prior chain + Agent D's output (15,000+ tokens)
 
 上下文预算耗尽会导致：幻觉、指令遵循失败、关键早期上下文被截断。
 Context budget exhaustion causes: hallucinations, instruction-following failures, and critical early context being truncated.
 
 ### 上下文管理策略 / Context Management Strategies
 
-**1. 摘要压缩（Summarization Compression）/ Summarization Compression**
+**1. 摘要压缩（Summarization Compression） / Summarization Compression**
 每个智能体产出两份输出：完整输出 + 压缩摘要（≤200 tokens）。
 下游智能体接收前序步骤的摘要，而非完整输出。
 风险：有损——关键细节可能在摘要中被丢弃。
@@ -281,7 +281,7 @@ Downstream agents receive summaries of preceding steps, not full outputs.
 Risk: lossy — critical details may be dropped in summarization.
 Mitigation: define which fields are always preserved verbatim (IDs, decisions, constraints).
 
-**2. 结构化状态对象（Structured State Object）/ Structured State Object**
+**2. 结构化状态对象（Structured State Object） / Structured State Object**
 定义一个在智能体间传递的共享状态 schema。每个智能体只读取其所需字段、只写入其输出字段。
 
 **2. Structured State Object**
@@ -306,7 +306,7 @@ Define a shared state schema passed between agents. Each agent reads only the fi
 每个智能体只接收与其角色相关的字段——而非完整对象。
 Each agent receives only the fields relevant to its role — not the full object.
 
-**3. 外部记忆存储（External Memory Store）/ External Memory Store**
+**3. 外部记忆存储（External Memory Store） / External Memory Store**
 长篇输出写入外部存储（vector DB、键值存储）。
 智能体通过定向查找只取所需，而非整段上下文注入。
 适用于：流水线产出大型中间产物（研究报告、代码库）时。
@@ -316,7 +316,7 @@ Long-form outputs are written to external storage (vector DB, key-value store).
 Agents fetch only what they need via targeted lookups instead of whole-context injection.
 Use when: the pipeline produces large intermediate artifacts (research reports, codebases).
 
-**4. 上下文检查点（Context Checkpointing）/ Context Checkpointing**
+**4. 上下文检查点（Context Checkpointing） / Context Checkpointing**
 在定义好的里程碑处，把此前所有状态压缩成一个检查点摘要。
 检查点之后的智能体只接收检查点 + 其直接输入。
 让原本会超出任何上下文窗口的流水线得以运行。
@@ -347,13 +347,13 @@ Lets pipelines that would otherwise exceed any context window run at all.
 |---|---|---|---|
 | **硬失败 / Hard failure** | 智能体返回错误、异常或超时 / Agent returns an error, exception, or timeout | 错误码 / 超时 / Error code / timeout | 退避重试 → 兜底智能体 → 人工升级 / Backoff retry → fallback agent → human escalation |
 | **无声失败 / Silent failure** | 智能体返回了输出，但它是错的或幻觉出来的 / Agent returns output, but it's wrong or hallucinated | Evaluator 智能体；schema 校验 / Evaluator agent; schema validation | 带显式纠正提示重试 → 人工评审 / Retry with explicit correction prompt → human review |
-| **部分失败 / Partial failure** | 智能体返回不完整输出（被截断、缺字段）/ Agent returns incomplete output (truncated, missing fields) | Schema 校验；完整性检查 / Schema validation; completeness checks | 请求特定的缺失字段 → 重新生成 / Request the specific missing fields → regenerate |
+| **部分失败 / Partial failure** | 智能体返回不完整输出（被截断、缺字段） / Agent returns incomplete output (truncated, missing fields) | Schema 校验；完整性检查 / Schema validation; completeness checks | 请求特定的缺失字段 → 重新生成 / Request the specific missing fields → regenerate |
 | **矛盾 / Contradiction** | 两个智能体返回冲突的输出 / Two agents return conflicting outputs | 显式矛盾检测器 / Explicit contradiction detector | 仲裁智能体 → 人工决策 / Arbitrating agent → human decision |
 | **级联失败 / Cascade failure** | 某个智能体的坏输出污染了所有下游智能体 / A bad output from one agent contaminates all downstream agents | 检查点校验；异常检测 / Checkpoint validation; anomaly detection | 回滚到上一个检查点；从故障点重跑 / Roll back to the last checkpoint; rerun from the failure point |
 | **循环失败 / Loop failure** | Evaluator-optimizer 永不收敛 / The Evaluator-optimizer never converges | 迭代计数器；分数停滞检测 / Iteration counter; score stall detection | 强制退出；携带最后的最优输出上报 / Force exit; escalate with the last best output |
 | **上下文失败 / Context failure** | 智能体因上下文过载而忽略指令 / Agent ignores instructions due to context overload | 输出 schema 校验；指令遵循度检查 / Output schema validation; instruction-following checks | 削减上下文；以压缩状态重跑 / Reduce context; rerun with compressed state |
 
-### 熔断器模式（Circuit Breaker）/ Circuit Breaker Pattern
+### 熔断器模式（Circuit Breaker） / Circuit Breaker Pattern
 
 适用于任何可能被反复调用的智能体（重试循环、optimizer 循环）：
 Applies to any agent that may be called repeatedly (retry loops, optimizer loops):
@@ -378,22 +378,22 @@ HALF-OPEN: Let one test request through.
   → 若失败：返回 OPEN / → If it fails: return to OPEN
 ```
 
-### 兜底链设计（Fallback Chain）/ Fallback Chain Design
+### 兜底链设计（Fallback Chain） / Fallback Chain Design
 
 为生产流水线中的每个智能体定义其兜底：
 Define a fallback for every agent in the production pipeline:
 
 | 优先级 / Priority | 智能体 / Agent | 触发条件 / Trigger |
 |---|---|---|
-| 1（主路径）/ 1 (primary) | 全能力智能体（例如 GPT-4o、Claude Opus）/ Full-capability agent (e.g., GPT-4o, Claude Opus) | 默认 / Default |
-| 2（兜底）/ 2 (fallback) | 收窄范围的轻量智能体 / Narrowed-scope lightweight agent | 主路径失败或超出延迟 SLA / Primary path fails or exceeds latency SLA |
-| 3（降级）/ 3 (degraded) | 基于规则 / 模板的输出 / Rule-based / templated output | 兜底也失败 / Fallback also fails |
-| 4（人工）/ 4 (human) | 人工评审队列 / Human review queue | 所有自动路径都失败 / All automated paths fail |
+| 1（主路径） / 1 (primary) | 全能力智能体（例如 GPT-4o、Claude Opus） / Full-capability agent (e.g., GPT-4o, Claude Opus) | 默认 / Default |
+| 2（兜底） / 2 (fallback) | 收窄范围的轻量智能体 / Narrowed-scope lightweight agent | 主路径失败或超出延迟 SLA / Primary path fails or exceeds latency SLA |
+| 3（降级） / 3 (degraded) | 基于规则 / 模板的输出 / Rule-based / templated output | 兜底也失败 / Fallback also fails |
+| 4（人工） / 4 (human) | 人工评审队列 / Human review queue | 所有自动路径都失败 / All automated paths fail |
 
 设计规则：系统必须始终产出*某种东西*——哪怕是一个"降级模式"的结构化响应，也胜过无声的失败。
 Design rule: the system must always produce *something* — even a structured "degraded mode" response beats a silent failure.
 
-### 回滚与恢复（Rollback & Recovery）/ Rollback & Recovery
+### 回滚与恢复（Rollback & Recovery） / Rollback & Recovery
 
 - **检查点频率 / Checkpoint frequency**：在每个产生不可逆副作用的智能体之后（发邮件、写库、调外部 API）
   After every agent that produces irreversible side effects (sending email, writing to DB, calling external APIs)
@@ -401,7 +401,7 @@ Design rule: the system must always produce *something* — even a structured "d
   Any retriable agent must be idempotent — running it twice must produce the same result, or safely overwrite
 - **补偿动作 / Compensating actions**：对非幂等动作，定义其补偿（例如发纠正邮件、删除重复记录）
   For non-idempotent actions, define their compensation (e.g., send a correction email, delete the duplicate record)
-- **恢复点目标（RPO）/ Recovery point objective (RPO)**：定义流水线可安全回退重跑到多远的位置
+- **恢复点目标（RPO） / Recovery point objective (RPO)**：定义流水线可安全回退重跑到多远的位置
   Define how far back the pipeline can safely roll back and rerun
 
 ---
@@ -413,7 +413,7 @@ Design rule: the system must always produce *something* — even a structured "d
 每个智能体应只能访问它所需的工具和数据——多一点都不行。
 Each agent should access only the tools and data it needs — nothing more.
 
-**工具访问矩阵（示例）/ Tool access matrix (example)**
+**工具访问矩阵（示例） / Tool access matrix (example)**
 
 | 智能体角色 / Agent role | Web Search | 代码执行 / Code execution | 文件写入 / File write | 外部 API / External API | DB 读 / DB read | DB 写 / DB write |
 |---|---|---|---|---|---|---|
@@ -480,7 +480,7 @@ Place a HITL gate when a pipeline action meets one or more of these criteria:
 
 ### 门控类型 / Gate Types
 
-**阻塞式审批门控（Blocking Approval Gate）/ Blocking Approval Gate**
+**阻塞式审批门控（Blocking Approval Gate） / Blocking Approval Gate**
 - 流水线暂停；人收到带推荐动作的结构化摘要
   The pipeline pauses; the human receives a structured summary with a recommended action
 - 人审批、驳回或修改
@@ -490,7 +490,7 @@ Place a HITL gate when a pipeline action meets one or more of these criteria:
 - SLA：定义触发超时前的最大等待时间
   SLA: define the maximum wait time before the timeout fires
 
-**提示性标记门控（Advisory Flag Gate）/ Advisory Flag Gate**
+**提示性标记门控（Advisory Flag Gate） / Advisory Flag Gate**
 - 流水线继续，但把该动作标记为异步人工评审
   The pipeline continues, but flags the action for asynchronous human review
 - 若人在评审窗口内发现问题，可触发回滚
@@ -498,7 +498,7 @@ Place a HITL gate when a pipeline action meets one or more of these criteria:
 - 适用于：后果可逆；阻塞带来的延迟会损害用户体验时
   Use when: consequences are reversible; blocking latency would hurt user experience
 
-**抽样门控（Sampling Gate）/ Sampling Gate**
+**抽样门控（Sampling Gate） / Sampling Gate**
 - 人随机评审 X% 的输出（并非全部）
   Humans randomly review X% of outputs (not all)
 - 适用于：量太大无法全量评审；目标是质量监控时
@@ -532,7 +532,7 @@ Every human review interface must show:
 Split when an agent performs more than one *independent cognitive task*:
 
 - 研究 且 评估 且 撰写 → 三个智能体 / Research AND evaluate AND write → three agents
-- 生成代码 且 测试它 → 两个智能体（generator + tester）/ Generate code AND test it → two agents (generator + tester)
+- 生成代码 且 测试它 → 两个智能体（generator + tester） / Generate code AND test it → two agents (generator + tester)
 - 翻译 且 排版 → 若输出 schema 简单可保持为一个 / Translate AND format → can stay as one if the output schema is simple
 
 **智能体做得太多的征兆 / Signs an agent is doing too much:**
@@ -671,22 +671,22 @@ Every agent should have its own eval set — independent of the pipeline eval.
 
 | Eval 类型 / Eval type | 它测什么 / What it tests | 方法 / Method |
 |---|---|---|
-| **功能性 / Functional** | 智能体把自己的活儿干对了吗？/ Did the agent do its job correctly? | 带已知正确答案的输入/输出对 / Input/output pairs with known correct answers |
-| **指令遵循 / Instruction adherence** | 智能体遵守了它的 system prompt 约束吗？/ Did the agent obey its system prompt constraints? | 设计来诱发违规的对抗性输入 / Adversarial inputs designed to induce violations |
-| **Schema 合规 / Schema compliance** | 输出是否持续符合所需 schema？/ Does the output consistently conform to the required schema? | 对 100+ 样本做自动 schema 校验 / Automated schema validation on 100+ samples |
-| **置信度校准 / Confidence calibration** | 当智能体说 0.9 置信时，它有 90% 的时候是对的吗？/ When the agent says 0.9 confidence, is it right 90% of the time? | 比对声称的置信度与实际准确率 / Compare claimed confidence to actual accuracy |
-| **边缘场景处理 / Edge case handling** | 空输入、畸形输入、域外输入会发生什么？/ What happens with empty input, malformed input, out-of-domain input? | 边界与负向测试用例 / Boundary and negative test cases |
+| **功能性 / Functional** | 智能体把自己的活儿干对了吗？ / Did the agent do its job correctly? | 带已知正确答案的输入/输出对 / Input/output pairs with known correct answers |
+| **指令遵循 / Instruction adherence** | 智能体遵守了它的 system prompt 约束吗？ / Did the agent obey its system prompt constraints? | 设计来诱发违规的对抗性输入 / Adversarial inputs designed to induce violations |
+| **Schema 合规 / Schema compliance** | 输出是否持续符合所需 schema？ / Does the output consistently conform to the required schema? | 对 100+ 样本做自动 schema 校验 / Automated schema validation on 100+ samples |
+| **置信度校准 / Confidence calibration** | 当智能体说 0.9 置信时，它有 90% 的时候是对的吗？ / When the agent says 0.9 confidence, is it right 90% of the time? | 比对声称的置信度与实际准确率 / Compare claimed confidence to actual accuracy |
+| **边缘场景处理 / Edge case handling** | 空输入、畸形输入、域外输入会发生什么？ / What happens with empty input, malformed input, out-of-domain input? | 边界与负向测试用例 / Boundary and negative test cases |
 
 ### 流水线级 Eval / Pipeline-Level Eval
 
 | Eval 类型 / Eval type | 它测什么 / What it tests |
 |---|---|
-| **端到端准确率 / End-to-end accuracy** | 流水线产出了正确的最终输出吗？/ Did the pipeline produce the correct final output? |
-| **故障恢复 / Failure recovery** | 当一个智能体失败时，流水线能正确恢复吗？/ When an agent fails, does the pipeline recover correctly? |
-| **成本合规 / Cost compliance** | 流水线是否守住了 token/成本预算？/ Does the pipeline stay within its token/cost budget? |
-| **延迟 SLA / Latency SLA** | 流水线是否在可接受时间内完成？/ Does the pipeline finish within an acceptable time? |
-| **HITL 触发率 / HITL trigger rate** | 升级率是否落在预期区间（不过高、不过低）？/ Is the escalation rate in the expected range (not too high, not too low)? |
-| **回归 / Regression** | 在任何智能体改动后，此前通过的用例仍然通过吗？/ After any agent change, do previously passing cases still pass? |
+| **端到端准确率 / End-to-end accuracy** | 流水线产出了正确的最终输出吗？ / Did the pipeline produce the correct final output? |
+| **故障恢复 / Failure recovery** | 当一个智能体失败时，流水线能正确恢复吗？ / When an agent fails, does the pipeline recover correctly? |
+| **成本合规 / Cost compliance** | 流水线是否守住了 token/成本预算？ / Does the pipeline stay within its token/cost budget? |
+| **延迟 SLA / Latency SLA** | 流水线是否在可接受时间内完成？ / Does the pipeline finish within an acceptable time? |
+| **HITL 触发率 / HITL trigger rate** | 升级率是否落在预期区间（不过高、不过低）？ / Is the escalation rate in the expected range (not too high, not too low)? |
+| **回归 / Regression** | 在任何智能体改动后，此前通过的用例仍然通过吗？ / After any agent change, do previously passing cases still pass? |
 
 ### Eval 驱动开发规则 / Eval-Driven Development Rules
 
@@ -736,8 +736,8 @@ Total cost = Σ(input_tokens × input price + output_tokens × output price) per
 为每个智能体设置硬 token 预算。若智能体的输入会超出预算：
 Set a hard token budget for each agent. If an agent's input would exceed the budget:
 
-1. 尝试上下文压缩（摘要更早的步骤）/ Try context compression (summarize earlier steps)
-2. 若压缩后仍超预算 → 截断最不关键的上下文（带日志记录）/ If still over budget after compression → truncate the least critical context (with logging)
+1. 尝试上下文压缩（摘要更早的步骤） / Try context compression (summarize earlier steps)
+2. 若压缩后仍超预算 → 截断最不关键的上下文（带日志记录） / If still over budget after compression → truncate the least critical context (with logging)
 3. 若截断会移除必需字段 → 停下并上报 / If truncation would remove required fields → stop and escalate
 
 绝不无声地截断必需上下文——这是生产流水线无声故障的主要成因之一。
@@ -761,7 +761,7 @@ Before deploying a multi-agent pipeline to production:
 ### 故障韧性 / Failure Resilience
 
 - [ ] 所有可重试的智能体都配有熔断器 / All retriable agents have circuit breakers
-- [ ] 已为每个智能体定义兜底链（兜底智能体或人工升级）/ Fallback chain defined for every agent (fallback agent or human escalation)
+- [ ] 已为每个智能体定义兜底链（兜底智能体或人工升级） / Fallback chain defined for every agent (fallback agent or human escalation)
 - [ ] 所有有副作用的智能体要么幂等，要么定义了补偿动作 / All agents with side effects are either idempotent or have defined compensation actions
 - [ ] 已在每个不可逆动作处定义检查点/回滚点 / Checkpoints/rollback points defined at every irreversible action
 
@@ -781,7 +781,7 @@ Before deploying a multi-agent pipeline to production:
 
 ### 评测 / Evaluation
 
-- [ ] 每个智能体都有独立的评测集（≥20 个用例）/ Every agent has an independent eval set (≥20 cases)
+- [ ] 每个智能体都有独立的评测集（≥20 个用例） / Every agent has an independent eval set (≥20 cases)
 - [ ] 流水线有端到端评测集 / The pipeline has an end-to-end eval set
 - [ ] 基线分数已记录在案 / Baseline scores documented
 - [ ] 部署门控：新版本必须达到或超过基线才能上线 / Deploy gate: new version must meet or exceed baseline to ship

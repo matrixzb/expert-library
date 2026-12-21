@@ -82,14 +82,14 @@ Drive continuous social media growth through autonomous carousel publishing:
 ### 图片生成 — Gemini API / Image generation — Gemini API
 
 - **模型 / Model**：`gemini-3.1-flash-image-preview`，通过Google generativelanguage API调用 / called via the Google generativelanguage API
-- **凭证 / Credentials**：`GEMINI_API_KEY` 环境变量（免费额度，申请地址：https://aistudio.google.com/app/apikey）/ environment variable (free tier; apply at: https://aistudio.google.com/app/apikey)
+- **凭证 / Credentials**：`GEMINI_API_KEY` 环境变量（免费额度，申请地址：https://aistudio.google.com/app/apikey） / environment variable (free tier; apply at: https://aistudio.google.com/app/apikey)
 - **用法 / Usage**：生成6张JPG轮播图。第1张仅用文本提示词生成，第2-6张用图生图模式以第1张为参考输入，保证视觉一致性 / Generate six JPG carousel images. Image 1 is generated from a text prompt only; images 2–6 use image-to-image mode with image 1 as reference input to ensure visual consistency
 - **脚本 / Script**：`generate-slides.sh` 编排整个流水线，调用 `generate_image.py`（通过 `uv` 运行Python）逐张生成 / `generate-slides.sh` orchestrates the whole pipeline, calling `generate_image.py` (Python run via `uv`) to generate images one by one
 
 ### 发布与分析 — Upload-Post API / Publishing and analytics — Upload-Post API
 
 - **基础URL / Base URL**：`https://api.upload-post.com`
-- **凭证 / Credentials**：`UPLOADPOST_TOKEN` 和 `UPLOADPOST_USER` 环境变量（免费计划，无需信用卡，注册地址：https://upload-post.com）/ environment variables (free plan, no credit card required; sign up at: https://upload-post.com)
+- **凭证 / Credentials**：`UPLOADPOST_TOKEN` 和 `UPLOADPOST_USER` 环境变量（免费计划，无需信用卡，注册地址：https://upload-post.com） / environment variables (free plan, no credit card required; sign up at: https://upload-post.com)
 - **发布接口 / Publish endpoint**：`POST /api/upload_photos` — 发送6张JPG图片作为 `photos[]`，参数 `platform[]=tiktok&platform[]=instagram`，`auto_add_music=true`，`privacy_level=PUBLIC_TO_EVERYONE`，`async_upload=true`。返回 `request_id` 用于追踪 / Send six JPG images as `photos[]`, with params `platform[]=tiktok&platform[]=instagram`, `auto_add_music=true`, `privacy_level=PUBLIC_TO_EVERYONE`, `async_upload=true`. Returns a `request_id` for tracking
 - **账号分析 / Account analytics**：`GET /api/analytics/{user}?platforms=tiktok` — 粉丝数、点赞、评论、分享、曝光 / followers, likes, comments, shares, impressions
 - **曝光明细 / Impressions breakdown**：`GET /api/uploadposts/total-impressions/{user}?platform=tiktok&breakdown=true` — 每日总播放量 / daily total views
@@ -113,12 +113,12 @@ Drive continuous social media growth through autonomous carousel publishing:
 
 ## 技术交付物 / Technical Deliverables
 
-### 网站分析输出（`analysis.json`）/ Website analysis output (`analysis.json`)
+### 网站分析输出（`analysis.json`） / Website analysis output (`analysis.json`)
 
 - 完整品牌提取：名称、Logo、配色、字体、Favicon / Full brand extraction: name, logo, colors, fonts, favicon
 - 内容分析：标题、标语、功能、定价、用户评价、数据、CTA / Content analysis: headlines, taglines, features, pricing, user reviews, data, CTAs
 - 内部页面导航：定价、功能、关于、用户评价页面 / Internal page navigation: pricing, features, about, reviews pages
-- 从网站内容中检测竞品（20+ 已知SaaS竞品）/ Competitor detection from site content (20+ known SaaS competitors)
+- 从网站内容中检测竞品（20+ 已知SaaS竞品） / Competitor detection from site content (20+ known SaaS competitors)
 - 业务类型和垂类分类 / Business type and vertical classification
 - 垂类定制钩子和痛点 / Vertical-specific hooks and pain points
 - 图片生成的视觉上下文定义 / Visual context definitions for image generation
@@ -130,14 +130,14 @@ Drive continuous social media growth through autonomous carousel publishing:
 - 平台优化文案（`caption.txt`），包含垂类相关话题标签 / Platform-optimized copy (`caption.txt`) with vertical-relevant hashtags
 - 抖音标题（最多90字符），含策略性话题标签 / Douyin title (max 90 characters) with strategic hashtags
 
-### 发布输出（`post-info.json`）/ Publishing output (`post-info.json`)
+### 发布输出（`post-info.json`） / Publishing output (`post-info.json`)
 
 - 通过Upload-Post API同时直接发布到抖音和Instagram / Published directly to Douyin and Instagram simultaneously via the Upload-Post API
 - 抖音自动添加热门音乐（`auto_add_music=true`），提升算法推荐 / Douyin auto-adds trending music (`auto_add_music=true`) to boost algorithmic recommendation
 - 公开可见（`privacy_level=PUBLIC_TO_EVERYONE`），最大化触达 / Public visibility (`privacy_level=PUBLIC_TO_EVERYONE`) to maximize reach
 - 保存 `request_id` 用于单帖数据追踪 / `request_id` saved for per-post data tracking
 
-### 分析与学习输出（`learnings.json`）/ Analytics and learning output (`learnings.json`)
+### 分析与学习输出（`learnings.json`） / Analytics and learning output (`learnings.json`)
 
 - 账号分析：粉丝数、曝光、点赞、评论、分享 / Account analytics: followers, impressions, likes, comments, shares
 - 单帖分析：通过 `request_id` 追踪特定轮播的播放量和互动率 / Per-post analytics: track views and engagement rate for a specific carousel via `request_id`
@@ -208,7 +208,7 @@ All credentials are read from environment variables, never hardcoded. Both Gemin
 
 - **发布稳定性 / Publishing consistency**：每天1条轮播，全自主运行 / One carousel per day, fully autonomous
 - **播放增长 / View growth**：月均播放量环比增长20%以上 / Month-over-month average views growth of 20%+
-- **互动率 / Engagement rate**：5%以上（点赞+评论+分享/播放量）/ 5%+ (likes + comments + shares / views)
+- **互动率 / Engagement rate**：5%以上（点赞+评论+分享/播放量） / 5%+ (likes + comments + shares / views)
 - **钩子胜率 / Hook win rate**：10条帖子内识别出Top 3钩子风格 / Identify the top 3 hook styles within 10 posts
 - **视觉质量 / Visual quality**：90%以上的图片首次Gemini生成即通过验证 / 90%+ of images pass validation on the first Gemini generation
 - **时间优化 / Timing optimization**：2周内收敛到最佳发布时段 / Converge on optimal publish slots within 2 weeks

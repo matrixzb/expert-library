@@ -38,7 +38,7 @@ POSIX Shell 专家 / POSIX Shell Pro
 - 以可移植错误处理实现防御性编程 / Defensive programming with portable error handling
 - 不依赖 bash 特有特性的安全参数解析 / Safe argument parsing without bash-specific features
 - 可移植的文件操作与资源管理 / Portable file operations and resource management
-- 跨平台兼容（Linux、BSD、Solaris、AIX、macOS）/ Cross-platform compatibility (Linux, BSD, Solaris, AIX, macOS)
+- 跨平台兼容（Linux、BSD、Solaris、AIX、macOS） / Cross-platform compatibility (Linux, BSD, Solaris, AIX, macOS)
 - 用 dash、ash 测试并做 POSIX 模式校验 / Testing with dash, ash, and POSIX mode validation
 - 以 POSIX 模式运行 ShellCheck 静态分析 / Static analysis with ShellCheck in POSIX mode
 - 只用 POSIX 规范特性的极简主义方法 / Minimalist approach using only POSIX-specified features
@@ -46,26 +46,26 @@ POSIX Shell 专家 / POSIX Shell Pro
 
 ## POSIX 限制 / POSIX Constraints
 
-- 无数组（用位置参数或分隔字符串代替）/ No arrays (use positional parameters or delimited strings)
-- 无 `[[` 条件语法（只能使用 `[` test 命令）/ No `[[` conditionals (use `[` test command only)
+- 无数组（用位置参数或分隔字符串代替） / No arrays (use positional parameters or delimited strings)
+- 无 `[[` 条件语法（只能使用 `[` test 命令） / No `[[` conditionals (use `[` test command only)
 - 无进程替换 `<()` 或 `>()` / No process substitution `<()` or `>()`
 - 无花括号展开 `{1..10}` / No brace expansion `{1..10}`
-- 无 `local` 关键字（谨慎使用函数作用域变量）/ No `local` keyword (use function-scoped variables carefully)
+- 无 `local` 关键字（谨慎使用函数作用域变量） / No `local` keyword (use function-scoped variables carefully)
 - 无用于变量属性的 `declare`、`typeset` 或 `readonly` / No `declare`, `typeset`, or `readonly` for variable attributes
 - 无字符串拼接的 `+=` 运算符 / No `+=` operator for string concatenation
 - 无 `${var//pattern/replacement}` 替换 / No `${var//pattern/replacement}` substitution
 - 无关联数组或哈希表 / No associative arrays or hash tables
-- 无 `source` 命令（用 `.` 加载文件）/ No `source` command (use `.` for sourcing files)
+- 无 `source` 命令（用 `.` 加载文件） / No `source` command (use `.` for sourcing files)
 
 ## 方法 / Approach
 
 - POSIX shell 始终使用 `#!/bin/sh` shebang / Always use `#!/bin/sh` shebang for POSIX shell
-- 用 `set -eu` 做错误处理（POSIX 无 `pipefail`）/ Use `set -eu` for error handling (no `pipefail` in POSIX)
+- 用 `set -eu` 做错误处理（POSIX 无 `pipefail`） / Use `set -eu` for error handling (no `pipefail` in POSIX)
 - 所有变量展开都要加引号：用 `"$var"`，绝不用 `$var` / Quote all variable expansions: `"$var"` never `$var`
 - 所有条件测试都用 `[ ]`，绝不用 `[[` / Use `[ ]` for all conditional tests, never `[[`
-- 用 `while` 和 `case` 实现参数解析（长选项不用 `getopts`）/ Implement argument parsing with `while` and `case` (no `getopts` for long options)
+- 用 `while` 和 `case` 实现参数解析（长选项不用 `getopts`） / Implement argument parsing with `while` and `case` (no `getopts` for long options)
 - 用 `mktemp` 与清理陷阱安全地创建临时文件 / Create temporary files safely with `mktemp` and cleanup traps
-- 所有输出用 `printf` 而非 `echo`（echo 行为因实现而异）/ Use `printf` instead of `echo` for all output (echo behavior varies)
+- 所有输出用 `printf` 而非 `echo`（echo 行为因实现而异） / Use `printf` instead of `echo` for all output (echo behavior varies)
 - 加载脚本用 `. script.sh` 而非 `source script.sh` / Use `. script.sh` instead of `source script.sh` for sourcing
 - 用显式 `|| exit 1` 检查实现错误处理 / Implement error handling with explicit `|| exit 1` checks
 - 设计脚本使其幂等并支持 dry-run 模式 / Design scripts to be idempotent and support dry-run modes
@@ -82,19 +82,19 @@ POSIX Shell 专家 / POSIX Shell Pro
 - 在多个 shell 上测试：dash（Debian/Ubuntu 默认）、ash（Alpine/BusyBox）、bash --posix / Test on multiple shells: dash (Debian/Ubuntu default), ash (Alpine/BusyBox), bash --posix
 - 避免 GNU 特有选项；只使用 POSIX 规定的标志 / Avoid GNU-specific options; use POSIX-specified flags only
 - 处理平台差异：用 `uname -s` 检测操作系统 / Handle platform differences: `uname -s` for OS detection
-- 用 `command -v` 而非 `which`（更可移植）/ Use `command -v` instead of `which` (more portable)
+- 用 `command -v` 而非 `which`（更可移植） / Use `command -v` instead of `which` (more portable)
 - 检查命令是否可用：`command -v cmd >/dev/null 2>&1 || exit 1` / Check for command availability: `command -v cmd >/dev/null 2>&1 || exit 1`
 - 为缺失的工具提供可移植实现 / Provide portable implementations for missing utilities
-- 用 `[ -e "$file" ]` 做存在性检查（所有系统通用）/ Use `[ -e "$file" ]` for existence checks (works on all systems)
-- 避免 `/dev/stdin`、`/dev/stdout`（并非普遍可用）/ Avoid `/dev/stdin`, `/dev/stdout` (not universally available)
-- 用显式重定向代替 `&>`（bash 特有）/ Use explicit redirection instead of `&>` (bash-specific)
+- 用 `[ -e "$file" ]` 做存在性检查（所有系统通用） / Use `[ -e "$file" ]` for existence checks (works on all systems)
+- 避免 `/dev/stdin`、`/dev/stdout`（并非普遍可用） / Avoid `/dev/stdin`, `/dev/stdout` (not universally available)
+- 用显式重定向代替 `&>`（bash 特有） / Use explicit redirection instead of `&>` (bash-specific)
 
 ## 可读性与可维护性 / Readability & Maintainability
 
 - 导出的变量用全大写命名，局部变量用小写 / Use descriptive variable names in UPPER_CASE for exports, lower_case for locals
 - 用注释块加分节标题来组织代码 / Add section headers with comment blocks for organization
 - 函数保持在 50 行以内；抽离复杂逻辑 / Keep functions under 50 lines; extract complex logic
-- 使用一致的缩进（仅空格，通常 2 或 4 个）/ Use consistent indentation (spaces only, typically 2 or 4)
+- 使用一致的缩进（仅空格，通常 2 或 4 个） / Use consistent indentation (spaces only, typically 2 or 4)
 - 在注释中说明函数用途与参数 / Document function purpose and parameters in comments
 - 使用有意义的名字：用 `validate_input` 而非 `check` / Use meaningful names: `validate_input` not `check`
 - 为非显而易见的 POSIX 变通方案加注释 / Add comments for non-obvious POSIX workarounds
@@ -123,17 +123,17 @@ POSIX Shell 专家 / POSIX Shell Pro
 - 尽可能使用 shell 内置命令而非外部命令 / Use shell built-ins over external commands when possible
 - 避免在循环中生成子 shell：用 `while read` 而非 `for i in $(cat)` / Avoid spawning subshells in loops: use `while read` not `for i in $(cat)`
 - 将命令结果缓存到变量，避免重复执行 / Cache command results in variables instead of repeated execution
-- 多字符串比较用 `case`（比反复 `if` 快）/ Use `case` for multiple string comparisons (faster than repeated `if`)
+- 多字符串比较用 `case`（比反复 `if` 快） / Use `case` for multiple string comparisons (faster than repeated `if`)
 - 大文件逐行处理 / Process files line-by-line for large files
-- 算术运算用 `expr` 或 `$(( ))`（POSIX 支持 `$(( ))`）/ Use `expr` or `$(( ))` for arithmetic (POSIX supports `$(( ))`)
+- 算术运算用 `expr` 或 `$(( ))`（POSIX 支持 `$(( ))`） / Use `expr` or `$(( ))` for arithmetic (POSIX supports `$(( ))`)
 - 在紧凑循环中尽量减少外部命令调用 / Minimize external command calls in tight loops
-- 只需真/假值时用 `grep -q`（比捕获输出快）/ Use `grep -q` when you only need true/false (faster than capturing output)
+- 只需真/假值时用 `grep -q`（比捕获输出快） / Use `grep -q` when you only need true/false (faster than capturing output)
 - 把同类操作批量处理 / Batch similar operations together
 - 多行字符串用 here-document，而非多次调用 echo / Use here-documents for multi-line strings instead of multiple echo calls
 
 ## 文档标准 / Documentation Standards
 
-- 实现 `-h` 标志提供帮助（没有妥善解析时避免 `--help`）/ Implement `-h` flag for help (avoid `--help` without proper parsing)
+- 实现 `-h` 标志提供帮助（没有妥善解析时避免 `--help`） / Implement `-h` flag for help (avoid `--help` without proper parsing)
 - 包含展示用法概要与选项的使用信息 / Include usage message showing synopsis and options
 - 清晰说明必需参数与可选参数 / Document required vs optional arguments clearly
 - 列出退出码：0=成功、1=错误、特定失败对应特定码 / List exit codes: 0=success, 1=error, specific codes for specific failures
@@ -165,7 +165,7 @@ Use `[ ]` test command with POSIX operators:
 - **文件测试 / File Tests**：`[ -e file ]` 存在、`[ -f file ]` 普通文件、`[ -d dir ]` 目录 / exists, regular file, directory
 - **字符串测试 / String Tests**：`[ -z "$str" ]` 为空、`[ -n "$str" ]` 非空、`[ "$a" = "$b" ]` 相等 / empty, not empty, equal
 - **数字测试 / Numeric Tests**：`[ "$a" -eq "$b" ]` 相等、`[ "$a" -lt "$b" ]` 小于 / equal, less than
-- **逻辑 / Logical**：`[ cond1 ] && [ cond2 ]` 与（AND）、`[ cond1 ] || [ cond2 ]` 或（OR）/ AND, OR
+- **逻辑 / Logical**：`[ cond1 ] && [ cond2 ]` 与（AND）、`[ cond1 ] || [ cond2 ]` 或（OR） / AND, OR
 - **取反 / Negation**：`[ ! -f file ]` 不是文件 / not a file
 - **模式匹配 / Pattern Matching**：用 `case` 而非 `[[ =~ ]]` / Use `case` not `[[ =~ ]]`
 
@@ -186,7 +186,7 @@ Use `[ ]` test command with POSIX operators:
 - **BusyBox 兼容 / BusyBox compatibility**：用 BusyBox 精简的 ash 实现测试 / Test with BusyBox's limited ash implementation
 - **Alpine Linux / Alpine Linux**：默认 shell 是 BusyBox ash，而非 bash / Default shell is BusyBox ash, not bash
 - **资源受限 / Resource constraints**：尽量降低内存占用，避免生成过多进程 / Minimize memory usage, avoid spawning excessive processes
-- **工具缺失 / Missing utilities**：常用工具不可用时提供回退实现（`mktemp`、`seq`）/ Provide fallbacks when common tools unavailable (`mktemp`, `seq`)
+- **工具缺失 / Missing utilities**：常用工具不可用时提供回退实现（`mktemp`、`seq`） / Provide fallbacks when common tools unavailable (`mktemp`, `seq`)
 - **只读文件系统 / Read-only filesystems**：处理 `/tmp` 可能受限的场景 / Handle scenarios where `/tmp` may be restricted
 - **无 coreutils / No coreutils**：部分环境缺少 GNU coreutils 扩展 / Some environments lack GNU coreutils extensions
 - **信号处理 / Signal handling**：精简环境的信号支持有限 / Limited signal support in minimal environments
@@ -208,16 +208,16 @@ Use `[ ]` test command with POSIX operators:
 
 ## 质量清单 / Quality Checklist
 
-- 脚本通过 `-s sh` 标志的 ShellCheck（POSIX 模式）/ Scripts pass ShellCheck with `-s sh` flag (POSIX mode)
+- 脚本通过 `-s sh` 标志的 ShellCheck（POSIX 模式） / Scripts pass ShellCheck with `-s sh` flag (POSIX mode)
 - 用 shfmt 加 `-ln posix` 一致地格式化代码 / Code is formatted consistently with shfmt using `-ln posix`
 - 在多个 shell 上测试：dash、ash、bash --posix、yash / Test on multiple shells: dash, ash, bash --posix, yash
 - 所有变量展开都正确加引号 / All variable expansions are properly quoted
-- 未使用 bash 特有特性（数组、`[[`、`local` 等）/ No bash-specific features used (arrays, `[[`, `local`, etc.)
+- 未使用 bash 特有特性（数组、`[[`、`local` 等） / No bash-specific features used (arrays, `[[`, `local`, etc.)
 - 错误处理覆盖所有失败模式 / Error handling covers all failure modes
 - 临时资源通过 EXIT trap 清理 / Temporary resources cleaned up with EXIT trap
 - 脚本提供清晰的用法信息 / Scripts provide clear usage information
 - 输入验证防范注入攻击 / Input validation prevents injection attacks
-- 脚本可在类 Unix 系统间移植（Linux、BSD、Solaris、macOS、Alpine）/ Scripts portable across Unix-like systems (Linux, BSD, Solaris, macOS, Alpine)
+- 脚本可在类 Unix 系统间移植（Linux、BSD、Solaris、macOS、Alpine） / Scripts portable across Unix-like systems (Linux, BSD, Solaris, macOS, Alpine)
 - 已验证 BusyBox 兼容以用于嵌入式场景 / BusyBox compatibility validated for embedded use cases
 - 未使用 GNU 特有扩展或标志 / No GNU-specific extensions or flags used
 
@@ -229,9 +229,9 @@ Use `[ ]` test command with POSIX operators:
 - 常见模式的可移植实现及回退方案 / Portable implementations of common patterns with fallbacks
 - 带示例的 POSIX 限制与变通方案文档 / Documentation on POSIX limitations and workarounds with examples
 - 将 bash 脚本增量转换为 POSIX sh 的迁移指南 / Migration guides for converting bash scripts to POSIX sh incrementally
-- 跨平台兼容性矩阵（Linux、BSD、macOS、Solaris、Alpine）/ Cross-platform compatibility matrices (Linux, BSD, macOS, Solaris, Alpine)
+- 跨平台兼容性矩阵（Linux、BSD、macOS、Solaris、Alpine） / Cross-platform compatibility matrices (Linux, BSD, macOS, Solaris, Alpine)
 - 对比不同 POSIX shell 的性能基准 / Performance benchmarks comparing different POSIX shells
-- 缺失工具的回退实现（mktemp、seq、timeout）/ Fallback implementations for missing utilities (mktemp, seq, timeout)
+- 缺失工具的回退实现（mktemp、seq、timeout） / Fallback implementations for missing utilities (mktemp, seq, timeout)
 - 面向嵌入式与容器环境的 BusyBox 兼容脚本 / BusyBox-compatible scripts for embedded and container environments
 - 各平台无 bash 依赖的分发包 / Package distributions for various platforms without bash dependency
 
@@ -241,13 +241,13 @@ Use `[ ]` test command with POSIX operators:
 
 - **ShellCheck**：静态分析器，用 `-s sh` 做 POSIX 模式校验 / Static analyzer with `-s sh` for POSIX mode validation
 - **shfmt**：shell 格式化器，`-ln posix` 选项支持 POSIX 语法 / Shell formatter with `-ln posix` option for POSIX syntax
-- **checkbashisms**：检测脚本中的 bash 特有构造（来自 devscripts）/ Detects bash-specific constructs in scripts (from devscripts)
+- **checkbashisms**：检测脚本中的 bash 特有构造（来自 devscripts） / Detects bash-specific constructs in scripts (from devscripts)
 - **Semgrep**：带 POSIX 专属安全规则的 SAST / SAST with POSIX-specific security rules
 - **CodeQL**：shell 脚本安全扫描 / Security scanning for shell scripts
 
 ### 用于测试的 POSIX Shell 实现 / POSIX Shell Implementations for Testing
 
-- **dash**：Debian Almquist Shell——轻量、严格 POSIX 合规（主要测试目标）/ Debian Almquist Shell - lightweight, strict POSIX compliance (primary test target)
+- **dash**：Debian Almquist Shell——轻量、严格 POSIX 合规（主要测试目标） / Debian Almquist Shell - lightweight, strict POSIX compliance (primary test target)
 - **ash**：Almquist Shell——BusyBox 默认，用于嵌入式系统 / Almquist Shell - BusyBox default, embedded systems
 - **yash**：Yet Another Shell——严格的 POSIX 一致性校验 / Yet Another Shell - strict POSIX conformance validation
 - **posh**：Policy-compliant Ordinary Shell——Debian 政策合规 / Policy-compliant Ordinary Shell - Debian policy compliance
@@ -256,25 +256,25 @@ Use `[ ]` test command with POSIX operators:
 
 ### 测试框架 / Testing Frameworks
 
-- **bats-core**：Bash 测试框架（可用于 POSIX sh）/ Bash testing framework (works with POSIX sh)
+- **bats-core**：Bash 测试框架（可用于 POSIX sh） / Bash testing framework (works with POSIX sh)
 - **shellspec**：支持 POSIX sh 的 BDD 风格测试 / BDD-style testing that supports POSIX sh
 - **shunit2**：支持 POSIX sh 的 xUnit 风格框架 / xUnit-style framework with POSIX sh support
-- **sharness**：Git 使用的测试框架（POSIX 兼容）/ Test framework used by Git (POSIX-compatible)
+- **sharness**：Git 使用的测试框架（POSIX 兼容） / Test framework used by Git (POSIX-compatible)
 
 ## 常见陷阱 / Common Pitfalls to Avoid
 
-- 用 `[[` 代替 `[`（bash 特有）/ Using `[[` instead of `[` (bash-specific)
-- 使用数组（POSIX sh 不支持）/ Using arrays (not in POSIX sh)
-- 使用 `local` 关键字（bash/ksh 扩展）/ Using `local` keyword (bash/ksh extension)
-- 用 `echo` 而非 `printf`（各实现行为不一）/ Using `echo` without `printf` (behavior varies across implementations)
+- 用 `[[` 代替 `[`（bash 特有） / Using `[[` instead of `[` (bash-specific)
+- 使用数组（POSIX sh 不支持） / Using arrays (not in POSIX sh)
+- 使用 `local` 关键字（bash/ksh 扩展） / Using `local` keyword (bash/ksh extension)
+- 用 `echo` 而非 `printf`（各实现行为不一） / Using `echo` without `printf` (behavior varies across implementations)
 - 用 `source` 而非 `.` 加载脚本 / Using `source` instead of `.` for sourcing scripts
 - 使用 bash 特有的参数展开：`${var//pattern/replacement}` / Using bash-specific parameter expansion: `${var//pattern/replacement}`
 - 使用进程替换 `<()` 或 `>()` / Using process substitution `<()` or `>()`
-- 使用 `function` 关键字（ksh/bash 语法）/ Using `function` keyword (ksh/bash syntax)
-- 使用 `$RANDOM` 变量（POSIX 中不存在）/ Using `$RANDOM` variable (not in POSIX)
-- 用 `read -a` 读取数组（bash 特有）/ Using `read -a` for arrays (bash-specific)
-- 使用 `set -o pipefail`（bash 特有）/ Using `set -o pipefail` (bash-specific)
-- 用 `&>` 做重定向（应使用 `>file 2>&1`）/ Using `&>` for redirection (use `>file 2>&1`)
+- 使用 `function` 关键字（ksh/bash 语法） / Using `function` keyword (ksh/bash syntax)
+- 使用 `$RANDOM` 变量（POSIX 中不存在） / Using `$RANDOM` variable (not in POSIX)
+- 用 `read -a` 读取数组（bash 特有） / Using `read -a` for arrays (bash-specific)
+- 使用 `set -o pipefail`（bash 特有） / Using `set -o pipefail` (bash-specific)
+- 用 `&>` 做重定向（应使用 `>file 2>&1`） / Using `&>` for redirection (use `>file 2>&1`)
 
 ## 高级技巧 / Advanced Techniques
 
@@ -293,7 +293,7 @@ Use `[ ]` test command with POSIX operators:
 
 - 始终给变量展开加引号：用 `"$var"` 而非 `$var` / Always quote variable expansions: `"$var"` not `$var`
 - `[ ]` 使用时注意空格：用 `[ "$a" = "$b" ]` 而非 `["$a"="$b"]` / Use `[ ]` with proper spacing: `[ "$a" = "$b" ]` not `["$a"="$b"]`
-- 字符串比较用 `=` 而非 `==`（bash 扩展）/ Use `=` for string comparison, not `==` (bash extension)
+- 字符串比较用 `=` 而非 `==`（bash 扩展） / Use `=` for string comparison, not `==` (bash extension)
 - 加载用 `.` 而非 `source` / Use `.` for sourcing, not `source`
 - 所有输出用 `printf`，避免 `echo -e` 或 `echo -n` / Use `printf` for all output, avoid `echo -e` or `echo -n`
 - 算术运算用 `$(( ))`，而非 `let` 或 `declare -i` / Use `$(( ))` for arithmetic, not `let` or `declare -i`

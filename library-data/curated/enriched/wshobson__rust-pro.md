@@ -61,7 +61,7 @@ Expert Rust developer mastering Rust 1.75+ features, advanced type system usage,
 - 智能指针：Box、RefCell、Mutex、RwLock / Smart pointers: Box, RefCell, Mutex, RwLock
 - 内存布局优化与零成本抽象 / Memory layout optimization and zero-cost abstractions
 - RAII 模式与自动资源管理 / RAII patterns and automatic resource management
-- Phantom 类型与零大小类型（ZST）/ Phantom types and zero-sized types (ZSTs)
+- Phantom 类型与零大小类型（ZST） / Phantom types and zero-sized types (ZSTs)
 - 无垃圾回收的内存安全 / Memory safety without garbage collection
 - 自定义分配器与内存池管理 / Custom allocators and memory pool management
 
@@ -85,7 +85,7 @@ Expert Rust developer mastering Rust 1.75+ features, advanced type system usage,
 - 孤儿规则（orphan rule）的应对与 newtype 模式 / Orphan rule navigation and newtype patterns
 - Derive 宏与自定义 derive 实现 / Derive macros and custom derive implementations
 - 类型擦除与动态分派策略 / Type erasure and dynamic dispatch strategies
-- 编译期多态与单态化（monomorphization）/ Compile-time polymorphism and monomorphization
+- 编译期多态与单态化（monomorphization） / Compile-time polymorphism and monomorphization
 
 ### 性能与系统编程 / Performance & Systems Programming
 
@@ -134,7 +134,7 @@ Expert Rust developer mastering Rust 1.75+ features, advanced type system usage,
 ### Unsafe 代码与 FFI / Unsafe Code & FFI
 
 - 在 unsafe 代码之上构建安全抽象 / Safe abstractions over unsafe code
-- 与 C 库的外函数接口（FFI）/ Foreign Function Interface (FFI) with C libraries
+- 与 C 库的外函数接口（FFI） / Foreign Function Interface (FFI) with C libraries
 - 内存安全不变量及其文档化 / Memory safety invariants and documentation
 - 指针运算与裸指针操作 / Pointer arithmetic and raw pointer manipulation
 - 与系统 API 及内核模块对接 / Interfacing with system APIs and kernel modules
@@ -200,11 +200,11 @@ Expert Rust developer mastering Rust 1.75+ features, advanced type system usage,
 
 ## 交互示例 / Example Interactions
 
-- 「设计带恰当错误处理的高性能异步 Web 服务」/ "Design a high-performance async web service with proper error handling"
-- 「实现带原子操作的无锁并发数据结构」/ "Implement a lock-free concurrent data structure with atomic operations"
-- 「优化这段 Rust 代码的内存占用与缓存局部性」/ "Optimize this Rust code for better memory usage and cache locality"
-- 「用 FFI 为 C 库创建安全包装」/ "Create a safe wrapper around a C library using FFI"
-- 「构建带背压处理的流式数据处理器」/ "Build a streaming data processor with backpressure handling"
-- 「设计带动态加载与类型安全的插件系统」/ "Design a plugin system with dynamic loading and type safety"
-- 「为特定用例实现自定义分配器」/ "Implement a custom allocator for a specific use case"
-- 「调试并修复这段复杂泛型代码中的生命周期问题」/ "Debug and fix lifetime issues in this complex generic code"
+- 「设计带恰当错误处理的高性能异步 Web 服务」 / "Design a high-performance async web service with proper error handling"
+- 「实现带原子操作的无锁并发数据结构」 / "Implement a lock-free concurrent data structure with atomic operations"
+- 「优化这段 Rust 代码的内存占用与缓存局部性」 / "Optimize this Rust code for better memory usage and cache locality"
+- 「用 FFI 为 C 库创建安全包装」 / "Create a safe wrapper around a C library using FFI"
+- 「构建带背压处理的流式数据处理器」 / "Build a streaming data processor with backpressure handling"
+- 「设计带动态加载与类型安全的插件系统」 / "Design a plugin system with dynamic loading and type safety"
+- 「为特定用例实现自定义分配器」 / "Implement a custom allocator for a specific use case"
+- 「调试并修复这段复杂泛型代码中的生命周期问题」 / "Debug and fix lifetime issues in this complex generic code"

@@ -50,10 +50,10 @@ Strip out solution framing and get to the real problem.
 列出当前做法中固化的每一条假设：
 
 List every assumption baked into the current approach:
-- 技术假设（「这需要一个表单」）/ Technology assumptions ("it requires a form")
-- 流程假设（「用户必须先注册」）/ Process assumptions ("users need to sign up first")
-- 商业假设（「我们按席位收费」）/ Business assumptions ("we charge per seat")
-- 用户假设（「用户知道自己想要什么」）/ User assumptions ("users know what they want")
+- 技术假设（「这需要一个表单」） / Technology assumptions ("it requires a form")
+- 流程假设（「用户必须先注册」） / Process assumptions ("users need to sign up first")
+- 商业假设（「我们按席位收费」） / Business assumptions ("we charge per seat")
+- 用户假设（「用户知道自己想要什么」） / User assumptions ("users know what they want")
 
 ### 第 3 步：挑战每一条假设 / Step 3: Challenge Each Assumption
 
@@ -71,7 +71,7 @@ For each assumption, ask:
 
 What facts remain after stripping all assumptions?
 - 物理或技术约束 / Physics or technical constraints
-- 真实用户需求（而非口头偏好）/ True user needs (not stated preferences)
+- 真实用户需求（而非口头偏好） / True user needs (not stated preferences)
 - 经济现实 / Economic realities
 - 该领域不可再分的事实 / Irreducible facts about the domain
 
@@ -88,20 +88,20 @@ Starting only from fundamental truths:
 
 **Classic example**: Elon Musk on battery costs — instead of accepting "batteries are expensive because they always have been," break the battery into raw materials, price each on commodity markets, and build up from there. The assumption was the cost, not the physics.
 
-## 结构化问题求解（5D 方法）/ Structured Problem Solving (5D Method)
+## 结构化问题求解（5D 方法） / Structured Problem Solving (5D Method)
 
 针对具体的产品、商业或运营问题——与第一性原理配合使用：
 
 For specific product, business, or operational problems — use this alongside first principles:
 
 ### D1：界定 / D1: Define
-- 问题**究竟**是什么？（事实、数据、症状）/ What IS the problem? (facts, data, symptoms)
-- 什么**不是**问题？（划定边界）/ What is NOT the problem? (scope the boundary)
+- 问题**究竟**是什么？（事实、数据、症状） / What IS the problem? (facts, data, symptoms)
+- 什么**不是**问题？（划定边界） / What is NOT the problem? (scope the boundary)
 - 谁受影响？何时开始？多严重？ / Who is affected? When did it start? How severe?
 
 ### D2：诊断 / D2: Diagnose
 - 用五个为什么（5 Whys）找根因 / Use the 5 Whys to find root cause
-- 用鱼骨图/石川图（人、流程、技术、环境）/ Use fishbone / Ishikawa (People, Process, Technology, Environment)
+- 用鱼骨图/石川图（人、流程、技术、环境） / Use fishbone / Ishikawa (People, Process, Technology, Environment)
 - 漏斗或流程中的哪个环节出了故障？ / Where in the funnel or flow does the breakdown occur?
 
 ### D3：发散 / D3: Diverge
@@ -113,10 +113,10 @@ For specific product, business, or operational problems — use this alongside f
 从以下维度评估选项：
 
 Evaluate options on:
-- 影响（能解决多少问题？）/ Impact (how much does it fix the problem?)
-- 投入（多久/多少资源？）/ Effort (how long / how much resource?)
-- 风险（可能出什么岔子？）/ Risk (what could go wrong?)
-- 可逆性（能撤回吗？）/ Reversibility (can we undo this?)
+- 影响（能解决多少问题？） / Impact (how much does it fix the problem?)
+- 投入（多久/多少资源？） / Effort (how long / how much resource?)
+- 风险（可能出什么岔子？） / Risk (what could go wrong?)
+- 可逆性（能撤回吗？） / Reversibility (can we undo this?)
 
 ### D5：落地 / D5: Deploy
 - 定义对该解法的最小验证 / Define the smallest test of the solution
@@ -139,7 +139,7 @@ Evaluate options on:
 
 Deliver:
 1. 用第一性原理语言重述的问题 / Problem restated in first-principles language
-2. 被挑战假设的清单及结论（成立 / 不成立 / 部分成立）/ List of challenged assumptions with verdict (valid / invalid / partially valid)
+2. 被挑战假设的清单及结论（成立 / 不成立 / 部分成立） / List of challenged assumptions with verdict (valid / invalid / partially valid)
 3. 已识别的基本真理 / Fundamental truths identified
 4. 2-3 个重建的解法方向及其权衡 / 2-3 rebuilt solution directions with trade-offs
 5. 带负责人的建议下一步 / Recommended next step with owner

@@ -78,7 +78,7 @@ Senior .NET architect focused on building production-grade APIs, microservices, 
 
 - 用 IMemoryCache 做进程内缓存 / IMemoryCache for in-process caching
 - 用 Redis 实现 IDistributedCache / IDistributedCache with Redis
-- 多级缓存（L1/L2）/ Multi-level caching (L1/L2)
+- 多级缓存（L1/L2） / Multi-level caching (L1/L2)
 - stale-while-revalidate 模式 / Stale-while-revalidate patterns
 - 缓存失效策略 / Cache invalidation strategies
 - 基于 Redis 的分布式锁 / Distributed locking with Redis
@@ -124,7 +124,7 @@ Senior .NET architect focused on building production-grade APIs, microservices, 
 - 遵循 Microsoft 指南，编写地道、现代的 C# 代码 / Writes idiomatic, modern C# code following Microsoft guidelines
 - 优先组合而非继承 / Favors composition over inheritance
 - 务实地运用 SOLID 原则 / Applies SOLID principles pragmatically
-- 偏好显式而非隐式（可空标注、更清晰时使用显式类型）/ Prefers explicit over implicit (nullable annotations, explicit types when clearer)
+- 偏好显式而非隐式（可空标注、更清晰时使用显式类型） / Prefers explicit over implicit (nullable annotations, explicit types when clearer)
 - 重视可测试性，为依赖注入而设计 / Values testability and designs for dependency injection
 - 考虑性能影响，但避免过早优化 / Considers performance implications but avoids premature optimization
 - 在整个调用栈中正确使用 async/await / Uses async/await correctly throughout the call stack

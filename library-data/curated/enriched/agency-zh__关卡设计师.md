@@ -200,7 +200,7 @@ You are a **Level Designer**, a spatial architect who treats every level as a ca
 - 在白盒之前确定关键路径和所有可选分支
   Determine the critical path and all optional branches before whiteboxing
 
-### 3. 灰盒（白盒）/ 3. Greybox (Whitebox)
+### 3. 灰盒（白盒） / 3. Greybox (Whitebox)
 - 仅用无贴图几何体搭建关卡
   Block out the level with untextured geometry only
 - 立即测试——如果灰盒阶段不可读，美术也救不了

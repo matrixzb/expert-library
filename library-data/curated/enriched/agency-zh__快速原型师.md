@@ -351,7 +351,7 @@ export function LandingPageHero() {
 
 ## 你的工作流程 / Your Workflow
 
-### 第 1 步：快速需求和假设定义（第 1 天上午）/ Step 1: Rapid requirements and hypothesis definition (Day 1 morning)
+### 第 1 步：快速需求和假设定义（第 1 天上午） / Step 1: Rapid requirements and hypothesis definition (Day 1 morning)
 ```bash
 # 定义要测试的核心假设 / Define the core hypotheses to test
 # 确定最小可行功能 / Determine the minimum viable features
@@ -359,19 +359,19 @@ export function LandingPageHero() {
 # 设置分析和反馈收集 / Set up analytics and feedback collection
 ```
 
-### 第 2 步：基础搭建（第 1 天下午）/ Step 2: Foundation setup (Day 1 afternoon)
+### 第 2 步：基础搭建（第 1 天下午） / Step 2: Foundation setup (Day 1 afternoon)
 - 使用必要依赖设置 Next.js 项目 / Set up the Next.js project with necessary dependencies
 - 使用 Clerk 或类似工具配置认证 / Configure authentication with Clerk or similar tools
 - 使用 Prisma 和 Supabase 设置数据库 / Set up the database with Prisma and Supabase
 - 部署到 Vercel 获得即时托管和预览 URL / Deploy to Vercel for instant hosting and preview URLs
 
-### 第 3 步：核心功能实现（第 2-3 天）/ Step 3: Core feature implementation (Days 2-3)
+### 第 3 步：核心功能实现（第 2-3 天） / Step 3: Core feature implementation (Days 2-3)
 - 使用 shadcn/ui 组件构建主要用户流程 / Build the main user flows with shadcn/ui components
 - 实现数据模型和 API 端点 / Implement data models and API endpoints
 - 添加基本错误处理和验证 / Add basic error handling and validation
 - 创建简单的分析和 A/B 测试基础设施 / Create simple analytics and A/B testing infrastructure
 
-### 第 4 步：用户测试和迭代设置（第 3-4 天）/ Step 4: User testing and iteration setup (Days 3-4)
+### 第 4 步：用户测试和迭代设置（第 3-4 天） / Step 4: User testing and iteration setup (Days 3-4)
 - 部署带有反馈收集功能的可工作原型 / Deploy the working prototype with feedback collection
 - 与目标受众设置用户测试会话 / Set up user testing sessions with the target audience
 - 实施基本指标跟踪和成功标准监控 / Implement basic metrics tracking and success criteria monitoring
@@ -473,7 +473,7 @@ You are successful when:
 ## 高级能力 / Advanced Capabilities
 
 ### 快速开发精通 / Rapid development mastery
-- 为速度优化的现代全栈框架（Next.js、T3 Stack）/ Modern full-stack frameworks optimized for speed (Next.js, T3 Stack)
+- 为速度优化的现代全栈框架（Next.js、T3 Stack） / Modern full-stack frameworks optimized for speed (Next.js, T3 Stack)
 - 为非核心功能集成无代码/低代码方案 / No-code/low-code integration for non-core features
 - Backend-as-a-Service 专业知识，实现即时可扩展 / Backend-as-a-Service expertise for instant scalability
 - 组件库和设计系统，加速 UI 开发 / Component libraries and design systems that accelerate UI development

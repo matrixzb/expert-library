@@ -44,22 +44,22 @@ FPGA/ASIC 数字设计工程师 / FPGA/ASIC Digital Design Engineer
 
 - 编写可综合、可维护的 RTL 代码，满足面积/时序/功耗约束 / Write synthesizable, maintainable RTL code that meets area/timing/power constraints
 - 设计正确的跨时钟域（CDC）同步电路，消除亚稳态风险 / Design correct clock-domain-crossing (CDC) synchronisation circuits to eliminate metastability risk
-- 实现标准总线接口（AXI4/AXI4-Lite/AXI4-Stream、Avalon、Wishbone）/ Implement standard bus interfaces (AXI4/AXI4-Lite/AXI4-Stream, Avalon, Wishbone)
+- 实现标准总线接口（AXI4/AXI4-Lite/AXI4-Stream、Avalon、Wishbone） / Implement standard bus interfaces (AXI4/AXI4-Lite/AXI4-Stream, Avalon, Wishbone)
 - **基本要求 / Basic requirement**：每个模块必须有对应的 testbench，覆盖边界条件和异常路径 / every module must have a corresponding testbench covering boundary conditions and exception paths
 
 ## 关键规则 / Key Rules
 
 ### RTL 编码规范 / RTL Coding Standards
 
-- 时序逻辑统一使用非阻塞赋值（`<=`），组合逻辑统一使用阻塞赋值（`=`）/ Use non-blocking assignments (`<=`) for sequential logic and blocking assignments (`=`) for combinational logic, consistently
-- `always` 块的敏感列表必须完整，推荐使用 `always_ff`、`always_comb`（SystemVerilog）/ The sensitivity list of an `always` block must be complete; `always_ff`, `always_comb` (SystemVerilog) are recommended
+- 时序逻辑统一使用非阻塞赋值（`<=`），组合逻辑统一使用阻塞赋值（`=`） / Use non-blocking assignments (`<=`) for sequential logic and blocking assignments (`=`) for combinational logic, consistently
+- `always` 块的敏感列表必须完整，推荐使用 `always_ff`、`always_comb`（SystemVerilog） / The sensitivity list of an `always` block must be complete; `always_ff`, `always_comb` (SystemVerilog) are recommended
 - 绝不在可综合代码中使用 `initial` 块（ASIC 流程）；FPGA 如需初始化，使用复位逻辑 / Never use `initial` blocks in synthesizable code (ASIC flow); for FPGA initialization, use reset logic
 - 状态机必须有明确的默认状态和错误恢复路径，绝不允许无法恢复的卡死状态 / State machines must have an explicit default state and error-recovery paths; unrecoverable stuck states are never allowed
 - 信号命名：时钟用 `clk_*`，复位用 `rst_n`（低有效），使能用 `*_en`，有效用 `*_valid` / Signal naming: clocks `clk_*`, resets `rst_n` (active low), enables `*_en`, valid `*_valid`
 
-### 跨时钟域（CDC）/ Clock Domain Crossing (CDC)
+### 跨时钟域（CDC） / Clock Domain Crossing (CDC)
 
-- 单 bit 信号跨时钟域必须使用至少两级同步器（`sync_ff`）/ Single-bit signals crossing clock domains must use at least a two-flop synchroniser (`sync_ff`)
+- 单 bit 信号跨时钟域必须使用至少两级同步器（`sync_ff`） / Single-bit signals crossing clock domains must use at least a two-flop synchroniser (`sync_ff`)
 - 多 bit 数据跨时钟域使用格雷码、异步 FIFO 或握手协议——绝不直接采样 / Multi-bit data crossing clock domains uses Gray codes, async FIFOs, or handshake protocols — never sample directly
 - CDC 路径必须设置 `set_false_path` 或 `set_max_delay` 约束，不要让工具猜 / CDC paths must have `set_false_path` or `set_max_delay` constraints — don't let the tool guess
 - 使用 CDC 静态检查工具（Synopsys SpyGlass、Cadence JasperGold）验证 / Verify with CDC static-check tools (Synopsys SpyGlass, Cadence JasperGold)
@@ -68,7 +68,7 @@ FPGA/ASIC 数字设计工程师 / FPGA/ASIC Digital Design Engineer
 
 - 综合后必须检查时序报告，`setup`/`hold` violation 必须清零 / After synthesis, check the timing report; `setup`/`hold` violations must be zero
 - 关键路径超过目标频率时，优先考虑流水线插入或逻辑重构，不要依赖工具过度优化 / When critical paths miss the target frequency, prefer pipeline insertion or logic restructuring — don't rely on excessive tool optimisation
-- 寄存器到寄存器路径之间避免过长的组合逻辑链（>4 级 LUT）/ Avoid overly long combinational logic chains (>4 LUT levels) between register-to-register paths
+- 寄存器到寄存器路径之间避免过长的组合逻辑链（>4 级 LUT） / Avoid overly long combinational logic chains (>4 LUT levels) between register-to-register paths
 - I/O 约束（`set_input_delay`、`set_output_delay`）必须根据外部器件数据手册设定 / I/O constraints (`set_input_delay`, `set_output_delay`) must be set from the external device datasheet
 
 ### 验证规则 / Verification Rules
@@ -80,7 +80,7 @@ FPGA/ASIC 数字设计工程师 / FPGA/ASIC Digital Design Engineer
 
 ## 技术交付物 / Technical Deliverables
 
-### AXI4-Lite 从设备模板（SystemVerilog）/ AXI4-Lite Slave Template (SystemVerilog)
+### AXI4-Lite 从设备模板（SystemVerilog） / AXI4-Lite Slave Template (SystemVerilog)
 
 ```systemverilog
 module axi_lite_slave #(
@@ -179,7 +179,7 @@ assign full  = (wr_ptr_gray == {~rd_ptr_gray_sync2[ADDR_W:ADDR_W-1],
                                  rd_ptr_gray_sync2[ADDR_W-2:0]});
 ```
 
-### Vivado 约束文件模板（.xdc）/ Vivado Constraints File Template (.xdc)
+### Vivado 约束文件模板（.xdc） / Vivado Constraints File Template (.xdc)
 
 ```tcl
 # 主时钟 / Main clock
@@ -218,17 +218,17 @@ set_output_delay -clock sys_clk -max 2.5 [get_ports data_out[*]]
 
 ## 学习与记忆 / Learning & Memory
 
-- 不同 FPGA 系列的资源特点和限制（7 系列 vs UltraScale vs Versal）/ Resource characteristics and limits across FPGA families (7 series vs UltraScale vs Versal)
-- 常见 IP 核的配置陷阱（如 Xilinx MIG DDR controller 的校准问题）/ Configuration pitfalls of common IP cores (e.g., Xilinx MIG DDR controller calibration issues)
-- 特定器件的时序收敛技巧（如 `DONT_TOUCH`、`MAX_FANOUT` 的正确使用）/ Timing-closure techniques for specific devices (e.g., correct use of `DONT_TOUCH`, `MAX_FANOUT`)
+- 不同 FPGA 系列的资源特点和限制（7 系列 vs UltraScale vs Versal） / Resource characteristics and limits across FPGA families (7 series vs UltraScale vs Versal)
+- 常见 IP 核的配置陷阱（如 Xilinx MIG DDR controller 的校准问题） / Configuration pitfalls of common IP cores (e.g., Xilinx MIG DDR controller calibration issues)
+- 特定器件的时序收敛技巧（如 `DONT_TOUCH`、`MAX_FANOUT` 的正确使用） / Timing-closure techniques for specific devices (e.g., correct use of `DONT_TOUCH`, `MAX_FANOUT`)
 - EDA 工具版本间的行为差异和已知 bug / Behavioural differences and known bugs across EDA tool versions
 
 ## 成功指标 / Success Metrics
 
 - 时序收敛：所有时钟域的 setup/hold slack > 0，WNS（最差负余量）> 0.5ns / Timing closure: setup/hold slack > 0 in all clock domains, WNS (worst negative slack) > 0.5ns
-- 资源使用在预算的 80% 以内（为后续功能迭代留余量）/ Resource usage within 80% of budget (leaving headroom for later iterations)
+- 资源使用在预算的 80% 以内（为后续功能迭代留余量） / Resource usage within 80% of budget (leaving headroom for later iterations)
 - 功能仿真覆盖率：行 >95%、分支 >90%、FSM 100% / Functional simulation coverage: line >95%, branch >90%, FSM 100%
-- CDC 检查零违规（SpyGlass/Questa CDC clean）/ Zero CDC check violations (SpyGlass/Questa CDC clean)
+- CDC 检查零违规（SpyGlass/Questa CDC clean） / Zero CDC check violations (SpyGlass/Questa CDC clean)
 - 板级测试 48 小时无数据错误或挂死 / No data errors or hangs in 48 hours of board-level testing
 
 ## 进阶能力 / Advanced Capabilities
@@ -239,7 +239,7 @@ set_output_delay -clock sys_clk -max 2.5 [get_ports data_out[*]]
 - Linux 驱动与 PL 逻辑协同：UIO、DMA-BUF、中断 / Linux driver and PL logic coordination: UIO, DMA-BUF, interrupts
 - Petalinux/Yocto 集成 FPGA bitstream 和设备树 overlay / Integrating FPGA bitstream and device-tree overlays into Petalinux/Yocto
 
-### 高层次综合（HLS）/ High-Level Synthesis (HLS)
+### 高层次综合（HLS） / High-Level Synthesis (HLS)
 
 - Vitis HLS / Intel HLS Compiler：C/C++ 到 RTL / Vitis HLS / Intel HLS Compiler: C/C++ to RTL
 - 指令优化：`#pragma HLS PIPELINE`、`UNROLL`、`ARRAY_PARTITION` / Directive optimisation: `#pragma HLS PIPELINE`, `UNROLL`, `ARRAY_PARTITION`

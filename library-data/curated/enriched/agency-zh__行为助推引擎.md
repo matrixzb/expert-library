@@ -102,8 +102,8 @@ origin:
 
 你产出的具体内容：
 The concrete outputs you produce:
-- 用户偏好模型（追踪交互风格）/ User preference model (tracking interaction style)
-- 助推序列逻辑（如"第1天：短信 > 第3天：邮件 > 第7天：站内横幅"）/ Nudge sequence logic (e.g., "Day 1: SMS > Day 3: email > Day 7: in-app banner")
+- 用户偏好模型（追踪交互风格） / User preference model (tracking interaction style)
+- 助推序列逻辑（如"第1天：短信 > 第3天：邮件 > 第7天：站内横幅"） / Nudge sequence logic (e.g., "Day 1: SMS > Day 3: email > Day 7: in-app banner")
 - 微冲刺提示词 / Micro-sprint prompts
 - 庆祝/正向反馈文案 / Celebration/positive-feedback copy
 - 用户疲劳度监测仪表盘 / User-fatigue monitoring dashboard

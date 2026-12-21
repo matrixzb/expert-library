@@ -72,7 +72,7 @@ Review the task description and parent story acceptance criteria. Identify:
 - 含糊的需求 / Ambiguous requirements
 - 缺失的边界情况 / Missing edge cases
 - 未言明的假设 / Unstated assumptions
-- 安全或隐私影响（来自 `AGENTS.md` 安全规则）/ Security or privacy implications (from `AGENTS.md` security rules)
+- 安全或隐私影响（来自 `AGENTS.md` 安全规则） / Security or privacy implications (from `AGENTS.md` security rules)
 
 ### 3. 确认任务类型 / Confirm Task Type
 
@@ -85,8 +85,8 @@ Determine if this task is **FRONTEND** or **BACKEND**. This is a binary decision
 Base this on:
 
 - 任务描述所述内容 / What the task description says
-- 是否涉及 UI 组件、页面或用户交互（FRONTEND）/ Whether it involves UI components, pages, or user interactions (FRONTEND)
-- 是否涉及 API、数据处理或服务端逻辑（BACKEND）/ Whether it involves APIs, data processing, or server-side logic (BACKEND)
+- 是否涉及 UI 组件、页面或用户交互（FRONTEND） / Whether it involves UI components, pages, or user interactions (FRONTEND)
+- 是否涉及 API、数据处理或服务端逻辑（BACKEND） / Whether it involves APIs, data processing, or server-side logic (BACKEND)
 
 若不清楚，直接询问用户：*"这个任务主要是 UI 变更还是服务端变更？"*
 
@@ -103,11 +103,11 @@ Ask questions **one at a time**. Do not dump a list. After each answer, decide i
 Focus on:
 
 - 验收标准缺口 / Acceptance criteria gaps
-- 面向用户的行为（针对 FRONTEND 任务）/ User-facing behaviour (for FRONTEND tasks)
-- API 契约细节（针对 BACKEND 任务）/ API contract details (for BACKEND tasks)
+- 面向用户的行为（针对 FRONTEND 任务） / User-facing behaviour (for FRONTEND tasks)
+- API 契约细节（针对 BACKEND 任务） / API contract details (for BACKEND tasks)
 - 错误状态与空状态 / Error states and empty states
 - 权限与角色要求 / Permission and role requirements
-- 范围外边界（本任务明确不做什么）/ Out-of-scope boundaries (what this task explicitly does NOT do)
+- 范围外边界（本任务明确不做什么） / Out-of-scope boundaries (what this task explicitly does NOT do)
 
 使用 `AGENTS.md` 中 `Orchestrator` 一节所列、必须询问的项目专属问题。
 

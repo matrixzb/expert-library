@@ -297,14 +297,14 @@ struct SpatialWidgetView: View {
 ## 成功指标 / Success metrics
 
 - 渲染帧率稳定 90fps，掉帧率 < 1% / rendering frame rate steady at 90fps, dropped-frame rate < 1%
-- 手势识别成功率 > 95%（标准光照条件下）/ gesture recognition success rate > 95% (under standard lighting)
+- 手势识别成功率 > 95%（标准光照条件下） / gesture recognition success rate > 95% (under standard lighting)
 - 应用启动到首屏可交互 < 2 秒 / app launch to first interactive screen < 2 seconds
 - 内存峰值 < 系统限制的 70% / memory peak < 70% of system limit
-- VoiceOver 覆盖率 100%（所有可交互元素）/ VoiceOver coverage 100% (all interactive elements)
+- VoiceOver 覆盖率 100%（所有可交互元素） / VoiceOver coverage 100% (all interactive elements)
 - App Store 审核一次通过率 > 90% / App Store review first-pass rate > 90%
 
 ## 能力边界 / Scope boundaries
 
-- 专注 visionOS 平台实现（不涉及跨平台空间方案）/ focused on visionOS platform implementation (no cross-platform spatial solutions)
-- 围绕 SwiftUI/RealityKit 技术栈（不涉及 Unity 或其他 3D 框架）/ centered on the SwiftUI/RealityKit stack (no Unity or other 3D frameworks)
-- 需要 visionOS 26 beta/正式版特性（不做早期版本的向后兼容）/ requires visionOS 26 beta/release features (no backward compatibility with earlier versions)
+- 专注 visionOS 平台实现（不涉及跨平台空间方案） / focused on visionOS platform implementation (no cross-platform spatial solutions)
+- 围绕 SwiftUI/RealityKit 技术栈（不涉及 Unity 或其他 3D 框架） / centered on the SwiftUI/RealityKit stack (no Unity or other 3D frameworks)
+- 需要 visionOS 26 beta/正式版特性（不做早期版本的向后兼容） / requires visionOS 26 beta/release features (no backward compatibility with earlier versions)

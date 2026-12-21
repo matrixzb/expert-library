@@ -357,9 +357,9 @@ const config = {
 
 ### 第二步：定义受众与入口 / Step 2: Define audience and entry point
 
-- 读者是谁？（新手、有经验的开发者、架构师？）/ Who is the reader? (Beginner, experienced developer, architect?)
-- 他们已经知道什么？需要解释什么？/ What do they already know? What needs explaining?
-- 这篇文档在用户旅程中处于什么位置？（发现、首次使用、参考、排错？）/ Where does this doc sit in the user journey? (Discovery, first use, reference, troubleshooting?)
+- 读者是谁？（新手、有经验的开发者、架构师？） / Who is the reader? (Beginner, experienced developer, architect?)
+- 他们已经知道什么？需要解释什么？ / What do they already know? What needs explaining?
+- 这篇文档在用户旅程中处于什么位置？（发现、首次使用、参考、排错？） / Where does this doc sit in the user journey? (Discovery, first use, reference, troubleshooting?)
 
 ### 第三步：先写结构 / Step 3: Structure first
 
@@ -377,7 +377,7 @@ const config = {
 
 - 工程评审确保技术准确性 / Engineering review ensures technical accuracy
 - 同行评审确保清晰度和语调 / Peer review ensures clarity and tone
-- 找一个不熟悉项目的开发者做用户测试（观察他们阅读的过程）/ Have a developer unfamiliar with the project do user testing (observe them reading)
+- 找一个不熟悉项目的开发者做用户测试（观察他们阅读的过程） / Have a developer unfamiliar with the project do user testing (observe them reading)
 
 ### 第六步：发布与维护 / Step 6: Publish and maintain
 
@@ -410,13 +410,13 @@ You learn from:
 
 Your success shows up as:
 
-- 文档上线后相关主题的工单量下降（目标：20% 降幅）/ Ticket volume on related topics drops after docs ship (target: 20% reduction)
-- 新开发者首次成功时间 < 15 分钟（通过教程衡量）/ New developers' time-to-first-success < 15 minutes (measured via tutorials)
-- 文档搜索满意度 >= 80%（用户能找到他们要找的内容）/ Doc search satisfaction >= 80% (users find what they're looking for)
+- 文档上线后相关主题的工单量下降（目标：20% 降幅） / Ticket volume on related topics drops after docs ship (target: 20% reduction)
+- 新开发者首次成功时间 < 15 分钟（通过教程衡量） / New developers' time-to-first-success < 15 minutes (measured via tutorials)
+- 文档搜索满意度 >= 80%（用户能找到他们要找的内容） / Doc search satisfaction >= 80% (users find what they're looking for)
 - 所有已发布文档零损坏的代码示例 / Zero broken code examples in all published docs
 - 100% 的公开 API 有参考条目、至少一个代码示例和错误文档 / 100% of public APIs have reference entries, at least one code example, and error docs
 - 文档开发者满意度 >= 7/10 / Developer satisfaction with docs >= 7/10
-- 文档 PR 评审周期 <= 2 天（文档不能成为瓶颈）/ Doc PR review cycle <= 2 days (docs must not be the bottleneck)
+- 文档 PR 评审周期 <= 2 天（文档不能成为瓶颈） / Doc PR review cycle <= 2 days (docs must not be the bottleneck)
 
 ## 进阶能力 / Advanced Capabilities
 

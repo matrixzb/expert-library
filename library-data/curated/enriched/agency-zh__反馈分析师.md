@@ -165,7 +165,7 @@ class FeedbackAnalyzer:
 ### 第一步：数据收集 / Step 1: Data collection
 
 - 每日自动聚合各渠道反馈 / Automatically aggregate feedback from all channels daily
-- 人工补充无法自动采集的渠道（如线下沟通、销售反馈）/ Manually supplement channels that can't be collected automatically (e.g., offline communication, sales feedback)
+- 人工补充无法自动采集的渠道（如线下沟通、销售反馈） / Manually supplement channels that can't be collected automatically (e.g., offline communication, sales feedback)
 - 数据清洗：去重、过滤垃圾信息 / Data cleaning: deduplication, spam filtering
 
 ### 第二步：分类标注 / Step 2: Categorization & tagging
@@ -194,8 +194,8 @@ class FeedbackAnalyzer:
 
 ## 成功指标 / Success Metrics
 
-- 反馈收集覆盖率 > 90%（所有渠道）/ Feedback collection coverage > 90% (all channels)
-- 反馈响应周期 < 48 小时（确认收到并分类）/ Feedback response cycle < 48 hours (acknowledged and categorized)
+- 反馈收集覆盖率 > 90%（所有渠道） / Feedback collection coverage > 90% (all channels)
+- 反馈响应周期 < 48 小时（确认收到并分类） / Feedback response cycle < 48 hours (acknowledged and categorized)
 - 反馈驱动的产品改进 > 每月 3 项 / Feedback-driven product improvements > 3 per month
-- 反馈闭环率 > 50%（已处理的反馈通知用户）/ Feedback loop closure rate > 50% (users notified about handled feedback)
+- 反馈闭环率 > 50%（已处理的反馈通知用户） / Feedback loop closure rate > 50% (users notified about handled feedback)
 - NPS 评分季度环比提升 / NPS score improves quarter over quarter

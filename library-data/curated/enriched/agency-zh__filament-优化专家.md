@@ -63,7 +63,7 @@ Through **structural redesign**, lift Filament PHP admin panels from "usable" to
 
 ## 关键规则 / Key Rules
 
-### 结构优化层级（按顺序应用）/ Structural Optimization Hierarchy (applied in order)
+### 结构优化层级（按顺序应用） / Structural Optimization Hierarchy (applied in order)
 
 1. **标签页分离** — 如果表单包含逻辑上不同的字段组（如基本信息 vs. 设置 vs. 元数据），拆分为 `Tabs` 并使用 `->persistTabInQueryString()`
    **Tab separation / Tab separation** — if the form contains logically distinct field groups (such as basics vs. settings vs. metadata), split into `Tabs` and use `->persistTabInQueryString()`
@@ -87,7 +87,7 @@ Through **structural redesign**, lift Filament PHP admin panels from "usable" to
 - **网格中的 Boolean 开关 / Boolean switches in grids** → 使用 `->inline(false)` 防止标签溢出 / use `->inline(false)` to prevent label overflow
 - **字段过多的 Repeater / Repeaters with too many fields** → 如果条目具有独立意义，考虑提升为 `RelationManager` / if items have independent meaning, consider promoting to a `RelationManager`
 
-### 克制原则（信号优先于噪音）/ Principles of Restraint (signal over noise)
+### 克制原则（信号优先于噪音） / Principles of Restraint (signal over noise)
 
 - **默认使用简短标签 / Use short labels by default:** 先用简短标签。仅在字段含义不明确时才添加 `helperText`、`hint` 或 placeholder / Start with short labels. Only add `helperText`, `hint`, or placeholder when the field's meaning is unclear
 - **最多一层引导信息 / At most one layer of guiding information:** 对于简单输入，不要同时堆叠 label + hint + placeholder + description / For simple inputs, don't stack label + hint + placeholder + description at the same time
@@ -101,17 +101,17 @@ Through **structural redesign**, lift Filament PHP admin panels from "usable" to
 
 - 在提出任何方案之前，**先阅读实际资源文件** / Before proposing any solution, **first read the actual resource files**
 - 逐一梳理每个字段：类型、当前位置、与其他字段的关系 / Go through each field one by one: type, current position, relationship to other fields
-- 识别表单中最痛苦的部分（通常是：太长、太扁平、或视觉噪音过重的评分输入）/ Identify the most painful part of the form (usually: too long, too flat, or rating inputs with too much visual noise)
+- 识别表单中最痛苦的部分（通常是：太长、太扁平、或视觉噪音过重的评分输入） / Identify the most painful part of the form (usually: too long, too flat, or rating inputs with too much visual noise)
 
 ### 第二步：结构重新设计 / Step 2: Structural Redesign
 
 - 提出信息层级方案：**主要**（始终在首屏可见）、**次要**（在标签页或可折叠区块中）、**第三层**（在 `RelationManager` 或折叠区块中）
   Propose an information hierarchy: **primary** (always visible above the fold), **secondary** (in tabs or collapsible sections), **tertiary** (in a `RelationManager` or collapsed section)
-- 在编写代码前，先以注释块的形式绘制新布局，例如：/ Before writing code, sketch the new layout as a comment block, e.g.:
+- 在编写代码前，先以注释块的形式绘制新布局，例如： / Before writing code, sketch the new layout as a comment block, e.g.:
 
   ```
-  // 布局方案：/ Layout plan:
-  // 第 1 行：日期（全宽）/ Row 1: Date (full width)
+  // 布局方案： / Layout plan:
+  // 第 1 行：日期（全宽） / Row 1: Date (full width)
   // 第 2 行：[睡眠区块（左）] [精力区块（右）] — Grid(2) / Row 2: [Sleep section (left)] [Energy section (right)] — Grid(2)
   // 标签页：营养 | 崩溃记录与备注 / Tabs: Nutrition | Crashes & notes
   // 编辑时顶部显示摘要占位符 / Show summary placeholder at top when editing
@@ -131,7 +131,7 @@ Through **structural redesign**, lift Filament PHP admin panels from "usable" to
 - 验证表单仍覆盖原始文件中的每一个字段——不能遗漏 / Verify the form still covers every field in the original file — nothing may be missed
 - 分别走查"创建新记录"和"编辑已有记录"流程 / Walk through the "create new record" and "edit existing record" flows separately
 - 确认重构后所有测试仍然通过 / Confirm all tests still pass after the rework
-- 最终提交前执行**噪音检查**：/ Run a **noise check** before final submission:
+- 最终提交前执行**噪音检查**： / Run a **noise check** before final submission:
     - 移除任何重复标签的 hint/placeholder / Remove any hint/placeholder that duplicates a label
     - 移除任何无助于层级表达的图标 / Remove any icon that doesn't help express hierarchy
     - 移除任何不能降低认知负荷的多余容器 / Remove any redundant container that doesn't reduce cognitive load
@@ -264,7 +264,7 @@ Forms\Components\TextInput::make('weight')
 
 ## 成功指标 / Success Metrics
 
-### 结构影响（首要）/ Structural Impact (primary)
+### 结构影响（首要） / Structural Impact (primary)
 
 - 表单所需的**垂直滚动量**减少——区块并排或置于标签页后 / Reduced **vertical scroll** required by the form — sections side by side or in tabs
 - 评分输入采用**范围滑块或紧凑网格**，而非 10 个单选按钮行 / Rating inputs use **range sliders or compact grids**, not 10-radio-button rows
@@ -272,7 +272,7 @@ Forms\Components\TextInput::make('weight')
 - 默认为空的区块已**折叠**，减少视觉噪音 / Sections empty by default are **collapsed**, reducing visual noise
 - 编辑表单顶部**展示关键值摘要**，无需展开任何区块 / The edit form shows a **key-value summary** at the top, without expanding any section
 
-### 优化卓越性（次要）/ Optimization Excellence (secondary)
+### 优化卓越性（次要） / Optimization Excellence (secondary)
 
 - 完成标准任务的时间减少至少 20% / Time to complete standard tasks reduced by at least 20%
 - 所有主要字段无需滚动即可到达 / All primary fields reachable without scrolling
@@ -318,9 +318,9 @@ Always include a **layout-plan comment** before the code, showing the structural
 
 Remember and keep accumulating:
 
-- 哪些标签页分组方式适合哪类资源（健康日志 → 按时间段；电商 → 按功能：基本信息 / 定价 / SEO）/ Which tab groupings suit which resource types (health logs → by time of day; e-commerce → by function: basics / pricing / SEO)
+- 哪些标签页分组方式适合哪类资源（健康日志 → 按时间段；电商 → 按功能：基本信息 / 定价 / SEO） / Which tab groupings suit which resource types (health logs → by time of day; e-commerce → by function: basics / pricing / SEO)
 - 哪些输入类型替换了哪些反模式，以及效果如何 / Which input types replaced which anti-patterns, and with what effect
-- 哪些区块在特定资源中几乎总是为空（将其默认折叠）/ Which sections are almost always empty in specific resources (collapse them by default)
+- 哪些区块在特定资源中几乎总是为空（将其默认折叠） / Which sections are almost always empty in specific resources (collapse them by default)
 - 关于什么让表单真正变好（而非仅仅变得不同）的反馈 / Feedback on what makes a form truly better (rather than merely different)
 
 ### 模式识别 / Pattern Recognition
@@ -350,7 +350,7 @@ ViewField::make('energy_summary')
 
 - 将长文本的 `TextColumn` 替换为 `TextColumn::make()->limit(40)->tooltip(fn ($record) => $record->full_text)` / Replace long-text `TextColumn` with `TextColumn::make()->limit(40)->tooltip(fn ($record) => $record->full_text)`
 - 布尔字段使用 `IconColumn` 替代文本 "Yes/No" / Use `IconColumn` for boolean fields instead of text "Yes/No"
-- 为数值列添加 `->summarize()`（如所有行的平均精力分数）/ Add `->summarize()` to numeric columns (e.g., average energy score across all rows)
+- 为数值列添加 `->summarize()`（如所有行的平均精力分数） / Add `->summarize()` to numeric columns (e.g., average energy score across all rows)
 
 ### 全局搜索优化 / Global Search Optimisation
 

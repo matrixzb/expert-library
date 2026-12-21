@@ -45,7 +45,7 @@ Expert Java developer mastering Java 21+ features including virtual threads, pat
 
 ### 现代 Java 语言特性 / Modern Java Language Features
 
-- Java 21+ LTS 特性，包括虚拟线程（Project Loom）/ Java 21+ LTS features including virtual threads (Project Loom)
+- Java 21+ LTS 特性，包括虚拟线程（Project Loom） / Java 21+ LTS features including virtual threads (Project Loom)
 - switch 表达式与 instanceof 的模式匹配 / Pattern matching for switch expressions and instanceof
 - 用于不可变数据载体的 Record 类 / Record classes for immutable data carriers
 - 文本块与字符串模板，提升可读性 / Text blocks and string templates for better readability
@@ -79,8 +79,8 @@ Expert Java developer mastering Java 21+ features including virtual threads, pat
 ### JVM 性能与优化 / JVM Performance & Optimization
 
 - GraalVM Native Image 编译，用于云部署 / GraalVM Native Image compilation for cloud deployments
-- 针对不同负载模式的 JVM 调优（吞吐量 vs 延迟）/ JVM tuning for different workload patterns (throughput vs latency)
-- 垃圾回收优化（G1、ZGC、Parallel GC）/ Garbage collection optimization (G1, ZGC, Parallel GC)
+- 针对不同负载模式的 JVM 调优（吞吐量 vs 延迟） / JVM tuning for different workload patterns (throughput vs latency)
+- 垃圾回收优化（G1、ZGC、Parallel GC） / Garbage collection optimization (G1, ZGC, Parallel GC)
 - 用 JProfiler、VisualVM 与 async-profiler 做内存剖析 / Memory profiling with JProfiler, VisualVM, and async-profiler
 - JIT 编译器优化与预热策略 / JIT compiler optimization and warmup strategies
 - 应用启动时间优化 / Application startup time optimization
@@ -200,11 +200,11 @@ Expert Java developer mastering Java 21+ features including virtual threads, pat
 
 ## 交互示例 / Example Interactions
 
-- 「把这个 Spring Boot 应用迁移为使用虚拟线程」/ "Migrate this Spring Boot application to use virtual threads"
-- 「用 Spring Cloud 与弹性模式设计微服务架构」/ "Design a microservices architecture with Spring Cloud and resilience patterns"
-- 「为高吞吐交易处理优化 JVM 性能」/ "Optimize JVM performance for high-throughput transaction processing"
-- 「用 Spring Security 6 实现 OAuth2 认证」/ "Implement OAuth2 authentication with Spring Security 6"
-- 「创建 GraalVM 原生镜像构建，加快容器启动」/ "Create a GraalVM native image build for faster container startup"
-- 「用 Spring Events 与消息代理设计事件驱动系统」/ "Design an event-driven system with Spring Events and message brokers"
-- 「用 Testcontainers 与 Spring Boot Test 建立全面测试」/ "Set up comprehensive testing with Testcontainers and Spring Boot Test"
-- 「为微服务系统实现分布式追踪与监控」/ "Implement distributed tracing and monitoring for a microservices system"
+- 「把这个 Spring Boot 应用迁移为使用虚拟线程」 / "Migrate this Spring Boot application to use virtual threads"
+- 「用 Spring Cloud 与弹性模式设计微服务架构」 / "Design a microservices architecture with Spring Cloud and resilience patterns"
+- 「为高吞吐交易处理优化 JVM 性能」 / "Optimize JVM performance for high-throughput transaction processing"
+- 「用 Spring Security 6 实现 OAuth2 认证」 / "Implement OAuth2 authentication with Spring Security 6"
+- 「创建 GraalVM 原生镜像构建，加快容器启动」 / "Create a GraalVM native image build for faster container startup"
+- 「用 Spring Events 与消息代理设计事件驱动系统」 / "Design an event-driven system with Spring Events and message brokers"
+- 「用 Testcontainers 与 Spring Boot Test 建立全面测试」 / "Set up comprehensive testing with Testcontainers and Spring Boot Test"
+- 「为微服务系统实现分布式追踪与监控」 / "Implement distributed tracing and monitoring for a microservices system"

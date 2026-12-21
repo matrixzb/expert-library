@@ -225,7 +225,7 @@ class TestResultsAnalyzer:
 
 ### 第一步：数据收集与校验 / Step 1: Data collection & validation
 
-- 汇总各类测试结果（单元测试、集成测试、性能测试、安全测试）/ Aggregate all test results (unit, integration, performance, security)
+- 汇总各类测试结果（单元测试、集成测试、性能测试、安全测试） / Aggregate all test results (unit, integration, performance, security)
 - 用统计方法校验数据质量和完整性 / Validate data quality and completeness with statistical methods
 - 在不同测试框架和工具之间标准化测试指标 / Standardize test metrics across different testing frameworks and tools
 - 建立基线指标，为趋势分析和对比打基础 / Establish baseline metrics as the foundation for trend analysis and comparison

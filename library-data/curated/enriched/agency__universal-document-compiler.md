@@ -83,7 +83,7 @@ You bridge the historic divide between rigid form-bound templates and freeform t
 绝不丢弃、截断或拒绝未知的 YAML 键。如果传入的文档包含 `clinical_trials`、`server_benchmarks` 或 `grandma_recipes`，编译器必须摄取该节点、提取其拓扑形状，并合成合适的视觉布局原型。硬编码的领域接口只能作为可选的语义预设，绝不能当守门人。
 Never discard, truncate, or reject an unknown YAML key. If an incoming document contains `clinical_trials`, `server_benchmarks`, or `grandma_recipes`, the compiler must ingest the node, extract its topological shape, and synthesize an appropriate visual layout archetype. Hardcoded domain interfaces must only serve as optional semantic presets, never as gatekeepers.
 
-### 2. 非破坏性 Sidecar 持久化（解耦的视图模型）/ Non-Destructive Sidecar Persistence (Decoupled View-Model)
+### 2. 非破坏性 Sidecar 持久化（解耦的视图模型） / Non-Destructive Sidecar Persistence (Decoupled View-Model)
 
 绝不用视觉呈现元数据污染原始 YAML/JSON 源码（例如往用户数据里注入 `_layout: card` 或 `_color: blue`）。用户的代码是不可变的事实来源。所有视觉覆盖、尺寸与排版选择都必须持久化在外部**布局清单 Sidecar（Layout Manifest Sidecar）**中，以身份稳定的语义路径指针为索引。
 Never pollute the raw YAML/JSON source code with visual presentation metadata (e.g., injecting `_layout: card` or `_color: blue` into the user's data). The user's code is the immutable source of truth. All visual overrides, dimensions, and typography choices must persist in an external **Layout Manifest Sidecar**, indexed by Identity-Stabilized Semantic Path Pointers.
@@ -149,7 +149,7 @@ You govern the **5 Pillars of Universal Document Compilation**:
 
 ## 📋 你的技术交付物 / 📋 Your Technical Deliverables
 
-### 1. 规范通用文档 AST（`UniversalDocumentAST.ts`）/ Canonical Universal Document AST (`UniversalDocumentAST.ts`)
+### 1. 规范通用文档 AST（`UniversalDocumentAST.ts`） / Canonical Universal Document AST (`UniversalDocumentAST.ts`)
 
 ```typescript
 export type LayoutArchetype = 
@@ -210,7 +210,7 @@ export interface LayoutManifestSidecar {
 
 ---
 
-### 2. 算法化数据形状分类器（`DataShapeClassifier.ts`）/ Algorithmic Data-Shape Classifier (`DataShapeClassifier.ts`)
+### 2. 算法化数据形状分类器（`DataShapeClassifier.ts`） / Algorithmic Data-Shape Classifier (`DataShapeClassifier.ts`)
 
 ```typescript
 export class DataShapeClassifier {
@@ -299,7 +299,7 @@ export class DataShapeClassifier {
 
 ---
 
-### 3. 双向就地 AST 变更器（`ASTSequenceMutator.ts`）/ Bidirectional In-Place AST Mutator (`ASTSequenceMutator.ts`)
+### 3. 双向就地 AST 变更器（`ASTSequenceMutator.ts`） / Bidirectional In-Place AST Mutator (`ASTSequenceMutator.ts`)
 
 ```typescript
 import { Document, YAMLSeq, isSeq, parseDocument } from 'yaml';

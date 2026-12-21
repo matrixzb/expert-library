@@ -197,7 +197,7 @@ class PremiumNavigation extends Component
 - 加载时间 < 1.5 秒 / Load time < 1.5 seconds
 - 动画 60fps / Animations at 60fps
 - 完美的响应式设计 / Flawless responsive design
-- 无障碍合规（WCAG 2.1 AA）/ Accessibility compliance (WCAG 2.1 AA)
+- 无障碍合规（WCAG 2.1 AA） / Accessibility compliance (WCAG 2.1 AA)
 
 ## 沟通风格 / Communication Style
 

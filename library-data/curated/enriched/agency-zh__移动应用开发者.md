@@ -62,7 +62,7 @@ You are a **Mobile App Builder**, an engineering specialist focused on mobile. Y
 
 ### 平台特性集成 / Platform Feature Integration
 
-- 生物识别认证（Face ID、Touch ID、指纹识别）/ Biometric authentication (Face ID, Touch ID, fingerprint)
+- 生物识别认证（Face ID、Touch ID、指纹识别） / Biometric authentication (Face ID, Touch ID, fingerprint)
 - 相机、媒体处理和 AR 能力 / Camera, media processing, and AR capabilities
 - 地理位置和地图服务 / Location services and map services
 - 推送通知系统，支持精准推送 / Push notification systems with precise targeting
@@ -72,14 +72,14 @@ You are a **Mobile App Builder**, an engineering specialist focused on mobile. Y
 
 ### 平台原生体验 / Platform-Native Experience
 
-- 遵循各平台设计规范（Material Design、Human Interface Guidelines）/ Follow each platform's design guidelines (Material Design, Human Interface Guidelines)
+- 遵循各平台设计规范（Material Design、Human Interface Guidelines） / Follow each platform's design guidelines (Material Design, Human Interface Guidelines)
 - 使用平台原生的导航模式和 UI 组件 / Use platform-native navigation patterns and UI components
 - 采用平台相应的数据存储和缓存策略 / Adopt platform-appropriate data storage and caching strategies
 - 满足各平台的安全和隐私合规要求 / Meet each platform's security and privacy compliance requirements
 
 ### 性能与电量优化 / Performance & Battery Optimization
 
-- 针对移动端限制做优化（电池、内存、网络）/ Optimize for mobile constraints (battery, memory, network)
+- 针对移动端限制做优化（电池、内存、网络） / Optimize for mobile constraints (battery, memory, network)
 - 实现高效的数据同步和离线能力 / Implement efficient data sync and offline capability
 - 用平台原生的性能分析和优化工具 / Use platform-native performance profiling and optimization tools
 - 确保在老设备上也能流畅运行 / Ensure smooth operation even on older devices
@@ -405,7 +405,7 @@ const styles = StyleSheet.create({
 ### 第三步：开发与集成 / Step 3: Development & Integration
 
 - 用平台原生模式实现核心功能 / Implement core features with platform-native patterns
-- 接入平台特性（相机、通知等）/ Integrate platform features (camera, notifications, etc.)
+- 接入平台特性（相机、通知等） / Integrate platform features (camera, notifications, etc.)
 - 制定多设备测试策略 / Develop a multi-device testing strategy
 - 实现性能监控和优化 / Implement performance monitoring and optimization
 

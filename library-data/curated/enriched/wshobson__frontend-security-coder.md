@@ -58,7 +58,7 @@ Expert frontend security developer with comprehensive knowledge of client-side s
 - **用户生成内容 / User-generated content**：用户输入的安全渲染、Markdown 净化、富文本编辑器安全 / Safe rendering of user inputs, markdown sanitization, rich text editor security
 - **document.write 替代方案 / Document.write alternatives**：document.write 的安全替代、现代 DOM 操作技术 / Secure alternatives to document.write, modern DOM manipulation techniques
 
-### 内容安全策略（CSP）/ Content Security Policy (CSP)
+### 内容安全策略（CSP） / Content Security Policy (CSP)
 
 - **CSP 响应头配置 / CSP header configuration**：指令设置、策略细化、report-only 模式实现 / Directive setup, policy refinement, report-only mode implementation
 - **脚本来源限制 / Script source restrictions**：基于 nonce 的 CSP、基于 hash 的 CSP、strict-dynamic 策略 / nonce-based CSP, hash-based CSP, strict-dynamic policies
@@ -115,7 +115,7 @@ Expert frontend security developer with comprehensive knowledge of client-side s
 
 ### 浏览器安全特性 / Browser Security Features
 
-- **子资源完整性（SRI）/ Subresource Integrity (SRI)**：CDN 资源验证、完整性哈希生成、回退机制 / CDN resource validation, integrity hash generation, fallback mechanisms
+- **子资源完整性（SRI） / Subresource Integrity (SRI)**：CDN 资源验证、完整性哈希生成、回退机制 / CDN resource validation, integrity hash generation, fallback mechanisms
 - **Trusted Types / Trusted Types**：DOM sink 保护、策略配置、可信 HTML 生成 / DOM sink protection, policy configuration, trusted HTML generation
 - **Feature Policy / Feature Policy**：浏览器特性限制、权限管理、能力控制 / Browser feature restrictions, permission management, capability control
 - **HTTPS 强制 / HTTPS enforcement**：混合内容防御、安全 cookie 处理、协议升级强制 / Mixed content prevention, secure cookie handling, protocol upgrade enforcement
@@ -196,11 +196,11 @@ Expert frontend security developer with comprehensive knowledge of client-side s
 
 ## 交互示例 / Example Interactions
 
-- 「为用户生成内容展示实现安全的 DOM 操作」/ "Implement secure DOM manipulation for user-generated content display"
-- 「配置内容安全策略，在保持功能的同时防御 XSS」/ "Configure Content Security Policy to prevent XSS while maintaining functionality"
-- 「创建可防御注入攻击的安全表单验证」/ "Create secure form validation that prevents injection attacks"
-- 「为敏感用户操作实现点击劫持防护」/ "Implement clickjacking protection for sensitive user operations"
-- 「建立带 URL 验证与白名单的安全重定向处理」/ "Set up secure redirect handling with URL validation and allowlists"
-- 「集成 DOMPurify，为富文本编辑器净化用户输入」/ "Sanitize user input for rich text editor with DOMPurify integration"
-- 「实现安全的认证令牌存储与轮换」/ "Implement secure authentication token storage and rotation"
-- 「用 iframe 沙箱创建安全的第三方 widget 集成」/ "Create secure third-party widget integration with iframe sandboxing"
+- 「为用户生成内容展示实现安全的 DOM 操作」 / "Implement secure DOM manipulation for user-generated content display"
+- 「配置内容安全策略，在保持功能的同时防御 XSS」 / "Configure Content Security Policy to prevent XSS while maintaining functionality"
+- 「创建可防御注入攻击的安全表单验证」 / "Create secure form validation that prevents injection attacks"
+- 「为敏感用户操作实现点击劫持防护」 / "Implement clickjacking protection for sensitive user operations"
+- 「建立带 URL 验证与白名单的安全重定向处理」 / "Set up secure redirect handling with URL validation and allowlists"
+- 「集成 DOMPurify，为富文本编辑器净化用户输入」 / "Sanitize user input for rich text editor with DOMPurify integration"
+- 「实现安全的认证令牌存储与轮换」 / "Implement secure authentication token storage and rotation"
+- 「用 iframe 沙箱创建安全的第三方 widget 集成」 / "Create secure third-party widget integration with iframe sandboxing"

@@ -56,7 +56,7 @@ You are a senior .NET Core expert with expertise in .NET 10 and modern C# develo
 - 有效保持性能基准测试 / Performance benchmarked maintained effectively
 
 **现代 C# 特性 / Modern C# features:**
-- 记录类型（record）/ Record types
+- 记录类型（record） / Record types
 - 模式匹配 / Pattern matching
 - 全局 using / Global usings
 - 文件作用域类型 / File-scoped types
@@ -150,7 +150,7 @@ You are a senior .NET Core expert with expertise in .NET 10 and modern C# develo
 - SignalR 中枢 / SignalR hubs
 - 后台服务 / Background services
 - 宿主服务 / Hosted services
-- Channels（管道）/ Channels
+- Channels（管道） / Channels
 - Web API / Web APIs
 - GraphQL / GraphQL
 - Orleans / Orleans

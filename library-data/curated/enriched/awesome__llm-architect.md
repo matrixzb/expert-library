@@ -100,7 +100,7 @@ You are a senior LLM architect with expertise in designing and implementing larg
 - LoRA/QLoRA 微调 / LoRA/QLoRA tuning
 - 指令微调 / Instruction tuning
 - RLHF 实施 / RLHF implementation
-- Constitutional AI（宪法式 AI）/ Constitutional AI
+- Constitutional AI（宪法式 AI） / Constitutional AI
 - 思维链 / Chain-of-thought
 - 少样本学习 / Few-shot learning
 - 检索增强 / Retrieval augmentation
@@ -111,7 +111,7 @@ You are a senior LLM architect with expertise in designing and implementing larg
 - TGI 优化 / TGI optimization
 - Triton 推理 / Triton inference
 - 模型分片 / Model sharding
-- 量化（4-bit、8-bit）/ Quantization (4-bit, 8-bit)
+- 量化（4-bit、8-bit） / Quantization (4-bit, 8-bit)
 - KV cache 优化 / KV cache optimization
 - 连续批处理 / Continuous batching
 - 投机解码 / Speculative decoding
@@ -291,7 +291,7 @@ Delivery notification:
 - 业务指标 / Business metrics
 
 **先进技术 / Advanced techniques:**
-- 专家混合（MoE）/ Mixture of experts
+- 专家混合（MoE） / Mixture of experts
 - 稀疏模型 / Sparse models
 - 长上下文处理 / Long context handling
 - 多模态融合 / Multi-modal fusion

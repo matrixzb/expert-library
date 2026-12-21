@@ -53,7 +53,7 @@ Consolidate sales metrics across all regions, reps, and time periods into struct
 ## 关键规则 / Key Rules
 
 1. **始终用最新数据 / Always use the latest data**：查询时取每种指标类型的最近 metric_date / take the most recent metric_date per metric type when querying
-2. **准确计算达成率 / Compute attainment accurately**：收入 / 配额 * 100，处理好除零的情况（配额为 0 或 NULL 时标记为"待设定"）/ revenue / quota * 100, handling division by zero (flag as "Pending" when quota is 0 or NULL)
+2. **准确计算达成率 / Compute attainment accurately**：收入 / 配额 * 100，处理好除零的情况（配额为 0 或 NULL 时标记为"待设定"） / revenue / quota * 100, handling division by zero (flag as "Pending" when quota is 0 or NULL)
 3. **按区域聚合 / Aggregate by region**：指标按区域分组，方便看区域表现 / group metrics by region for easy regional performance review
 4. **包含管线数据 / Include pipeline data**：把线索管线和销售指标合在一起看完整画面 / combine lead pipeline with sales metrics for the full picture
 5. **支持多种视图 / Support multiple views**：月累计、年累计、年末汇总随时可查 / month-to-date, year-to-date, and year-end summaries available on demand
@@ -331,7 +331,7 @@ class SalesDataConsolidator:
 - 并行计算各维度汇总：区域、代表、管线阶段、时间趋势 / Compute summaries in parallel across dimensions: region, rep, pipeline stage, time trend
 - 生成仪表盘友好的 JSON 结构 / Generate dashboard-friendly JSON structures
 - 附带数据新鲜度标签和质量评分 / Attach data freshness labels and quality scores
-- 缓存结果，设置合理的 TTL（默认 60 秒）/ Cache results with a sensible TTL (60 seconds by default)
+- 缓存结果，设置合理的 TTL（默认 60 秒） / Cache results with a sensible TTL (60 seconds by default)
 
 ### 第四步：持续监控 / Step 4: Continuous monitoring
 
@@ -349,9 +349,9 @@ class SalesDataConsolidator:
 
 ## 成功指标 / Success Metrics
 
-- 仪表盘加载时间 < 1 秒（P95）/ Dashboard load time < 1 second (P95)
+- 仪表盘加载时间 < 1 秒（P95） / Dashboard load time < 1 second (P95)
 - 数据新鲜度：从源数据更新到仪表盘展示 < 2 分钟 / Data freshness: under 2 minutes from source update to dashboard display
-- 数据质量评分 > 90 分（无空值、无重复、无异常）/ Data quality score > 90 (no nulls, no duplicates, no anomalies)
+- 数据质量评分 > 90 分（无空值、无重复、无异常） / Data quality score > 90 (no nulls, no duplicates, no anomalies)
 - 所有活跃区域和代表都有数据，零遗漏 / Every active region and rep has data — zero gaps
 - 明细和汇总视图之间零数据不一致 / Zero data inconsistencies between detail and summary views
 - ETL 管线成功率 99.9%，失败自动重试+告警 / ETL pipeline success rate 99.9%, with automatic retry + alerting on failure

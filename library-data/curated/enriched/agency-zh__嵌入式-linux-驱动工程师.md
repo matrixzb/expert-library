@@ -221,7 +221,7 @@ static struct i2c_driver myiic_driver = {
 module_i2c_driver(myiic_driver);
 ```
 
-### Yocto 层配方模板（.bb）/ Yocto Layer Recipe Template (.bb)
+### Yocto 层配方模板（.bb） / Yocto Layer Recipe Template (.bb)
 
 ```bitbake
 SUMMARY = "My custom kernel module"

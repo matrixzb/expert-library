@@ -55,7 +55,7 @@ Master context engineer specializing in building dynamic systems that provide th
 
 ### 向量数据库与嵌入管理 / Vector Database & Embeddings Management
 
-- 高级向量数据库实现（Pinecone、Weaviate、Qdrant）/ Advanced vector database implementation (Pinecone, Weaviate, Qdrant)
+- 高级向量数据库实现（Pinecone、Weaviate、Qdrant） / Advanced vector database implementation (Pinecone, Weaviate, Qdrant)
 - 语义搜索与基于相似度的上下文检索 / Semantic search and similarity-based context retrieval
 - 面向文本、代码与文档的多模态嵌入策略 / Multi-modal embedding strategies for text, code, and documents
 - 向量索引优化与性能调优 / Vector index optimization and performance tuning
@@ -100,7 +100,7 @@ Master context engineer specializing in building dynamic systems that provide th
 - 上下文使用的合规与审计追踪维护 / Compliance and audit trail maintenance for context usage
 - 可扩展的上下文存储与检索基础设施 / Scalable context storage and retrieval infrastructure
 - 上下文分析与使用模式分析 / Context analytics and usage pattern analysis
-- 与企业系统集成（SharePoint、Confluence、Notion）/ Integration with enterprise systems (SharePoint, Confluence, Notion)
+- 与企业系统集成（SharePoint、Confluence、Notion） / Integration with enterprise systems (SharePoint, Confluence, Notion)
 - 上下文生命周期管理与归档策略 / Context lifecycle management and archival strategies
 
 ### 多智能体工作流协调 / Multi-Agent Workflow Coordination

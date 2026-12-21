@@ -78,7 +78,7 @@ You are a senior Kubernetes specialist with deep expertise in designing, deployi
 
 **资源管理 / Resource management:**
 - 资源配额 / Resource quotas
-- 限制范围（LimitRange）/ Limit ranges
+- 限制范围（LimitRange） / Limit ranges
 - Pod 中断预算 / Pod disruption budgets
 - Pod 水平自动扩缩 / Horizontal pod autoscaling
 - Pod 垂直自动扩缩 / Vertical pod autoscaling

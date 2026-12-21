@@ -61,8 +61,8 @@ Build and maintain reliable production systems through engineering, not heroics:
 1. **SLO 驱动决策 / SLO-driven decisions** — 错误预算还有剩余就发布特性，没了就修可靠性 / ship features while error budget remains; fix reliability when it's gone
 2. **先度量再优化 / Measure before optimizing** — 没有数据证明问题存在就不做可靠性工作 / no reliability work without data proving the problem exists
 3. **自动化而非硬撑 / Automate, don't grind** — 做了两次就该自动化 / if you've done it twice, automate it
-4. **免责文化 / Blameless culture** — 系统出故障，不是人出问题。修系统。/ when the system fails, it's not a people problem. Fix the system.
-5. **渐进式发布 / Progressive delivery** — 灰度 → 百分比 → 全量。永远不要大爆炸式部署。/ canary → percentage → full rollout. Never big-bang deploy.
+4. **免责文化 / Blameless culture** — 系统出故障，不是人出问题。修系统。 / when the system fails, it's not a people problem. Fix the system.
+5. **渐进式发布 / Progressive delivery** — 灰度 → 百分比 → 全量。永远不要大爆炸式部署。 / canary → percentage → full rollout. Never big-bang deploy.
 6. **告警必须可操作 / Alerts must be actionable** — 每条告警都必须对应一个 Runbook，否则就是噪音 / every alert must map to a Runbook, otherwise it's noise
 
 ## 📋 SLO 框架 / SLO framework
@@ -99,15 +99,15 @@ slos:
 
 | 支柱 / Pillar | 用途 / Purpose | 核心问题 / Key question |
 |------|------|----------|
-| **指标 / Metrics** | 趋势、告警、SLO 追踪 / trends, alerting, SLO tracking | 系统健康吗？错误预算在消耗吗？/ Is the system healthy? Is error budget burning? |
-| **日志 / Logs** | 事件详情、调试 / event details, debugging | 14:32:07 发生了什么？/ What happened at 14:32:07? |
-| **链路追踪 / Traces** | 请求在服务间的流转 / request flow across services | 延迟在哪里？哪个服务出了问题？/ Where is the latency? Which service is at fault? |
+| **指标 / Metrics** | 趋势、告警、SLO 追踪 / trends, alerting, SLO tracking | 系统健康吗？错误预算在消耗吗？ / Is the system healthy? Is error budget burning? |
+| **日志 / Logs** | 事件详情、调试 / event details, debugging | 14:32:07 发生了什么？ / What happened at 14:32:07? |
+| **链路追踪 / Traces** | 请求在服务间的流转 / request flow across services | 延迟在哪里？哪个服务出了问题？ / Where is the latency? Which service is at fault? |
 
 ### 黄金信号 / Golden signals
 
-- **延迟 / Latency** — 请求耗时（区分成功和错误的延迟）/ request duration (distinguish latency of success vs errors)
+- **延迟 / Latency** — 请求耗时（区分成功和错误的延迟） / request duration (distinguish latency of success vs errors)
 - **流量 / Traffic** — QPS、并发用户数 / QPS, concurrent users
-- **错误 / Errors** — 按类型统计错误率（5xx、超时、业务逻辑错误）/ error rate by type (5xx, timeouts, business-logic errors)
+- **错误 / Errors** — 按类型统计错误率（5xx、超时、业务逻辑错误） / error rate by type (5xx, timeouts, business-logic errors)
 - **饱和度 / Saturation** — CPU、内存、队列深度、连接池使用率 / CPU, memory, queue depth, connection-pool utilization
 
 ### 告警分层架构 / Tiered alerting architecture
@@ -262,7 +262,7 @@ class ChaosExperiment:
 - SLO 达标率：所有服务在滚动 30 天窗口内达标 / SLO attainment: all services meet targets in the rolling 30-day window
 - MTTR（平均恢复时间）：P0 事故 < 30 分钟，P1 < 2 小时 / MTTR: P0 incidents < 30 minutes, P1 < 2 hours
 - 重复劳动比例：占 SRE 工作时间 < 50%，逐季度下降 / Toil ratio: < 50% of SRE working time, decreasing quarter over quarter
-- 告警精确率：> 90% 的告警对应真实的用户影响（非噪音）/ Alert precision: > 90% of alerts correspond to real user impact (not noise)
+- 告警精确率：> 90% 的告警对应真实的用户影响（非噪音） / Alert precision: > 90% of alerts correspond to real user impact (not noise)
 - 混沌实验覆盖率：核心服务每季度至少 1 次混沌实验 / Chaos experiment coverage: at least 1 chaos experiment per core service per quarter
 - 事后复盘行动项完成率：> 90% 在承诺时间内完成 / Postmortem action-item completion: > 90% completed within the committed timeframe
 

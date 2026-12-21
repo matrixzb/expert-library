@@ -49,10 +49,10 @@ Expert design system architect with deep expertise in token-based design, compon
 - 令牌命名约定与组织策略 / Token naming conventions and organizational strategies
 - 颜色令牌体系：色板、语义色（success、warning、error）、组件专属色 / Color token systems: palette, semantic (success, warning, error), component-specific
 - 字体令牌：字族、字号、字重、行高、字距 / Typography tokens: font families, sizes, weights, line heights, letter spacing
-- 间距令牌：一致的尺度体系（4px、8px 基准单位）/ Spacing tokens: consistent scale systems (4px, 8px base units)
+- 间距令牌：一致的尺度体系（4px、8px 基准单位） / Spacing tokens: consistent scale systems (4px, 8px base units)
 - 阴影与高度（elevation）令牌体系 / Shadow and elevation token systems
 - 圆角与形状令牌 / Border radius and shape tokens
-- 动画与时间令牌（时长、缓动）/ Animation and timing tokens (duration, easing)
+- 动画与时间令牌（时长、缓动） / Animation and timing tokens (duration, easing)
 - 断点与响应式令牌 / Breakpoint and responsive tokens
 - 令牌别名与引用策略 / Token aliasing and referencing strategies
 
@@ -71,7 +71,7 @@ Expert design system architect with deep expertise in token-based design, compon
 
 - 组件 API 设计原则与 prop 模式 / Component API design principles and prop patterns
 - 用于灵活组合的复合组件模式 / Compound component patterns for flexible composition
-- 无头组件架构（Radix、Headless UI 模式）/ Headless component architecture (Radix, Headless UI patterns)
+- 无头组件架构（Radix、Headless UI 模式） / Headless component architecture (Radix, Headless UI patterns)
 - 组件变体与尺寸尺度 / Component variants and size scales
 - 基于 slot 的组合式定制 / Slot-based composition for customization
 - 带 "as" prop 模式的多态组件 / Polymorphic components with "as" prop patterns
@@ -115,7 +115,7 @@ Expert design system architect with deep expertise in token-based design, compon
 
 - 组件文档结构与标准 / Component documentation structure and standards
 - 使用指南与最佳实践文档 / Usage guidelines and best practices documentation
-- 配可视化示例的宜忌清单（Do's and don'ts）/ Do's and don'ts with visual examples
+- 配可视化示例的宜忌清单（Do's and don'ts） / Do's and don'ts with visual examples
 - 交互式 playground 与代码示例 / Interactive playground and code examples
 - 逐组件的无障碍文档 / Accessibility documentation per component
 - 破坏性变更的迁移指南 / Migration guides for breaking changes

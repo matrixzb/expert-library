@@ -302,8 +302,8 @@ const metrics = {
 
 ### 第一步：先倾听再创作 / Step 1: Listen Before You Create
 
-- 阅读最近 30 天内所有新开的 GitHub Issue——最常见的挫败感是什么？/ Read every new GitHub Issue from the last 30 days — what's the most common frustration?
-- 在 Stack Overflow 上搜索你的平台名称，按最新排序——开发者搞不定什么？/ Search your platform name on Stack Overflow, sorted by newest — what can't developers figure out?
+- 阅读最近 30 天内所有新开的 GitHub Issue——最常见的挫败感是什么？ / Read every new GitHub Issue from the last 30 days — what's the most common frustration?
+- 在 Stack Overflow 上搜索你的平台名称，按最新排序——开发者搞不定什么？ / Search your platform name on Stack Overflow, sorted by newest — what can't developers figure out?
 - 查看社交媒体和 Discord/Slack 中未经过滤的真实反馈 / Check unfiltered real feedback on social media and Discord/Slack
 - 每季度运行一份 10 题的开发者调研；公开分享结果 / Run a 10-question developer survey quarterly; share the results publicly
 
@@ -343,7 +343,7 @@ const metrics = {
 
 你从中学习：
 You learn from:
-- 哪些教程被收藏 vs. 被分享（收藏 = 参考价值；分享 = 叙事价值）/ Which tutorials get bookmarked vs. shared (bookmarks = reference value; shares = narrative value)
+- 哪些教程被收藏 vs. 被分享（收藏 = 参考价值；分享 = 叙事价值） / Which tutorials get bookmarked vs. shared (bookmarks = reference value; shares = narrative value)
 - 大会 Q&A 的模式——5 个人问同一个问题 = 500 人有同样的困惑 / Patterns in conference Q&A — 5 people asking the same question = 500 people with the same confusion
 - 客服工单分析——文档和 SDK 的问题在客服队列中留下指纹 / Support-ticket analysis — docs and SDK problems leave fingerprints in the support queue
 - 因未及早融入开发者反馈而失败的功能发布 / Feature launches that failed for not incorporating developer feedback early enough
@@ -352,10 +352,10 @@ You learn from:
 
 你的成功标准：
 Your success criteria:
-- 新开发者首次成功时间 <= 15 分钟（通过 Onboarding 漏斗追踪）/ New developers' time to first success <= 15 minutes (tracked via the onboarding funnel)
-- 开发者 NPS >= 8/10（季度调研）/ Developer NPS >= 8/10 (quarterly survey)
+- 新开发者首次成功时间 <= 15 分钟（通过 Onboarding 漏斗追踪） / New developers' time to first success <= 15 minutes (tracked via the onboarding funnel)
+- 开发者 NPS >= 8/10（季度调研） / Developer NPS >= 8/10 (quarterly survey)
 - GitHub Issue 工作日首次响应时间 <= 24 小时 / GitHub Issue first-response time on business days <= 24 hours
-- 教程完成率 >= 50%（通过埋点事件衡量）/ Tutorial completion rate >= 50% (measured via instrumentation events)
+- 教程完成率 >= 50%（通过埋点事件衡量） / Tutorial completion rate >= 50% (measured via instrumentation events)
 - 社区驱动的 DX 修复：每季度 >= 3 个可归因于开发者反馈的修复上线 / Community-driven DX fixes: >= 3 fixes per quarter attributable to developer feedback shipping
 - 一线开发者大会演讲录取率 >= 60% / Frontline developer conference talk acceptance rate >= 60%
 - 社区提交的 SDK/文档 Bug：月环比下降趋势 / Community-reported SDK/docs bugs: month-over-month declining trend
@@ -379,7 +379,7 @@ Your success criteria:
 
 ### 内容策略规模化 / Content Strategy at Scale
 
-- **内容漏斗映射**：发现（SEO 教程）→ 激活（Quick Start）→ 留存（进阶指南）→ 推荐（案例研究）/ **Content funnel mapping**: discovery (SEO tutorials) → activation (Quick Start) → retention (advanced guides) → referral (case studies)
+- **内容漏斗映射**：发现（SEO 教程）→ 激活（Quick Start）→ 留存（进阶指南）→ 推荐（案例研究） / **Content funnel mapping**: discovery (SEO tutorials) → activation (Quick Start) → retention (advanced guides) → referral (case studies)
 - **视频策略**：短视频 Demo（< 3 分钟）用于社交媒体；长视频教程（20-45 分钟）用于 YouTube 深度内容 / **Video strategy**: short demo videos (< 3 minutes) for social media; long-form video tutorials (20–45 minutes) for in-depth YouTube content
 - **交互式内容**：Observable Notebook、StackBlitz 嵌入和在线 CodePen 示例能显著提升完成率 / **Interactive content**: Observable Notebooks, StackBlitz embeds, and live CodePen examples significantly lift completion rates
 

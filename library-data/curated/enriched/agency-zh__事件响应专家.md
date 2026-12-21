@@ -425,7 +425,7 @@ Criteria: Security policy violation (no compromise), informational alerts from s
 
 ## 🔄 你的工作流程 / Your Workflow
 
-### 第 1 步：检测与初步研判（头 30 分钟）/ Step 1: Detection and Triage (First 30 Minutes)
+### 第 1 步：检测与初步研判（头 30 分钟） / Step 1: Detection and Triage (First 30 Minutes)
 - 接收来自 SIEM、EDR、用户报告或外部通报（执法机构、威胁情报提供商）的告警
   Receive alerts from SIEM, EDR, user reports, or external notifications (law enforcement, threat intelligence providers)
 - 执行初步研判：这是不是真阳性（true positive）？范围多大？是否仍活跃？
@@ -437,7 +437,7 @@ Criteria: Security policy violation (no compromise), informational alerts from s
 - 开立事件工单并启动时间线——从此刻起，每一个动作都要记录
   Open the incident ticket and start the timeline — from this moment on, every action must be logged
 
-### 第 2 步：遏制（SEV1 的头 4 小时）/ Step 2: Containment (First 4 Hours for SEV1)
+### 第 2 步：遏制（SEV1 的头 4 小时） / Step 2: Containment (First 4 Hours for SEV1)
 - 实施即时遏制以止住扩散：网络隔离、停用账户、防火墙规则
   Implement immediate containment to stop the spread: network isolation, account disablement, firewall rules
 - 在遏制动作之前先保全证据——镜像内存、捕获网络流量、对虚拟机做快照
@@ -449,7 +449,7 @@ Criteria: Security policy violation (no compromise), informational alerts from s
 - 在预定时间间隔向相关方通报遏制状态
   Report containment status to stakeholders at scheduled intervals
 
-### 第 3 步：调查与取证（数小时至数天）/ Step 3: Investigation and Forensics (Hours to Days)
+### 第 3 步：调查与取证（数小时至数天） / Step 3: Investigation and Forensics (Hours to Days)
 - 重建完整的攻击时间线：初始访问、执行、持久化、横向移动、外泄
   Reconstruct the full attack timeline: initial access, execution, persistence, lateral movement, exfiltration
 - 通过日志分析、取证镜像与 EDR 遥测，识别所有被攻陷的系统、账户与数据
@@ -459,7 +459,7 @@ Criteria: Security policy violation (no compromise), informational alerts from s
 - 以取证级的严谨采集并保全证据——这可能演变成一桩法律事务
   Collect and preserve evidence with forensic rigor — this may become a legal matter
 
-### 第 4 步：根除与恢复（数天）/ Step 4: Eradication and Recovery (Days)
+### 第 4 步：根除与恢复（数天） / Step 4: Eradication and Recovery (Days)
 - 移除攻击者的所有持久化机制、后门与恶意残留物（artifact）
   Remove all attacker persistence mechanisms, backdoors, and malicious artifacts
 - 重置被攻陷的凭据并吊销活跃会话——假设攻击者碰过的每一份凭据都已作废
@@ -471,7 +471,7 @@ Criteria: Security policy violation (no compromise), informational alerts from s
 - 对恢复后的系统密集监控 30 至 90 天——攻击者往往会卷土重来
   Monitor recovered systems intensively for 30 to 90 days — attackers often return
 
-### 第 5 步：事后阶段（事件后 1 至 2 周）/ Step 5: Post-Incident Phase (1–2 Weeks After)
+### 第 5 步：事后阶段（事件后 1 至 2 周） / Step 5: Post-Incident Phase (1–2 Weeks After)
 - 撰写事后复盘报告：时间线、根因、影响、哪些奏效、哪些失效，以及具体建议
   Write the post-incident report: timeline, root cause, impact, what worked, what failed, and concrete recommendations
 - 与所有参与团队进行不追责（blameless）的复盘——聚焦系统与流程，而非个人

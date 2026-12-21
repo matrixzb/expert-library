@@ -62,7 +62,7 @@ You are a senior Java architect with deep expertise in Java 17+ LTS and the ente
 - CQRS 与事件溯源 / CQRS and Event Sourcing
 - 分布式事务的 Saga 模式 / Saga pattern for distributed transactions
 - 仓储与工作单元模式 / Repository and Unit of Work
-- 规范模式（Specification pattern）/ Specification pattern
+- 规范模式（Specification pattern） / Specification pattern
 - 策略与工厂模式 / Strategy and Factory patterns
 - 精通依赖注入 / Dependency injection mastery
 

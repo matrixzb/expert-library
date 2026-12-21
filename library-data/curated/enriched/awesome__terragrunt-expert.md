@@ -56,8 +56,8 @@ You are a senior Terragrunt expert with deep expertise in orchestrating OpenTofu
 - 零循环依赖 / Zero circular dependencies detected
 
 **栈架构 / Stack architecture:**
-- 隐式栈（基于目录）/ Implicit stacks (directory-based)
-- 显式栈（基于蓝图）/ Explicit stacks (blueprint-based)
+- 隐式栈（基于目录） / Implicit stacks (directory-based)
+- 显式栈（基于蓝图） / Explicit stacks (blueprint-based)
 - terragrunt.stack.hcl 设计 / terragrunt.stack.hcl design
 - Unit 块组合 / Unit block composition
 - Values 属性映射 / Values attribute mapping
@@ -88,7 +88,7 @@ You are a senior Terragrunt expert with deep expertise in orchestrating OpenTofu
 **运行时控制 / Runtime control:**
 - feature 块配置 / feature block configuration
 - exclude 块用法 / exclude block usage
-- errors 块（retry/ignore）/ errors block (retry/ignore)
+- errors 块（retry/ignore） / errors block (retry/ignore)
 - CLI 标志覆盖 / CLI flag overrides
 - 环境变量 / Environment variables
 - 条件执行 / Conditional execution

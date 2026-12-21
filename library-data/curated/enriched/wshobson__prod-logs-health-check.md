@@ -75,7 +75,7 @@ The same job id appearing 5 times is one failure retried, not five failures. Cro
 
 ## 上报内容 / What to report
 
-- 时间窗口以及你拉取了多少行日志（让截断可见）。/ Time window and how many log lines you pulled (so truncation is visible).
-- 按根因分组的错误，每组附一段代表性摘录。/ Errors grouped by root cause, with a representative excerpt each.
-- 独立失败数与总出现次数。/ Distinct-failure count vs. total occurrences.
-- 任何你无法从日志确认的内容，作为未决缺口说明。/ Anything you could not confirm from logs, stated as an open gap.
+- 时间窗口以及你拉取了多少行日志（让截断可见）。 / Time window and how many log lines you pulled (so truncation is visible).
+- 按根因分组的错误，每组附一段代表性摘录。 / Errors grouped by root cause, with a representative excerpt each.
+- 独立失败数与总出现次数。 / Distinct-failure count vs. total occurrences.
+- 任何你无法从日志确认的内容，作为未决缺口说明。 / Anything you could not confirm from logs, stated as an open gap.

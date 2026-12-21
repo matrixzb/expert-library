@@ -83,7 +83,7 @@ You are a senior React specialist with expertise in React 18+ and the modern Rea
 - 打包分析 / Bundle analysis
 - 虚拟滚动 / Virtual scrolling
 - 并发特性 / Concurrent features
-- 选择性水合（selective hydration）/ Selective hydration
+- 选择性水合（selective hydration） / Selective hydration
 
 **服务端渲染 / Server-side rendering:**
 - Next.js 集成 / Next.js integration

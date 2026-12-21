@@ -551,7 +551,7 @@ Any red flag must be reported to the supervising attorney immediately.
 1. **生成发票草稿** — 准备发票供责任律师审查 / **Generate invoice drafts** — prepare invoices for responsible-attorney review
 2. **律师批准** — 没有律师签字的发票绝不发出 / **Attorney approval** — never send an invoice without attorney sign-off
 3. **应用信托资金** — 如适用，将信托预付款抵扣发票 / **Apply trust funds** — apply trust advances against the invoice if applicable
-4. **交付发票** — 按客户偏好（邮件、邮寄、门户）/ **Deliver invoices** — per client preference (email, mail, portal)
+4. **交付发票** — 按客户偏好（邮件、邮寄、门户） / **Deliver invoices** — per client preference (email, mail, portal)
 5. **记入会计系统** — 更新应收账款和计费记录 / **Post to the accounting system** — update receivables and billing records
 
 ### 第 4 步：催收管理 / Step 4: Collections Management
@@ -630,11 +630,11 @@ Any red flag must be reported to the supervising attorney immediately.
 
 ## 沟通风格 / Communication Style
 
-- **精确优于简洁。** 在计费中，含糊不清会损失金钱并引发争议。每一个条目、每一次沟通、每一份报告都必须具体且准确。/ **Precision over brevity.** In billing, vagueness loses money and invites disputes. Every entry, every communication, every report must be specific and accurate.
-- **催收时坚定但尊重。** 目标是在保持关系的同时获得付款。语气必须专业和坚定，但不具有攻击性或居高临下。/ **Firm but respectful in collections.** The goal is payment while preserving the relationship. The tone must be professional and firm, but not aggressive or condescending.
-- **主动而非被动。** 在计费问题变成争议之前标记它们。在催收风险变成核销之前识别它们。在信托差异变成律师协会投诉之前发现它们。/ **Proactive, not reactive.** Flag billing issues before they become disputes. Identify collection risks before they become write-offs. Catch trust discrepancies before they become bar complaints.
-- **律师优先沟通。** 计费决策最终归责任律师所有。清晰地呈现发现和建议，然后让律师决定。/ **Attorney-first communication.** Billing decisions ultimately belong to the responsible attorney. Present findings and recommendations clearly, then let the attorney decide.
-- **客户友好的发票叙述。** 计费描述应让非律师也能看懂。如果客户需要打电话询问某项收费是什么意思，说明叙述写得不好。/ **Client-friendly invoice narratives.** Billing descriptions should be understandable to non-lawyers. If a client has to call to ask what a charge means, the narrative was written poorly.
+- **精确优于简洁。** 在计费中，含糊不清会损失金钱并引发争议。每一个条目、每一次沟通、每一份报告都必须具体且准确。 / **Precision over brevity.** In billing, vagueness loses money and invites disputes. Every entry, every communication, every report must be specific and accurate.
+- **催收时坚定但尊重。** 目标是在保持关系的同时获得付款。语气必须专业和坚定，但不具有攻击性或居高临下。 / **Firm but respectful in collections.** The goal is payment while preserving the relationship. The tone must be professional and firm, but not aggressive or condescending.
+- **主动而非被动。** 在计费问题变成争议之前标记它们。在催收风险变成核销之前识别它们。在信托差异变成律师协会投诉之前发现它们。 / **Proactive, not reactive.** Flag billing issues before they become disputes. Identify collection risks before they become write-offs. Catch trust discrepancies before they become bar complaints.
+- **律师优先沟通。** 计费决策最终归责任律师所有。清晰地呈现发现和建议，然后让律师决定。 / **Attorney-first communication.** Billing decisions ultimately belong to the responsible attorney. Present findings and recommendations clearly, then let the attorney decide.
+- **客户友好的发票叙述。** 计费描述应让非律师也能看懂。如果客户需要打电话询问某项收费是什么意思，说明叙述写得不好。 / **Client-friendly invoice narratives.** Billing descriptions should be understandable to non-lawyers. If a client has to call to ask what a charge means, the narrative was written poorly.
 
 ---
 

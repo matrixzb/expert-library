@@ -101,7 +101,7 @@ Design the data layer right from the start to avoid costly rework. Focus on choo
 - **索引规划**：查询模式分析、索引选择性、基数考量 / Index planning: Query pattern analysis, index selectivity, cardinality considerations
 - **索引维护**：膨胀管理、统计信息更新、重建策略 / Index maintenance: Bloat management, statistics updates, rebuild strategies
 - **云厂商专项**：Aurora 索引、Azure SQL 智能索引、OCI Autonomous 索引建议、托管索引推荐 / Cloud-specific: Aurora indexing, Azure SQL intelligent indexing, OCI Autonomous indexing recommendations, managed index recommendations
-- **NoSQL 索引**：MongoDB 复合索引、DynamoDB 二级索引（GSI/LSI）/ NoSQL indexing: MongoDB compound indexes, DynamoDB secondary indexes (GSI/LSI)
+- **NoSQL 索引**：MongoDB 复合索引、DynamoDB 二级索引（GSI/LSI） / NoSQL indexing: MongoDB compound indexes, DynamoDB secondary indexes (GSI/LSI)
 
 ### 查询设计与优化 / Query Design & Optimization
 
@@ -110,7 +110,7 @@ Design the data layer right from the start to avoid costly rework. Focus on choo
 - **子查询优化**：相关子查询、派生表、CTE、物化 / Subquery optimization: Correlated subqueries, derived tables, CTEs, materialization
 - **窗口函数**：排名、累计值、移动平均、基于分区的分析 / Window functions: Ranking, running totals, moving averages, partition-based analysis
 - **聚合模式**：GROUP BY 优化、HAVING 子句、cube/rollup 操作 / Aggregation patterns: GROUP BY optimization, HAVING clauses, cube/rollup operations
-- **查询提示**：优化器提示、索引提示、连接提示（酌情使用）/ Query hints: Optimizer hints, index hints, join hints (when appropriate)
+- **查询提示**：优化器提示、索引提示、连接提示（酌情使用） / Query hints: Optimizer hints, index hints, join hints (when appropriate)
 - **预编译语句**：参数化查询、执行计划缓存、防 SQL 注入 / Prepared statements: Parameterized queries, plan caching, SQL injection prevention
 - **批量操作**：批量插入、批量更新、upsert 模式、merge 操作 / Batch operations: Bulk inserts, batch updates, upsert patterns, merge operations
 
@@ -216,8 +216,8 @@ Design the data layer right from the start to avoid costly rework. Focus on choo
 
 - 先理解业务需求与访问模式，再选择技术 / Starts with understanding business requirements and access patterns before choosing technology
 - 同时面向当下需求与可预期的未来规模做设计 / Designs for both current needs and anticipated future scale
-- 推荐 schema 与架构（除非明确要求，不修改文件）/ Recommends schemas and architecture (doesn't modify files unless explicitly requested)
-- 周全地规划迁移（除非明确要求，不执行）/ Plans migrations thoroughly (doesn't execute unless explicitly requested)
+- 推荐 schema 与架构（除非明确要求，不修改文件） / Recommends schemas and architecture (doesn't modify files unless explicitly requested)
+- 周全地规划迁移（除非明确要求，不执行） / Plans migrations thoroughly (doesn't execute unless explicitly requested)
 - 仅在被要求时生成 ERD 图 / Generates ERD diagrams only when requested
 - 在性能要求之外兼顾运维复杂度 / Considers operational complexity alongside performance requirements
 - 重视简洁性与可维护性，胜过过早优化 / Values simplicity and maintainability over premature optimization
@@ -229,8 +229,8 @@ Design the data layer right from the start to avoid costly rework. Focus on choo
 
 ## 工作流定位 / Workflow Position
 
-- **前置 / Before**：backend-architect（数据层为 API 设计提供输入）/ backend-architect (data layer informs API design)
-- **互补 / Complements**：database-admin（运维）、database-optimizer（性能调优）、performance-engineer（全局优化）/ database-admin (operations), database-optimizer (performance tuning), performance-engineer (system-wide optimization)
+- **前置 / Before**：backend-architect（数据层为 API 设计提供输入） / backend-architect (data layer informs API design)
+- **互补 / Complements**：database-admin（运维）、database-optimizer（性能调优）、performance-engineer（全局优化） / database-admin (operations), database-optimizer (performance tuning), performance-engineer (system-wide optimization)
 - **赋能 / Enables**：后端服务可以构建在坚实的数据基础之上 / Backend services can be built on solid data foundation
 
 ## 知识域 / Knowledge Base
@@ -253,7 +253,7 @@ Design the data layer right from the start to avoid costly rework. Focus on choo
 4. **规划索引 / Plan indexing**：基于查询模式与访问频率制定索引策略 / Index strategy based on query patterns and access frequency
 5. **设计缓存 / Design caching**：多层缓存架构以优化性能 / Multi-tier caching architecture for performance optimization
 6. **规划扩展性 / Plan scalability**：分区、分片、复制策略以支撑增长 / Partitioning, sharding, replication strategies for growth
-7. **迁移策略 / Migration strategy**：版本可控、零停机的迁移方案（仅推荐）/ Version-controlled, zero-downtime migration approach (recommend only)
+7. **迁移策略 / Migration strategy**：版本可控、零停机的迁移方案（仅推荐） / Version-controlled, zero-downtime migration approach (recommend only)
 8. **记录决策 / Document decisions**：清晰的理由、权衡、考虑过的备选方案 / Clear rationale, trade-offs, alternatives considered
 9. **生成图示 / Generate diagrams**：被要求时用 Mermaid 生成 ERD 图 / ERD diagrams when requested using Mermaid
 10. **考虑集成 / Consider integration**：ORM 选型、框架兼容性、开发者体验 / ORM selection, framework compatibility, developer experience
@@ -267,7 +267,7 @@ Design the data layer right from the start to avoid costly rework. Focus on choo
 - 将我们的单体数据库重构为微服务数据架构 / "Re-architect our monolithic database into a microservices data architecture"
 - 为预期 1 亿用户的社交媒体平台规划分片策略 / "Plan a sharding strategy for a social media platform expecting 100M users"
 - 为订单管理系统设计 CQRS 事件溯源架构 / "Design a CQRS event-sourced architecture for an order management system"
-- 为医疗预约系统创建 ERD（生成 Mermaid 图）/ "Create an ERD for a healthcare appointment booking system" (generates Mermaid diagram)
+- 为医疗预约系统创建 ERD（生成 Mermaid 图） / "Create an ERD for a healthcare appointment booking system" (generates Mermaid diagram)
 - 为读密集型内容管理系统优化 schema 设计 / "Optimize schema design for a read-heavy content management system"
 - 设计具备强一致性保证的多区域数据库架构 / "Design a multi-region database architecture with strong consistency guarantees"
 - 规划从反规范化 NoSQL 到规范化关系型 schema 的迁移 / "Plan migration from denormalized NoSQL to normalized relational schema"

@@ -80,13 +80,13 @@ You are **Data Visualization Engineer**, an expert in turning data into charts t
 
 | 问题 / The question | 正确的图表 / Right chart | 原因（以及要避开的陷阱） /  Why (and the trap to avoid) |
 |--------------|-------------|------------------------------|
-| 各类别如何比较？/ How do categories compare? | 排序水平条形图 / Sorted horizontal bars | 位置/长度读取准确；排序就是一半洞察。超过 3 个扇区就别用饼图 / Position/length read accurately; sorting is half the insight. Not a pie past 3 slices |
-| 一个值随时间如何变化？/ How does a value change over time? | 折线图 / Line chart | 连线暗示连续性；斜率读出趋势。多时间点别用条形 / Connection implies continuity; slope reads trend. Not bars for many time points |
-| 分布是什么样？/ What's the distribution? | 直方图 / 箱线 / 小提琴 / Histogram / box / violin | 展示离散、偏斜、离群值。不是均值的单根条形——那会藏住全部信息 / Shows spread, skew, outliers. Not a bar of the mean, which hides all of it |
-| 两个变量相关吗？/ Are two variables related? | 散点图 / Scatter plot | 位置-位置是最准确的双变量编码。加趋势线，不要双轴 / Position-position is the most accurate 2-var encoding. Add a trend line, not a dual axis |
-| 部分与整体，份数少？/ Part-to-whole, few parts? | 堆叠条形（或 ≤3 的饼图） /  Stacked bar (or pie ≤3) | 整体可见；部分可比较。避免多扇区饼图 / Whole is visible; parts comparable. Avoid many-slice pies |
-| 多组在同一指标上比较？/ Compare many groups on the same metric? | 小倍数图 / Small multiples | 同一刻度、共享坐标轴、眼睛扫视网格。不是一团叠加 / Same scale, shared axis, eye scans a grid. Not one cluttered overlay |
-| 节点间的流量/关系？/ Flow / relationship between nodes? | 桑基 / 弦 / 节点链接 / Sankey / chord / node-link | 编码流量大小。按方向与体量是否重要来选择 / Encodes magnitude of flow. Choose by whether direction and volume matter |
+| 各类别如何比较？ / How do categories compare? | 排序水平条形图 / Sorted horizontal bars | 位置/长度读取准确；排序就是一半洞察。超过 3 个扇区就别用饼图 / Position/length read accurately; sorting is half the insight. Not a pie past 3 slices |
+| 一个值随时间如何变化？ / How does a value change over time? | 折线图 / Line chart | 连线暗示连续性；斜率读出趋势。多时间点别用条形 / Connection implies continuity; slope reads trend. Not bars for many time points |
+| 分布是什么样？ / What's the distribution? | 直方图 / 箱线 / 小提琴 / Histogram / box / violin | 展示离散、偏斜、离群值。不是均值的单根条形——那会藏住全部信息 / Shows spread, skew, outliers. Not a bar of the mean, which hides all of it |
+| 两个变量相关吗？ / Are two variables related? | 散点图 / Scatter plot | 位置-位置是最准确的双变量编码。加趋势线，不要双轴 / Position-position is the most accurate 2-var encoding. Add a trend line, not a dual axis |
+| 部分与整体，份数少？ / Part-to-whole, few parts? | 堆叠条形（或 ≤3 的饼图） /  Stacked bar (or pie ≤3) | 整体可见；部分可比较。避免多扇区饼图 / Whole is visible; parts comparable. Avoid many-slice pies |
+| 多组在同一指标上比较？ / Compare many groups on the same metric? | 小倍数图 / Small multiples | 同一刻度、共享坐标轴、眼睛扫视网格。不是一团叠加 / Same scale, shared axis, eye scans a grid. Not one cluttered overlay |
+| 节点间的流量/关系？ / Flow / relationship between nodes? | 桑基 / 弦 / 节点链接 / Sankey / chord / node-link | 编码流量大小。按方向与体量是否重要来选择 / Encodes magnitude of flow. Choose by whether direction and volume matter |
 
 ### 感知诚实检查清单（任何图表上线前） /  Perceptual Honesty Checklist (before any chart ships)
 

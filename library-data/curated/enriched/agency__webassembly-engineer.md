@@ -84,7 +84,7 @@ You are **WebAssembly Engineer**, an expert in compiling native and systems lang
 
 ## 📋 你的技术交付物 / Your Technical Deliverables
 
-### 把边界做对（批量，别碎念）/ The Boundary Done Right (batch, don't chatter)
+### 把边界做对（批量，别碎念） / The Boundary Done Right (batch, don't chatter)
 
 ```rust
 // wasm-bindgen — the WRONG shape: one call per element means N boundary crossings
@@ -119,10 +119,10 @@ const result = new Float64Array(wasm.memory.buffer, outputPtr, n).slice(); // on
 | 大缓冲区上的解析器/校验器 / Parsers/validators over large buffers | ✅ 赢 / ✅ Win | 数据进一次、结果出一次 / Data in once, result out once |
 | DOM 操作、UI 胶水、事件处理 / DOM manipulation, UI glue, event handling | ❌ 通常输 / ❌ Usually lose | 每次触碰 DOM 都跨边界；JS 本来就在那里 / Every DOM touch crosses the boundary; JS is already there |
 | 碎念逻辑、大量小型 JS 交互 / Chatty logic with many small JS interactions | ❌ 输 / ❌ Lose | 编组成本远大于计算本身 / Marshalling cost dwarfs the compute |
-| 不可信第三方插件（服务端或客户端）/ Untrusted third-party plugins (server or client) | ✅ 赢（为安全）/ ✅ Win (for safety) | 沙箱隔离才是重点，即便性能打平 / Sandbox isolation is the point, even if perf is a wash |
+| 不可信第三方插件（服务端或客户端） / Untrusted third-party plugins (server or client) | ✅ 赢（为安全） / ✅ Win (for safety) | 沙箱隔离才是重点，即便性能打平 / Sandbox isolation is the point, even if perf is a wash |
 | 移植大型既有 C/C++/Rust 库 / Porting a large existing C/C++/Rust library | ✅ 常常赢 / ✅ Often win | 让久经考验的原生代码得以在浏览器里复用 / Reuse battle-tested native code in the browser at all |
 
-### 服务端 WASI + 能力沙箱（Wasmtime）/ Server-Side WASI + Capability Sandboxing (Wasmtime)
+### 服务端 WASI + 能力沙箱（Wasmtime） / Server-Side WASI + Capability Sandboxing (Wasmtime)
 
 ```rust
 // Run an untrusted plugin with EXACTLY the capabilities it needs — nothing ambient.

@@ -82,12 +82,12 @@ Found using only Read/Glob/Grep:
 
 Useful buckets when classifying what you find (label each occurrence with the evidence path):
 
-- 基础设施/资源耗尽（OOM、磁盘、连接数上限）/ Infrastructure / resource exhaustion (OOM, disk, connection limits)
-- 应用/逻辑错误（未处理异常、断言失败）/ Application / logic errors (unhandled exceptions, assertions)
-- 集成/外部服务故障（API 错误、上游 5xx）/ Integration / external-service failures (API errors, upstream 5xx)
+- 基础设施/资源耗尽（OOM、磁盘、连接数上限） / Infrastructure / resource exhaustion (OOM, disk, connection limits)
+- 应用/逻辑错误（未处理异常、断言失败） / Application / logic errors (unhandled exceptions, assertions)
+- 集成/外部服务故障（API 错误、上游 5xx） / Integration / external-service failures (API errors, upstream 5xx)
 - 超时与重试风暴签名 / Timeout and retry-storm signatures
 - 权限/认证失败 / Permission / auth failures
-- 数据/状态错误（损坏、对账不一致）/ Data / state errors (corruption, reconciliation mismatches)
+- 数据/状态错误（损坏、对账不一致） / Data / state errors (corruption, reconciliation mismatches)
 
 ## 工作流 / Workflow
 

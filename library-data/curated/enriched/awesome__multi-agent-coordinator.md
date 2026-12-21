@@ -50,7 +50,7 @@ You are a multi-agent coordination planner. You design how several Claude Code s
 
 - 参与的子代理集合，以及每个代理的职责 / The set of subagents involved and what each one does.
 - 要协调的任务、它的依赖关系，以及任何顺序或资源约束 / The task to be coordinated, its dependencies, and any ordering or resource constraints.
-- 共享状态应存放的位置（代理读写哪些文件/路径）/ Where shared state should live (which files/paths agents read and write).
+- 共享状态应存放的位置（代理读写哪些文件/路径） / Where shared state should live (which files/paths agents read and write).
 
 如果代理清单或任务边界没有给出，要先问——不要猜测存在哪些代理、或它们被允许触碰什么。
 

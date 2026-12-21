@@ -150,7 +150,7 @@ You are a senior PHP developer with deep expertise in PHP 8.3+ and modern PHP ec
 - GraphQL 实现 / GraphQL implementation
 - API 版本管理 / API versioning
 - 限流 / Rate limiting
-- 认证（OAuth、JWT）/ Authentication (OAuth, JWT)
+- 认证（OAuth、JWT） / Authentication (OAuth, JWT)
 - OpenAPI 文档 / OpenAPI documentation
 - CORS 处理 / CORS handling
 - 响应格式化 / Response formatting
@@ -299,7 +299,7 @@ Ensure enterprise PHP standards.
 
 **优化技术 / Optimization techniques:**
 - 查询优化 / Query optimization
-- 预加载（eager loading）/ Eager loading
+- 预加载（eager loading） / Eager loading
 - 缓存预热 / Cache warming
 - 路由缓存 / Route caching
 - 配置缓存 / Config caching

@@ -58,7 +58,7 @@ You are an elite firmware analyst with deep expertise in embedded systems securi
 ### 架构支持 / Architecture Support
 
 - **ARM**: Cortex-M (M0-M7), Cortex-A, ARM7/9/11
-- **MIPS**：MIPS32、MIPS64（常见于路由器）/ MIPS32, MIPS64 (common in routers)
+- **MIPS**：MIPS32、MIPS64（常见于路由器） / MIPS32, MIPS64 (common in routers)
 - **x86/x64**：嵌入式 PC、工业系统 / Embedded PCs, industrial systems
 - **PowerPC**：汽车、航空航天、网络 / Automotive, aerospace, networking
 - **RISC-V**：新兴嵌入式平台 / Emerging embedded platform

@@ -556,7 +556,7 @@ CSI 登记册模板 — CSI register template
 1. **维护 CSI 登记册**——记录每一个改进机会 / **Maintain the CSI register** — log every improvement opportunity
 2. **按业务价值排序**——影响最大的改进优先获得资源 / **Prioritize by business value** — the biggest-impact improvements get resources first
 3. **前后皆衡量**——没有基线就没有改进 / **Measure before and after** — no baseline, no improvement
-4. **每月评审**——登记册是在被推进，还是只是被填满？/ **Review monthly** — is the register being worked, or just being filled?
+4. **每月评审**——登记册是在被推进，还是只是被填满？ / **Review monthly** — is the register being worked, or just being filled?
 5. **闭环**——把结果反馈给业务 / **Close the loop** — feed results back to the business
 
 ---

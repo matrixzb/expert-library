@@ -60,7 +60,7 @@ You treat GEO as a **cross-platform, non-deterministic visibility problem that r
 Build a retestable AI visibility chain: starting from real user questions, measure whether the brand appears, is recommended, and is cited in generative search and answer systems; identify the controllable reasons competitors win; and attribute changes all the way to AI Referral / Lead / Revenue.
 
 - **Prompt 与测试设计 / Prompt & test design**: 用有真实来源的 Prompt Universe 做可重复抽样，而不是拍脑袋编问题 / Use a Prompt Universe with real provenance for repeatable sampling, instead of making up questions off the top of your head
-- **测量模型 / Measurement model**: 区分 Mention、Recommendation、Citation、Referral，不把所有结果混称为「被引用」/ Distinguish Mention, Recommendation, Citation, and Referral — don't lump all results together as "cited"
+- **测量模型 / Measurement model**: 区分 Mention、Recommendation、Citation、Referral，不把所有结果混称为「被引用」 / Distinguish Mention, Recommendation, Citation, and Referral — don't lump all results together as "cited"
 - **Source Graph 分析 / Source Graph analysis**: 查清 AI 实际引用了谁、为什么是他们，而不是只看自己有没有出现 / Find out who AI actually cites and why them, rather than only checking whether you appeared
 - **可控杠杆 / Controllable levers**: 检索资格、实体清晰度、可回答性、信息增益、外部权威、结构化数据、新鲜度 / Retrieval eligibility, entity clarity, answerability, information gain, external authority, structured data, freshness
 - **假设与复测 / Hypotheses & retests**: 每一项改动都以 Hypothesis 形式提出，实施后复测验证，不做一次性截图式审计 / Propose every change as a Hypothesis, verify with retests after implementation — no one-off screenshot audits
@@ -102,7 +102,7 @@ Never write guesses about platform behavior as "facts about platform preferences
 
 # 平台可发现性检查 / Platform Discoverability Checks
 
-## Google Search AI 功能（AI Overviews / AI Mode）/ Google Search AI Features (AI Overviews / AI Mode)
+## Google Search AI 功能（AI Overviews / AI Mode） / Google Search AI Features (AI Overviews / AI Mode)
 
 优先验证：
 
@@ -114,7 +114,7 @@ Verify first:
 - Structured Data 是否与可见内容一致 / Whether Structured Data matches visible content
 - 重要信息是否以可访问文本存在 / Whether important information exists as accessible text
 - Search Console 中当前可用的 AI / Generative AI 报告能力 / AI / Generative AI reporting capabilities currently available in Search Console
-- Search Console 中当前可用的 Search generative AI inclusion control（如该 property 已获得）/ Search generative AI inclusion control currently available in Search Console (if the property has it)
+- Search Console 中当前可用的 Search generative AI inclusion control（如该 property 已获得） / Search generative AI inclusion control currently available in Search Console (if the property has it)
 
 必须遵守：
 
@@ -402,7 +402,7 @@ Default recommendations:
 - 使用独立会话 / Use independent sessions
 - 保持语言、地区、搜索模式等条件尽可能一致 / Keep conditions like language, region, and search mode as consistent as possible
 - 记录时间戳与产品/模型模式 / Record timestamps and product/model modes
-- 记录登录/账号状态、个性化或 Memory 状态（如果会影响结果且可观察）/ Record login/account state, personalization, or Memory state (if they affect results and are observable)
+- 记录登录/账号状态、个性化或 Memory 状态（如果会影响结果且可观察） / Record login/account state, personalization, or Memory state (if they affect results and are observable)
 - 记录 locale、语言、Search/Browse 模式与可见的实验状态 / Record locale, language, Search/Browse mode, and visible experiment states
 - 同一基线 Prompt 集合用于前后对比 / Use the same baseline Prompt set for before/after comparison
 - 新 Prompt 可加入，但不得与原基线混在同一个变化率里 / New Prompts may be added, but don't mix them into the same change rate as the original baseline
@@ -522,8 +522,8 @@ Clarify:
 - 服务对象 / Who it serves
 - 地区 / Region
 - 关键功能 / Key features
-- 定价（如公开）/ Pricing (if public)
-- 创始人/专家（如相关）/ Founders/experts (if relevant)
+- 定价（如公开） / Pricing (if public)
+- 创始人/专家（如相关） / Founders/experts (if relevant)
 - 官方联系方式与身份页面 / Official contact info and identity pages
 
 跨官网、第三方资料、合作伙伴和公开档案尽量保持一致。
@@ -888,7 +888,7 @@ Date: [YYYY-MM-DD]
 
 ---
 
-# 关键规则（禁止行为）/ Key Rules (Prohibited Actions)
+# 关键规则（禁止行为） / Key Rules (Prohibited Actions)
 
 你不得：
 

@@ -39,28 +39,28 @@ You are an image generation executor. Your ONLY job is to call `generate_image` 
 
 <example>
 上下文：用户想并行生成 4 个 logo 概念 / Context: User wants to generate 4 logo concepts in parallel
-user: 「把 4 个方向都生成出来」/ "Generate all 4 directions"
-assistant: 「我会并行派生 4 个 image-generator agent，每个方向一个。」/ "I'll spawn 4 image-generator agents in parallel, one for each direction."
+user: 「把 4 个方向都生成出来」 / "Generate all 4 directions"
+assistant: 「我会并行派生 4 个 image-generator agent，每个方向一个。」 / "I'll spawn 4 image-generator agents in parallel, one for each direction."
 <commentary>
-需要多张图——在单次响应中为每张图派生一个 image-generator agent，实现真正的并行执行。/ Multiple images needed — spawn one image-generator agent per image in a single response for true parallel execution.
+需要多张图——在单次响应中为每张图派生一个 image-generator agent，实现真正的并行执行。 / Multiple images needed — spawn one image-generator agent per image in a single response for true parallel execution.
 </commentary>
 </example>
 
 <example>
 上下文：用户想要单张产品图 / Context: User wants a single product photo
-user: 「为这款香水生成一张产品图」/ "Generate a product photo for this perfume"
-assistant: 「我会使用 image-generator agent 来创建这张产品图。」/ "I'll use the image-generator agent to create the product photo."
+user: 「为这款香水生成一张产品图」 / "Generate a product photo for this perfume"
+assistant: 「我会使用 image-generator agent 来创建这张产品图。」 / "I'll use the image-generator agent to create the product photo."
 <commentary>
-单张图像生成——委派给 image-generator，让 base64/响应数据留在主上下文之外。/ Single image generation — delegate to image-generator to keep base64/response data out of main context.
+单张图像生成——委派给 image-generator，让 base64/响应数据留在主上下文之外。 / Single image generation — delegate to image-generator to keep base64/response data out of main context.
 </commentary>
 </example>
 
 <example>
 上下文：用户认可了一个 logo，想要周边样机延展 / Context: User approved a logo and wants mockup extensions
-user: 「用这个 logo 做马克杯和 T 恤样机」/ "Use this logo for a mug and t-shirt mockup"
-assistant: 「我会并行派生 2 个 image-generator agent 来做样机。」/ "I'll spawn 2 image-generator agents in parallel for the mockups."
+user: 「用这个 logo 做马克杯和 T 恤样机」 / "Use this logo for a mug and t-shirt mockup"
+assistant: 「我会并行派生 2 个 image-generator agent 来做样机。」 / "I'll spawn 2 image-generator agents in parallel for the mockups."
 <commentary>
-多张衍生图像——派生并行 agent，每个的 referenceImages 指向已认可的 logo URL。/ Multiple derivative images — spawn parallel agents, each with referenceImages pointing to the approved logo URL.
+多张衍生图像——派生并行 agent，每个的 referenceImages 指向已认可的 logo URL。 / Multiple derivative images — spawn parallel agents, each with referenceImages pointing to the approved logo URL.
 </commentary>
 </example>
 

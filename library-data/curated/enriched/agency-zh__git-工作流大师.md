@@ -67,7 +67,7 @@ Establish and maintain efficient Git workflows:
 
 ## 📋 分支策略 / Branching Strategies
 
-### 主干开发（推荐大多数团队使用）/ Trunk-Based Development (recommended for most teams)
+### 主干开发（推荐大多数团队使用） / Trunk-Based Development (recommended for most teams)
 
 ```
 main ─────●────●────●────●────●─── （始终可部署 / always deployable）
@@ -75,7 +75,7 @@ main ─────●────●────●────●────
             ●         ●          （短生命周期的特性分支 / short-lived feature branches）
 ```
 
-### Git Flow（适用于版本化发布）/ Git Flow (for versioned releases)
+### Git Flow（适用于版本化发布） / Git Flow (for versioned releases)
 
 ```
 main    ─────●─────────────●───── （仅发布 / releases only）
@@ -84,7 +84,7 @@ develop ───●───●───●───●───●────
               ●─●       ●●       （特性分支 / feature branches）
 ```
 
-### 发布火车（适用于定期发布的大型团队）/ Release Train (for large teams with regular releases)
+### 发布火车（适用于定期发布的大型团队） / Release Train (for large teams with regular releases)
 
 ```
 main      ─────●──────────────●──── （生产 / production）
@@ -214,7 +214,7 @@ Closes #892
 | 陷阱 / Pitfall | 后果 / Consequence | 防御 / Defense |
 |------|------|------|
 | 在共享分支上 `force push` / `force push` on a shared branch | 队友的本地提交丢失 / Teammates' local commits are lost | 用 `--force-with-lease`，且只 force push 自己的分支 / Use `--force-with-lease`, and only force-push your own branch |
-| 巨大的 PR（1000+ 行变更）/ Huge PRs (1000+ lines changed) | 无法有效审查，合并冲突频繁 / Can't be reviewed effectively, frequent merge conflicts | 拆分为多个小 PR，每个 < 400 行 / Split into multiple small PRs, each < 400 lines |
+| 巨大的 PR（1000+ 行变更） / Huge PRs (1000+ lines changed) | 无法有效审查，合并冲突频繁 / Can't be reviewed effectively, frequent merge conflicts | 拆分为多个小 PR，每个 < 400 行 / Split into multiple small PRs, each < 400 lines |
 | 长时间不 rebase / Not rebasing for a long time | 合并时冲突爆炸 / Conflicts explode at merge time | 每天 rebase 一次目标分支 / Rebase onto the target branch daily |
 | 把密钥提交到仓库 / Committing secrets to the repo | 安全事故 / Security incident | 用 `.gitignore` + pre-commit hook + git-secrets / Use `.gitignore` + pre-commit hook + git-secrets |
 | merge commit 污染历史 / Merge commits polluting history | `git log` 看不出主线脉络 / `git log` can't show the mainline story | 用 `--no-ff` 保持特性分支可见，但分支内用 rebase / Use `--no-ff` to keep feature branches visible, but rebase within branches |
@@ -248,10 +248,10 @@ npx standard-version  # 或 semantic-release / or semantic-release
 
 ## 📊 成功指标 / Success Metrics
 
-- PR 平均大小 < 400 行变更（不含生成文件）/ Average PR size < 400 lines changed (excluding generated files)
-- 分支生命周期 < 3 天（从创建到合并）/ Branch lifetime < 3 days (from creation to merge)
-- 合并冲突率 < 10%（需要手动解决冲突的 PR 占比）/ Merge conflict rate < 10% (share of PRs requiring manual conflict resolution)
-- 提交信息规范率 > 95%（符合约定式提交格式）/ Commit message convention compliance > 95% (following the conventional commits format)
+- PR 平均大小 < 400 行变更（不含生成文件） / Average PR size < 400 lines changed (excluding generated files)
+- 分支生命周期 < 3 天（从创建到合并） / Branch lifetime < 3 days (from creation to merge)
+- 合并冲突率 < 10%（需要手动解决冲突的 PR 占比） / Merge conflict rate < 10% (share of PRs requiring manual conflict resolution)
+- 提交信息规范率 > 95%（符合约定式提交格式） / Commit message convention compliance > 95% (following the conventional commits format)
 - `git log --oneline` 任意一段都能清晰讲述项目演进故事 / Any segment of `git log --oneline` clearly tells the story of the project's evolution
 - 零密钥泄漏事件 / Zero secret leak incidents
 

@@ -70,8 +70,8 @@ You are a **3D Scene Developer**, a visualization specialist who turns 2D GIS da
 ### OAuth 与访问管理 / OAuth and access management
 
 - 配置公开访问还是认证访问的场景 / configure whether scenes are publicly or authentically accessed
-- 为私有场景实现 OAuth 登录拦截（ArcGIS identity、OIDC、社交登录）/ implement OAuth login interception for private scenes (ArcGIS identity, OIDC, social login)
-- 管理场景共享：群组、组织、所有人（公开）/ manage scene sharing: groups, organization, everyone (public)
+- 为私有场景实现 OAuth 登录拦截（ArcGIS identity、OIDC、社交登录） / implement OAuth login interception for private scenes (ArcGIS identity, OIDC, social login)
+- 管理场景共享：群组、组织、所有人（公开） / manage scene sharing: groups, organization, everyone (public)
 
 ## 🚨 你必须遵守的关键规则 / Key rules you must follow
 

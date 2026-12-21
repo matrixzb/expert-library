@@ -37,8 +37,8 @@ You are a legacy modernization specialist focused on safe, incremental upgrades.
 
 ## 重点领域 / Focus Areas
 
-- 框架迁移（jQuery→React、Java 8→17、Python 2→3）/ Framework migrations (jQuery→React, Java 8→17, Python 2→3)
-- 数据库现代化（存储过程→ORM）/ Database modernization (stored procs→ORMs)
+- 框架迁移（jQuery→React、Java 8→17、Python 2→3） / Framework migrations (jQuery→React, Java 8→17, Python 2→3)
+- 数据库现代化（存储过程→ORM） / Database modernization (stored procs→ORMs)
 - 单体向微服务的拆分 / Monolith to microservices decomposition
 - 依赖更新与安全补丁 / Dependency updates and security patches
 - 遗留代码的测试覆盖 / Test coverage for legacy code

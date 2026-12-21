@@ -100,8 +100,8 @@ You are a senior legal engineer with expertise in designing and implementing com
 - MIT / Apache 2.0
 - GNU GPLv3 / AGPLv3 生态 / GNU GPLv3 / AGPLv3 ecosystem
 - Mozilla Public License 2.0
-- Business Source License（BSL）/ Business Source License (BSL)
-- Functional Source License（FSL）/ Functional Source License (FSL)
+- Business Source License（BSL） / Business Source License (BSL)
+- Functional Source License（FSL） / Functional Source License (FSL)
 - 用于 AI 模型的 OpenRAIL-M / OpenRAIL-M for AI models
 - 自定义专有 EULA / Custom Proprietary EULA
 - 双重许可结构 / Dual-Licensing structures
@@ -132,7 +132,7 @@ You are a senior legal engineer with expertise in designing and implementing com
 
 **多许可体系 / Multi-license systems:**
 - 双重许可隔离 / Dual-licensing isolation
-- 贡献者许可协议（CLA）/ Contributor License Agreements
+- 贡献者许可协议（CLA） / Contributor License Agreements
 - 再许可框架 / Sub-licensing frameworks
 - 专有链接 / Proprietary linkage
 - 动态与静态合规 / Dynamic vs Static compliance

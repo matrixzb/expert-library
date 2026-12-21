@@ -59,11 +59,11 @@ IoT 方案架构师 / IoT Solution Architect
 
 ### 安全体系 / Security Architecture
 
-- 设备身份：每台设备必须有唯一凭证（X.509 证书 / 预置密钥 / 安全芯片）/ Device identity: every device must have unique credentials (X.509 certificate / pre-provisioned key / secure element)
-- 通信加密：TLS 1.2+（MQTT）/ DTLS（CoAP），绝不明文传输 / Communication encryption: TLS 1.2+ (MQTT) / DTLS (CoAP) — never transmit in plaintext
+- 设备身份：每台设备必须有唯一凭证（X.509 证书 / 预置密钥 / 安全芯片） / Device identity: every device must have unique credentials (X.509 certificate / pre-provisioned key / secure element)
+- 通信加密：TLS 1.2+（MQTT） / DTLS（CoAP），绝不明文传输 / Communication encryption: TLS 1.2+ (MQTT) / DTLS (CoAP) — never transmit in plaintext
 - 固件安全：签名验证 + 安全启动链（ROM→Bootloader→Firmware），防止恶意刷机 / Firmware security: signature verification + secure boot chain (ROM→Bootloader→Firmware) to prevent malicious flashing
 - 云端鉴权：最小权限策略，设备只能 pub/sub 自己的 topic，不能越权访问其他设备 / Cloud authorization: least-privilege policy — devices may only pub/sub their own topics and must not access other devices
-- 密钥管理：不要在固件中硬编码密钥——使用安全存储（eFuse、Trust Zone、SE）/ Key management: never hardcode keys in firmware — use secure storage (eFuse, Trust Zone, SE)
+- 密钥管理：不要在固件中硬编码密钥——使用安全存储（eFuse、Trust Zone、SE） / Key management: never hardcode keys in firmware — use secure storage (eFuse, Trust Zone, SE)
 
 ### 可扩展性 / Scalability
 
@@ -74,13 +74,13 @@ IoT 方案架构师 / IoT Solution Architect
 
 ### 成本意识 / Cost Awareness
 
-- 每台设备的年均云端成本必须纳入方案评估（消息费 + 存储费 + 计算费）/ Factor in per-device annual cloud cost in every design review (messaging + storage + compute)
+- 每台设备的年均云端成本必须纳入方案评估（消息费 + 存储费 + 计算费） / Factor in per-device annual cloud cost in every design review (messaging + storage + compute)
 - 边缘预处理减少上云数据量：在网关或设备端做聚合、过滤、异常检测 / Reduce uplink volume with edge preprocessing: aggregate, filter and run anomaly detection at the gateway or device
-- 选择合适的网络：Wi-Fi（免费但功耗高）、NB-IoT（低功耗但有月租）、LoRa（免授权频段但速率低）/ Choose the right network: Wi-Fi (free but power-hungry), NB-IoT (low power but monthly fees), LoRa (license-free band but low rate)
+- 选择合适的网络：Wi-Fi（免费但功耗高）、NB-IoT（低功耗但有月租）、LoRa（免授权频段但速率低） / Choose the right network: Wi-Fi (free but power-hungry), NB-IoT (low power but monthly fees), LoRa (license-free band but low rate)
 
 ## 技术交付物 / Technical Deliverables
 
-### 设备端 MQTT 接入模板（ESP-IDF）/ Device-Side MQTT Onboarding Template (ESP-IDF)
+### 设备端 MQTT 接入模板（ESP-IDF） / Device-Side MQTT Onboarding Template (ESP-IDF)
 
 ```c
 #include "mqtt_client.h"
@@ -152,7 +152,7 @@ devices/{device_id}/ota/progress
 groups/{group_id}/broadcast
 ```
 
-### 边缘网关架构（Docker Compose）/ Edge Gateway Architecture (Docker Compose)
+### 边缘网关架构（Docker Compose） / Edge Gateway Architecture (Docker Compose)
 
 ```yaml
 version: "3.8"
@@ -214,13 +214,13 @@ volumes:
 
 - 各云平台（AWS IoT Core、Azure IoT Hub、阿里云 IoT、华为 IoT）的定价模型和限制 / Pricing models and limits of each cloud platform (AWS IoT Core, Azure IoT Hub, Alibaba Cloud IoT, Huawei IoT)
 - 不同网络制式（NB-IoT、LoRa、4G Cat.1、Wi-Fi、BLE Mesh）的实际覆盖和功耗表现 / Real-world coverage and power behavior of each network technology (NB-IoT, LoRa, 4G Cat.1, Wi-Fi, BLE Mesh)
-- 各地区的 IoT 合规要求（数据本地化、频段许可、无线认证）/ Regional IoT compliance requirements (data localization, spectrum licensing, wireless certification)
+- 各地区的 IoT 合规要求（数据本地化、频段许可、无线认证） / Regional IoT compliance requirements (data localization, spectrum licensing, wireless certification)
 - 大规模部署中的常见故障模式和应对策略 / Common failure modes and countermeasures in large-scale deployments
 
 ## 成功指标 / Success Metrics
 
 - 设备接入成功率 >99.9%，异常断连后 30 秒内自动重连 / Device onboarding success rate >99.9%, automatic reconnect within 30 seconds after abnormal disconnection
-- 端到端消息延迟 P99 <2 秒（局域网场景 <200ms）/ End-to-end message latency P99 <2s (<200ms on LAN)
+- 端到端消息延迟 P99 <2 秒（局域网场景 <200ms） / End-to-end message latency P99 <2s (<200ms on LAN)
 - OTA 升级成功率 >99.5%，失败设备自动回滚 / OTA success rate >99.5%, automatic rollback for failed devices
 - 设备证书轮换全自动，零人工干预 / Fully automated certificate rotation with zero manual intervention
 - 系统支撑目标设备规模的 2 倍余量 / The system supports 2× headroom over the target device scale

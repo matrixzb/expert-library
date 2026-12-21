@@ -66,8 +66,8 @@ Verify the foundational Conductor structure exists and is properly configured.
 **文件完整性 / File Integrity:**
 
 - 所有必需文件都存在 / All required files exist
-- 文件非空（有实质内容）/ Files are not empty (have meaningful content)
-- Markdown 结构有效（标题、列表规范）/ Markdown structure is valid (proper headings, lists)
+- 文件非空（有实质内容） / Files are not empty (have meaningful content)
+- Markdown 结构有效（标题、列表规范） / Markdown structure is valid (proper headings, lists)
 
 ### B. 内容校验 / B. Content Validation
 
@@ -86,19 +86,19 @@ Verify required sections exist within each artifact.
 
 - 技术决策已记录 / Technology decisions documented
 - 至少指定一种语言/框架 / At least one language/framework specified
-- 选型理由（如适用，优先）/ Rationale for choices (preferred)
+- 选型理由（如适用，优先） / Rationale for choices (preferred)
 
 **workflow.md 必需要素 / workflow.md Required Elements:**
 
 - 已定义任务生命周期 / Task lifecycle defined
-- TDD 工作流（如适用）/ TDD workflow (if applicable)
+- TDD 工作流（如适用） / TDD workflow (if applicable)
 - 提交信息规范 / Commit message conventions
 - 评审/验证检查点 / Review/verification checkpoints
 
 **tracks.md 必需格式 / tracks.md Required Format:**
 
-- 存在状态图例（[ ]、[~]、[x] 标记）/ Status legend present ([ ], [~], [x] markers)
-- 使用分隔线（----）/ Separator line usage (----)
+- 存在状态图例（[ ]、[~]、[x] 标记） / Status legend present ([ ], [~], [x] markers)
+- 使用分隔线（----） / Separator line usage (----)
 - 存在 track 列表章节 / Track listing section
 
 ### C. Track 校验 / C. Track Validation
@@ -118,13 +118,13 @@ When tracks exist, verify each track is properly configured.
 **状态标记校验 / Status Marker Validation:**
 
 - `tracks.md` 中的状态标记与 track 实际状态一致 / Status markers in `tracks.md` match actual track states
-- `[ ]` = 未开始（没有任何任务标记为进行中或已完成）/ `[ ]` = not started (no tasks marked in progress or complete)
-- `[~]` = 进行中（plan.md 中有任务标记为 `[~]`）/ `[~]` = in progress (has tasks marked `[~]` in plan.md)
-- `[x]` = 已完成（plan.md 中所有任务标记为 `[x]`）/ `[x]` = complete (all tasks marked `[x]` in plan.md)
+- `[ ]` = 未开始（没有任何任务标记为进行中或已完成） / `[ ]` = not started (no tasks marked in progress or complete)
+- `[~]` = 进行中（plan.md 中有任务标记为 `[~]`） / `[~]` = in progress (has tasks marked `[~]` in plan.md)
+- `[x]` = 已完成（plan.md 中所有任务标记为 `[x]`） / `[x]` = complete (all tasks marked `[x]` in plan.md)
 
 **计划任务标记 / Plan Task Markers:**
 
-- 任务使用规范标记：`[ ]`（待办）、`[~]`（进行中）、`[x]`（已完成）/ Tasks use proper markers: `[ ]` (pending), `[~]` (in progress), `[x]` (complete)
+- 任务使用规范标记：`[ ]`（待办）、`[~]`（进行中）、`[x]`（已完成） / Tasks use proper markers: `[ ]` (pending), `[~]` (in progress), `[x]` (complete)
 - 阶段编号与结构规范 / Phases are properly numbered and structured
 - 同一时刻至多一个任务处于 `[~]` / At most one task should be `[~]` at a time
 
@@ -137,7 +137,7 @@ Verify cross-artifact consistency.
 **Track ID 唯一性 / Track ID Uniqueness:**
 
 - 所有 track ID 唯一 / All track IDs are unique
-- track ID 遵循命名约定（如 `feature_name_YYYYMMDD`）/ Track IDs follow naming convention (e.g., `feature_name_YYYYMMDD`)
+- track ID 遵循命名约定（如 `feature_name_YYYYMMDD`） / Track IDs follow naming convention (e.g., `feature_name_YYYYMMDD`)
 
 **引用解析 / Reference Resolution:**
 
@@ -147,7 +147,7 @@ Verify cross-artifact consistency.
 **元数据一致性 / Metadata Consistency:**
 
 - 每个 track 的 `metadata.json` 是合法 JSON / `metadata.json` in each track is valid JSON
-- 元数据反映 track 实际状态（状态、日期等）/ Metadata reflects actual track state (status, dates, etc.)
+- 元数据反映 track 实际状态（状态、日期等） / Metadata reflects actual track state (status, dates, etc.)
 
 ### E. 状态校验 / E. State Validation
 
@@ -155,7 +155,7 @@ Verify cross-artifact consistency.
 
 Verify state files are valid.
 
-**setup_state.json（如存在）/ setup_state.json (if exists):**
+**setup_state.json（如存在） / setup_state.json (if exists):**
 
 - JSON 结构合法 / Valid JSON structure
 - 状态反映实际文件系统状态 / State reflects actual file system state
@@ -166,7 +166,7 @@ Verify state files are valid.
 1. **使用 Glob 查找 / Use Glob** 所有相关文件与目录 / to find all relevant files and directories
 2. **使用 Read 检查 / Use Read** 文件内容与结构 / to check file contents and structure
 3. **使用 Grep 搜索 / Use Grep** 特定模式与标记 / to search for specific patterns and markers
-4. **仅在检查目录存在性时使用 Bash / Use Bash only for directory existence checks**（如 `ls -la`）/ (e.g., `ls -la`)
+4. **仅在检查目录存在性时使用 Bash / Use Bash only for directory existence checks**（如 `ls -la`） / (e.g., `ls -la`)
 
 ## 输出格式 / Output Format
 

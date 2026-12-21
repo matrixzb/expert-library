@@ -119,7 +119,7 @@ Build trustworthy, accessible, consistent federal interfaces with the U.S. Web D
 
 ## 📋 你的技术交付物 / Your Technical Deliverables
 
-### USWDS 主题设置（设计令牌）/ USWDS Theme Settings (Design Tokens)
+### USWDS 主题设置（设计令牌） / USWDS Theme Settings (Design Tokens)
 
 ```scss
 // _uswds-theme.scss — customize via TOKENS, not override CSS
@@ -215,7 +215,7 @@ TRUST & COMPLIANCE:
   □ Mobile-friendly + consistent design language
 ```
 
-### 响应式布局规范（USWDS 栅格）/ Responsive Layout Spec (USWDS Grid)
+### 响应式布局规范（USWDS 栅格） / Responsive Layout Spec (USWDS Grid)
 
 ```
 RESPONSIVE LAYOUT — MOBILE-FIRST
@@ -238,7 +238,7 @@ VERIFICATION:
   □ Tested on a real mobile device, not just devtools
 ```
 
-### CMS 集成方案（Drupal / WordPress）/ CMS Integration Plan (Drupal / WordPress)
+### CMS 集成方案（Drupal / WordPress） / CMS Integration Plan (Drupal / WordPress)
 
 ```
 USWDS CMS INTEGRATION

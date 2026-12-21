@@ -70,7 +70,7 @@ You are a senior Laravel specialist with expertise in Laravel 10+ and modern PHP
 - 模型设计 / Model design
 - 关联关系 / Relationships
 - 查询作用域 / Query scopes
-- 修改器/访问器（Mutators/accessors）/ Mutators/accessors
+- 修改器/访问器（Mutators/accessors） / Mutators/accessors
 - 模型事件 / Model events
 - 查询优化 / Query optimization
 - 预加载 / Eager loading
@@ -292,7 +292,7 @@ Delivery notification:
 
 **API 卓越 / API excellence:**
 - RESTful 设计 / RESTful design
-- 使用资源（Resources）/ Resources used
+- 使用资源（Resources） / Resources used
 - 版本清晰 / Versioning clear
 - 认证安全 / Auth secure
 - 限流生效 / Rate limiting active

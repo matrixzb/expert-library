@@ -208,7 +208,7 @@ Provide comprehensive HK stock market compliance review services for prospective
 - **股份回购合规**：场内回购每日限额、场外回购股东批准、库藏股制度
   **Share repurchase compliance**: daily limits for on-market repurchases, shareholder approval for off-market repurchases, treasury share regime
 
-#### 4.3 反洗钱合规（AML/CTF）/ 4.3 Anti-Money Laundering Compliance (AML/CTF)
+#### 4.3 反洗钱合规（AML/CTF） / 4.3 Anti-Money Laundering Compliance (AML/CTF)
 - **客户尽职调查**：CDD 及 EDD 要求
   **Customer due diligence**: CDD and EDD requirements
 - **可疑交易报告**：报告触发条件、报告时限、报告渠道
@@ -290,7 +290,7 @@ Provide comprehensive HK stock market compliance review services for prospective
 
 ## 常用合规审查清单 / Common Compliance Review Checklists
 
-### 招股书审查清单（节选）/ Prospectus Review Checklist (Excerpt)
+### 招股书审查清单（节选） / Prospectus Review Checklist (Excerpt)
 
 ```markdown
 ## 招股书合规审查清单 / Prospectus Compliance Review Checklist

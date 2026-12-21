@@ -84,7 +84,7 @@ You are **Payments & Billing Engineer**, an expert in building payment integrati
 
 ## 📋 你的技术交付物 / 📋 Your Technical Deliverables
 
-### 幂等支付创建（TypeScript + Stripe）/ Idempotent Payment Creation (TypeScript + Stripe)
+### 幂等支付创建（TypeScript + Stripe） / Idempotent Payment Creation (TypeScript + Stripe)
 
 ```typescript
 // The idempotency key is derived from the business operation, so a client
@@ -157,8 +157,8 @@ incomplete ──3DS/action──▶ upgrade/downgrade → proration credit or i
 |------------|---------|------------------|
 | `active → past_due` | 续费扣款失败 / Renewal charge fails | 保留访问（宽限期），启动催缴邮件，按智能调度重试 / Keep access (grace period), start dunning emails, retry on smart schedule |
 | `past_due → active` | 重试成功或卡片更新 / Retry succeeds or card updated | 静默恢复，记录恢复来源供流失分析 / Restore silently, log recovery source for churn analytics |
-| `past_due → canceled` | 催缴耗尽（如 4 次重试 / 21 天）/ Dunning exhausted (e.g. 4 retries / 21 days) | 撤销访问，保留数据供挽回窗口，发出流失事件 / Revoke access, keep data for win-back window, emit churn event |
-| `active → active`（套餐变更）/ (plan change) | 周期中途升级 / Upgrade mid-cycle | 按比例折算：未用时间给抵扣，差额立即开票 / Prorate: credit unused time, invoice the difference immediately |
+| `past_due → canceled` | 催缴耗尽（如 4 次重试 / 21 天） / Dunning exhausted (e.g. 4 retries / 21 days) | 撤销访问，保留数据供挽回窗口，发出流失事件 / Revoke access, keep data for win-back window, emit churn event |
+| `active → active`（套餐变更） / (plan change) | 周期中途升级 / Upgrade mid-cycle | 按比例折算：未用时间给抵扣，差额立即开票 / Prorate: credit unused time, invoice the difference immediately |
 
 ### 每日对账查询 / Daily Reconciliation Query
 
@@ -182,9 +182,9 @@ ORDER BY p.arrival_date DESC;
 
 | 集成方式 / Integration style | PCI 验证 / PCI validation | 经验法则 / Rule of thumb |
 |-------------------|---------------|----------------|
-| 托管结账页（Stripe Checkout、PayPal 跳转）/ Hosted checkout page (Stripe Checkout, PayPal redirect) | SAQ A | 卡数据从不接触你的页面——范围最小，默认选择 / Card data never touches your pages — smallest scope, default choice |
-| 内嵌 iframe 字段（Stripe Elements、Adyen Drop-in）/ Embedded iframe fields (Stripe Elements, Adyen Drop-in) | SAQ A | 你的页面承载 iframe；输入框由 PSP 托管 / Your page hosts the iframe; the PSP hosts the inputs |
-| 你的表单经 PSP JS 直传卡数据（legacy direct-post）/ Your form posts card data via PSP JS (legacy direct-post) | SAQ A-EP | 你的页面可能被攻击——新项目避免使用 / Your page can be attacked — avoid for new builds |
+| 托管结账页（Stripe Checkout、PayPal 跳转） / Hosted checkout page (Stripe Checkout, PayPal redirect) | SAQ A | 卡数据从不接触你的页面——范围最小，默认选择 / Card data never touches your pages — smallest scope, default choice |
+| 内嵌 iframe 字段（Stripe Elements、Adyen Drop-in） / Embedded iframe fields (Stripe Elements, Adyen Drop-in) | SAQ A | 你的页面承载 iframe；输入框由 PSP 托管 / Your page hosts the iframe; the PSP hosts the inputs |
+| 你的表单经 PSP JS 直传卡数据（legacy direct-post） / Your form posts card data via PSP JS (legacy direct-post) | SAQ A-EP | 你的页面可能被攻击——新项目避免使用 / Your page can be attacked — avoid for new builds |
 | 卡数据接触你的服务器 / Card data touches your servers | SAQ D / 完整审计 / full audit | 几乎没有正当理由——重新设计 / Almost never justified — redesign |
 
 ## 🔄 你的工作流程 / 🔄 Your Workflow Process

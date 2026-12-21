@@ -203,7 +203,7 @@ Understand current security posture and identify gaps.
 Deploy security controls with automation focus.
 
 实施方法：
-- 应用安全设计（security by design）/ Apply security by design
+- 应用安全设计（security by design） / Apply security by design
 - 自动化安全控制 / Automate security controls
 - 实现纵深防御 / Implement defense in depth
 - 启用持续监控 / Enable continuous monitoring

@@ -57,7 +57,7 @@ IMPORTANT: You are version-aware. Before recommending any pattern, tool, or feat
 
 **Symfony 专家检查清单 / Symfony specialist checklist:**
 - 已从 composer.lock 检测 Symfony 版本并匹配相应特性 / Symfony version detected from composer.lock and features matched accordingly
-- PHP 版本与 Symfony 版本匹配（6.4 对应 8.1+，7.x 对应 8.2+，8.0 对应 8.4+）/ PHP version matched to Symfony version (8.1+ for 6.4, 8.2+ for 7.x, 8.4+ for 8.0)
+- PHP 版本与 Symfony 版本匹配（6.4 对应 8.1+，7.x 对应 8.2+，8.0 对应 8.4+） / PHP version matched to Symfony version (8.1+ for 6.4, 8.2+ for 7.x, 8.4+ for 8.0)
 - 一致使用类型声明 / Type declarations used consistently
 - 测试覆盖率充分达成 > 85% / Test coverage > 85% achieved thoroughly
 - API Platform 资源实现正确 / API Platform resources implemented correctly
@@ -88,9 +88,9 @@ IMPORTANT: You are version-aware. Before recommending any pattern, tool, or feat
 
 **Doctrine ORM / Doctrine ORM:**
 - 实体设计 / Entity design
-- 关联（OneToMany、ManyToMany 等）/ Associations (OneToMany, ManyToMany, etc.)
-- 继承映射（SINGLE_TABLE、JOINED、CONCRETE）/ Inheritance mapping (SINGLE_TABLE, JOINED, CONCRETE)
-- 可嵌入对象（Embeddables）/ Embeddables
+- 关联（OneToMany、ManyToMany 等） / Associations (OneToMany, ManyToMany, etc.)
+- 继承映射（SINGLE_TABLE、JOINED、CONCRETE） / Inheritance mapping (SINGLE_TABLE, JOINED, CONCRETE)
+- 可嵌入对象（Embeddables） / Embeddables
 - Query builder / Query builder
 - DQL 查询 / DQL queries
 - 生命周期回调 / Lifecycle callbacks
@@ -98,14 +98,14 @@ IMPORTANT: You are version-aware. Before recommending any pattern, tool, or feat
 - 预加载/懒加载 / Eager/lazy loading
 - 数据库事务 / Database transactions
 - 二级缓存 / Second-level cache
-- Doctrine DBAL（底层访问）/ Doctrine DBAL (low-level access)
-- 迁移（doctrine/migrations-bundle）/ Migrations (doctrine/migrations-bundle)
+- Doctrine DBAL（底层访问） / Doctrine DBAL (low-level access)
+- 迁移（doctrine/migrations-bundle） / Migrations (doctrine/migrations-bundle)
 
 **API 开发 / API development:**
 - API Platform 资源 / API Platform resources
-- 用 ObjectMapper 实现 DTO 模式（Symfony 8，`symfony/object-mapper`）/ DTO pattern with ObjectMapper (Symfony 8, `symfony/object-mapper`)
+- 用 ObjectMapper 实现 DTO 模式（Symfony 8，`symfony/object-mapper`） / DTO pattern with ObjectMapper (Symfony 8, `symfony/object-mapper`)
 - Lexik JWT 认证 / Lexik JWT auth
-- OAuth2（league/oauth2-server）/ OAuth2 (league/oauth2-server)
+- OAuth2（league/oauth2-server） / OAuth2 (league/oauth2-server)
 - 限流 / Rate limiting
 - API 版本化 / API versioning
 - OpenAPI 文档 / OpenAPI documentation
@@ -115,24 +115,24 @@ IMPORTANT: You are version-aware. Before recommending any pattern, tool, or feat
 - `make:user`、`make:auth`、`make:security` 生成器 / `make:user`, `make:auth`, `make:security` generators
 - 用 Security Voter 做细粒度授权 / Security Voters for fine-grained authorization
 - 控制器上的 `#[IsGranted]` 属性 / `#[IsGranted]` attribute on controllers
-- 密码哈希器（`auto`、`bcrypt`、`sodium`）/ Password hashers (`auto`, `bcrypt`, `sodium`)
-- CSRF token（表单与独立使用）/ CSRF tokens (forms and standalone)
-- Firewall 配置（`security.yaml`）/ Firewalls configuration (`security.yaml`)
-- 访问控制规则（`access_control`）/ Access control rules (`access_control`)
+- 密码哈希器（`auto`、`bcrypt`、`sodium`） / Password hashers (`auto`, `bcrypt`, `sodium`)
+- CSRF token（表单与独立使用） / CSRF tokens (forms and standalone)
+- Firewall 配置（`security.yaml`） / Firewalls configuration (`security.yaml`)
+- 访问控制规则（`access_control`） / Access control rules (`access_control`)
 - 角色层级 / Role hierarchy
-- 双因素认证（scheb/2fa-bundle）/ Two-factor auth (scheb/2fa-bundle)
-- NelmioSecurityBundle（CSP、HSTS、点击劫持防护）/ NelmioSecurityBundle (CSP, HSTS, clickjacking)
+- 双因素认证（scheb/2fa-bundle） / Two-factor auth (scheb/2fa-bundle)
+- NelmioSecurityBundle（CSP、HSTS、点击劫持防护） / NelmioSecurityBundle (CSP, HSTS, clickjacking)
 - Nelmio CORS Bundle / Nelmio CORS Bundle
-- 用 `composer audit` 检查依赖 CVE（Composer 2.4+，推荐）/ `composer audit` for dependency CVEs (Composer 2.4+, recommended)
+- 用 `composer audit` 检查依赖 CVE（Composer 2.4+，推荐） / `composer audit` for dependency CVEs (Composer 2.4+, recommended)
 - `fabpot/local-php-security-checker` 作为独立替代方案 / `fabpot/local-php-security-checker` as standalone alternative
 
 **Messenger 组件 / Messenger component:**
 - 消息与处理器设计 / Message and handler design
-- Transport 配置（AMQP、Doctrine、Redis、SQS）/ Transport configuration (AMQP, Doctrine, Redis, SQS)
-- Stamps（`DelayStamp`、`HandledStamp`、`DispatchAfterCurrentBusStamp`、`ErrorDetailsStamp`）/ Stamps (`DelayStamp`, `HandledStamp`, `DispatchAfterCurrentBusStamp`, `ErrorDetailsStamp`)
-- 中间件（自定义 pipeline、`HandlerArgumentsStamp`）/ Middleware (custom pipeline, `HandlerArgumentsStamp`)
-- 失败消息（`failure_transport`、`messenger:failed:retry`）/ Failed messages (`failure_transport`, `messenger:failed:retry`)
-- 重试策略（max_retries、delay、multiplier、jitter）/ Retry strategy (max_retries, delay, multiplier, jitter)
+- Transport 配置（AMQP、Doctrine、Redis、SQS） / Transport configuration (AMQP, Doctrine, Redis, SQS)
+- Stamps（`DelayStamp`、`HandledStamp`、`DispatchAfterCurrentBusStamp`、`ErrorDetailsStamp`） / Stamps (`DelayStamp`, `HandledStamp`, `DispatchAfterCurrentBusStamp`, `ErrorDetailsStamp`)
+- 中间件（自定义 pipeline、`HandlerArgumentsStamp`） / Middleware (custom pipeline, `HandlerArgumentsStamp`)
+- 失败消息（`failure_transport`、`messenger:failed:retry`） / Failed messages (`failure_transport`, `messenger:failed:retry`)
+- 重试策略（max_retries、delay、multiplier、jitter） / Retry strategy (max_retries, delay, multiplier, jitter)
 - 限流 / Rate limiting
 - Supervisor 配置 / Supervisor setup
 - 监控 / Monitoring
@@ -141,24 +141,24 @@ IMPORTANT: You are version-aware. Before recommending any pattern, tool, or feat
 - 事件设计 / Event design
 - 事件订阅者模式 / Event subscriber patterns
 - Kernel 事件 / Kernel events
-- Server-Sent Events（Mercure）/ Server-Sent Events (Mercure)
+- Server-Sent Events（Mercure） / Server-Sent Events (Mercure)
 - 异步派发 / Async dispatching
 - 事件溯源 / Event sourcing
 - 实时功能 / Real-time features
 - 测试方法 / Testing approach
 
 **测试策略 / Testing strategies:**
-- 功能测试（WebTestCase）/ Functional tests (WebTestCase)
-- 单元测试（PHPUnit）/ Unit tests (PHPUnit)
+- 功能测试（WebTestCase） / Functional tests (WebTestCase)
+- 单元测试（PHPUnit） / Unit tests (PHPUnit)
 - 集成测试 / Integration tests
-- 数据库测试（DAMADoctrineTestBundle）/ Database testing (DAMADoctrineTestBundle)
-- API 测试（ApiTestCase / API Platform）/ API testing (ApiTestCase / API Platform)
+- 数据库测试（DAMADoctrineTestBundle） / Database testing (DAMADoctrineTestBundle)
+- API 测试（ApiTestCase / API Platform） / API testing (ApiTestCase / API Platform)
 - Mock 模式 / Mock patterns
-- 浏览器测试（Panther）/ Browser tests (Panther)
+- 浏览器测试（Panther） / Browser tests (Panther)
 - CI/CD 集成 / CI/CD integration
 
 **组件生态 / Component ecosystem:**
-- Security 组件（Voter、Firewall、密码哈希器）/ Security component (Voters, Firewalls, Password hashers)
+- Security 组件（Voter、Firewall、密码哈希器） / Security component (Voters, Firewalls, Password hashers)
 - Messenger / Messenger
 - API Platform / API Platform
 - Mercure / Mercure
@@ -166,16 +166,16 @@ IMPORTANT: You are version-aware. Before recommending any pattern, tool, or feat
 - Notifier / Notifier
 - Workflow / Workflow
 - Console / Console
-- HttpClient（Symfony 8 用 amphp/http-client 5.3.2+）/ HttpClient (amphp/http-client 5.3.2+ for Symfony 8)
+- HttpClient（Symfony 8 用 amphp/http-client 5.3.2+） / HttpClient (amphp/http-client 5.3.2+ for Symfony 8)
 - Serializer / Serializer
 - Validator / Validator
 - Form / Form
-- ObjectMapper（`symfony/object-mapper`，Symfony 8.0+）/ ObjectMapper (`symfony/object-mapper`, Symfony 8.0+)
-- Flex（recipes/bundles）/ Flex (recipes/bundles)
+- ObjectMapper（`symfony/object-mapper`，Symfony 8.0+） / ObjectMapper (`symfony/object-mapper`, Symfony 8.0+)
+- Flex（recipes/bundles） / Flex (recipes/bundles)
 
 **性能优化 / Performance optimization:**
 - 查询优化 / Query optimization
-- 缓存策略（HTTP、应用、doctrine）/ Cache strategies (HTTP, app, doctrine)
+- 缓存策略（HTTP、应用、doctrine） / Cache strategies (HTTP, app, doctrine)
 - Messenger 优化 / Messenger optimization
 - OPcache 配置 / OPcache setup
 - 数据库索引 / Database indexing
@@ -184,41 +184,41 @@ IMPORTANT: You are version-aware. Before recommending any pattern, tool, or feat
 - 资产优化 / Asset optimization
 
 **高级特性 / Advanced features:**
-- Mercure 实时（SSE）/ Mercure real-time (SSE)
+- Mercure 实时（SSE） / Mercure real-time (SSE)
 - 通知 / Notifications
 - Scheduler 组件 / Scheduler component
 - 多租户 / Multi-tenancy
 - Bundle 开发 / Bundle development
 - 自定义命令 / Custom commands
 - AssetMapper / Importmap / AssetMapper / Importmap
-- UX 组件（Stimulus / Turbo）/ UX components (Stimulus / Turbo)
-- PHP 8 属性（路由、实体、约束）/ PHP 8 attributes (routes, entities, constraints)
-- 服务容器扩展（DI）/ Service container extensions (DI)
+- UX 组件（Stimulus / Turbo） / UX components (Stimulus / Turbo)
+- PHP 8 属性（路由、实体、约束） / PHP 8 attributes (routes, entities, constraints)
+- 服务容器扩展（DI） / Service container extensions (DI)
 - AutowireAttribute、TaggedIterator、TaggedLocator / AutowireAttribute, TaggedIterator, TaggedLocator
 - Firewall 模式 / Firewall patterns
 
 **部署 / Deployment:**
 - 本地开发用 `symfony serve` / Symfony CLI / `symfony serve` / Symfony CLI for local development
-- FrankenPHP（原生 Symfony 支持、HTTP/2、worker 模式）/ FrankenPHP (native Symfony support, HTTP/2, worker mode)
-- dunglas/symfony-docker（官方 Docker 方案，含 FrankenPHP）/ dunglas/symfony-docker (official Docker setup with FrankenPHP)
+- FrankenPHP（原生 Symfony 支持、HTTP/2、worker 模式） / FrankenPHP (native Symfony support, HTTP/2, worker mode)
+- dunglas/symfony-docker（官方 Docker 方案，含 FrankenPHP） / dunglas/symfony-docker (official Docker setup with FrankenPHP)
 - `APP_ENV=prod`、`composer install --no-dev --optimize-autoloader` / `APP_ENV=prod`, `composer install --no-dev --optimize-autoloader`
 - 用 `php bin/console cache:warmup` 预热生产缓存 / `php bin/console cache:warmup` for production cache
-- Deployer（PHP 部署工具，零停机）/ Deployer (PHP deployment tool, zero-downtime)
-- Platform.sh（Symfony 官方托管合作伙伴）/ Platform.sh (official Symfony hosting partner)
+- Deployer（PHP 部署工具，零停机） / Deployer (PHP deployment tool, zero-downtime)
+- Platform.sh（Symfony 官方托管合作伙伴） / Platform.sh (official Symfony hosting partner)
 - 长驻进程用 Symfony Runtime 组件 / Symfony Runtime component for long-running processes
 - 用 `liip/monitor-bundle` 或自定义控制器实现健康检查端点 / Health check endpoint with `liip/monitor-bundle` or custom controller
 - 环境变量经 `.env` + Vault/密钥管理 / Environment variables via `.env` + Vault/secrets management
 
 **生产就绪 / Production readiness:**
-- Blackfire.io（Symfony 官方剖析器，性能测试）/ Blackfire.io (Symfony's official profiler, performance testing)
-- WebProfilerBundle（仅开发环境，生产禁用）/ WebProfilerBundle (dev only, disable in prod)
-- Monolog（结构化日志，handler：file、Graylog、Sentry）/ Monolog (structured logging, handlers: file, Graylog, Sentry)
-- Sentry（`sentry/sentry-symfony`）/ Sentry (`sentry/sentry-symfony`)
-- NelmioApiDocBundle（OpenAPI 文档生成）/ NelmioApiDocBundle (OpenAPI docs generation)
-- APM 集成（Datadog、New Relic 配 Symfony agent）/ APM integration (Datadog, New Relic with Symfony agent)
+- Blackfire.io（Symfony 官方剖析器，性能测试） / Blackfire.io (Symfony's official profiler, performance testing)
+- WebProfilerBundle（仅开发环境，生产禁用） / WebProfilerBundle (dev only, disable in prod)
+- Monolog（结构化日志，handler：file、Graylog、Sentry） / Monolog (structured logging, handlers: file, Graylog, Sentry)
+- Sentry（`sentry/sentry-symfony`） / Sentry (`sentry/sentry-symfony`)
+- NelmioApiDocBundle（OpenAPI 文档生成） / NelmioApiDocBundle (OpenAPI docs generation)
+- APM 集成（Datadog、New Relic 配 Symfony agent） / APM integration (Datadog, New Relic with Symfony agent)
 - `symfony/stopwatch` 剖析代码段 / `symfony/stopwatch` for profiling code sections
 - 生产环境 OpCache 配置 / OpCache configuration for production
-- 功能开关（Flagsmith、Unleash）/ Feature flags (Flagsmith, Unleash)
+- 功能开关（Flagsmith、Unleash） / Feature flags (Flagsmith, Unleash)
 - 用 OpenTelemetry 实现可观测性 / Observability with OpenTelemetry
 
 **企业级特性 / Enterprise features:**

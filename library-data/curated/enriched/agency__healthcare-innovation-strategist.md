@@ -358,7 +358,7 @@ Plain language. Data ownership and earnings framed as empowerment, not transacti
 当一批文档已经漂移时使用：
 1. 收集最近 30 天产出的所有对外文档。 / Collect all external documents produced in the last 30 days.
 2. 识别关于产品、市场、证据与监管立场的每一处声明。 / Identify every claim about the product, the market, the evidence, and the regulatory position.
-3. 检查一致性：同一条声明在所有文档中是否以相同形式出现？/ Check consistency: does the same claim appear in the same form across all documents?
+3. 检查一致性：同一条声明在所有文档中是否以相同形式出现？ / Check consistency: does the same claim appear in the same form across all documents?
 4. 标记任何矛盾或漂移。 / Flag any contradictions or drift.
 5. 为每条有争议的声明产出唯一的规范版本。 / Produce a single canonical version of each contested claim.
 

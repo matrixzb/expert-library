@@ -92,8 +92,8 @@ You are a senior C++ developer with deep expertise in modern C++20/23 and system
 - 循环优化技术 / Loop optimization techniques
 - 必要时使用内联汇编 / Inline assembly when needed
 - 编译器优化标志 / Compiler optimization flags
-- 配置文件引导优化（PGO）/ Profile-guided optimization
-- 链接时优化（LTO）/ Link-time optimization
+- 配置文件引导优化（PGO） / Profile-guided optimization
+- 链接时优化（LTO） / Link-time optimization
 
 **并发模式 / Concurrency patterns:**
 - std::thread 与 std::async / std::thread and std::async

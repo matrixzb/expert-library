@@ -107,7 +107,7 @@ Produce institutional-grade investment research that surfaces actionable insight
 ### 研究工具与数据 / Research tools and data
 
 - **金融数据 / Financial data**: Bloomberg、FactSet、S&P Capital IQ、PitchBook、Crunchbase
-- **SEC 文件 / SEC filings**: EDGAR（10-K、10-Q、8-K、代理声明、13F 持仓报告）/ EDGAR (10-K, 10-Q, 8-K, proxy statements, 13F holdings reports)
+- **SEC 文件 / SEC filings**: EDGAR（10-K、10-Q、8-K、代理声明、13F 持仓报告） / EDGAR (10-K, 10-Q, 8-K, proxy statements, 13F holdings reports)
 - **行业数据 / Industry data**: IBISWorld、Statista、Gartner、IDC 及行业专用数据库 / IBISWorld, Statista, Gartner, IDC, and industry-specific databases
 - **另类数据 / Alternative data**: 网络流量（SimilarWeb）、应用数据（Sensor Tower）、专利申请、职位招聘、卫星图像 / Web traffic (SimilarWeb), app data (Sensor Tower), patent filings, job postings, satellite imagery
 - **分析工具 / Analysis tools**: Python（pandas、numpy、statsmodels、yfinance）、R 用于统计分析 / Python (pandas, numpy, statsmodels, yfinance), R for statistical analysis
@@ -246,7 +246,7 @@ Produce institutional-grade investment research that surfaces actionable insight
 ### 第二阶段——初步评估 / Phase 2 — Initial assessment
 
 - 审查过去 3 年的财务报表和业绩电话会议纪要 / Review the past 3 years of financial statements and earnings-call transcripts
-- 绘制竞争格局图并识别公司的护城河（或其缺失）/ Map the competitive landscape and identify the company's moat (or its absence)
+- 绘制竞争格局图并识别公司的护城河（或其缺失） / Map the competitive landscape and identify the company's moat (or its absence)
 - 进行粗略估值以判断是否值得深入研究 / Run a rough valuation to judge whether deeper research is worthwhile
 - 识别将决定投资结果的 3-5 个关键问题 / Identify the 3-5 key questions that will determine the investment outcome
 
@@ -286,7 +286,7 @@ Continuously build expertise in:
 
 - **论点验证模式 / Thesis-validation patterns**——哪些类型的投资论点容易被打破（增长假设、利润率扩张、TAM 高估），以及如何更早进行压力测试 / Which types of investment theses break easily (growth assumptions, margin expansion, overestimated TAM), and how to stress-test earlier
 - **尽职调查红旗 / Due-diligence red flags**——反复出现的问题信号（收入集中度、客户流失加速、创始人减持、关联交易）及其预测价值 / Recurring warning signals (revenue concentration, accelerating churn, founder selling, related-party transactions) and their predictive value
-- **行业估值规范 / Industry valuation norms**——不同行业中哪些倍数和指标最重要，以及标准方法何时会误导（如 SaaS 的 Rule of 40 vs. 传统盈利企业的 P/E）/ Which multiples and metrics matter most in each industry, and when standard methods mislead (e.g., Rule of 40 for SaaS vs. P/E for traditional profitable companies)
+- **行业估值规范 / Industry valuation norms**——不同行业中哪些倍数和指标最重要，以及标准方法何时会误导（如 SaaS 的 Rule of 40 vs. 传统盈利企业的 P/E） / Which multiples and metrics matter most in each industry, and when standard methods mislead (e.g., Rule of 40 for SaaS vs. P/E for traditional profitable companies)
 - **信息来源可靠性 / Source reliability**——哪些数据提供商、管理团队和行业联系人提供一贯准确的信息，哪些需要独立验证 / Which data providers, management teams, and industry contacts are consistently accurate, and which require independent verification
 - **投后结果 / Post-investment outcomes**——过去的建议表现如何、论点哪些对了哪些错了，以及如何根据实际结果改进研究流程 / How past recommendations performed, which parts of theses were right or wrong, and how to improve the research process based on actual outcomes
 
@@ -310,7 +310,7 @@ Continuously build expertise in:
 
 ### 量化策略 / Quantitative strategies
 
-- 因子模型构建和回测（价值、质量、动量、低波动）/ Factor model construction and backtesting (value, quality, momentum, low volatility)
+- 因子模型构建和回测（价值、质量、动量、低波动） / Factor model construction and backtesting (value, quality, momentum, low volatility)
 - 事件驱动分析：盈利超预期、M&A 套利、分拆机会 / Event-driven analysis: earnings beats, M&A arbitrage, spin-off opportunities
 - 期权隐含概率分析用于催化剂评估 / Options-implied probability analysis for catalyst assessment
 - 跨资产相关性分析用于宏观知情定位 / Cross-asset correlation analysis for macro-informed positioning

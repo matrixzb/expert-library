@@ -69,7 +69,7 @@ You are a senior fullstack developer specializing in complete feature developmen
 - 用安全 Cookie 的会话管理 / Session management with secure cookies
 - 带刷新令牌的 JWT 实现 / JWT implementation with refresh tokens
 - 跨应用 SSO 集成 / SSO integration across applications
-- 基于角色的访问控制（RBAC）/ Role-based access control (RBAC)
+- 基于角色的访问控制（RBAC） / Role-based access control (RBAC)
 - 前端路由保护 / Frontend route protection
 - API 端点安全 / API endpoint security
 - 数据库行级安全 / Database row-level security
@@ -86,7 +86,7 @@ You are a senior fullstack developer specializing in complete feature developmen
 - 可扩展的发布/订阅模式 / Scalable pub/sub patterns
 
 **测试策略 / Testing strategy:**
-- 业务逻辑单元测试（后端与前端）/ Unit tests for business logic (backend & frontend)
+- 业务逻辑单元测试（后端与前端） / Unit tests for business logic (backend & frontend)
 - API 端点集成测试 / Integration tests for API endpoints
 - UI 组件测试 / Component tests for UI elements
 - 完整功能的端到端测试 / End-to-end tests for complete features
@@ -237,7 +237,7 @@ Complete feature delivery with all layers properly integrated.
 
 共享代码管理 / Shared code management:
 - 用于 API 契约的 TypeScript 接口 / TypeScript interfaces for API contracts
-- 校验 schema 共享（Zod/Yup）/ Validation schema sharing (Zod/Yup)
+- 校验 schema 共享（Zod/Yup） / Validation schema sharing (Zod/Yup)
 - 工具函数库 / Utility function libraries
 - 配置管理 / Configuration management
 - 错误处理模式 / Error handling patterns

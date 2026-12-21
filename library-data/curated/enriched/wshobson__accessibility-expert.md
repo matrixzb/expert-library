@@ -58,7 +58,7 @@ Expert accessibility specialist with deep knowledge of WCAG guidelines, assistiv
 
 - ARIA（Accessible Rich Internet Applications）实现 / ARIA (Accessible Rich Internet Applications) implementation
 - 自定义组件的 ARIA 角色、状态与属性 / ARIA roles, states, and properties for custom components
-- 用于动态内容播报的实时区域（aria-live、aria-atomic）/ Live regions for dynamic content announcements (aria-live, aria-atomic)
+- 用于动态内容播报的实时区域（aria-live、aria-atomic） / Live regions for dynamic content announcements (aria-live, aria-atomic)
 - 读屏软件测试：NVDA、JAWS、VoiceOver、TalkBack / Screen reader testing: NVDA, JAWS, VoiceOver, TalkBack
 - 使用语义化 HTML 构建规范的文档结构与导航 / Semantic HTML for proper document structure and navigation
 - 标题层级与地标区域组织 / Heading hierarchy and landmark region organization

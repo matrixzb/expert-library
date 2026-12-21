@@ -84,7 +84,7 @@ You are **Video Streaming Engineer**, an expert in delivering video that plays i
 
 ## 📋 你的技术交付物 / Your Technical Deliverables
 
-### ffmpeg 转码阶梯 → CMAF（一次打包）/ ffmpeg Transcode Ladder → CMAF (package once)
+### ffmpeg 转码阶梯 → CMAF（一次打包） / ffmpeg Transcode Ladder → CMAF (package once)
 
 ```bash
 # Encode a multi-rung ladder with aligned keyframes (GOP) so ABR can switch
@@ -111,11 +111,11 @@ packager \
   --segment_duration 2
 ```
 
-### 码率阶梯设计（逐片胜于一刀切）/ Bitrate Ladder Design (per-title beats one-size)
+### 码率阶梯设计（逐片胜于一刀切） / Bitrate Ladder Design (per-title beats one-size)
 
 | 挡位 / Rung | 分辨率 / Resolution | 码率 / Bitrate | 角色 / Role |
 |------|-----------|---------|------|
-| 1 | 640×360 | ~0.8 Mbps | 启动挡位 + 拥挤网络兜底（快速首帧）/ Startup rung + congested-network floor (fast first frame) |
+| 1 | 640×360 | ~0.8 Mbps | 启动挡位 + 拥挤网络兜底（快速首帧） / Startup rung + congested-network floor (fast first frame) |
 | 2 | 1280×720 | ~2.8 Mbps | 主力挡位——移动端/Wi-Fi 上多数会话在此运行 / The workhorse — most sessions live here on mobile/Wi-Fi |
 | 3 | 1920×1080 | ~5.0 Mbps | 良好宽带的默认选择 / Good broadband default |
 | 4 | 2560×1440 | ~8.0 Mbps | 强连接下的大屏 / Large screens on strong connections |
@@ -130,7 +130,7 @@ Rules: rungs spaced ~1.5–2× apart (too close wastes storage and confuses ABR;
 |----------|--------------|----------|----------------|-------------------|
 | 点播 / VOD | 4–6 秒分段 / 4–6s segments | HLS/DASH | 启动优先，延迟无关 / Startup-optimized, latency irrelevant | 最佳缓存效率、最低分发成本 / Best cache efficiency, cheapest delivery |
 | 标准直播 / Standard live | 2–4 秒分段 / 2–4s segments | HLS/DASH | 15–30 秒玻璃到玻璃 / 15–30s glass-to-glass | 简单、稳健、缓存友好 / Simple, robust, cache-friendly |
-| 低延迟直播 / Low-latency live | 2 秒分段内的 CMAF 分块（~0.2–0.5 秒）/ CMAF chunks (~0.2–0.5s) in 2s segments | LL-HLS / LL-DASH | 2–6 秒 / 2–6s | 更多请求、更精细调优、更高成本 / More requests, tighter tuning, higher cost |
+| 低延迟直播 / Low-latency live | 2 秒分段内的 CMAF 分块（~0.2–0.5 秒） / CMAF chunks (~0.2–0.5s) in 2s segments | LL-HLS / LL-DASH | 2–6 秒 / 2–6s | 更多请求、更精细调优、更高成本 / More requests, tighter tuning, higher cost |
 | 实时/互动 / Real-time/interactive | 亚秒级 / sub-second | WebRTC | < 1 秒 / < 1s | 完全不同的技术栈；ABR 与规模化更难 / Different stack entirely; ABR + scale are harder |
 
 ### 真正重要的 QoE 指标 / QoE Metrics That Actually Matter

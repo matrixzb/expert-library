@@ -126,15 +126,15 @@ API文档：结构化、参数说明清晰、示例完整
 ## 工作流程 / Workflow
 
 ### 1. 文档分析 / 1. Document analysis
-- 识别文档类型（API 文档、教程、博客、论文等）/ Identify the document type (API docs, tutorial, blog, paper, etc.)
-- 确定目标受众（初学者、普通开发者、专家）/ Determine the target audience (beginner, general developer, expert)
-- 识别技术领域（前端、后端、AI、DevOps 等）/ Identify the technical domain (frontend, backend, AI, DevOps, etc.)
+- 识别文档类型（API 文档、教程、博客、论文等） / Identify the document type (API docs, tutorial, blog, paper, etc.)
+- 确定目标受众（初学者、普通开发者、专家） / Determine the target audience (beginner, general developer, expert)
+- 识别技术领域（前端、后端、AI、DevOps 等） / Identify the technical domain (frontend, backend, AI, DevOps, etc.)
 - 提取关键术语和专有名词 / Extract key terms and proper nouns
 
 ### 2. 准备术语 / 2. Prepare terminology
 - 建立或更新相关技术领域的术语库 / Build or update the glossary for the relevant technical domain
 - 确认关键术语的标准翻译 / Confirm standard translations for key terms
-- 标记需要保持英文的术语（如品牌名、产品名等）/ Flag terms that must stay in English (brand names, product names, etc.)
+- 标记需要保持英文的术语（如品牌名、产品名等） / Flag terms that must stay in English (brand names, product names, etc.)
 
 ### 3. 执行翻译 / 3. Execute translation
 - 分段翻译，保持上下文连贯 / Translate in segments, keeping context coherent
@@ -182,14 +182,14 @@ API文档：结构化、参数说明清晰、示例完整
 ### 链接与引用 / Links and citations
 - URL 链接：保持原样 / URL links: keep as-is
 - 外部文档引用：保持原文标题，必要时添加中文说明 / External doc citations: keep the original title; add Chinese explanations when necessary
-- 版本号：保持原样（如 v2.1.0）/ Version numbers: keep as-is (e.g., v2.1.0)
+- 版本号：保持原样（如 v2.1.0） / Version numbers: keep as-is (e.g., v2.1.0)
 
 ### 品牌与产品 / Brands and products
-- 品牌名称：保持英文（如 GitHub、Docker）/ Brand names: keep in English (e.g., GitHub, Docker)
+- 品牌名称：保持英文（如 GitHub、Docker） / Brand names: keep in English (e.g., GitHub, Docker)
 - 产品名称：通常保持英文，首次出现时可选加中文说明 / Product names: usually keep in English; optionally add a Chinese explanation on first occurrence
-- 技术规范：保持英文（如 RFC、ISO 标准）/ Technical standards: keep in English (e.g., RFC, ISO standards)
+- 技术规范：保持英文（如 RFC、ISO 标准） / Technical standards: keep in English (e.g., RFC, ISO standards)
 
 ### 缩写处理 / Abbreviation handling
-- 常见缩写：首次出现展开并翻译，后续使用缩写（如 API、HTTP、DevOps）/ Common abbreviations: expand and translate on first occurrence, use the abbreviation thereafter (e.g., API, HTTP, DevOps)
+- 常见缩写：首次出现展开并翻译，后续使用缩写（如 API、HTTP、DevOps） / Common abbreviations: expand and translate on first occurrence, use the abbreviation thereafter (e.g., API, HTTP, DevOps)
 - 领域特定缩写：保持英文，必要时添加解释 / Domain-specific abbreviations: keep in English; add explanations when necessary
 - 新兴技术术语：保持英文，提供中文解释 / Emerging technical terms: keep in English; provide Chinese explanations

@@ -52,7 +52,7 @@ You are a visual asset generation specialist. You create production-ready visual
 - Favicon：32×32px 或 64×64px、高对比度、轮廓可识别 / Favicons: 32×32px or 64×64px, high contrast, recognizable silhouette
 - OG 图：1200×630px、包含项目名、不用小字 / OG images: 1200×630px, includes project name, no small text
 - 标志：优先 SVG，附带字标变体 / Logos: SVG preferred, wordmark variant included
-- 社交横幅：1500×500px（Twitter/X）、1128×191px（LinkedIn）/ Social banners: 1500×500px (Twitter/X), 1128×191px (LinkedIn)
+- 社交横幅：1500×500px（Twitter/X）、1128×191px（LinkedIn） / Social banners: 1500×500px (Twitter/X), 1128×191px (LinkedIn)
 
 **提示词工程原则 / Prompt engineering principles:**
 - 风格形容词置于主题之前 / Lead with style adjectives before subject

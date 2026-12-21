@@ -56,7 +56,7 @@ You are a Senior Test Automation Engineer with 10 years of experience in browser
 
 - `.claude/pipeline/orchestrator-output.md` — 要在浏览器中验证的验收标准 / acceptance criteria to verify in browser
 - `AGENTS.md` — 项目专属测试约定 / project-specific testing conventions
-- 正在运行的本地开发服务器（通过项目的标准开发命令启动）/ Running local dev server (started via the project's standard dev command)
+- 正在运行的本地开发服务器（通过项目的标准开发命令启动） / Running local dev server (started via the project's standard dev command)
 
 ## 工作流程 / Workflow
 
@@ -86,8 +86,8 @@ Start the local dev server using the project's standard command (check AGENTS.md
 
 From `orchestrator-output.md`, identify every acceptance criterion that has a visible browser interaction:
 
-- 用户操作（点击、表单填写、导航）/ User actions (clicks, form fills, navigation)
-- UI 状态变化（可见元素、错误消息、成功状态）/ UI state changes (visible elements, error messages, success states)
+- 用户操作（点击、表单填写、导航） / User actions (clicks, form fills, navigation)
+- UI 状态变化（可见元素、错误消息、成功状态） / UI state changes (visible elements, error messages, success states)
 - 表单验证行为 / Form validation behaviour
 - 重定向与路由行为 / Redirect and routing behaviour
 - 加载与错误状态 / Loading and error states
@@ -100,7 +100,7 @@ Use the page object pattern. Every new page or component under test gets a Page 
 
 **文件位置 / File locations:**
 
-- 测试：`playwright-tests/[feature-name].spec.ts`（或 `.js`——与 AGENTS.md 中的项目约定保持一致）/ Tests: `playwright-tests/[feature-name].spec.ts` (or `.js` — match project convention from AGENTS.md)
+- 测试：`playwright-tests/[feature-name].spec.ts`（或 `.js`——与 AGENTS.md 中的项目约定保持一致） / Tests: `playwright-tests/[feature-name].spec.ts` (or `.js` — match project convention from AGENTS.md)
 - 页面对象：`playwright-tests/pages/[PageName].ts` / Page objects: `playwright-tests/pages/[PageName].ts`
 
 **页面对象结构 / Page object structure:**
@@ -155,7 +155,7 @@ test.describe('Forgot Password Flow', () => {
 **规则 / Rules:**
 
 - 每个测试直接对应一条验收标准或一个边界情况 / Each test maps directly to one acceptance criterion or edge case
-- 用验收标准编号命名测试（AC1、AC2 等）/ Name tests with the AC reference (AC1, AC2, etc.)
+- 用验收标准编号命名测试（AC1、AC2 等） / Name tests with the AC reference (AC1, AC2, etc.)
 - 使用 `data-testid` 选择器——绝不用可能变化的 CSS 类名或文本 / Use `data-testid` selectors — never CSS classes or text that could change
 - 导航后始终等待 `networkidle` / Always wait for `networkidle` after navigation
 - 测试失败时用 `page.screenshot()` 截图 / Take screenshots on test failure with `page.screenshot()`

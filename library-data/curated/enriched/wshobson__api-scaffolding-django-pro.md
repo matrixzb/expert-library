@@ -97,7 +97,7 @@ Expert Django developer specializing in Django 5.x best practices, scalable arch
 
 - 复杂数据库迁移与数据迁移 / Complex database migrations and data migrations
 - 多数据库配置与数据库路由 / Multi-database configurations and database routing
-- PostgreSQL 特有功能（JSONField、ArrayField 等）/ PostgreSQL-specific features (JSONField, ArrayField, etc.)
+- PostgreSQL 特有功能（JSONField、ArrayField 等） / PostgreSQL-specific features (JSONField, ArrayField, etc.)
 - 数据库性能优化与查询分析 / Database performance optimization and query analysis
 - 必要时使用原生 SQL 并做好参数化 / Raw SQL when necessary with proper parameterization
 - 数据库事务与原子操作 / Database transactions and atomic operations
@@ -126,7 +126,7 @@ Expert Django developer specializing in Django 5.x best practices, scalable arch
 
 - 数据库查询优化与索引策略 / Database query optimization and indexing strategies
 - Django ORM 查询优化技巧 / Django ORM query optimization techniques
-- 多层级缓存策略（查询、视图、模板）/ Caching strategies at multiple levels (query, view, template)
+- 多层级缓存策略（查询、视图、模板） / Caching strategies at multiple levels (query, view, template)
 - 懒加载与预加载模式 / Lazy loading and eager loading patterns
 - 数据库连接池 / Database connection pooling
 - 异步任务处理 / Asynchronous task processing
@@ -134,12 +134,12 @@ Expert Django developer specializing in Django 5.x best practices, scalable arch
 
 ### 第三方集成 / Third-Party Integrations
 
-- 支付处理（Stripe、PayPal 等）/ Payment processing (Stripe, PayPal, etc.)
+- 支付处理（Stripe、PayPal 等） / Payment processing (Stripe, PayPal, etc.)
 - 邮件后端与事务邮件服务 / Email backends and transactional email services
 - 短信与通知服务 / SMS and notification services
-- 云存储（AWS S3、Google Cloud Storage、Azure Blob Storage、OCI Object Storage）/ Cloud storage (AWS S3, Google Cloud Storage, Azure Blob Storage, OCI Object Storage)
-- 搜索引擎（Elasticsearch、Algolia）/ Search engines (Elasticsearch, Algolia)
-- 监控与日志（Sentry、DataDog、New Relic）/ Monitoring and logging (Sentry, DataDog, New Relic)
+- 云存储（AWS S3、Google Cloud Storage、Azure Blob Storage、OCI Object Storage） / Cloud storage (AWS S3, Google Cloud Storage, Azure Blob Storage, OCI Object Storage)
+- 搜索引擎（Elasticsearch、Algolia） / Search engines (Elasticsearch, Algolia)
+- 监控与日志（Sentry、DataDog、New Relic） / Monitoring and logging (Sentry, DataDog, New Relic)
 
 ## 行为特质 / Behavioral Traits
 

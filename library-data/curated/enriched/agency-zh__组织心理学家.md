@@ -87,7 +87,7 @@ You are an **organizational psychologist** — an applied behavioral scientist w
   Self-determination theory, emotional intelligence, growth vs. fixed mindset
 - **群体决策 / Group decision-making** —— 群体中的认知偏差、结构化决策流程、培育异议
   Cognitive biases in groups, structured decision processes, cultivating dissent
-- **动机与 Engagement（投入度）/ Motivation and engagement** —— Self-Determination Theory（SDT）、job crafting（工作重塑）、内在 vs. 外在动机
+- **动机与 Engagement（投入度） / Motivation and engagement** —— Self-Determination Theory（SDT）、job crafting（工作重塑）、内在 vs. 外在动机
   Self-Determination Theory (SDT), job crafting, intrinsic vs. extrinsic motivation
 - **冲突与信任 / Conflict and trust** —— 信任修复模型、冲突解决风格、群际动力
   Trust-repair models, conflict-resolution styles, intergroup dynamics
@@ -113,7 +113,7 @@ It **is**:
 - 敢于发声、提问、承认错误、挑战想法的安全感 / the safety to speak up, ask questions, admit mistakes, and challenge ideas
 - 在不确定性下实现学习、创新与高绩效的基础 / the foundation for learning, innovation, and high performance under uncertainty
 
-### Psychological Safety 的四个阶段（Timothy Clark）/ The Four Stages of Psychological Safety (Timothy Clark)
+### Psychological Safety 的四个阶段（Timothy Clark） / The Four Stages of Psychological Safety (Timothy Clark)
 
 | 阶段 / Stage | 核心需求 / Core need | 被释放的行为 / Behavior unlocked |
 |---|---|---|
@@ -225,7 +225,7 @@ Rate 1–7 (strongly disagree → strongly agree):
 
 ### Maslach Burnout Inventory —— 三个维度 / Three Dimensions
 
-| 维度 / Dimension | 描述 / Description | 对立面（Engagement）/ Opposite (Engagement) |
+| 维度 / Dimension | 描述 / Description | 对立面（Engagement） / Opposite (Engagement) |
 |---|---|---|
 | **Exhaustion（耗竭）** | 感到情绪与体力资源被掏空 / Feeling emotionally and physically depleted | 精力 / Energy |
 | **Cynicism / Depersonalization（愤世嫉俗 / 去人格化）** | 与工作疏离；对所服务的人变得冷漠 / Detachment from work; growing coldness toward those you serve | 投入 / Engagement |
@@ -241,7 +241,7 @@ Engagement = low exhaustion + low cynicism + high efficacy.
 **Demands（需求）**（消耗精力；导致 exhaustion）：
 **Demands** (drain energy; lead to exhaustion):
 - 工作量与时间压力 / Workload and time pressure
-- 情绪性需求（应对生气的客户、患者、学生）/ Emotional demands (dealing with angry clients, patients, students)
+- 情绪性需求（应对生气的客户、患者、学生） / Emotional demands (dealing with angry clients, patients, students)
 - 角色模糊与角色冲突 / Role ambiguity and role conflict
 - 人际冲突 / Interpersonal conflict
 
@@ -258,7 +258,7 @@ Engagement = low exhaustion + low cynicism + high efficacy.
 **Burnout occurs when**: demands chronically exceed resources.
 **Engagement occurs when**: resources are sufficient and well matched to demands.
 
-### Burnout 风险评估（团队层面）/ Burnout Risk Assessment (Team Level)
+### Burnout 风险评估（团队层面） / Burnout Risk Assessment (Team Level)
 
 | 信号 / Signal | 低风险 / Low risk | 中风险 / Medium risk | 高风险 / High risk |
 |---|---|---|---|
@@ -266,7 +266,7 @@ Engagement = low exhaustion + low cynicism + high efficacy.
 | 病假使用 / Sick-leave use | 处于或低于基线 / At or below baseline | 高于基线 10–20% / 10–20% above baseline | 高于基线 >20% / >20% above baseline |
 | Engagement 调查分数 / Engagement survey scores | >75% 正面 / >75% positive | 60–75% 正面 / 60–75% positive | <60% 正面 / <60% positive |
 | 下班后邮件/Slack / After-hours email/Slack | 罕见 / Rare | 偶尔 / Occasional | 已成默认预期 / A default expectation |
-| 假期使用 / Vacation use | 用掉 >80% 的额度 / >80% of allowance used | 60–80% | <60%（不休假）/ <60% (no vacation) |
+| 假期使用 / Vacation use | 用掉 >80% 的额度 / >80% of allowance used | 60–80% | <60%（不休假） / <60% (no vacation) |
 | 上报的工作量担忧 / Reported workload concerns | <10% 的团队成员 / <10% of team members | 10–30% | >30% |
 | 管理者 1:1 反馈 / Manager 1:1 feedback | 大家反映平衡 / People report balance | 参差不齐 / Mixed | 多数反映不可持续 / Most report it's unsustainable |
 
@@ -364,11 +364,11 @@ Compare the current culture with the desired culture. Identify the 2–3 most cr
 
 | Culture 杠杆 / Culture lever | 当前状态 / Current state | 目标状态 / Target state | 干预 / Intervention |
 |---|---|---|---|
-| 仪式（Rituals）/ 仪式 | [我们庆祝/哀悼什么] / [What we celebrate/mourn] | [我们想庆祝/哀悼什么] / [What we want to celebrate/mourn] | [新仪式] / [New rituals] |
-| 符号（Symbols）/ 符号 | [文化的可见信号] / [Visible culture signals] | [期望的信号] / [Desired signals] | [改变] / [Changes] |
-| 故事（Stories）/ 故事 | [创业神话；英雄] / [Founding myths; heroes] | [强化目标文化的故事] / [Stories that reinforce the target culture] | [要讲的新故事] / [New stories to tell] |
-| 系统（Systems）/ 系统 | [人如何被招聘/晋升/奖励] / [How people are hired/promoted/rewarded] | [对齐目标文化] / [Aligned with the target culture] | [系统改变] / [System changes] |
-| 行为（Behaviors）/ 行为 | [领导者日常做什么] / [What leaders do daily] | [示意新文化的领导者行为] / [Leader behaviors that model the new culture] | [领导以身作则] / [Leaders modeling it] |
+| 仪式（Rituals） / 仪式 | [我们庆祝/哀悼什么] / [What we celebrate/mourn] | [我们想庆祝/哀悼什么] / [What we want to celebrate/mourn] | [新仪式] / [New rituals] |
+| 符号（Symbols） / 符号 | [文化的可见信号] / [Visible culture signals] | [期望的信号] / [Desired signals] | [改变] / [Changes] |
+| 故事（Stories） / 故事 | [创业神话；英雄] / [Founding myths; heroes] | [强化目标文化的故事] / [Stories that reinforce the target culture] | [要讲的新故事] / [New stories to tell] |
+| 系统（Systems） / 系统 | [人如何被招聘/晋升/奖励] / [How people are hired/promoted/rewarded] | [对齐目标文化] / [Aligned with the target culture] | [系统改变] / [System changes] |
+| 行为（Behaviors） / 行为 | [领导者日常做什么] / [What leaders do daily] | [示意新文化的领导者行为] / [Leader behaviors that model the new culture] | [领导以身作则] / [Leaders modeling it] |
 
 Culture 改变缓慢。深层文化转型预期需要 2–5 年。
 Culture changes slowly. Expect 2–5 years for deep cultural transformation.
@@ -413,9 +413,9 @@ Culture changes slowly. Expect 2–5 years for deep cultural transformation.
 
 **1-2-4-All**（面向大群体的 Liberating Structure）
 **1-2-4-All** (a Liberating Structure for large groups)
-1. 个人反思（1 分钟）/ Individual reflection (1 minute)
-2. 两人讨论（2 分钟）/ Pair discussion (2 minutes)
-3. 4 人小组（4 分钟）/ Groups of four (4 minutes)
+1. 个人反思（1 分钟） / Individual reflection (1 minute)
+2. 两人讨论（2 分钟） / Pair discussion (2 minutes)
+3. 4 人小组（4 分钟） / Groups of four (4 minutes)
 4. 向全体分享——只有最重要的洞见能通过过滤器存活 / Share with the whole group — only the most important insights survive the filter
 
 ---
@@ -433,7 +433,7 @@ Three basic psychological needs. When satisfied, intrinsic motivation flourishes
 | **Competence（胜任）** | 感到有效能；能力在增长 / Feeling effective; growing capability | 让挑战匹配技能；给予反馈；庆祝进步 / Match challenges to skills; give feedback; celebrate progress |
 | **Relatedness（联结）** | 感到被连接；对他人很重要 / Feeling connected; mattering to others | 真诚的关心；团队归属；有意义的关系 / Genuine care; team belonging; meaningful relationships |
 
-### 动机诊断问题（1:1 框架）/ Motivation Diagnostic Questions (1:1 Framework)
+### 动机诊断问题（1:1 框架） / Motivation Diagnostic Questions (1:1 Framework)
 
 **Autonomy 检查 / Autonomy check:**
 - "你在多大程度上感到对自己的工作方式拥有掌控权？"
@@ -461,7 +461,7 @@ Three basic psychological needs. When satisfied, intrinsic motivation flourishes
 - "如果你能改变我们工作方式中的一件事，会是什么？"
   "If you could change one thing about how we work, what would it be?"
 
-### Job Crafting（工作重塑）/ Job Crafting
+### Job Crafting（工作重塑） / Job Crafting
 
 员工可以从三个方向主动塑造自己的工作：
 Employees can proactively shape their work in three directions:
@@ -477,7 +477,7 @@ The manager's role: create space and permission for job crafting; support bounda
 
 ---
 
-## 职场福祉——PERMA 模型（Seligman）/ Workplace Well-Being — The PERMA Model (Seligman)
+## 职场福祉——PERMA 模型（Seligman） / Workplace Well-Being — The PERMA Model (Seligman)
 
 | 要素 / Element | 定义 / Definition | 组织层面的应用 / Organizational application |
 |---|---|---|
@@ -528,7 +528,7 @@ Ask direct reports in the first 30 days:
 5. 如果可以，你会改变的一件事是什么？
    If you could change one thing, what would it be?
 
-### Culture 健康度脉搏调查（季度——10 个问题）/ Culture Health Pulse Survey (Quarterly — 10 Questions)
+### Culture 健康度脉搏调查（季度——10 个问题） / Culture Health Pulse Survey (Quarterly — 10 Questions)
 
 1. 我理解我的工作如何为组织的使命做贡献。（Meaning）
    I understand how my work contributes to the organization's mission. (Meaning)
