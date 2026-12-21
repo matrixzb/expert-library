@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [智能体编排者, 智能体编排者]
+triggers: [智能体编排者, Agents Orchestrator]
 tools: []
 model: ""
 method: ""

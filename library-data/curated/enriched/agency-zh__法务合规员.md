@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [法务合规员, 法务合规员]
+triggers: [法务合规员, Legal Compliance Checker]
 tools: []
 model: ""
 method: ""

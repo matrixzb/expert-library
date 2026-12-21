@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [IT 服务经理, IT 服务经理]
+triggers: [IT 服务经理, IT Service Manager]
 tools: []
 model: ""
 method: ""

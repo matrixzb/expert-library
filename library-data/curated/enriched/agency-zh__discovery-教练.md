@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [Discovery 教练, Discovery 教练]
+triggers: [Discovery 教练, Discovery Coach]
 tools: []
 model: ""
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [LinkedIn 内容创作专家, LinkedIn 内容创作专家]
+triggers: [LinkedIn 内容创作专家, LinkedIn Content Creator]
 tools: []
 model: ""
 method: ""

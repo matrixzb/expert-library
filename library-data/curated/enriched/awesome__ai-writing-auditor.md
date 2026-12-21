@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [ai-writing-auditor, AI 写作审查员]
+triggers: [ai-writing-auditor, AI 写作审查员, AI Writing Auditor]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: inherit
 method: ""

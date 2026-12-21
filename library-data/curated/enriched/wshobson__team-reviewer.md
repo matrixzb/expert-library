@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [team-reviewer, team-reviewer, 团队评审员, Team Reviewer]
+triggers: [team-reviewer, 团队评审员, Team Reviewer]
 tools: [Read, Glob, Grep, Bash, TaskList, TaskGet, TaskUpdate, SendMessage]
 model: opus
 method: ""

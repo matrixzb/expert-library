@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [auth-integration-engineer, 认证集成工程师]
+triggers: [auth-integration-engineer, 认证集成工程师, Auth Integration Engineer]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: sonnet
 method: ""

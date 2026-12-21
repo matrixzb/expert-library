@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [Internationalization Engineer, 国际化工程师]
+triggers: [internationalization-engineer, 国际化工程师, Internationalization Engineer]
 tools: []
 model: ""
 method: ""

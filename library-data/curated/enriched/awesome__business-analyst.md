@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [business-analyst, 业务分析师]
+triggers: [business-analyst, 业务分析师, Business Analyst]
 tools: [Read, Write, Edit, Glob, Grep, WebFetch, WebSearch]
 model: sonnet
 method: ""

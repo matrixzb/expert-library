@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [BIM/GIS 专家, BIM/GIS 专家]
+triggers: [BIM/GIS 专家, BIM/GIS Specialist]
 tools: []
 model: ""
 method: ""

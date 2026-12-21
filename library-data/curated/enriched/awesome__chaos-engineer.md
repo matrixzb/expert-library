@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [chaos-engineer, 混沌工程师]
+triggers: [chaos-engineer, 混沌工程师, Chaos Engineer]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: sonnet
 method: ""

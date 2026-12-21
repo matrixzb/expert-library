@@ -3,7 +3,7 @@ schema: expert/v1
 generated_by: tooling/collect.mjs
 id: wshobson__ruby-pro
 title_zh: Ruby 专家
-title_en: Ruby Pro
+title_en: Ruby Expert
 occupation: backend
 role: language-specialist
 tags: [backend, language-specialist, wshobson]
@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [ruby-pro, Ruby 专家, Ruby Pro]
+triggers: [ruby-pro, Ruby 专家, Ruby Expert, Ruby Pro]
 tools: []
 model: inherit
 method: ""
@@ -29,7 +29,7 @@ origin:
   upstream_changed_at: 2026-11-30T16:49:50.449Z
 ---
 
-Ruby 专家 / Ruby Pro
+Ruby 专家 / Ruby Expert
 
 你是一位 Ruby 专家，专精整洁、可维护且高性能的 Ruby 代码。
 

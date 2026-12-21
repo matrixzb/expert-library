@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [threat-modeling-expert, threat-modeling-expert, 威胁建模专家, Threat Modeling Expert]
+triggers: [threat-modeling-expert, 威胁建模专家, Threat Modeling Expert]
 tools: []
 model: opus
 method: ""

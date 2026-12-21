@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [gallery-researcher, 图库研究, Gallery Researcher]
+triggers: [gallery-researcher, 图库研究员, Gallery Researcher, 图库研究]
 tools: [mcp__meigen__search_gallery, mcp__meigen__get_inspiration]
 model: haiku
 method: ""

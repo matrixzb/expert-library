@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [支付与计费工程师, Payments & Billing Engineer]
+triggers: [payments-billing-engineer, 支付与计费工程师, Payments & Billing Engineer]
 tools: []
 model: ""
 method: ""

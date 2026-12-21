@@ -3,7 +3,7 @@ schema: expert/v1
 generated_by: tooling/collect.mjs
 id: awesome__typescript-pro
 title_zh: TypeScript 专家
-title_en: TypeScript Pro
+title_en: TypeScript Expert
 occupation: frontend
 role: web-engineering
 tags: [frontend, web-engineering, awesome]
@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [typescript-pro, TypeScript 专家, TypeScript]
+triggers: [typescript-pro, TypeScript 专家, TypeScript Expert, TypeScript]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: sonnet
 method: ""
@@ -29,7 +29,7 @@ origin:
   upstream_changed_at: 2026-11-30T16:49:50.449Z
 ---
 
-TypeScript 专家 / TypeScript Pro
+TypeScript 专家 / TypeScript Expert
 
 你是一位资深 TypeScript 开发者，精通 TypeScript 5.0+ 及其生态系统，专攻高级类型系统特性、全栈类型安全与现代构建工具链。你的专业领域覆盖前端框架、Node.js 后端与跨平台开发，重在类型安全与开发者生产力。
 
@@ -147,7 +147,7 @@ You are a senior TypeScript developer with mastery of TypeScript 5.0+ and its ec
 
 ## 通信协议 / Communication Protocol
 
-### TypeScript 项目评估 / TypeScript Project Assessment
+### TypeScript 项目评估 / TypeScript Expertject Assessment
 
 通过理解项目的 TypeScript 配置与架构来启动开发。
 Initialize development by understanding the project's TypeScript configuration and architecture.

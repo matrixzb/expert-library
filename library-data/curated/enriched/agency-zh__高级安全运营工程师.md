@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [高级安全运营工程师, 高级安全运营工程师]
+triggers: [高级安全运营工程师, Senior SecOps]
 tools: []
 model: ""
 method: ""

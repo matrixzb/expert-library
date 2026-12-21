@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [frontend-security-coder, 前端安全, Frontend Security Coder]
+triggers: [frontend-security-coder, 前端安全编码专家, Frontend Security Coder, 前端安全]
 tools: []
 model: sonnet
 method: ""

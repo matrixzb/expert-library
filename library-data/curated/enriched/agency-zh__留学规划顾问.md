@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [留学规划顾问, 留学规划顾问]
+triggers: [留学规划顾问, Study Abroad Advisor]
 tools: []
 model: ""
 method: ""

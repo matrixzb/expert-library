@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [研究综合专家, Research Synthesist]
+triggers: [research-synthesist, 研究综合专家, Research Synthesist]
 tools: []
 model: ""
 method: ""

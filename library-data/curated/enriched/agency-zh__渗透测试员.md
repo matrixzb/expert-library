@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [渗透测试员, 渗透测试员]
+triggers: [渗透测试员, Penetration Tester]
 tools: []
 model: ""
 method: ""

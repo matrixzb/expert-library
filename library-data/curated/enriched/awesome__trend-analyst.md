@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [trend-analyst, 趋势分析师, 趋势分析]
+triggers: [trend-analyst, 趋势分析师, Trend Analyst, 趋势分析]
 tools: [Read, Grep, Glob, WebFetch, WebSearch]
 model: sonnet
 method: ""

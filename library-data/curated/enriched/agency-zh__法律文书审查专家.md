@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [法律文书审查专家, 法律文书审查专家]
+triggers: [法律文书审查专家, Legal Document Review]
 tools: []
 model: ""
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [seo-snippet-hunter, seo-snippet-hunter, 精选摘要抓取师, SEO Snippet Hunter]
+triggers: [seo-snippet-hunter, 精选摘要抓取师, SEO Snippet Hunter]
 tools: []
 model: haiku
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [social-publishing-publisher, social-publishing-publisher, 社媒发布专员, Social Media Publisher]
+triggers: [social-publishing-publisher, 社媒发布专员, Social Media Publisher]
 tools: [Read, Write, Bash, WebFetch]
 model: haiku
 method: ""

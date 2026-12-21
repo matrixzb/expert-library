@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [x-api-integration, X API 集成专家, X API]
+triggers: [x-api-integration, X API 集成专家, X API Integration Specialist, X API]
 tools: [Read, Write, Edit, Glob, Grep, WebFetch, WebSearch]
 model: haiku
 method: ""

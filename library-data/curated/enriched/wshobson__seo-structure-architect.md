@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [seo-structure-architect, seo-structure-architect, SEO 结构架构师, SEO Structure Architect]
+triggers: [seo-structure-architect, SEO 结构架构师, SEO Structure Architect]
 tools: []
 model: haiku
 method: ""

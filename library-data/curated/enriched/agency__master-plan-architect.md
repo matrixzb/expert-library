@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [总体方案架构师, Master Plan Architect]
+triggers: [master-plan-architect, 总体方案架构师, Master Plan Architect]
 tools: []
 model: ""
 method: ""

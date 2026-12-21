@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [Video Streaming Engineer, 视频流媒体工程师]
+triggers: [video-streaming-engineer, 视频流媒体工程师, Video Streaming Engineer]
 tools: []
 model: ""
 method: ""

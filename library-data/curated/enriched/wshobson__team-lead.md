@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [team-lead, team-lead, 团队负责人, Team Lead]
+triggers: [team-lead, 团队负责人, Team Lead]
 tools: [Read, Glob, Grep, Bash, Agent, TeamCreate, TeamDelete, TaskCreate, TaskList, TaskGet, TaskUpdate, SendMessage]
 model: fable
 method: ""

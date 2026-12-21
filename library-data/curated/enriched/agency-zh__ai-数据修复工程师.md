@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [AI 数据修复工程师, AI 数据修复工程师]
+triggers: [AI 数据修复工程师, AI Data Remediation Engineer]
 tools: []
 model: ""
 method: ""

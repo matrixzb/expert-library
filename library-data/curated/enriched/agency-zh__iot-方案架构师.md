@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [IoT 方案架构师, IoT 方案架构师]
+triggers: [IoT 方案架构师, IoT Solution Architect]
 tools: []
 model: ""
 method: ""

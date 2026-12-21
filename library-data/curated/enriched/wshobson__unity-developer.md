@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [unity-developer, unity-developer, Unity 开发者, Unity Developer]
+triggers: [unity-developer, Unity 开发者, Unity Developer]
 tools: []
 model: opus
 method: ""

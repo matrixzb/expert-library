@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [vector-database-engineer, vector-database-engineer, 向量数据库工程师, Vector Database Engineer]
+triggers: [vector-database-engineer, 向量数据库工程师, Vector Database Engineer]
 tools: []
 model: inherit
 method: ""

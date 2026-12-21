@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [Rust 重构专家, Rust Refactoring Specialist]
+triggers: [rust-refactoring-specialist, Rust 重构专家, Rust Refactoring Specialist]
 tools: []
 model: ""
 method: ""

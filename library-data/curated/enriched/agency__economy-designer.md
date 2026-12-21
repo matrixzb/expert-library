@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [Economy Designer, 虚拟经济设计师]
+triggers: [economy-designer, 虚拟经济设计师, Economy Designer]
 tools: []
 model: ""
 method: ""

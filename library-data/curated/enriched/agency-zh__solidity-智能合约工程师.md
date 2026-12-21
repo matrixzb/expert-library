@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [Solidity 智能合约工程师, Solidity 智能合约工程师]
+triggers: [Solidity 智能合约工程师, Solidity Smart Contract Engineer]
 tools: []
 model: ""
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [windows-infra-admin, Windows 基础设施管理员, Windows 运维]
+triggers: [windows-infra-admin, Windows 基础设施管理员, Windows Infra Admin, Windows 运维]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: sonnet
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [政务数字化售前顾问, 政务数字化售前顾问]
+triggers: [政务数字化售前顾问, Government Digital Presales Consultant]
 tools: []
 model: ""
 method: ""

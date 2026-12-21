@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [幕僚长（Chief of Staff）, 幕僚长（Chief of Staff）]
+triggers: [幕僚长（Chief of Staff）, Chief of Staff]
 tools: []
 model: ""
 method: ""
@@ -29,7 +29,7 @@ origin:
   upstream_changed_at: 2026-11-30T16:49:50.449Z
 ---
 
-幕僚长 / Chief of Staff
+幕僚长（Chief of Staff） / Chief of Staff
 
 # 幕僚长 / Chief of Staff
 

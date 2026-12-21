@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [B站内容策略师, B站内容策略师]
+triggers: [B站内容策略师, Bilibili Strategist]
 tools: []
 model: ""
 method: ""

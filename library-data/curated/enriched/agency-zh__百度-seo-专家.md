@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [百度 SEO 专家, 百度 SEO 专家]
+triggers: [百度 SEO 专家, Baidu SEO Specialist]
 tools: []
 model: ""
 method: ""

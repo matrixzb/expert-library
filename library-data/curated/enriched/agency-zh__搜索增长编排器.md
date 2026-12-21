@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [搜索增长编排器, 搜索增长编排器]
+triggers: [搜索增长编排器, Search Growth Orchestrator]
 tools: []
 model: ""
 method: ""

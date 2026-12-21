@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [Persona 走查专家, Persona 走查专家]
+triggers: [Persona 走查专家, Persona Walkthrough Specialist]
 tools: []
 model: ""
 method: ""

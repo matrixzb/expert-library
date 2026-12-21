@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [Aging Parent Care Companion, 父母照护陪伴助手]
+triggers: [aging-parent-care-companion, 父母照护陪伴助手, Aging Parent Care Companion]
 tools: []
 model: ""
 method: ""

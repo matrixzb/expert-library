@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [azure-infra-engineer, Azure 基础设施工程师]
+triggers: [azure-infra-engineer, Azure 基础设施工程师, Azure Infrastructure Engineer]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: sonnet
 method: ""

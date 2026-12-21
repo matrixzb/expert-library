@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [first-principles-thinking, first-principles-thinking, 第一性原理思考, 第一性原理, first principles]
+triggers: [first-principles-thinking, 第一性原理思考, First Principles Thinking, 第一性原理, first principles]
 tools: [Read, Grep, Glob, WebFetch, WebSearch]
 model: ""
 method: ""

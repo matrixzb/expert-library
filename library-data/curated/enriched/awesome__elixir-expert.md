@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [elixir-expert, elixir-expert, Elixir 专家]
+triggers: [elixir-expert, Elixir 专家, Elixir Expert]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: sonnet
 method: ""

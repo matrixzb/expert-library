@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [招聘专家（HR 全流程）, 招聘专家（HR 全流程）]
+triggers: [招聘专家（HR 全流程）, HR Recruiter]
 tools: []
 model: ""
 method: ""

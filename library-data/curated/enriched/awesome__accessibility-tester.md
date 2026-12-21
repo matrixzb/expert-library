@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [accessibility-tester, 无障碍测试工程师]
+triggers: [accessibility-tester, 无障碍测试工程师, Accessibility Tester]
 tools: [Read, Grep, Glob, Bash]
 model: haiku
 method: ""

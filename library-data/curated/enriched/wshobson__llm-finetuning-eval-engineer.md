@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [llm-finetuning-eval-engineer, 微调评估, Fine-tuning Eval Engineer]
+triggers: [llm-finetuning-eval-engineer, 微调评估工程师, Fine-tuning Eval Engineer, 微调评估]
 tools: []
 model: sonnet
 method: ""

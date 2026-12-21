@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [conductor-validator, conductor-validator, Conductor 校验器, Conductor Validator]
+triggers: [conductor-validator, Conductor 校验器, Conductor Validator]
 tools: [Read, Glob, Grep, Bash]
 model: opus
 method: ""

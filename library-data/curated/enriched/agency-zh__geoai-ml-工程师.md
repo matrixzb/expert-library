@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [GeoAI/ML 工程师, GeoAI/ML 工程师]
+triggers: [GeoAI/ML 工程师, GeoAI/ML Engineer]
 tools: []
 model: ""
 method: ""

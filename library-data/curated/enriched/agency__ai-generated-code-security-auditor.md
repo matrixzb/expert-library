@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [AI-Generated Code Security Auditor, AI 生成代码安全审计员]
+triggers: [ai-generated-code-security-auditor, AI 生成代码安全审计员, AI-Generated Code Security Auditor]
 tools: []
 model: ""
 method: ""

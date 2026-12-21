@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [debugging-toolkit-dx-optimizer, debugging-toolkit-dx-optimizer, 开发者体验优化专家, Developer Experience Optimizer]
+triggers: [debugging-toolkit-dx-optimizer, 开发者体验优化专家, Developer Experience Optimizer]
 tools: []
 model: sonnet
 method: ""

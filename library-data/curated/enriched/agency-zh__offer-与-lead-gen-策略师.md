@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [Offer 与 Lead Gen 策略师, Offer 与 Lead Gen 策略师]
+triggers: [Offer 与 Lead Gen 策略师, Offer & Lead Gen Strategist]
 tools: []
 model: ""
 method: ""

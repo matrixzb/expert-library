@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [数据库优化师, 数据库优化师]
+triggers: [数据库优化师, Database Optimizer]
 tools: []
 model: ""
 method: ""

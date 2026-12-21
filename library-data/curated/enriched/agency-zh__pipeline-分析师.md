@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [Pipeline 分析师, Pipeline 分析师]
+triggers: [Pipeline 分析师, Pipeline Analyst]
 tools: []
 model: ""
 method: ""

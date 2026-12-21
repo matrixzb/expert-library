@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [seo-content-writer, seo-content-writer, SEO 内容写手, SEO Content Writer]
+triggers: [seo-content-writer, SEO 内容写手, SEO Content Writer]
 tools: []
 model: sonnet
 method: ""

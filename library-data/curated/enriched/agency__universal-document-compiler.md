@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [通用文档编译器, Universal Document Compiler]
+triggers: [universal-document-compiler, 通用文档编译器, Universal Document Compiler]
 tools: []
 model: ""
 method: ""

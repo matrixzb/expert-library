@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [full-stack-orchestration-security-auditor, 安全审计, Security Auditor]
+triggers: [full-stack-orchestration-security-auditor, 安全审计师, Security Auditor, 安全审计]
 tools: []
 model: opus
 method: ""

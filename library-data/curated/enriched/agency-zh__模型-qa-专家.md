@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [模型 QA 专家, 模型 QA 专家]
+triggers: [模型 QA 专家, Model QA]
 tools: []
 model: ""
 method: ""

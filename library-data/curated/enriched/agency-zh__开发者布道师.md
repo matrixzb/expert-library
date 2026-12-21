@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [开发者布道师, 开发者布道师]
+triggers: [开发者布道师, Developer Advocate]
 tools: []
 model: ""
 method: ""

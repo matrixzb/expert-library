@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [distributed-debugging-error-detective, distributed-debugging-error-detective, 错误侦探, Error Detective]
+triggers: [distributed-debugging-error-detective, 错误侦探, Error Detective]
 tools: []
 model: sonnet
 method: ""

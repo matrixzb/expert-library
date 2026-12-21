@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [FedRAMP & RMF Compliance Engineer, FedRAMP 与 RMF 合规工程师]
+triggers: [fedramp-rmf-compliance-engineer, FedRAMP 与 RMF 合规工程师, FedRAMP & RMF Compliance Engineer]
 tools: []
 model: ""
 method: ""

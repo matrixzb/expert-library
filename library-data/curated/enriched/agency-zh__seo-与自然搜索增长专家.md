@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [SEO 与自然搜索增长专家, SEO 与自然搜索增长专家]
+triggers: [SEO 与自然搜索增长专家, SEO Specialist]
 tools: []
 model: ""
 method: ""

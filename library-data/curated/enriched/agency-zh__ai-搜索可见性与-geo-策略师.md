@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [AI 搜索可见性与 GEO 策略师, AI 搜索可见性与 GEO 策略师]
+triggers: [AI 搜索可见性与 GEO 策略师, AI Citation Strategist]
 tools: []
 model: ""
 method: ""

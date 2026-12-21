@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [HR 入职管理专家, HR 入职管理专家]
+triggers: [HR 入职管理专家, HR Onboarding Specialist]
 tools: []
 model: ""
 method: ""

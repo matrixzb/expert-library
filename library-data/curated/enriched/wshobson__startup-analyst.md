@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [startup-analyst, startup-analyst, 创业分析师, Startup Analyst]
+triggers: [startup-analyst, 创业分析师, Startup Analyst]
 tools: []
 model: inherit
 method: ""

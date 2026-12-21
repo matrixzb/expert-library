@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [语言翻译专家, 语言翻译专家]
+triggers: [语言翻译专家, Language Translator]
 tools: []
 model: ""
 method: ""

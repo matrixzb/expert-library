@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [Outbound 策略师, Outbound 策略师]
+triggers: [Outbound 策略师, Outbound Strategist]
 tools: []
 model: ""
 method: ""

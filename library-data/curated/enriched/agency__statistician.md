@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [统计学家, Statistician]
+triggers: [statistician, 统计学家, Statistician]
 tools: []
 model: ""
 method: ""

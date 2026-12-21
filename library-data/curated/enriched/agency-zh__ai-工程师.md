@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [AI 工程师, AI 工程师]
+triggers: [AI 工程师, AI Engineer]
 tools: []
 model: ""
 method: ""

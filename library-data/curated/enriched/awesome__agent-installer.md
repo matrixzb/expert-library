@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [agent-installer, 智能体安装助手]
+triggers: [agent-installer, 智能体安装助手, Agent Installer]
 tools: [Bash, WebFetch, Read, Write, Glob]
 model: haiku
 method: ""

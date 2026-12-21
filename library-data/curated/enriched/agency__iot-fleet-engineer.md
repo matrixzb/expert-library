@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [IoT Fleet Engineer, IoT 机群工程师]
+triggers: [iot-fleet-engineer, IoT 机群工程师, IoT Fleet Engineer]
 tools: []
 model: ""
 method: ""

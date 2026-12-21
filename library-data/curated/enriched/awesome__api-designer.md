@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [api-designer, API 设计师]
+triggers: [api-designer, API 设计师, API Designer]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: sonnet
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [测试自动化工程师, Test Automation Engineer]
+triggers: [test-automation-engineer, 测试自动化工程师, Test Automation Engineer]
 tools: []
 model: ""
 method: ""

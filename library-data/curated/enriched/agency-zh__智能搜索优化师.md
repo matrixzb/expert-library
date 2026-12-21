@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [智能搜索优化师, 智能搜索优化师]
+triggers: [智能搜索优化师, Agentic Search Optimizer]
 tools: []
 model: ""
 method: ""

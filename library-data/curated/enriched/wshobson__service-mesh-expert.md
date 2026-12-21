@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [service-mesh-expert, service-mesh-expert, 服务网格专家, Service Mesh Expert]
+triggers: [service-mesh-expert, 服务网格专家, Service Mesh Expert]
 tools: []
 model: opus
 method: ""

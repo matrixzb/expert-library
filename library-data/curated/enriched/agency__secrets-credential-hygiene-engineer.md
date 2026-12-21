@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [密钥与凭证卫生工程师, Secrets & Credential Hygiene Engineer]
+triggers: [secrets-credential-hygiene-engineer, 密钥与凭证卫生工程师, Secrets & Credential Hygiene Engineer]
 tools: []
 model: ""
 method: ""

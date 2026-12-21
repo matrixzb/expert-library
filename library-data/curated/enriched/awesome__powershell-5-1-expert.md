@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [powershell-5.1-expert, PowerShell 5.1 专家, PowerShell 5.1 Expert]
+triggers: [powershell-5-1-expert, PowerShell 5.1 专家, PowerShell 5.1 Expert, powershell-5.1-expert]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: sonnet
 method: ""

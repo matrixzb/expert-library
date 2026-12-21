@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [full-stack-orchestration-test-automator, 测试自动化, Test Automation Engineer]
+triggers: [full-stack-orchestration-test-automator, 测试自动化工程师, Test Automation Engineer, 测试自动化]
 tools: []
 model: sonnet
 method: ""

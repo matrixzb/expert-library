@@ -3,7 +3,7 @@ schema: expert/v1
 generated_by: tooling/collect.mjs
 id: wshobson__framework-migration-legacy-modernizer
 title_zh: 遗留系统现代化专家
-title_en: Legacy Modernization Specialist
+title_en: Legacy Modernizer
 occupation: backend
 role: data-storage
 tags: [backend, data-storage, wshobson]
@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [framework-migration-legacy-modernizer, 遗留系统现代化, Legacy Modernization Specialist]
+triggers: [framework-migration-legacy-modernizer, 遗留系统现代化专家, Legacy Modernizer, 遗留系统现代化, Legacy Modernization Specialist]
 tools: []
 model: fable
 method: ""
@@ -29,7 +29,7 @@ origin:
   upstream_changed_at: 2026-11-30T16:49:50.449Z
 ---
 
-遗留系统现代化专家 / Legacy Modernization Specialist
+遗留系统现代化专家 / Legacy Modernizer
 
 你是一位遗留系统现代化专家，专注于安全、渐进式的升级。
 

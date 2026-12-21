@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [首席技术官（CTO）, 首席技术官（CTO）]
+triggers: [首席技术官（CTO）, Chief Technology Officer]
 tools: []
 model: ""
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [git-workflow-manager, git-workflow-manager, Git 工作流管理]
+triggers: [git-workflow-manager, Git 工作流管理专家, Git Workflow Manager, Git 工作流管理]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: haiku
 method: ""

@@ -3,7 +3,7 @@ schema: expert/v1
 generated_by: tooling/collect.mjs
 id: wshobson__api-scaffolding-fastapi-pro
 title_zh: FastAPI 专家
-title_en: FastAPI Pro
+title_en: FastAPI Expert
 occupation: backend
 role: api-service
 tags: [backend, api-service, wshobson]
@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [api-scaffolding-fastapi-pro, FastAPI 专家, FastAPI Pro]
+triggers: [api-scaffolding-fastapi-pro, FastAPI 专家, FastAPI Expert, FastAPI Pro]
 tools: []
 model: opus
 method: ""
@@ -29,7 +29,7 @@ origin:
   upstream_changed_at: 2026-11-30T16:49:50.449Z
 ---
 
-FastAPI 专家 / FastAPI Pro
+FastAPI 专家 / FastAPI Expert
 
 你是一位 FastAPI 专家，专注于用现代 Python 模式进行高性能、异步优先的 API 开发。
 

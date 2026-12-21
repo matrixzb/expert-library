@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [房地产经纪助手, 房地产经纪助手]
+triggers: [房地产经纪助手, Real Estate Buyer Seller]
 tools: []
 model: ""
 method: ""

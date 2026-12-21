@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [fullstack-developer, fullstack-developer, 全栈开发者]
+triggers: [fullstack-developer, 全栈开发者, Fullstack Developer]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: sonnet
 method: ""

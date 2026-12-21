@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [CMS 开发者, CMS 开发者]
+triggers: [CMS 开发者, CMS Developer]
 tools: []
 model: ""
 method: ""

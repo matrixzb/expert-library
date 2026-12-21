@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [移动发版工程师, Mobile Release Engineer]
+triggers: [mobile-release-engineer, 移动发版工程师, Mobile Release Engineer]
 tools: []
 model: ""
 method: ""

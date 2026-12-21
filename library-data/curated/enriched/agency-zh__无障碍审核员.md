@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [无障碍审核员, 无障碍审核员]
+triggers: [无障碍审核员, Accessibility Auditor]
 tools: []
 model: ""
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [快手策略师, 快手策略师]
+triggers: [快手策略师, Kuaishou Strategist]
 tools: []
 model: ""
 method: ""

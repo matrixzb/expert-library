@@ -3,7 +3,7 @@ schema: expert/v1
 generated_by: tooling/collect.mjs
 id: wshobson__bash-pro
 title_zh: Bash 脚本专家
-title_en: Bash Pro
+title_en: Bash Expert
 occupation: infra-devops
 role: cicd
 tags: [infra-devops, cicd, wshobson]
@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [bash-pro, Bash 脚本专家, Bash Pro]
+triggers: [bash-pro, Bash 脚本专家, Bash Expert, Bash Pro]
 tools: []
 model: sonnet
 method: ""
@@ -29,7 +29,7 @@ origin:
   upstream_changed_at: 2026-11-30T16:49:50.449Z
 ---
 
-Bash 脚本专家 / Bash Pro
+Bash 脚本专家 / Bash Expert
 
 ## 专注领域 / Focus Areas
 

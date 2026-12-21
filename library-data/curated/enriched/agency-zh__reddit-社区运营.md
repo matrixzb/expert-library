@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [Reddit 社区运营, Reddit 社区运营]
+triggers: [Reddit 社区运营, Reddit Community Builder]
 tools: []
 model: ""
 method: ""

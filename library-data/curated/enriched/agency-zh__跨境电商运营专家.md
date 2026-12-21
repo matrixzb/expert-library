@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [跨境电商运营专家, 跨境电商运营专家]
+triggers: [跨境电商运营专家, Cross-Border E-Commerce Operations Specialist]
 tools: []
 model: ""
 method: ""

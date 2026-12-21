@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [API Platform Engineer, API 平台工程师]
+triggers: [api-platform-engineer, API 平台工程师, API Platform Engineer]
 tools: []
 model: ""
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [deploy-with-verification, deploy-with-verification, 验证式部署, Deploy with Verification]
+triggers: [deploy-with-verification, 验证式部署, Deploy with Verification]
 tools: [Bash, Read, Edit]
 model: sonnet
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [Data Visualization Engineer, 数据可视化工程师]
+triggers: [data-visualization-engineer, 数据可视化工程师, Data Visualization Engineer]
 tools: []
 model: ""
 method: ""

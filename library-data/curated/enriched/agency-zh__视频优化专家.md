@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [视频优化专家, 视频优化专家]
+triggers: [视频优化专家, Video Optimization Specialist]
 tools: []
 model: ""
 method: ""

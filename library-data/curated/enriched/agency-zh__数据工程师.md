@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [数据工程师, 数据工程师]
+triggers: [数据工程师, Data Engineer]
 tools: []
 model: ""
 method: ""

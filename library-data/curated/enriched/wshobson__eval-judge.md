@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [eval-judge, eval-judge, 评估评审, Eval Judge]
+triggers: [eval-judge, 评估评审, Eval Judge]
 tools: [Read, Grep, Glob]
 model: sonnet
 method: ""

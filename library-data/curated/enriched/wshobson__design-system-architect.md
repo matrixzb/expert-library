@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [design-system-architect, design-system-architect, 设计系统架构师, Design System Architect]
+triggers: [design-system-architect, 设计系统架构师, Design System Architect]
 tools: []
 model: inherit
 method: ""

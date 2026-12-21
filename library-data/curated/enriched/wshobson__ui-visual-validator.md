@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [ui-visual-validator, ui-visual-validator, UI 视觉校验师, UI Visual Validator]
+triggers: [ui-visual-validator, UI 视觉校验师, UI Visual Validator]
 tools: []
 model: sonnet
 method: ""

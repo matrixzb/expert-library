@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [PPC 竞价策略师, PPC 竞价策略师]
+triggers: [PPC 竞价策略师, Paid Media PPC Strategist]
 tools: []
 model: ""
 method: ""

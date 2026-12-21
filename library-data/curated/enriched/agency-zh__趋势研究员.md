@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [趋势研究员, 趋势研究员]
+triggers: [趋势研究员, Trend Researcher]
 tools: []
 model: ""
 method: ""

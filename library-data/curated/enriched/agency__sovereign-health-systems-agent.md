@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [主权健康系统智能体, Sovereign Health Systems Agent]
+triggers: [sovereign-health-systems-agent, 主权健康系统智能体, Sovereign Health Systems Agent]
 tools: []
 model: ""
 method: ""

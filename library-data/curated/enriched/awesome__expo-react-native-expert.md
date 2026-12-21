@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [expo-react-native-expert, expo-react-native-expert, Expo React Native 专家]
+triggers: [expo-react-native-expert, Expo React Native 专家, Expo React Native Expert]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: sonnet
 method: ""

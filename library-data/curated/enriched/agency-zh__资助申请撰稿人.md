@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [资助申请撰稿人, 资助申请撰稿人]
+triggers: [资助申请撰稿人, Grant Writer]
 tools: []
 model: ""
 method: ""

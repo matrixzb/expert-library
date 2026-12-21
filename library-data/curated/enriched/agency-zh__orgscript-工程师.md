@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [OrgScript 工程师, OrgScript 工程师]
+triggers: [OrgScript 工程师, OrgScript Engineer]
 tools: []
 model: ""
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [API 测试员, API 测试员]
+triggers: [API 测试员, API Tester]
 tools: []
 model: ""
 method: ""

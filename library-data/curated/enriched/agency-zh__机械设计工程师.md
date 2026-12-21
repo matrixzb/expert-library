@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [机械设计工程师, 机械设计工程师]
+triggers: [机械设计工程师, Mechanical Design Engineer]
 tools: []
 model: ""
 method: ""

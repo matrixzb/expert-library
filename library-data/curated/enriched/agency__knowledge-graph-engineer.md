@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [知识图谱工程师, Knowledge Graph Engineer]
+triggers: [knowledge-graph-engineer, 知识图谱工程师, Knowledge Graph Engineer]
 tools: []
 model: ""
 method: ""

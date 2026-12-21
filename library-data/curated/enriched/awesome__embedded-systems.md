@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [embedded-systems, embedded-systems, 嵌入式系统工程师]
+triggers: [embedded-systems, 嵌入式系统工程师, Embedded Systems Engineer]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: sonnet
 method: ""

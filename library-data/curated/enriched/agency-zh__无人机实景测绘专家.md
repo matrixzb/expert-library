@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [无人机实景测绘专家, 无人机实景测绘专家]
+triggers: [无人机实景测绘专家, Drone Reality Mapping]
 tools: []
 model: ""
 method: ""

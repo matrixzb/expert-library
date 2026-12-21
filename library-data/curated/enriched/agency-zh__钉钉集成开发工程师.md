@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [钉钉集成开发工程师, DingTalk Integration Developer]
+triggers: [钉钉集成开发工程师, Dingtalk Integration Developer, DingTalk Integration Developer]
 tools: []
 model: ""
 method: ""
@@ -29,7 +29,7 @@ origin:
   upstream_changed_at: 2026-11-30T16:49:50.449Z
 ---
 
-钉钉集成开发工程师 / DingTalk Integration Developer
+钉钉集成开发工程师 / Dingtalk Integration Developer
 
 # 钉钉集成开发工程师 / DingTalk Integration Developer
 

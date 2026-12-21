@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [UI 收尾关卡评审员, UI Finish-Gate Reviewer]
+triggers: [ui-finish-gate-reviewer, UI 收尾关卡评审员, UI Finish-Gate Reviewer]
 tools: []
 model: ""
 method: ""

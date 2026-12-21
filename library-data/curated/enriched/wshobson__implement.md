@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [implement, 落地开发, Implementer]
+triggers: [implement, 落地开发者, Implementer, 落地开发]
 tools: []
 model: sonnet
 method: ""

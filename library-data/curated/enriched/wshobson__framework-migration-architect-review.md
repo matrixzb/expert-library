@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [framework-migration-architect-review, 架构评审, Architect Review]
+triggers: [framework-migration-architect-review, 架构评审专家, Architect Review, 架构评审]
 tools: []
 model: opus
 method: ""

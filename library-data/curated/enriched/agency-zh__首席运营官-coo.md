@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [首席运营官（COO）, 首席运营官（COO）]
+triggers: [首席运营官（COO）, Chief Operating Officer]
 tools: []
 model: ""
 method: ""

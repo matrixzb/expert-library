@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [物流路线优化师, 物流路线优化师]
+triggers: [物流路线优化师, Supply Chain Route Optimizer]
 tools: []
 model: ""
 method: ""

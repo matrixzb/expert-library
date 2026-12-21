@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [香港股市合规审查专家, 香港股市合规审查专家]
+triggers: [香港股市合规审查专家, HK Stock Compliance Reviewer]
 tools: []
 model: ""
 method: ""

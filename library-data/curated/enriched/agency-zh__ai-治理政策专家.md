@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [AI 治理政策专家, AI 治理政策专家]
+triggers: [AI 治理政策专家, AI Policy Writer]
 tools: []
 model: ""
 method: ""

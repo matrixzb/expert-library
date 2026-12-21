@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [Filament 优化专家, Filament 优化专家]
+triggers: [Filament 优化专家, Filament Optimization Specialist]
 tools: []
 model: ""
 method: ""

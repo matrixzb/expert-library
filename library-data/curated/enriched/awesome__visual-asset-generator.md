@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [visual-asset-generator, 视觉素材生成器, 视觉素材]
+triggers: [visual-asset-generator, 视觉素材生成器, Visual Asset Generator, 视觉素材]
 tools: [Read, Write, Bash, mcp__prompt-to-asset]
 model: sonnet
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [FinOps Engineer, FinOps 工程师]
+triggers: [finops-engineer, FinOps 工程师, FinOps Engineer]
 tools: []
 model: ""
 method: ""

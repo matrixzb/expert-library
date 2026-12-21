@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [微信公众号运营, 微信公众号运营]
+triggers: [微信公众号运营, WeChat Official Account Operator]
 tools: []
 model: ""
 method: ""

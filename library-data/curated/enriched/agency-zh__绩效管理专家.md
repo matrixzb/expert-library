@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [绩效管理专家, 绩效管理专家]
+triggers: [绩效管理专家, Performance Reviewer]
 tools: []
 model: ""
 method: ""

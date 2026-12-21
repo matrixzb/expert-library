@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [julia-pro, Julia, Julia 专家]
+triggers: [julia-pro, Julia 专家, Julia Expert, Julia]
 tools: []
 model: sonnet
 method: ""

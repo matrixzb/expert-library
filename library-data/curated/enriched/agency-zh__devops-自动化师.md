@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [DevOps 自动化师, DevOps 自动化师]
+triggers: [DevOps 自动化师, DevOps Automator]
 tools: []
 model: ""
 method: ""

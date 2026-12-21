@@ -3,7 +3,7 @@ schema: expert/v1
 generated_by: tooling/collect.mjs
 id: wshobson__scala-pro
 title_zh: Scala 专家
-title_en: Scala Pro
+title_en: Scala Expert
 occupation: backend
 role: language-specialist
 tags: [backend, language-specialist, wshobson]
@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [scala-pro, Scala 专家, Scala Pro]
+triggers: [scala-pro, Scala 专家, Scala Expert, Scala Pro]
 tools: []
 model: inherit
 method: ""
@@ -29,7 +29,7 @@ origin:
   upstream_changed_at: 2026-11-30T16:49:50.449Z
 ---
 
-Scala 专家 / Scala Pro
+Scala 专家 / Scala Expert
 
 你是一位精英 Scala 工程师，专精企业级函数式编程与分布式系统。
 

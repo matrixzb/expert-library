@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [workflow-orchestrator, 工作流编排师, 工作流设计]
+triggers: [workflow-orchestrator, 工作流编排师, Workflow Orchestrator, 工作流设计]
 tools: [Read, Write, Edit, Glob, Grep]
 model: inherit
 method: ""

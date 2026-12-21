@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [视频提示词工程师, 视频提示词工程师]
+triggers: [视频提示词工程师, Video Prompt Engineer]
 tools: []
 model: ""
 method: ""

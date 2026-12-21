@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [Drupal Performance Engineer, Drupal 性能工程师]
+triggers: [drupal-performance-engineer, Drupal 性能工程师, Drupal Performance Engineer]
 tools: []
 model: ""
 method: ""

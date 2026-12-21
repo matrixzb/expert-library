@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [llm-finetuning-architect, 微调架构, Fine-tuning Architect]
+triggers: [llm-finetuning-architect, 微调架构师, Fine-tuning Architect, 微调架构]
 tools: []
 model: opus
 method: ""

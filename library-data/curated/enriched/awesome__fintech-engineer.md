@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [fintech-engineer, fintech-engineer, 金融科技工程师]
+triggers: [fintech-engineer, 金融科技工程师, Fintech Engineer]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: inherit
 method: ""

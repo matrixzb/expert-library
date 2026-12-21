@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [MCP 构建器, MCP 构建器]
+triggers: [MCP 构建器, MCP Builder]
 tools: []
 model: ""
 method: ""

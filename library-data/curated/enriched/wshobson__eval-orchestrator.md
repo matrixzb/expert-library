@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [eval-orchestrator, eval-orchestrator, 评估编排器, Eval Orchestrator]
+triggers: [eval-orchestrator, 评估编排器, Eval Orchestrator]
 tools: []
 model: opus
 method: ""

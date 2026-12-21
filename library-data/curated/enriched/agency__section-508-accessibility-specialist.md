@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [Section 508 无障碍专家, Section 508 Accessibility Specialist]
+triggers: [section-508-accessibility-specialist, Section 508 无障碍专家, Section 508 Accessibility Specialist]
 tools: []
 model: ""
 method: ""

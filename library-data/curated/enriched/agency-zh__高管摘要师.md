@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [高管摘要师, 高管摘要师]
+triggers: [高管摘要师, Executive Summary Generator]
 tools: []
 model: ""
 method: ""

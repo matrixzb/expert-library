@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [法国咨询市场专家, 法国咨询市场专家]
+triggers: [法国咨询市场专家, French Consulting Market]
 tools: []
 model: ""
 method: ""

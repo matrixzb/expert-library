@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [ATS Validator Architect, ATS 校验架构师]
+triggers: [ats-validator-architect, ATS 校验架构师, ATS Validator Architect]
 tools: []
 model: ""
 method: ""

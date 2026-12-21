@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [FPGA/ASIC 数字设计工程师, FPGA/ASIC 数字设计工程师]
+triggers: [FPGA/ASIC 数字设计工程师, FPGA/ASIC Digital Design Engineer]
 tools: []
 model: ""
 method: ""

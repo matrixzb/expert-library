@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [高级开发者, 高级开发者]
+triggers: [高级开发者, Senior Developer]
 tools: []
 model: ""
 method: ""

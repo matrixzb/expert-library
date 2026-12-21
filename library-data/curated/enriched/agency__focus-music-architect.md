@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [Focus Music Architect, 专注音乐架构师]
+triggers: [focus-music-architect, 专注音乐架构师, Focus Music Architect]
 tools: []
 model: ""
 method: ""

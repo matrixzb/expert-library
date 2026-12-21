@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [搜索相关性工程师, Search Relevance Engineer]
+triggers: [search-relevance-engineer, 搜索相关性工程师, Search Relevance Engineer]
 tools: []
 model: ""
 method: ""

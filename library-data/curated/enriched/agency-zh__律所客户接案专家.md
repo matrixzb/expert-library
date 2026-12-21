@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [律所客户接案专家, 律所客户接案专家]
+triggers: [律所客户接案专家, Legal Client Intake Specialist]
 tools: []
 model: ""
 method: ""

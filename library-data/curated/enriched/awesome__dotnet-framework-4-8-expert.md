@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [dotnet-framework-4.8-expert, dotnet-framework-4.8-expert, .NET Framework 4.8 专家, .NET Framework 4.8 Expert]
+triggers: [dotnet-framework-4-8-expert, .NET Framework 4.8 专家, .NET Framework 4.8 Expert, dotnet-framework-4.8-expert]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: sonnet
 method: ""

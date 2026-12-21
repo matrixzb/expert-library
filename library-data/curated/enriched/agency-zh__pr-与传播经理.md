@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [PR 与传播经理, PR 与传播经理]
+triggers: [PR 与传播经理, PR Communications Manager]
 tools: []
 model: ""
 method: ""

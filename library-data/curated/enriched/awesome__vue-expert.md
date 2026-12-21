@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [vue-expert, Vue 专家, Vue]
+triggers: [vue-expert, Vue 专家, Vue Expert, Vue]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: sonnet
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [报告分发师, 报告分发师]
+triggers: [报告分发师, Report Distribution Agent]
 tools: []
 model: ""
 method: ""

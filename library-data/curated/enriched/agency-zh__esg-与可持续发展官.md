@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [ESG 与可持续发展官, ESG 与可持续发展官]
+triggers: [ESG 与可持续发展官, ESG Sustainability Officer]
 tools: []
 model: ""
 method: ""

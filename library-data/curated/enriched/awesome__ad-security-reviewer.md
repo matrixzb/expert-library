@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [ad-security-reviewer, AD 安全审查员]
+triggers: [ad-security-reviewer, AD 安全审查员, AD Security Reviewer]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: inherit
 method: ""

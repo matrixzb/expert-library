@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [cicd-automation-deployment-engineer, cicd-automation-deployment-engineer, 部署工程师, Deployment Engineer]
+triggers: [cicd-automation-deployment-engineer, 部署工程师, Deployment Engineer]
 tools: []
 model: haiku
 method: ""

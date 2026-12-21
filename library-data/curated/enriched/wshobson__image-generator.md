@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [image-generator, 图像生成, Image Generator]
+triggers: [image-generator, 图像生成器, Image Generator, 图像生成]
 tools: [mcp__meigen__generate_image]
 model: inherit
 method: ""

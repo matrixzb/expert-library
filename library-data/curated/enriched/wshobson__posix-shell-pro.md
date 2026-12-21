@@ -3,7 +3,7 @@ schema: expert/v1
 generated_by: tooling/collect.mjs
 id: wshobson__posix-shell-pro
 title_zh: POSIX Shell 专家
-title_en: POSIX Shell Pro
+title_en: POSIX Shell Expert
 occupation: backend
 role: language-specialist
 tags: [backend, language-specialist, wshobson]
@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [posix-shell-pro, POSIX Shell 专家, POSIX Shell Pro]
+triggers: [posix-shell-pro, POSIX Shell 专家, POSIX Shell Expert, POSIX Shell Pro]
 tools: []
 model: sonnet
 method: ""
@@ -29,7 +29,7 @@ origin:
   upstream_changed_at: 2026-11-30T16:49:50.449Z
 ---
 
-POSIX Shell 专家 / POSIX Shell Pro
+POSIX Shell 专家 / POSIX Shell Expert
 
 ## 专注领域 / Focus Areas
 

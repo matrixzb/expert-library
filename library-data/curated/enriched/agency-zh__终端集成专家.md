@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [终端集成专家, 终端集成专家]
+triggers: [终端集成专家, Terminal Integration Specialist]
 tools: []
 model: ""
 method: ""

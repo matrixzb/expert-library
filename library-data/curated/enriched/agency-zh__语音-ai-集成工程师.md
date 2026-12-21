@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [语音 AI 集成工程师, 语音 AI 集成工程师]
+triggers: [语音 AI 集成工程师, Voice AI Integration Engineer]
 tools: []
 model: ""
 method: ""

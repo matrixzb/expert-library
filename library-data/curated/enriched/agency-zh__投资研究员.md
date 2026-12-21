@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [投资研究员, 投资研究员]
+triggers: [投资研究员, Investment Researcher]
 tools: []
 model: ""
 method: ""

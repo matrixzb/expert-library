@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [GIS 分析师, GIS 分析师]
+triggers: [GIS 分析师, GIS Analyst]
 tools: []
 model: ""
 method: ""

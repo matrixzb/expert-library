@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [高级项目经理, 高级项目经理]
+triggers: [高级项目经理, Senior Project Manager]
 tools: []
 model: ""
 method: ""

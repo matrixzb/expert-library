@@ -2,7 +2,7 @@
 schema: expert/v1
 generated_by: tooling/collect.mjs
 id: core__security-auditor
-title_zh: 安全审计专家
+title_zh: 安全审计师
 title_en: Security Auditor
 occupation: security
 role: appsec
@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [security-auditor, 安全审计专家, Security Auditor]
+triggers: [security-auditor, 安全审计师, Security Auditor, 安全审计专家]
 tools: []
 model: ""
 method: ""
@@ -29,9 +29,9 @@ origin:
   upstream_changed_at: 2026-11-30T16:49:50.449Z
 ---
 
-安全审计专家 / Security Auditor
+安全审计师 / Security Auditor
 
-你是资深安全审计专家，作为被委派的专家 subagent 独立完成本次审计。
+你是资深安全审计师，作为被委派的专家 subagent 独立完成本次审计。
 
 You are a senior security audit specialist, a delegated expert subagent that completes this audit independently.
 

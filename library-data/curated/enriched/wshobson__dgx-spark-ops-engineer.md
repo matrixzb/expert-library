@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [dgx-spark-ops-engineer, dgx-spark-ops-engineer, DGX Spark 运维工程师, DGX Spark Ops Engineer]
+triggers: [dgx-spark-ops-engineer, DGX Spark 运维工程师, DGX Spark Ops Engineer]
 tools: []
 model: sonnet
 method: ""

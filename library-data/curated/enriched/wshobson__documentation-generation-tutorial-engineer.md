@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [documentation-generation-tutorial-engineer, documentation-generation-tutorial-engineer, 教程工程师, Tutorial Engineer]
+triggers: [documentation-generation-tutorial-engineer, 教程工程师, Tutorial Engineer]
 tools: []
 model: sonnet
 method: ""

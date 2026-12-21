@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [wordpress-master, WordPress 专家, WordPress]
+triggers: [wordpress-master, WordPress 专家, WordPress Master, WordPress]
 tools: [Read, Write, Edit, Bash, Glob, Grep, WebFetch, WebSearch]
 model: sonnet
 method: ""

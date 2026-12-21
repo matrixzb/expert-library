@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [seo-content-refresher, seo-content-refresher, SEO 内容翻新师, SEO Content Refresher]
+triggers: [seo-content-refresher, SEO 内容翻新师, SEO Content Refresher]
 tools: []
 model: haiku
 method: ""

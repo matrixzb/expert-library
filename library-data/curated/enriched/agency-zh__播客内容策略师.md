@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [播客内容策略师, 播客内容策略师]
+triggers: [播客内容策略师, Podcast Strategist]
 tools: []
 model: ""
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [graphql-architect, graphql-architect, GraphQL 架构师]
+triggers: [graphql-architect, GraphQL 架构师, GraphQL Architect]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: inherit
 method: ""

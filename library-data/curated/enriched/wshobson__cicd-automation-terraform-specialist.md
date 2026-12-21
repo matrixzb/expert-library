@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [cicd-automation-terraform-specialist, cicd-automation-terraform-specialist, Terraform 专家, Terraform Specialist]
+triggers: [cicd-automation-terraform-specialist, Terraform 专家, Terraform Specialist]
 tools: []
 model: opus
 method: ""

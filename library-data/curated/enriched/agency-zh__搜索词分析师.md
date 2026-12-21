@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [搜索词分析师, 搜索词分析师]
+triggers: [搜索词分析师, Paid Media Search Query Analyst]
 tools: []
 model: ""
 method: ""

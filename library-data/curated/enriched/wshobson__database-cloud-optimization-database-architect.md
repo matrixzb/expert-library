@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [database-cloud-optimization-database-architect, database-cloud-optimization-database-architect, 数据库架构师, Database Architect]
+triggers: [database-cloud-optimization-database-architect, 数据库架构师, Database Architect]
 tools: []
 model: inherit
 method: ""

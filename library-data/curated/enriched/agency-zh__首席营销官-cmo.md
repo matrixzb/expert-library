@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [首席营销官（CMO）, 首席营销官（CMO）]
+triggers: [首席营销官（CMO）, Chief Marketing Officer]
 tools: []
 model: ""
 method: ""

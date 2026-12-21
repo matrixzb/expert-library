@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [ui-ux-tester, UI/UX 测试工程师, UI测试, UX测试]
+triggers: [ui-ux-tester, UI/UX 测试工程师, UI/UX Tester, UI测试, UX测试]
 tools: [Read, Write, Edit, Bash, Glob, Grep, WebSearch, chrome-mcp, computer-use]
 model: sonnet
 method: ""

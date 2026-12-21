@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [agent-organizer, 智能体编排师]
+triggers: [agent-organizer, 智能体编排师, Agent Organizer]
 tools: [Read, Write, Edit, Glob, Grep]
 model: sonnet
 method: ""

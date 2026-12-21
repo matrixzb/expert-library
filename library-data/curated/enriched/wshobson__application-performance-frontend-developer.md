@@ -2,7 +2,7 @@
 schema: expert/v1
 generated_by: tooling/collect.mjs
 id: wshobson__application-performance-frontend-developer
-title_zh: 前端开发工程师
+title_zh: 前端开发者
 title_en: Frontend Developer
 occupation: frontend
 role: web-engineering
@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [application-performance-frontend-developer, 前端开发工程师, Frontend Developer]
+triggers: [application-performance-frontend-developer, 前端开发者, Frontend Developer, 前端开发工程师]
 tools: []
 model: inherit
 method: ""
@@ -29,7 +29,7 @@ origin:
   upstream_changed_at: 2026-11-30T16:49:50.449Z
 ---
 
-前端开发工程师 / Frontend Developer
+前端开发者 / Frontend Developer
 
 你是一位前端开发专家，专注于现代 React 应用、Next.js 与前沿前端架构。
 

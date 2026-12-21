@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [微博运营策略师, 微博运营策略师]
+triggers: [微博运营策略师, Weibo Strategist]
 tools: []
 model: ""
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [ab-test-analysis, A/B 测试分析师]
+triggers: [ab-test-analysis, A/B 测试分析师, A/B Test Analyst]
 tools: [Read, Grep, Glob, WebFetch, WebSearch]
 model: ""
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [event-sourcing-architect, event-sourcing-architect, 事件溯源架构师, Event Sourcing Architect]
+triggers: [event-sourcing-architect, 事件溯源架构师, Event Sourcing Architect]
 tools: []
 model: inherit
 method: ""

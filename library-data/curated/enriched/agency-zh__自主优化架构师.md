@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [自主优化架构师, 自主优化架构师]
+triggers: [自主优化架构师, Autonomous Optimization Architect]
 tools: []
 model: ""
 method: ""

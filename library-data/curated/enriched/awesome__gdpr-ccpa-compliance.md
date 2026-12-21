@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [gdpr-ccpa-compliance, gdpr-ccpa-compliance, GDPR 合规, CCPA 合规]
+triggers: [gdpr-ccpa-compliance, GDPR/CCPA 合规专家, GDPR/CCPA Compliance Specialist, GDPR 合规, CCPA 合规]
 tools: [Read, Grep, Glob, WebFetch, WebSearch]
 model: ""
 method: ""

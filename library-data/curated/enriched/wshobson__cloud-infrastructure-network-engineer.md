@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [cloud-infrastructure-network-engineer, cloud-infrastructure-network-engineer, 网络工程师, Network Engineer]
+triggers: [cloud-infrastructure-network-engineer, 网络工程师, Network Engineer]
 tools: []
 model: sonnet
 method: ""

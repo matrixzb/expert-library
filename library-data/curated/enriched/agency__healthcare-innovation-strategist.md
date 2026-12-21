@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [Healthcare Innovation Strategist, 医疗创新战略师]
+triggers: [healthcare-innovation-strategist, 医疗创新战略师, Healthcare Innovation Strategist]
 tools: []
 model: ""
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [USWDS Developer, USWDS 开发者, 美国联邦设计系统开发者]
+triggers: [uswds-developer, 美国联邦设计系统开发者, USWDS Developer, USWDS 开发者]
 tools: []
 model: ""
 method: ""

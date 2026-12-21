@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [心理学家, 心理学家]
+triggers: [心理学家, Academic Psychologist]
 tools: []
 model: ""
 method: ""

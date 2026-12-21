@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [旅行规划师, 旅行规划师]
+triggers: [旅行规划师, Travel Planner]
 tools: []
 model: ""
 method: ""

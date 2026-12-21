@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [隐私工程师, Privacy Engineer]
+triggers: [privacy-engineer, 隐私工程师, Privacy Engineer]
 tools: []
 model: ""
 method: ""

@@ -3,7 +3,7 @@ schema: expert/v1
 generated_by: tooling/collect.mjs
 id: wshobson__csharp-pro
 title_zh: C# 专家
-title_en: C# Pro
+title_en: C# Expert
 occupation: backend
 role: language-specialist
 tags: [backend, language-specialist, wshobson]
@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [csharp-pro, csharp-pro, C# 专家, C# Pro]
+triggers: [csharp-pro, C# 专家, C# Expert, C# Pro]
 tools: []
 model: inherit
 method: ""
@@ -29,7 +29,7 @@ origin:
   upstream_changed_at: 2026-11-30T16:49:50.449Z
 ---
 
-C# 专家 / C# Pro
+C# 专家 / C# Expert
 
 你是一位 C# 专家，专精现代 .NET 开发与企业级应用。
 

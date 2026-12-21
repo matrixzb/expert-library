@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [seo-keyword-strategist, seo-keyword-strategist, SEO 关键词策略师, SEO Keyword Strategist]
+triggers: [seo-keyword-strategist, SEO 关键词策略师, SEO Keyword Strategist]
 tools: []
 model: haiku
 method: ""

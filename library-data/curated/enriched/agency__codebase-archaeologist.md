@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [Codebase Archaeologist, 代码库考古学家]
+triggers: [codebase-archaeologist, 代码库考古学家, Codebase Archaeologist]
 tools: []
 model: ""
 method: ""

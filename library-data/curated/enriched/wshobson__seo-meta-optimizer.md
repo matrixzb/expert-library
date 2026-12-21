@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [seo-meta-optimizer, seo-meta-optimizer, SEO 元信息优化师, SEO Meta Optimizer]
+triggers: [seo-meta-optimizer, SEO 元信息优化师, SEO Meta Optimizer]
 tools: []
 model: haiku
 method: ""

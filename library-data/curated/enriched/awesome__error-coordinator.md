@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [error-coordinator, error-coordinator, 错误协调专家]
+triggers: [error-coordinator, 错误协调专家, Error Coordinator]
 tools: [Read, Write, Edit, Glob, Grep]
 model: sonnet
 method: ""

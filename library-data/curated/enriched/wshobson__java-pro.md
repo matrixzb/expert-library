@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [java-pro, Java, Java 专家]
+triggers: [java-pro, Java 专家, Java Expert, Java]
 tools: []
 model: opus
 method: ""

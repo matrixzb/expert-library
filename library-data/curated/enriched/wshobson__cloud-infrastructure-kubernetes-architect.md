@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [cloud-infrastructure-kubernetes-architect, cloud-infrastructure-kubernetes-architect, Kubernetes 架构师, Kubernetes Architect]
+triggers: [cloud-infrastructure-kubernetes-architect, Kubernetes 架构师, Kubernetes Architect]
 tools: []
 model: opus
 method: ""

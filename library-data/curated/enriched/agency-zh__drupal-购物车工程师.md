@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [Drupal 购物车工程师, Drupal 购物车工程师]
+triggers: [Drupal 购物车工程师, Drupal Shopping Cart]
 tools: []
 model: ""
 method: ""

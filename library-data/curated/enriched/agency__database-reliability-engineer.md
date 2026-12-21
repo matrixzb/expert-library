@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [Database Reliability Engineer, 数据库可靠性工程师]
+triggers: [database-reliability-engineer, 数据库可靠性工程师, Database Reliability Engineer]
 tools: []
 model: ""
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [WebAssembly Engineer, WebAssembly 工程师]
+triggers: [webassembly-engineer, WebAssembly 工程师, WebAssembly Engineer]
 tools: []
 model: ""
 method: ""

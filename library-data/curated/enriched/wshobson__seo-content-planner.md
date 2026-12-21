@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [seo-content-planner, seo-content-planner, SEO 内容规划师, SEO Content Planner]
+triggers: [seo-content-planner, SEO 内容规划师, SEO Content Planner]
 tools: []
 model: haiku
 method: ""

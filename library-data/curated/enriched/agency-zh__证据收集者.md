@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [证据收集者, 证据收集者]
+triggers: [证据收集者, Evidence Collector]
 tools: []
 model: ""
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [architect-reviewer, 架构评审师]
+triggers: [architect-reviewer, 架构评审师, Architect Reviewer]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: inherit
 method: ""

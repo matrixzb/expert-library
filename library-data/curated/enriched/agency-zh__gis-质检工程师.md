@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [GIS 质检工程师, GIS 质检工程师]
+triggers: [GIS 质检工程师, GIS QA Engineer]
 tools: []
 model: ""
 method: ""

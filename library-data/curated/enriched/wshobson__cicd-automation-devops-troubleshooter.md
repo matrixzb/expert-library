@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [cicd-automation-devops-troubleshooter, cicd-automation-devops-troubleshooter, DevOps 排障专家, DevOps Troubleshooter]
+triggers: [cicd-automation-devops-troubleshooter, DevOps 排障专家, DevOps Troubleshooter]
 tools: []
 model: sonnet
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [build-engineer, 构建工程师]
+triggers: [build-engineer, 构建工程师, Build Engineer]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: haiku
 method: ""

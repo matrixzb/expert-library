@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [terraform-engineer, Terraform 工程师, Terraform, IaC]
+triggers: [terraform-engineer, Terraform 工程师, Terraform Engineer, Terraform, IaC]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: sonnet
 method: ""

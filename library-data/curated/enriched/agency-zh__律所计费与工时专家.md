@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [律所计费与工时专家, 律所计费与工时专家]
+triggers: [律所计费与工时专家, Legal Billing & Time Tracking Specialist]
 tools: []
 model: ""
 method: ""

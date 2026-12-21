@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [财务分析师, 财务分析师]
+triggers: [财务分析师, Financial Analyst]
 tools: []
 model: ""
 method: ""

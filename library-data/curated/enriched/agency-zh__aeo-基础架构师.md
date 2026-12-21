@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [AEO 基础架构师, AEO 基础架构师]
+triggers: [AEO 基础架构师, AEO Foundations]
 tools: []
 model: ""
 method: ""

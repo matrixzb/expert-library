@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [实时协作工程师, Realtime Collaboration Engineer]
+triggers: [realtime-collaboration-engineer, 实时协作工程师, Realtime Collaboration Engineer]
 tools: []
 model: ""
 method: ""

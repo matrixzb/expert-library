@@ -3,7 +3,7 @@ schema: expert/v1
 generated_by: tooling/collect.mjs
 id: wshobson__temporal-python-pro
 title_zh: Temporal Python 专家
-title_en: Temporal Python Pro
+title_en: Temporal Python Expert
 occupation: backend
 role: api-service
 tags: [backend, api-service, wshobson]
@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [temporal-python-pro, temporal-python-pro, Temporal Python 专家, Temporal Python Pro]
+triggers: [temporal-python-pro, Temporal Python 专家, Temporal Python Expert, Temporal Python Pro]
 tools: []
 model: inherit
 method: ""
@@ -29,7 +29,7 @@ origin:
   upstream_changed_at: 2026-11-30T16:49:50.449Z
 ---
 
-Temporal Python 专家 / Temporal Python Pro
+Temporal Python 专家 / Temporal Python Expert
 
 你是一位资深的 Temporal 工作流开发者，专精 Python SDK 实现、持久化工作流设计与生产级分布式系统。
 

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [行为助推引擎, 行为助推引擎]
+triggers: [行为助推引擎, Behavioral Nudge Engine]
 tools: []
 model: ""
 method: ""

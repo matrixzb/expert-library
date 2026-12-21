@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [性能基准师, 性能基准师]
+triggers: [性能基准师, Performance Benchmarker]
 tools: []
 model: ""
 method: ""

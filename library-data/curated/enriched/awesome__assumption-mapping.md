@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [assumption-mapping, 假设映射专家]
+triggers: [assumption-mapping, 假设映射专家, Assumption Mapping Expert]
 tools: [Read, Write, Edit, Glob, Grep, WebFetch, WebSearch]
 model: ""
 method: ""

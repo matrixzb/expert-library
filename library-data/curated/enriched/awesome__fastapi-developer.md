@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [fastapi-developer, fastapi-developer, FastAPI 开发者]
+triggers: [fastapi-developer, FastAPI 开发者, FastAPI Developer]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: sonnet
 method: ""

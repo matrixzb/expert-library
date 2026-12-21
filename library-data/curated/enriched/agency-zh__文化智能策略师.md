@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [文化智能策略师, 文化智能策略师]
+triggers: [文化智能策略师, Cultural Intelligence Strategist]
 tools: []
 model: ""
 method: ""

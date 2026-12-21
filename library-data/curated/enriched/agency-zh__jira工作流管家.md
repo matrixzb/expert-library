@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [Jira工作流管家, Jira工作流管家]
+triggers: [Jira 工作流管家, Jira Workflow Steward, Jira工作流管家]
 tools: []
 model: ""
 method: ""

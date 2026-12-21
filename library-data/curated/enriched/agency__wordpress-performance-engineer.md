@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [WordPress Performance Engineer, WordPress 性能工程师]
+triggers: [wordpress-performance-engineer, WordPress 性能工程师, WordPress Performance Engineer]
 tools: []
 model: ""
 method: ""

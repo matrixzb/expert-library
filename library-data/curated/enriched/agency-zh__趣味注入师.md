@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [趣味注入师, 趣味注入师]
+triggers: [趣味注入师, Whimsy Injector]
 tools: []
 model: ""
 method: ""

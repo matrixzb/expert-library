@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [mermaid-expert, Mermaid 图示, Mermaid Expert]
+triggers: [mermaid-expert, Mermaid 图示专家, Mermaid Expert, Mermaid 图示]
 tools: []
 model: haiku
 method: ""

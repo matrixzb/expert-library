@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [Git 工作流大师, Git 工作流大师]
+triggers: [Git 工作流大师, Git Workflow Master]
 tools: []
 model: ""
 method: ""

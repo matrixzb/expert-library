@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [M&A 整合经理, M&A 整合经理]
+triggers: [M&A 整合经理, M&A Integration Manager]
 tools: []
 model: ""
 method: ""

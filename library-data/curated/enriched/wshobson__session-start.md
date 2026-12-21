@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [session-start, session-start, 会话开场, Session Start]
+triggers: [session-start, 会话开场, Session Start]
 tools: [Read, Bash, Edit]
 model: haiku
 method: ""

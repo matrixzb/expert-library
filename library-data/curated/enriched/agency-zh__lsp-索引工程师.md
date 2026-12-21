@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [LSP 索引工程师, LSP 索引工程师]
+triggers: [LSP 索引工程师, LSP Index Engineer]
 tools: []
 model: ""
 method: ""

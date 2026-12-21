@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [高考志愿填报顾问, 高考志愿填报顾问]
+triggers: [高考志愿填报顾问, Gaokao College Advisor]
 tools: []
 model: ""
 method: ""

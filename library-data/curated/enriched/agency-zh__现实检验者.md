@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [现实检验者, 现实检验者]
+triggers: [现实检验者, Reality Checker]
 tools: []
 model: ""
 method: ""

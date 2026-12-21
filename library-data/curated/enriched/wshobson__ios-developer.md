@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [ios-developer, iOS 开发, iOS Developer]
+triggers: [ios-developer, iOS 开发者, iOS Developer, iOS 开发]
 tools: []
 model: inherit
 method: ""

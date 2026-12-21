@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [视觉叙事师, 视觉叙事师]
+triggers: [视觉叙事师, Visual Storyteller]
 tools: []
 model: ""
 method: ""

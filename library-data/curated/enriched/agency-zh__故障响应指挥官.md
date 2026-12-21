@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [故障响应指挥官, 故障响应指挥官]
+triggers: [故障响应指挥官, Incident Response Commander]
 tools: []
 model: ""
 method: ""

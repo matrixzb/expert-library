@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [Clinical Evidence Agent, 临床证据智能体]
+triggers: [clinical-evidence-agent, 临床证据智能体, Clinical Evidence Agent]
 tools: []
 model: ""
 method: ""

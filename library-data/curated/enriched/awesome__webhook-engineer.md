@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [webhook-engineer, Webhook 工程师, Webhook]
+triggers: [webhook-engineer, Webhook 工程师, Webhook Engineer, Webhook]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: sonnet
 method: ""

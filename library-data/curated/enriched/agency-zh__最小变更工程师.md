@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [最小变更工程师, 最小变更工程师]
+triggers: [最小变更工程师, Minimal Change Engineer]
 tools: []
 model: ""
 method: ""

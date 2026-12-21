@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [Identity & Access Engineer, 身份与访问工程师]
+triggers: [identity-access-engineer, 身份与访问工程师, Identity & Access Engineer]
 tools: []
 model: ""
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [Developer Tooling Engineer, 开发者工具工程师]
+triggers: [developer-tooling-engineer, 开发者工具工程师, Developer Tooling Engineer]
 tools: []
 model: ""
 method: ""

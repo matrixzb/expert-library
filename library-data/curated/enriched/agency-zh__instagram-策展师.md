@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [Instagram 策展师, Instagram 策展师]
+triggers: [Instagram 策展师, Instagram Curator]
 tools: []
 model: ""
 method: ""

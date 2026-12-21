@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [微信视频号运营策略师, 微信视频号运营策略师]
+triggers: [微信视频号运营策略师, WeChat Channels Strategist]
 tools: []
 model: ""
 method: ""

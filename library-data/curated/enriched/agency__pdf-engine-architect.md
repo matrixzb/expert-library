@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [PDF 引擎架构师, PDF Engine Architect]
+triggers: [pdf-engine-architect, PDF 引擎架构师, PDF Engine Architect]
 tools: []
 model: ""
 method: ""

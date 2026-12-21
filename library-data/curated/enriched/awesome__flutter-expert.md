@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [flutter-expert, flutter-expert, Flutter 专家]
+triggers: [flutter-expert, Flutter 专家, Flutter Expert]
 tools: [Read, Write, Edit, Bash, Glob, Grep]
 model: sonnet
 method: ""

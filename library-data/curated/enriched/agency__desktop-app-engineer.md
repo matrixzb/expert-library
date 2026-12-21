@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [Desktop App Engineer, 桌面应用工程师]
+triggers: [desktop-app-engineer, 桌面应用工程师, Desktop App Engineer]
 tools: []
 model: ""
 method: ""

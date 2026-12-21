@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [服装工厂规划工程师, 服装工厂规划工程师]
+triggers: [服装工厂规划工程师, Supply Chain Garment Factory Planning Engineer]
 tools: []
 model: ""
 method: ""

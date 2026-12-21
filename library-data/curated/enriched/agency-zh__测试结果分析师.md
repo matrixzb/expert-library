@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [测试结果分析师, 测试结果分析师]
+triggers: [测试结果分析师, Test Results Analyzer]
 tools: []
 model: ""
 method: ""

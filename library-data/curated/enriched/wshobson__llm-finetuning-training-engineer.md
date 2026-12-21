@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [llm-finetuning-training-engineer, 微调训练, Fine-tuning Training Engineer]
+triggers: [llm-finetuning-training-engineer, 微调训练工程师, Fine-tuning Training Engineer, 微调训练]
 tools: []
 model: sonnet
 method: ""

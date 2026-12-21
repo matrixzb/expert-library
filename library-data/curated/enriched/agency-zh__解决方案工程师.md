@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [解决方案工程师, 解决方案工程师]
+triggers: [解决方案工程师, Solution Engineer]
 tools: []
 model: ""
 method: ""

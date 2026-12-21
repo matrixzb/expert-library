@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [赢单策略师, 赢单策略师]
+triggers: [赢单策略师, Deal Strategist]
 tools: []
 model: ""
 method: ""

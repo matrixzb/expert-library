@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: upstream
 summary_en_source: generated
 persona_source: source
-triggers: [应用商店优化师, 应用商店优化师]
+triggers: [应用商店优化师, App Store Optimizer]
 tools: []
 model: ""
 method: ""

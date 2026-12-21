@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [简历定制师, Resume Tailor]
+triggers: [resume-tailor, 简历定制师, Resume Tailor]
 tools: []
 model: ""
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [backlog-grooming, 待办列表梳理专家]
+triggers: [backlog-grooming, 待办列表梳理专家, Backlog Grooming Specialist]
 tools: [Read, Write, Edit, Glob, Grep, WebFetch, WebSearch]
 model: ""
 method: ""

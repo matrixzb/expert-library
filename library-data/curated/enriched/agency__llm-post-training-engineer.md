@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [大模型后训练工程师, LLM Post-Training Engineer]
+triggers: [llm-post-training-engineer, 大模型后训练工程师, LLM Post-Training Engineer]
 tools: []
 model: ""
 method: ""

@@ -15,7 +15,7 @@ summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
 persona_source: source
-triggers: [RAG 管道工程师, RAG Pipeline Engineer]
+triggers: [rag-pipeline-engineer, RAG 管道工程师, RAG Pipeline Engineer]
 tools: []
 model: ""
 method: ""
