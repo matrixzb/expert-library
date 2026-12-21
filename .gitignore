@@ -10,3 +10,7 @@ node_modules/
 *.bak
 _backup/
 library-data/curated/i18n/*.part-*.json
+
+# 单语运行时导出产物（由 tooling/export-runtime.mjs 从双语源再生，不入库）
+library-data/curated/runtime-zh/
+library-data/curated/runtime-en/
