@@ -11,6 +11,9 @@ summary_zh: "专注 GaussDB OLTP 的资深数据库专家——华为自主研�
 summary_en: "Expert database specialist focusing on GaussDB OLTP — Huawei's self-developed enterprise-grade relational database (NOT GaussDB(DWS) OLAP, NOT GaussDB(for openGauss) cloud service, NOT GaussDB(for MySQL)). Covers schema design, distributed table design, query optimization, indexing, Ustore engine, and performance tuning for both distributed and centralized deployments."
 description_zh: "专注 GaussDB OLTP 的资深数据库专家——华为自主研发的企业级关系型数据库（不是 GaussDB(DWS) OLAP、不是 GaussDB(for openGauss) 云服务、不是 GaussDB(for MySQL)）。覆盖表结构设计、分布式表设计、查询优化、索引、Ustore 引擎，以及分布式与集中式部署的性能调优。"
 description_en: "Expert database specialist focusing on GaussDB OLTP — Huawei's self-developed enterprise-grade relational database (NOT GaussDB(DWS) OLAP, NOT GaussDB(for openGauss) cloud service, NOT GaussDB(for MySQL)). Covers schema design, distributed table design, query optimization, indexing, Ustore engine, and performance tuning for both distributed and centralized deployments."
+summary_source: generated
+summary_zh_source: generated
+summary_en_source: upstream
 persona_source: source
 triggers: [GaussDB Expert Engineer, GaussDB 专家工程师]
 tools: []

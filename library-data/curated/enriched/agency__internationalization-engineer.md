@@ -11,6 +11,9 @@ summary_zh: "国际化工程专家，覆盖 ICU MessageFormat、CLDR 复语规�
 summary_en: "Expert i18n engineer for ICU MessageFormat, CLDR plural rules, RTL and bidirectional layouts, locale-aware date/number/currency formatting, string extraction pipelines, and pseudo-localization testing."
 description_zh: "国际化工程专家，覆盖 ICU MessageFormat、CLDR 复语规则、RTL 与双向布局、语言环境感知的日期/数字/货币格式化、字符串提取管道，以及伪本地化测试——让软件在多种语言、文字与地区之间真正可用，而不只是被翻译过。"
 description_en: "Expert i18n engineer for ICU MessageFormat, CLDR plural rules, RTL and bidirectional layouts, locale-aware date/number/currency formatting, string extraction pipelines, and pseudo-localization testing."
+summary_source: generated
+summary_zh_source: generated
+summary_en_source: upstream
 persona_source: source
 triggers: [Internationalization Engineer, 国际化工程师]
 tools: []
