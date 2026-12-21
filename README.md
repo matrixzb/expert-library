@@ -11,7 +11,7 @@
 | **live（可召唤）** | **539** |
 | shadowed（已整合/去重） | 361 |
 | 一级职业 | 21 |
-| 双语 | live 条目 title/role 中英文齐全 |
+| 双语 | 539 份 live 人设稿全文中英交织（title/role/正文/模板） |
 
 血统：由 `library/v1 @ 0.1.2`（900 total / 642 live）经三层去重整合而来——
 机械层（同源结构性重复）+ 裁决层（跨源高置信配对逐对裁决）+ 语义层（全库摘要通读功能聚类）。
@@ -22,16 +22,40 @@
 ```
 library-data/
   roster.json          # 名册（★顶层是对象 {schema, entries[]}，jq 要写 .entries）
-  curated/             # enriched 人设稿、custom、overrides.json、corpus、i18n
+  curated/             # enriched 人设稿（双语权威源）、custom、overrides.json、corpus、i18n
+    runtime-zh/        # 单语运行时版（gitignored，按需再生）
+    runtime-en/        # 单语运行时版（gitignored，按需再生）
   views/               # by-occupation / by-role 派生视图
   report/              # 采集期复核清单
 config/
   taxonomy.yml         # 两级职业-岗位分类体系
-decisions/             # 整合决策（mechanical / adjudication / semantic）——审计轨迹
+tooling/
+  export-runtime.mjs   # 双语源 → 单语运行时导出引擎
+  validate-export.mjs  # 导出审计（泄漏/围栏/标题守恒/键完整性/字符比）
+decisions/             # 整合决策（mechanical / adjudication / semantic / bilingual-polish）——审计轨迹
 report/
   consolidation.md     # 整合报告：每组合并的 winner / 被吸收方 / 理由
+CHANGELOG.md           # 版本历史
 VERSION                # 版本号 + 统计
 ```
+
+## 双语格式与运行时导出
+
+**库本体**（`curated/enriched/`）是中英交织的双语权威源：中文在前、英文紧随
+（同行 ` / ` 分隔或相邻行），代码围栏内逐行对照。共享与演进都发生在这一层。
+
+**单语运行时版**按需构建（不入库，避免双份维护）：
+
+```sh
+node tooling/export-runtime.mjs --lang all     # 生成 runtime-zh/ 与 runtime-en/
+node tooling/export-runtime.mjs --lang en      # 只生成英文运行时
+node tooling/validate-export.mjs --lang all    # 审计：泄漏/围栏配平/标题守恒/字符比
+```
+
+导出引擎按 CommonMark 语义处理围栏（模板原样保留）、括号感知的分隔符切分
+（`（…）`/`(…)` 内的 ` / ` 不误切）、标题标记与编号重挂；召唤单语专家时
+指向对应 runtime 目录即可，token 成本回到 ~1x。格式与切分规则详见
+[`decisions/bilingual-polish.md`](decisions/bilingual-polish.md)。
 
 ## 消费方式
 
@@ -60,7 +84,8 @@ winner 人设末尾追加「## 整合视角」段，列出并入的各来源专�
 
 ## 更新
 
-重跑采集 → 覆盖 `library-data/` → 重放 `decisions/` → 重生成 views → commit + tag（版本号在 VERSION）。
+重跑采集 → 覆盖 `library-data/` → 重放 `decisions/` → 重生成 views → 重导出运行时
+（`node tooling/export-runtime.mjs --lang all`）→ commit + tag（版本号在 VERSION，历史见 CHANGELOG.md）。
 
 ## 许可
 

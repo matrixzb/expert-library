@@ -9,7 +9,7 @@
 | agency-zh__叙事学家 | 叙事学家 | Academic Narratologist | academic-research 学术与研究方法 / academic-research | agency-zh |  |
 | agency-zh__地理学家 | 地理学家 | Academic Geographer | academic-research 学术与研究方法 / academic-research | agency-zh |  |
 | agency-zh__学习规划师 | 学习规划师 | Study Planner | academic-research 学术与研究方法 / academic-research | agency-zh |  |
-| agency-zh__心理学家 | 心理学家 | Academic Psychologist | academic-research 学术与研究方法 / academic-research | agency-zh |  |
+| agency-zh__心理学家 | 心理学家 | Clinical & Research Psychologist | academic-research 学术与研究方法 / academic-research | agency-zh |  |
 | agency-zh__文化智能策略师 | 文化智能策略师 | Cultural Intelligence Strategist | academic-research 学术与研究方法 / academic-research | agency-zh |  |
 | agency-zh__组织心理学家 | 组织心理学家 | Organizational Psychologist | academic-research 学术与研究方法 / academic-research | agency-zh |  |
 | agency__clinical-evidence-agent | 临床证据智能体 | Clinical Evidence Agent | academic-research 学术与研究方法 / academic-research | agency |  |

@@ -1,5 +1,5 @@
-library_version: 0.2.0
-built: 2026-12-20
+library_version: 0.3.0
+built: 2026-12-21
 baseline: 0.1.2 (900 total / 642 live / 258 shadowed)
 entries_total: 900
 entries_live: 539
@@ -10,3 +10,9 @@ consolidation:
   semantic_merges: 20
   newly_shadowed: 103
   personas_enriched: 28
+bilingual:
+  format: zh/en interleaved (中文在前、` / ` 分隔、围栏内逐行对照)
+  live_converted: 539
+  delimiter_normalization: 3403 sites / 370 files
+  runtime_export: tooling/export-runtime.mjs (on-demand, gitignored)
+  export_validation: FAIL 0 / WARN 0 (539 x 2 langs)
