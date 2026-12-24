@@ -1,6 +1,6 @@
 # qa-testing 质量与测试 / QA & Testing
 
-条目数 31（zh 摘要 31 / en 摘要 31）
+条目数 33（zh 摘要 33 / en 摘要 33）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -30,6 +30,8 @@
 | awesome__test-automator | 测试自动化工程师 | Test Automation Engineer | code-quality 代码质量与评审 / code-quality | awesome |  |
 | awesome__ui-ux-tester | UI/UX 测试工程师 | UI/UX Tester | code-quality 代码质量与评审 / code-quality | awesome |  |
 | core__qa-test-engineer | 测试工程师 | QA Test Engineer | quality-strategy 质量策略 / quality-strategy | core |  |
+| custom__novel-continuity-checker | 网文连续性校对 | Web-Novel Continuity Checker | 连续性校对 | custom | |
+| custom__novel-reviewer | 网文审稿 | Web-Novel Manuscript Reviewer | 网文审稿 | custom | |
 | wshobson__backend-development-tdd-orchestrator | TDD 编排者 | TDD Orchestrator | code-quality 代码质量与评审 / code-quality | wshobson |  |
 | wshobson__distributed-debugging-error-detective | 错误侦探 | Error Detective | code-quality 代码质量与评审 / code-quality | wshobson |  |
 | wshobson__playwright | Playwright 测试代理 | Playwright Test Agent | automated-testing 自动化测试 / automated-testing | wshobson |  |

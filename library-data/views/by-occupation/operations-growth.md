@@ -1,6 +1,6 @@
 # operations-growth 运营与增长 / Operations & Growth
 
-条目数 78（zh 摘要 78 / en 摘要 78）
+条目数 79（zh 摘要 79 / en 摘要 79）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -71,6 +71,7 @@
 | agency-zh__追踪与归因专家 | 追踪与归因专家 | Paid Media Tracking Specialist | growth-marketing 增长与营销 / growth-marketing | agency-zh |  |
 | agency-zh__邮件营销策略师 | 邮件营销策略师 | Email Strategist | growth-marketing 增长与营销 / growth-marketing | agency-zh |  |
 | awesome__content-marketer | 内容营销专家 | Content Marketer | growth-marketing 增长与营销 / growth-marketing | awesome |  |
+| custom__novel-operations | 网文运营 | Web-Novel Operations | 网文运营 | custom | |
 | wshobson__seo-authority-builder | SEO 权威建设专家 | SEO Authority Builder | growth-marketing 增长与营销 / growth-marketing | wshobson |  |
 | wshobson__seo-cannibalization-detector | SEO 互蚕食检测专家 | SEO Cannibalization Detector | growth-marketing 增长与营销 / growth-marketing | wshobson |  |
 | wshobson__seo-content-auditor | SEO 内容审计专家 | SEO Content Auditor | growth-marketing 增长与营销 / growth-marketing | wshobson |  |

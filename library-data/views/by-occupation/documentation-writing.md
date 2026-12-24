@@ -1,6 +1,6 @@
 # documentation-writing 文档与写作 / Documentation & Writing
 
-条目数 18（zh 摘要 18 / en 摘要 18）
+条目数 21（zh 摘要 21 / en 摘要 21）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -19,6 +19,9 @@
 | awesome__documentation-engineer | 文档工程师 | Documentation Engineer | technical-writing 技术写作 / technical-writing | awesome |  |
 | awesome__readme-generator | README 生成器 | README Generator | technical-writing 技术写作 / technical-writing | awesome |  |
 | core__tech-writer | 技术文档工程师 | Technical Writer | technical-writing 技术写作 / technical-writing | core |  |
+| custom__novel-canon-keeper | 设定圣经管理员 | Story-Bible Keeper | 设定圣经管理员 | custom | |
+| custom__novel-flavor-remover | 网文去味 | Web-Novel AI-Flavor Remover | 去味改写 | custom | |
+| custom__novel-lead-writer | 网文主笔 | Web-Novel Lead Writer | 网文主笔 | custom | |
 | wshobson__documentation-generation-tutorial-engineer | 教程工程师 | Tutorial Engineer | technical-writing 技术写作 / technical-writing | wshobson |  |
 | wshobson__pptx-deck-creation-builder | PPTX 演示文稿构建师 | PPTX Deck Creation Builder | technical-writing 技术写作 / technical-writing | wshobson |  |
 | wshobson__reference-builder | 参考资料构建师 | Reference Builder | technical-writing 技术写作 / technical-writing | wshobson |  |

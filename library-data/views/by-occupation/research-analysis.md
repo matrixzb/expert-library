@@ -1,6 +1,6 @@
 # research-analysis 研究与分析 / Research & Analysis
 
-条目数 26（zh 摘要 26 / en 摘要 26）
+条目数 27（zh 摘要 27 / en 摘要 27）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -30,3 +30,4 @@
 | awesome__scientific-literature-researcher | 科学文献研究员 | Scientific Literature Researcher | academic-research 学术与研究方法 / academic-research | awesome |  |
 | awesome__search-specialist | 搜索专家 | Search Specialist | deep-analysis 深度推演分析 / deep-analysis | awesome |  |
 | awesome__trend-analyst | 趋势分析师 | Trend Analyst | market-research 市场与行业研究 / market-research | awesome |  |
+| custom__novel-ai-reader | AI 读者模拟 | Simulated Web-Novel Reader | AI 读者模拟 | custom | |
