@@ -31,7 +31,10 @@ node tooling/validate-export.mjs --lang all# ④ 导出审计（必须 FAIL 0）
 node tooling/check-library.mjs             # ⑤ 六项质量门禁（必须全过）
 ```
 
-现状缺口：**上游采集与 decisions 重放脚本未入库**（issue #8）——重跑采集、重放 decisions/、重生成 roster 目前仍是手工流程；采集脚本化后以脚本为准，替换本节。
+现状：上游采集引擎已入库（`tooling/collect/`，issue #8），但它是 **0.1.x 单语引擎**——
+对当前双语库直接跑会用旧格式覆盖，**须先做格式对齐**（详见 `tooling/collect/README.md`）。
+`tooling/collect/check-updates.mjs` 可安全只读运行（上游漂移检测，绝不自动更新）。
+decisions 重放的可执行入口仍缺（上游刷新目前仍手工，见 issue #8）。
 
 ## 4. 质量门禁
 
