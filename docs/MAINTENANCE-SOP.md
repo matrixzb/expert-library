@@ -21,18 +21,29 @@
 
 ## 3. 更新流程（上游刷新 / 内容扩充）
 
-```
-重跑采集 → 覆盖 library-data/ → 重放 decisions/ → 重生成 views
-→ node tooling/export-runtime.mjs --lang all
-→ node tooling/validate-export.mjs --lang all   # 必须 FAIL 0
-→ 过 §4 门禁 → commit + tag
+已脚本化的步骤（tooling/）：
+
+```sh
+node tooling/register-custom-experts.mjs   # ① custom 专家入册（幂等）
+node tooling/regenerate-views.mjs --write  # ② 视图从 roster 全量重生成
+node tooling/export-runtime.mjs --lang all # ③ 单语运行时导出（按需）
+node tooling/validate-export.mjs --lang all# ④ 导出审计（必须 FAIL 0）
+node tooling/check-library.mjs             # ⑤ 六项质量门禁（必须全过）
 ```
 
-现状缺口：采集与 decisions 重放脚本尚未入库（issue #4），当前为手工流程；脚本化后以脚本为准。
+现状缺口：**上游采集与 decisions 重放脚本未入库**（issue #8）——重跑采集、重放 decisions/、重生成 roster 目前仍是手工流程；采集脚本化后以脚本为准，替换本节。
 
 ## 4. 质量门禁
 
-### 4.1 roster 一致性（jq）
+**统一入口（任何库改动后必跑）**：
+
+```sh
+node tooling/check-library.mjs   # 六项门禁，任一 FAIL 则 exit 1
+```
+
+分项如下（check-library 已串联）：
+
+### 4.1 roster 一致性
 
 ```sh
 cd library-data

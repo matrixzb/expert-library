@@ -34,7 +34,8 @@ tooling/
   export-runtime.mjs   # 双语源 → 单语运行时导出引擎
   validate-export.mjs  # 导出审计（泄漏/围栏/标题守恒/键完整性/字符比）
   register-custom-experts.mjs   # custom 自建专家登记进 roster（幂等）
-  sync-occupation-views.mjs     # roster → by-occupation 视图同步
+  regenerate-views.mjs          # 从 roster 全量重生成 by-occupation / by-role 视图（check / --write）
+  check-library.mjs             # 质量门禁统一入口（计数/文件/摘要/溯源/taxonomy/视图，SOP §4）
 decisions/             # 整合决策（mechanical / adjudication / semantic / bilingual-polish）——审计轨迹
 report/
   consolidation.md     # 整合报告：每组合并的 winner / 被吸收方 / 理由

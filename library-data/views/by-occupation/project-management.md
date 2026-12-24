@@ -28,7 +28,7 @@
 | awesome__task-distributor | 任务分配策略师 | Task Distributor | orchestration 多智能体编排 / orchestration | awesome |  |
 | awesome__workflow-orchestrator | 工作流编排师 | Workflow Orchestrator | orchestration 多智能体编排 / orchestration | awesome |  |
 | core__project-manager | 项目经理（规划） | Project Manager | delivery-management 交付管理 / delivery-management | core |  |
-| custom__novel-chief-editor | 网文总编 | Web-Novel Chief Editor | 网文总编 | custom | |
+| custom__novel-chief-editor | 网文总编 | Web-Novel Chief Editor | 网文总编 网文总编 / 网文总编 | custom |  |
 | wshobson__conductor-validator | Conductor 校验器 | Conductor Validator | orchestration 多智能体编排 / orchestration | wshobson |  |
 | wshobson__debugging-toolkit-dx-optimizer | 开发者体验优化专家 | Developer Experience Optimizer | orchestration 多智能体编排 / orchestration | wshobson |  |
 | wshobson__eval-orchestrator | 评估编排器 | Eval Orchestrator | orchestration 多智能体编排 / orchestration | wshobson |  |
