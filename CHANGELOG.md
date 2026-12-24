@@ -2,6 +2,21 @@
 
 本库遵循语义化版本。版本号见 [`VERSION`](VERSION)。
 
+## 0.4.0 — 2026-12-25
+
+**公共技能目录（轻量索引，主人拍板 v2 方案）。**
+
+- 新增 `library-data/skills-catalog.json`：公共技能目录索引，初始 2472 条
+  （DSH 市场 served catalog：skill 分类 600 条全量 + tools/workflow/dev 精选 1803 条，
+  门槛 stars≥20 或 downloads≥1000；本地 home 存量 + Orca 自带技能 69 条）。
+  轻量索引原则：只存链接/双语描述/分类/风险标注/版本指纹，指向上游真源，不复制技能本体。
+- 新增 `tooling/build-skills-catalog.mjs`：索引生成器（确定性可重跑；`--verify` 以 gh api
+  核验链接有效性、license 与可物化性——仓库内含 `skills/<x>/SKILL.md` 即可物化）。
+- 条目标注制门槛（不拦截）：`recommended` = 无红线上游 capabilityRedLines 且有描述；
+  `risk.level=caution` 不主动推荐；分类为 auto-keyword 粗分，triggers 待二期精修。
+- 决策记录：[`decisions/skills-catalog.md`](decisions/skills-catalog.md)（主人 2026-12-25 拍板 5 条）。
+- 技能目录巡检并入每日 09:00 上游日检自动化（第三巡检对象；只改索引，不动技能本体）。
+
 ## 0.3.0 — 2026-12-21
 
 **双语化 + 收尾规范化 + 单语运行时导出层。**

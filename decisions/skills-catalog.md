@@ -1,0 +1,33 @@
+# 公共技能目录（skills-catalog）决策记录
+
+## 背景与拍板
+
+2026-12-25 大管家转达主人对「公共技能仓库」的立项与方向修正（v1「自建技能仓库」否决，改 v2「轻量索引 + DSH 原生插件库映射」），当日主人对 v2 方案 5 条全部拍板通过：
+
+1. 索引并入 expert-library（`library-data/skills-catalog.json`），不新建仓库；
+2. 首批范围 = DSH 市场 served catalog 的 skill 分类全量（600 条）＋ 统筹圈定的 tools/workflow/dev 精选（门槛：stars ≥ 20 或 downloads ≥ 1000）；
+3. 物化落点 `~/.agents/skills`（Orca 共享目录）确认；拉取只写文件、不执行上游 install 命令；
+4. 升级策略 = 报升级候选等确认，不自动跟随；
+5. 二期顺序 = 先小规模验证（拉 3 个技能验证 Orca 各 bot 可见 + hermes 挂载）再铺量；二期涉及系统目录操作，动工前另行报主人批准，派基础资源维护统筹的工人执行。
+
+## 定位
+
+技能与专家是两类能力资产（专家=谁来干，技能=用什么工具怎么干），统一由专家库统筹治理，派工时一次挑齐。
+
+**轻量索引原则**：只存链接 + 双语描述 + 分类 + 触发词 + 风险标注 + 版本指纹，指向上游真源；**不复制技能本体**（技能迭代快、新技能量大，全量复制是重资产——主人核心意见）。
+
+## 落地
+
+- `library-data/skills-catalog.json`：初始索引 2472 条 = dsh-market 2403（skill 分类 600 全量 + tools/workflow/dev 精选 1803）+ 非 dsh 保留 69（本地 home 存量与 Orca 自带，跨源同名让位 dsh）。
+- `tooling/build-skills-catalog.mjs`：索引生成器（确定性、可重跑；`--verify` 用 gh api 核验链接有效性 / license / 可物化性）。
+- 分类为 auto-keyword 粗分（triggers_pending，二期精修）；风险标注制不拦截：`risk.level=caution`（上游 capabilityRedLines 非空）不主动推荐。
+
+## 巡检合并
+
+技能目录巡检并入每日 09:00「上游日检」自动化（第三巡检对象）：served catalog 版本变化 → 重生成索引 + 核验 + diff 报告；只改索引，绝不动技能本体。
+
+## 上游依赖
+
+- DSH 市场 served catalog：`~/.dsh/dsh-market/catalog-served/v1/`（awesome-dsh-plugin，源头 github.com/awesome-dsh-plugin/awesome-dsh-plugin，MIT 社区目录）；
+- 本地 home：`~/.hermes/skills`、`~/.agents/skills`；
+- Orca 自带技能（`orca skills list --json`）。
