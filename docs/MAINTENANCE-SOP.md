@@ -70,5 +70,8 @@ node tooling/validate-export.mjs --lang all   # 泄漏/围栏配平/标题守恒
 
 ## 7. 下游消费方
 
+本库是 **Orca 全局公共专家库**（decisions/D2）：任何项目、任何会话都可接入，不与特定项目绑定。
+
 - DSH 插件 `dsh-expert-library`（`kind: custom` 指本仓 `library-data/` 路径，或 `kind: download` 指 release tarball）。
-- content-company 席位 = 专家库 slug + 工具白名单 + 产出契约（映射表见 issue #5）。
+- 直接读取：`jq` 查 `library-data/roster.json`（顶层是对象，用 `.entries`）。
+- 具体项目建席位时，把项目侧角色映射到本库 slug（示例：content-company 席位 = 专家库 slug + 工具白名单 + 产出契约，映射表见 issue #5——它是**消费方接入示例**，不是库的职责）。

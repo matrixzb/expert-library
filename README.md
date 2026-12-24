@@ -1,5 +1,6 @@
 # expert-library-optimized · 公共专家库（优化整合版）
 
+**Orca 全局公共专家库**：不绑定任何单一项目——Orca 里任何项目、任何会话需要某个领域的专家时，都从这里召唤合适的专家。
 跨项目公共专家库：统一集合 + 中英双语介绍 + 按职业/岗位自动分类 + 可自建专家。
 本仓库是**去重整合版**——把多个上游来源中功能重复/相近的专家合并、择优、吸收各方优点，形成单一精选名册。
 
@@ -7,11 +8,11 @@
 
 | 指标 | 值 |
 | --- | --- |
-| 总条目 | 900 |
-| **live（可召唤）** | **539** |
+| 总条目 | 908 |
+| **live（可召唤）** | **547** |
 | shadowed（已整合/去重） | 361 |
 | 一级职业 | 21 |
-| 双语 | 539 份 live 人设稿全文中英交织（title/role/正文/模板） |
+| 双语 | 547 份 live 人设稿全文中英交织（title/role/正文/模板） |
 
 血统：由 `library/v1 @ 0.1.2`（900 total / 642 live）经三层去重整合而来——
 机械层（同源结构性重复）+ 裁决层（跨源高置信配对逐对裁决）+ 语义层（全库摘要通读功能聚类）。
@@ -32,6 +33,8 @@ config/
 tooling/
   export-runtime.mjs   # 双语源 → 单语运行时导出引擎
   validate-export.mjs  # 导出审计（泄漏/围栏/标题守恒/键完整性/字符比）
+  register-custom-experts.mjs   # custom 自建专家登记进 roster（幂等）
+  sync-occupation-views.mjs     # roster → by-occupation 视图同步
 decisions/             # 整合决策（mechanical / adjudication / semantic / bilingual-polish）——审计轨迹
 report/
   consolidation.md     # 整合报告：每组合并的 winner / 被吸收方 / 理由
@@ -59,8 +62,11 @@ node tooling/validate-export.mjs --lang all    # 审计：泄漏/围栏配平/�
 
 ## 消费方式
 
+本库是 **Orca 全局公共专家库**：任何项目、任何会话都可按下面任一方式接入，
+不依赖也不绑定特定项目（content-company 只是首批消费方之一）。
+
 **DSH 插件**：在「专家来源」里新增一条，`kind: custom` 指本仓库 `library-data/` 路径，
-或 `kind: download` 指本仓库归档 tarball。
+或 `kind: download` 指本仓库 [release](https://github.com/matrixzb/expert-library/releases) 归档 tarball。
 
 **直接读取**（roster.json 顶层是对象，不是数组）：
 
