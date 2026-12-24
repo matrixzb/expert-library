@@ -51,10 +51,9 @@ for (const [occ, entries] of byOcc) {
   const { occupation_zh, occupation_en } = entries[0];
   expected.set(`by-occupation/${occ}.md`, renderView(`${occ} ${occupation_zh} / ${occupation_en}`, entries));
 }
-// by-role（custom 角色未入 taxonomy 受控词表，暂不生成 by-role 视图——issue #7）
+// by-role（issue #7：custom role 已字母化并入 taxonomy，by-role 视图全量覆盖）
 const byRole = new Map();
 for (const e of live) {
-  if (e.source === 'custom') continue;
   const key = `${e.occupation}__${e.role}`;
   if (!byRole.has(key)) byRole.set(key, []);
   byRole.get(key).push(e);

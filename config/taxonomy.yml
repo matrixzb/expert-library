@@ -274,6 +274,14 @@ occupations:
     en: QA & Testing
     keywords: [qa, test, testing, e2e, playwright, cypress, unit-test, coverage, review, refactor, code-quality, flaky, 测试, 质量, 用例, 评审, 重构, 覆盖率]
     roles:
+      - key: continuity-checker
+        zh: 连续性校对
+        en: Web-Novel Continuity Checker
+        aliases: [连续性, continuity, 连贯性校对, 设定一致性]
+      - key: manuscript-reviewer
+        zh: 网文审稿
+        en: Web-Novel Manuscript Reviewer
+        aliases: [审稿, manuscript review, 稿件评审, 退稿判定]
       - key: automated-testing
         zh: 自动化测试
         en: automated-testing
@@ -370,6 +378,10 @@ occupations:
     en: Project Management
     keywords: [project, program, scrum, agile, kanban, sprint, coordinator, orchestration, workflow, team, delivery, 项目, 协调, 编排, 交付, 排期, 冲刺]
     roles:
+      - key: chief-editor
+        zh: 网文总编
+        en: Web-Novel Chief Editor
+        aliases: [网文总编, chief editor, editor-in-chief, 内容总编]
       - key: delivery-management
         zh: 交付管理
         en: delivery-management
@@ -391,6 +403,10 @@ occupations:
     en: Operations & Growth
     keywords: [growth, marketing, seo, campaign, social, content-marketing, email, retention, funnel, community, support-ops, hr, supply-chain, 运营, 增长, 营销, 拉新, 留存, 社群]
     roles:
+      - key: novel-operations
+        zh: 网文运营
+        en: Web-Novel Operations
+        aliases: [网文运营, novel operations, 追读回灌, 推荐位]
       - key: growth-marketing
         zh: 增长与营销
         en: growth-marketing
@@ -408,6 +424,10 @@ occupations:
     en: Research & Analysis
     keywords: [research, research, academic, thesis, literature, survey, market-research, analysis, report, scientist, paper, 研究, 调研, 学术, 论文, 综述, 分析]
     roles:
+      - key: ai-reader
+        zh: AI 读者模拟
+        en: Simulated Web-Novel Reader
+        aliases: [读者模拟, reader simulation, 读者画像, 爽点反馈]
       - key: academic-research
         zh: 学术与研究方法
         en: academic-research
@@ -425,6 +445,18 @@ occupations:
     en: Documentation & Writing
     keywords: [documentation, docs, readme, changelog, guide, writing, writer, editor, copy, technical-writing, 文档, 写作, 文案, 手册, 说明]
     roles:
+      - key: lead-writer
+        zh: 网文主笔
+        en: Web-Novel Lead Writer
+        aliases: [网文主笔, lead writer, 主笔, 章节写作]
+      - key: canon-keeper
+        zh: 设定圣经管理员
+        en: Story-Bible Keeper
+        aliases: [设定圣经, canon keeper, story bible, 世界观设定, 设定管理]
+      - key: flavor-remover
+        zh: 网文去味
+        en: Web-Novel AI-Flavor Remover
+        aliases: [去味, flavor remover, 去机器味, 文风改写]
       - key: technical-writing
         zh: 技术写作
         en: technical-writing

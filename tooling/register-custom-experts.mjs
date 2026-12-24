@@ -22,6 +22,19 @@ const OCC = {
   'backend': { zh: '后端开发', en: 'Backend' },
 };
 
+// issue #7（decisions/D4）：custom role 字母化——id → { slug, en }。
+// slug 进 taxonomy 受控词表并用于 by-role 视图文件名；en 为英文角色名。
+const ROLE_META = {
+  'novel-chief-editor':       { slug: 'chief-editor',       en: 'Web-Novel Chief Editor' },
+  'novel-lead-writer':        { slug: 'lead-writer',        en: 'Web-Novel Lead Writer' },
+  'novel-canon-keeper':       { slug: 'canon-keeper',       en: 'Story-Bible Keeper' },
+  'novel-flavor-remover':     { slug: 'flavor-remover',     en: 'Web-Novel AI-Flavor Remover' },
+  'novel-continuity-checker': { slug: 'continuity-checker', en: 'Web-Novel Continuity Checker' },
+  'novel-reviewer':           { slug: 'manuscript-reviewer', en: 'Web-Novel Manuscript Reviewer' },
+  'novel-ai-reader':          { slug: 'ai-reader',          en: 'Simulated Web-Novel Reader' },
+  'novel-operations':         { slug: 'novel-operations',   en: 'Web-Novel Operations' },
+};
+
 function parseFrontmatter(text) {
   const m = text.match(/^---\n([\s\S]*?)\n---/);
   if (!m) throw new Error('no frontmatter');
@@ -40,13 +53,14 @@ const roster = JSON.parse(readFileSync(ROSTER_PATH, 'utf8'));
 const files = readdirSync(CUSTOM_DIR).filter((f) => f.endsWith('.md') && f !== 'expert-selftest.md').sort();
 
 const added = [];
+const updated = [];
 for (const f of files) {
   const text = readFileSync(join(CUSTOM_DIR, f), 'utf8');
   const fm = parseFrontmatter(text);
   if (!fm.id || !fm.occupation || !OCC[fm.occupation]) throw new Error(`${f}: 缺 id/occupation 或 occupation 不在词表（${fm.occupation}）`);
   const id = `custom__${fm.id}`;
-  if (roster.entries.some((e) => e.id === id)) { console.log(`SKIP（已存在）: ${id}`); continue; }
-  added.push({
+  const meta = ROLE_META[fm.id] || { slug: fm.role, en: fm.role };
+  const entry = {
     id,
     source: 'custom',
     ns: 'custom',
@@ -58,9 +72,9 @@ for (const f of files) {
     occupation: fm.occupation,
     occupation_zh: OCC[fm.occupation].zh,
     occupation_en: OCC[fm.occupation].en,
-    role: fm.role,
+    role: meta.slug,
     role_zh: fm.role,
-    role_en: fm.role,
+    role_en: meta.en,
     via: 'custom',
     needs_review: false,
     shadowed: false,
@@ -71,10 +85,17 @@ for (const f of files) {
     summary_source: 'custom',
     summary_zh_source: 'custom',
     summary_en_source: 'custom',
-  });
+  };
+  const existing = roster.entries.find((e) => e.id === id);
+  if (existing) {
+    Object.assign(existing, entry); // upsert：issue #7 role 字母化等字段修正
+    updated.push(id);
+  } else {
+    added.push(entry);
+  }
 }
 
-if (added.length === 0) { console.log('无可新增条目'); process.exit(0); }
+if (added.length === 0 && updated.length === 0) { console.log('无新增、无更新'); process.exit(0); }
 
 // 按 id 有序插入（roster entries 全表按 id 排序）
 roster.entries.push(...added);
@@ -89,11 +110,13 @@ if (!roster.generated_by.includes('manual custom-sync')) {
 }
 
 if (DRY) {
-  console.log(`[dry-run] 将新增 ${added.length} 条：`);
-  for (const e of added) console.log(`  ${e.id} | ${e.title_zh} | ${e.occupation}`);
+  console.log(`[dry-run] 将新增 ${added.length} 条、更新 ${updated.length} 条：`);
+  for (const e of added) console.log(`  + ${e.id} | ${e.title_zh} | ${e.occupation}`);
+  for (const id of updated) console.log(`  ~ ${id}`);
   console.log(`计数：total=${roster.entries_total} live=${roster.entries_live} shadowed=${roster.entries_shadowed}`);
 } else {
   writeFileSync(ROSTER_PATH, JSON.stringify(roster, null, 2) + '\n');
-  console.log(`已写入 ${added.length} 条：total=${roster.entries_total} live=${roster.entries_live}`);
+  console.log(`已写入：新增 ${added.length}、更新 ${updated.length}；total=${roster.entries_total} live=${roster.entries_live}`);
   for (const e of added) console.log(`  + ${e.id}`);
+  for (const id of updated) console.log(`  ~ ${id}`);
 }

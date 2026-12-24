@@ -30,4 +30,4 @@
 | awesome__scientific-literature-researcher | 科学文献研究员 | Scientific Literature Researcher | academic-research 学术与研究方法 / academic-research | awesome |  |
 | awesome__search-specialist | 搜索专家 | Search Specialist | deep-analysis 深度推演分析 / deep-analysis | awesome |  |
 | awesome__trend-analyst | 趋势分析师 | Trend Analyst | market-research 市场与行业研究 / market-research | awesome |  |
-| custom__novel-ai-reader | AI 读者模拟 | Simulated Web-Novel Reader | AI 读者模拟 AI 读者模拟 / AI 读者模拟 | custom |  |
+| custom__novel-ai-reader | AI 读者模拟 | Simulated Web-Novel Reader | ai-reader AI 读者模拟 / Simulated Web-Novel Reader | custom |  |

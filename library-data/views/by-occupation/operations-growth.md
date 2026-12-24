@@ -71,7 +71,7 @@
 | agency-zh__追踪与归因专家 | 追踪与归因专家 | Paid Media Tracking Specialist | growth-marketing 增长与营销 / growth-marketing | agency-zh |  |
 | agency-zh__邮件营销策略师 | 邮件营销策略师 | Email Strategist | growth-marketing 增长与营销 / growth-marketing | agency-zh |  |
 | awesome__content-marketer | 内容营销专家 | Content Marketer | growth-marketing 增长与营销 / growth-marketing | awesome |  |
-| custom__novel-operations | 网文运营 | Web-Novel Operations | 网文运营 网文运营 / 网文运营 | custom |  |
+| custom__novel-operations | 网文运营 | Web-Novel Operations | novel-operations 网文运营 / Web-Novel Operations | custom |  |
 | wshobson__seo-authority-builder | SEO 权威建设专家 | SEO Authority Builder | growth-marketing 增长与营销 / growth-marketing | wshobson |  |
 | wshobson__seo-cannibalization-detector | SEO 互蚕食检测专家 | SEO Cannibalization Detector | growth-marketing 增长与营销 / growth-marketing | wshobson |  |
 | wshobson__seo-content-auditor | SEO 内容审计专家 | SEO Content Auditor | growth-marketing 增长与营销 / growth-marketing | wshobson |  |

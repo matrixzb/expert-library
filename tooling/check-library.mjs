@@ -58,7 +58,7 @@ if (!occMissing) ok(`${occUsed.size} 个在用职业全部在受控词表`);
 console.log('[6] 视图与 roster 一致（regenerate-views check）');
 try {
   execSync('node tooling/regenerate-views.mjs', { cwd: ROOT, stdio: 'pipe' });
-  ok('118 视图全部与 roster 派生一致');
+  ok('全部视图与 roster 派生一致');
 } catch {
   fail('视图与 roster 不一致——跑 node tooling/regenerate-views.mjs --write');
 }
