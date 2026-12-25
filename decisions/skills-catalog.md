@@ -31,3 +31,17 @@
 - DSH 市场 served catalog：`~/.dsh/dsh-market/catalog-served/v1/`（awesome-dsh-plugin，源头 github.com/awesome-dsh-plugin/awesome-dsh-plugin，MIT 社区目录）；
 - 本地 home：`~/.hermes/skills`、`~/.agents/skills`；
 - Orca 自带技能（`orca skills list --json`）。
+
+## 口径修正（2026-12-25，主人澄清）
+
+主人澄清真实意图：技能按**项目能力需要按需安装**，**项目结束即释放**；不永久常驻共享目录，不一次性普遍装在全部 bot/agent 上。原「全铺」路线（批 2–5）取消。铺量批 1 健康闸实测佐证：20 仓产出 168 子技能（8.4/仓），全铺将达千级，每 bot 会话每回合背全量技能描述，上下文代价不可接受。
+
+新 SOP：
+1. 索引层（skills-catalog.json）全量保留，作为唯一挑选入口（零上下文代价）；
+2. 派工时统筹按项目能力要求从索引挑选技能，写入任务书；
+3. 工人把选中技能装到**项目作用域**（安装位置待基础资源维护统筹验证：Orca 项目本地 `--local` / per-bot 目录 `~/.orca/bots/<bot>/skills`）；
+4. 共享目录 `~/.agents/skills` 只保留原有 16 个技能，不再新增；
+5. 项目结束释放项目作用域技能（随项目删除或显式释放）；
+6. 旧口径物化的 171 个（批 1 的 168＋二期验证 3 个）释放，恢复项目前状态；释放清单（repo@commit＋sha256）登记索引，保证可按需重取（可逆）。
+
+superpowers 分叉暂裁（随释放一并生效）：LayneChai/superpowers-dsh（179★）与 Wenaixi/dsh-superpower（37★）为同套件分叉，若日后按需安装以 LayneChai 版为准；dispatching-parallel-agents 以 Aegis（1470★）版为准。
