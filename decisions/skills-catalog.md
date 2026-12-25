@@ -39,9 +39,11 @@
 新 SOP：
 1. 索引层（skills-catalog.json）全量保留，作为唯一挑选入口（零上下文代价）；
 2. 派工时统筹按项目能力要求从索引挑选技能，写入任务书；
-3. 工人把选中技能装到**项目作用域**（安装位置待基础资源维护统筹验证：Orca 项目本地 `--local` / per-bot 目录 `~/.orca/bots/<bot>/skills`）；
+3. 工人把选中技能装到**项目本地 `.agents/skills/`**（2026-12-25 基础资源维护统筹验证定稿：DSH 技能根优先级 项目 .dsh/skills(100) > 项目 .agents/skills(200) > customSkillDirs(300) > ~/.dsh/skills(400) > ~/.agents/skills(500，共享) > bundled(600)，项目根＝最近 .git 祖先；注意 `orca skills install --local` 只装 Orca 自带技能，任意 GitHub 技能需手工把目录放进 <项目>/.agents/skills/<name>/）；per-bot 目录方案（~/.orca/bots/<bot>/skills）经验证非 DSH 默认加载路径，不采用；
 4. 共享目录 `~/.agents/skills` 只保留原有 16 个技能，不再新增；
-5. 项目结束释放项目作用域技能（随项目删除或显式释放）；
+5. 项目结束释放项目作用域技能：删 <项目>/.agents/skills/<name>/ 即可单删，或直接删项目/worktree 整体释放；无需动 hermes 或共享目录。
 6. 旧口径物化的 171 个（批 1 的 168＋二期验证 3 个）释放，恢复项目前状态；释放清单（repo@commit＋sha256）登记索引，保证可按需重取（可逆）。
+
+释放执行记录（2026-12-25）：171 个已移除（涉及 23 个索引条目：批 1 的 20 仓＋二期 3 条），`~/.agents/skills` 恢复原有 16 个（磁盘 50M→220K，orca skills installed 65→62＝基线 65−二期 3）；tar 备份 `~/infrastructure/技能目录铺量/evidence/release/backup-171.tar.gz`（19.7MB）＋ `release-manifest.json`（171 条 name/path/repo/commit/sha256/batch，sha256 从备份重算核对零差异），全部可逆、可按 commit 从上游重取。
 
 superpowers 分叉暂裁（随释放一并生效）：LayneChai/superpowers-dsh（179★）与 Wenaixi/dsh-superpower（37★）为同套件分叉，若日后按需安装以 LayneChai 版为准；dispatching-parallel-agents 以 Aegis（1470★）版为准。

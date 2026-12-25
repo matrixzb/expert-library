@@ -42,7 +42,8 @@
   "materializable_true": 240,
   "link_unverified": 38,
   "reverified_at": "2026-12-24T18:50:43.760Z",
-  "materialized": 3
+  "materialized": 0,
+  "released": 171
  },
  "entries": [
   {
@@ -122,14 +123,8 @@
    "materializable": true,
    "version": null,
    "added": "2026-10-19",
-   "materialized": {
-    "skill": "no-ai-style",
-    "path": "~/.agents/skills/no-ai-style",
-    "commit": "e121f5d63afb46853f31fe8b433d0b71155bb2bd",
-    "sha256": "a5b0734c46643692c03ecb6e6908f1627a798906fe7d2258cb11212d2c3a2398",
-    "at": "2026-12-25",
-    "note": null
-   }
+   "materialized": null,
+   "released_at": "2026-12-25"
   },
   {
    "id": "dsh:0x7A7A6572/dsh-forge-studio#plugin-daily-log",
@@ -26410,14 +26405,8 @@
    "materializable": true,
    "version": null,
    "added": "2026-08-15",
-   "materialized": {
-    "skill": "dispatching-parallel-agents",
-    "path": "~/.agents/skills/dispatching-parallel-agents",
-    "commit": "a75b447c0bf3695e39620421a60df75f8b20354f",
-    "sha256": "86177d0619d3ade706cf996a230e8bb4cec7fae7280d896dae66341a0c2139ac",
-    "at": "2026-12-25",
-    "note": "多技能仓库，二期验证仅物化子技能 dispatching-parallel-agents"
-   }
+   "materialized": null,
+   "released_at": "2026-12-25"
   },
   {
    "id": "dsh:GaoHu1997/dsh-maestro-codex",
@@ -55793,14 +55782,8 @@
    "materializable": true,
    "version": "0.1.2",
    "added": "2026-08-18",
-   "materialized": {
-    "skill": "skill-bartender",
-    "path": "~/.agents/skills/skill-bartender",
-    "commit": "b76ce70b2a935ce76dd835698d0a791374f756c8",
-    "sha256": "705bff4a9d66af4422141dc60a95d54081f4243d999ed4765433cc2ea40d52a1",
-    "at": "2026-12-25",
-    "note": null
-   }
+   "materialized": null,
+   "released_at": "2026-12-25"
   },
   {
    "id": "dsh:mjw0531/dsh-ai-studio",
@@ -106101,5 +106084,14 @@
    "version": null,
    "added": null
   }
- ]
+ ],
+ "release": {
+  "at": "2026-12-25",
+  "count": 171,
+  "entries_affected": 23,
+  "reason": "主人口径修正：技能按项目需要按需安装、项目结束即释放，不永久常驻共享目录；批 2–5 全铺取消",
+  "manifest": "~/infrastructure/技能目录铺量/evidence/release/release-manifest.json",
+  "backup": "~/infrastructure/技能目录铺量/evidence/release/backup-171.tar.gz",
+  "note": "子技能级明细（name/path/repo/commit/sha256/batch）见 manifest；sha256 从备份重算核对零差异，全部可逆"
+ }
 }
