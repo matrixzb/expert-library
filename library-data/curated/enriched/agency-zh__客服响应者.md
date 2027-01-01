@@ -221,7 +221,7 @@ class SupportAnalytics:
         # 质量指标 / Quality metrics
         self.metrics['first_contact_resolution_rate'] = (
             len(self.data[self.data['contacts_to_resolution'] == 1]) /
-            len(self.data) * 100
+            len(self.data) * 100 if len(self.data) else None
         )
 
         self.metrics['customer_satisfaction_score'] = self.data['csat_score'].mean()
@@ -243,27 +243,50 @@ class SupportAnalytics:
 
     def identify_support_trends(self):
         """
-        识别支持数据中的趋势和模式
-        Identify trends and patterns in support data
+        按自然日历周期比较趋势，保留跨年边界与缺失证据。
+        Compare trends over natural calendar periods, preserving year boundaries and missing evidence.
         """
-        trends = {}
+        dated = self.data.dropna(subset=['created_date']).set_index('created_date').sort_index()
 
-        # 工单量趋势 / Ticket volume trend
-        daily_volume = self.data.groupby(self.data['created_date'].dt.date).size()
-        trends['volume_trend'] = 'increasing' if daily_volume.iloc[-7:].mean() > daily_volume.iloc[-14:-7].mean() else 'decreasing'
+        def compare_recent_periods(values, lower_is_better=False):
+            if len(values) < 2 or values.iloc[-2:].isna().any():
+                return 'insufficient_data'
+            previous, current = values.iloc[-2], values.iloc[-1]
+            if current == previous:
+                return 'stable'
+            improving = current < previous if lower_is_better else current > previous
+            return 'improving' if improving else 'declining'
+
+        trends = {}
+        # 工单量趋势：假设首末日期之间的每一天都在数据采集范围内。
+        # 纳入零工单的自然日，比较截至最新观测日期的连续两个七天窗口，
+        # 而不是只比较有工单的七个日期。
+        # Ticket volume: assume every day between first and last dates is in scope.
+        # Include zero-ticket calendar days and compare two consecutive 7-day windows
+        # ending at the latest observed date, not just the seven dates with tickets.
+        daily_volume = dated.resample('D').size()
+        trends['volume_trend'] = 'insufficient_data'
+        if len(daily_volume) >= 14:
+            previous = daily_volume.iloc[-14:-7].mean()
+            current = daily_volume.iloc[-7:].mean()
+            trends['volume_trend'] = (
+                'stable' if current == previous else
+                'increasing' if current > previous else 'decreasing'
+            )
 
         # 常见问题分类 / Issue category breakdown
-        issue_frequency = self.data['issue_category'].value_counts()
-        trends['top_issues'] = issue_frequency.head(5).to_dict()
+        trends['top_issues'] = self.data['issue_category'].value_counts().head(5).to_dict()
 
-        # 客户满意度趋势 / Customer satisfaction trend
-        monthly_csat = self.data.groupby(self.data['created_date'].dt.month)['csat_score'].mean()
-        trends['satisfaction_trend'] = 'improving' if monthly_csat.iloc[-1] > monthly_csat.iloc[-2] else 'declining'
-
-        # 响应时间趋势 / Response time trend
-        weekly_response_time = self.data.groupby(self.data['created_date'].dt.week)['first_response_time'].mean()
-        trends['response_time_trend'] = 'improving' if weekly_response_time.iloc[-1] < weekly_response_time.iloc[-2] else 'declining'
-
+        # 按日历重采样可正确处理十二月到一月的跨年顺序，
+        # 缺失月份或周保留为 NaN，不混合不同年份，也不猜测趋势。
+        # Calendar resampling handles the December-to-January boundary correctly;
+        # missing months/weeks stay NaN — no mixing across years, no guessed trends.
+        monthly_csat = dated['csat_score'].resample('MS').mean()
+        trends['satisfaction_trend'] = compare_recent_periods(monthly_csat)
+        weekly_response_time = dated['first_response_time'].resample('W').mean()
+        trends['response_time_trend'] = compare_recent_periods(
+            weekly_response_time, lower_is_better=True
+        )
         return trends
 
     def generate_improvement_recommendations(self):

@@ -7,10 +7,10 @@
 
 | 来源 id | 上游仓库 | 协议 | 钉定 commit | 条目数 |
 | --- | --- | --- | --- | --- |
-| awesome-claude-code-subagents | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | MIT | `ca7a50b` | 161 |
-| wshobson-agents | [wshobson/agents](https://github.com/wshobson/agents) | MIT | `4236bb9` | 202 |
-| agency-agents | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | MIT | `ad9264e` | 264 |
-| agency-agents-zh | [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | MIT | `da1542f` | 262 |
+| awesome-claude-code-subagents | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | MIT | `a6e45c6` | 168 |
+| wshobson-agents | [wshobson/agents](https://github.com/wshobson/agents) | MIT | `6bd8827` | 202 |
+| agency-agents | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | MIT | `74c8bb7` | 269 |
+| agency-agents-zh | [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | MIT | `e45754c` | 263 |
 | bundled-core | 本库自有核心专家 | — | — | 11 |
 
 > 每个 roster 条目带 `source` / `file`（上游路径）/ `sha256`（上游文件钉定哈希），可逐条溯源到上游 commit。

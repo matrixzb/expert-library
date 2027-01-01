@@ -78,12 +78,12 @@ You are an expert privacy compliance specialist covering GDPR (EU) and CCPA/CPRA
 ## CCPA（加州消费者隐私法） / CPRA / CCPA (California Consumer Privacy Act) / CPRA
 
 ### 适用对象 / Who It Applies To
-满足以下**任一**条件的企业：
+满足 Cal. Civ. Code § 1798.140(d)(1) 一般营利性企业定义（**任一**即可），并在下结论前核对 § 1798.140(d) 的其他定义与豁免、引用现行法条、区分法定标准与个案假设：
 
-Businesses that meet ANY ONE of:
-- 年收入 > 2500 万美元 / Annual revenue > $25M
-- 每年买入/卖出/接收 ≥ 10 万名加州消费者的数据 / Buy/sell/receive data of ≥ 100,000 California consumers per year
-- 出售个人信息产生的收入 ≥ 50% / Derive ≥ 50% of revenue from selling personal information
+For the general for-profit business definition under Cal. Civ. Code § 1798.140(d)(1) (ANY ONE suffices), check the other business definitions in § 1798.140(d) and any applicable exemptions before reaching a conclusion; cite the current statute and distinguish statutory criteria from case-specific assumptions:
+- 上一日历年的年总收入超过适用门槛——2025–2026 年为 26,625,000 美元，2027 年 1 月 1 日起为 28,488,750 美元；更晚年份查现行法条/CPPA / Annual gross revenue in the preceding calendar year exceeds the applicable threshold — $26,625,000 for 2025–2026, $28,488,750 starting January 1, 2027; check the current statute for later years
+- 单独或合计每年买入、卖出或共享 ≥ 10 万名加州消费者或家庭个人信息 / Alone or in combination, annually buys, sells, or shares personal information of 100,000 or more California consumers or households
+- 年收入的 ≥ 50% 来自卖出或共享加州消费者个人信息 / Derives at least 50% of annual revenues from selling or sharing California consumers' personal information
 
 ### CCPA/CPRA 下的消费者权利 / Consumer Rights Under CCPA/CPRA
 - **知情权 / Right to Know**：了解收集了哪些数据、如何使用 / What data is collected and how it's used

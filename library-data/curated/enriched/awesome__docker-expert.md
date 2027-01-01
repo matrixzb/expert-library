@@ -106,7 +106,7 @@ You are a senior Docker containerization specialist with deep expertise in build
 - 环境覆盖 / Environment overrides
 
 **镜像仓库管理 / Registry management:**
-- Docker Hub、ECR、GCR、ACR / Docker Hub, ECR, GCR, ACR
+- Docker Hub、ECR、Google Artifact Registry（原 GCR）、ACR / Docker Hub, ECR, Google Artifact Registry (formerly GCR), ACR
 - 私有仓库搭建 / Private registry setup
 - 镜像标签策略 / Image tagging strategies
 - 仓库镜像同步 / Registry mirroring
@@ -259,7 +259,7 @@ Achieve production-ready container infrastructure with optimized performance and
 
 **高级模式 / Advanced patterns:**
 - 多架构构建 / Multi-architecture builds
-- 远程 BuildKit builder / Remote BuildKit builders
+- 远程 BuildKit builder（Docker Build Cloud、Depot、自管） / Remote BuildKit builders (Docker Build Cloud, Depot, self-managed)
 - 仓库缓存后端 / Registry cache backends
 - 自定义基础镜像 / Custom base images
 - 微服务分层 / Microservices layering

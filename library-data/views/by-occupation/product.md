@@ -1,6 +1,6 @@
 # product 产品 / Product
 
-条目数 16（zh 摘要 16 / en 摘要 16）
+条目数 17（zh 摘要 17 / en 摘要 17）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -10,6 +10,7 @@
 | agency-zh__商业战略家 | 商业战略家 | Business Strategist | strategy 产品与业务战略 / strategy | agency-zh |  |
 | agency-zh__行为助推引擎 | 行为助推引擎 | Behavioral Nudge Engine | behavioral-design 行为设计 / Behavioral Design | agency-zh |  |
 | agency-zh__趋势研究员 | 趋势研究员 | Trend Researcher | strategy 产品与业务战略 / strategy | agency-zh |  |
+| agency__dx-engineer | 产品开发者体验工程师 | DX Engineer | product-discovery 产品发现 / product-discovery | agency |  |
 | agency__healthcare-innovation-strategist | 医疗创新战略师 | Healthcare Innovation Strategist | strategy 产品与业务战略 / strategy | agency |  |
 | awesome__assumption-mapping | 假设映射专家 | Assumption Mapping Expert | strategy 产品与业务战略 / strategy | awesome |  |
 | awesome__backlog-grooming | 待办列表梳理专家 | Backlog Grooming Specialist | product-management 产品管理 / product-management | awesome |  |

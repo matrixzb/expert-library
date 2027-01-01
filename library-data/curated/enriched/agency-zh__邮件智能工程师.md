@@ -126,8 +126,14 @@ def fetch_thread(imap_conn, thread_ids):
     """获取并解析原始消息，保留完整 MIME 结构。/ Fetch and parse raw messages, preserving the full MIME structure."""
     messages = []
     for msg_id in thread_ids:
-        _, data = imap_conn.fetch(msg_id, "(RFC822)")
-        raw = data[0][1]
+        status, data = imap_conn.fetch(msg_id, "(RFC822)")
+        if status != 'OK':
+            raise RuntimeError(f'IMAP fetch failed for message {msg_id}: {status}')
+        raw = next((item[1] for item in data or []
+                    if isinstance(item, tuple) and len(item) == 2
+                    and isinstance(item[1], bytes)), None)
+        if raw is None:
+            raise RuntimeError(f'IMAP fetch returned no literal bytes for message {msg_id}')
         parsed = email.message_from_bytes(raw, policy=policy.default)
         messages.append({
             "message_id": parsed["Message-ID"],

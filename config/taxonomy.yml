@@ -172,7 +172,8 @@ occupations:
       - key: hardware-mechanical
         zh: 机械与硬件设计
         en: Mechanical & Hardware Design
-        aliases: [mechanical design, dfma, tolerance stack, die-casting, injection molding, 传动, 机械结构, 机械设计, 结构件]
+        # 2027-01-01 上游刷新阶段 1：追加仿真类关键词，让本桶语义覆盖 CAE/FEA 仿真（统筹裁决 #2 FEA & Abaqus → backend/hardware-mechanical；只追加不删除）
+        aliases: [mechanical design, dfma, tolerance stack, die-casting, injection molding, 传动, 机械结构, 机械设计, 结构件, fea, cae, simulation, abaqus, ansys, ls-dyna, 有限元, 仿真, 高应变率]
       - key: integration-platform
         zh: 企业平台集成
         en: Enterprise Platform Integration

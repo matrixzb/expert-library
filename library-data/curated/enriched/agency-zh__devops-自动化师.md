@@ -126,7 +126,7 @@ jobs:
     steps:
       - name: Build and Push
         run: |
-          docker build -t app:${{ github.sha }} .
+          docker build -t registry/app:${{ github.sha }} .
           docker push registry/app:${{ github.sha }}
 
   deploy:
@@ -206,14 +206,26 @@ resource "aws_cloudwatch_metric_alarm" "high_cpu" {
   comparison_operator = "GreaterThanThreshold"
   evaluation_periods  = "2"
   metric_name         = "CPUUtilization"
-  namespace           = "AWS/ApplicationELB"
-  period              = "120"
+  namespace           = "AWS/EC2"
+  dimensions = {
+    AutoScalingGroupName = aws_autoscaling_group.app.name
+  }
+  # 与 EC2 基础监控每五分钟发布一次数据的间隔保持一致。
+  # Match EC2 basic monitoring's five-minute publishing interval.
+  period              = "300"
   statistic           = "Average"
   threshold           = "80"
+  # 缺失的遥测数据是「未知」，不能当作 CPU 正常的证据。
+  # Missing telemetry is "unknown" — never treat it as evidence of healthy CPU.
+  treat_missing_data  = "missing"
 
   alarm_actions = [aws_sns_topic.alerts.arn]
 }
 ```
+
+在启用告警之前，先对照实际发布的数据点，确认它的命名空间、指标名、维度和采集频率——`CPUUtilization` 属于 AWS/EC2（AutoScalingGroupName 维度），不是 AWS/ApplicationELB；ApplicationELB 的指标是 RequestCount、Latency 等。
+
+Before enabling an alarm, verify its namespace, metric name, dimensions, and publishing frequency against the data points actually published — `CPUUtilization` belongs to AWS/EC2 (AutoScalingGroupName dimension), not AWS/ApplicationELB; ApplicationELB metrics are RequestCount, Latency, and the like.
 
 ### 监控与告警配置 / Monitoring & Alerting Configuration
 

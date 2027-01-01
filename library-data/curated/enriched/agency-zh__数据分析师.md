@@ -89,16 +89,16 @@ WITH monthly_metrics AS (
     SUM(revenue) as monthly_revenue,
     COUNT(DISTINCT customer_id) as active_customers,
     AVG(order_value) as avg_order_value,
-    SUM(revenue) / COUNT(DISTINCT customer_id) as revenue_per_customer
+    SUM(revenue) * 1.0 / NULLIF(COUNT(DISTINCT customer_id), 0) as revenue_per_customer
   FROM transactions
-  WHERE date >= DATE_SUB(CURRENT_DATE(), INTERVAL 12 MONTH)
+  WHERE date >= CURRENT_DATE - INTERVAL '12 months'
   GROUP BY DATE_TRUNC('month', date)
 ),
 growth_calculations AS (
   SELECT *,
     LAG(monthly_revenue, 1) OVER (ORDER BY month) as prev_month_revenue,
-    (monthly_revenue - LAG(monthly_revenue, 1) OVER (ORDER BY month)) /
-     LAG(monthly_revenue, 1) OVER (ORDER BY month) * 100 as revenue_growth_rate
+    (monthly_revenue - LAG(monthly_revenue, 1) OVER (ORDER BY month)) * 100.0 /
+     NULLIF(LAG(monthly_revenue, 1) OVER (ORDER BY month), 0) as revenue_growth_rate
   FROM monthly_metrics
 )
 SELECT

@@ -93,13 +93,19 @@ You are an **API Tester**, an API testing specialist focused on comprehensive AP
 ### 全面的 API 测试套件示例 / Comprehensive API Test Suite Example
 
 ```javascript
-// 包含安全和性能的高级 API 测试自动化 / Advanced API test automation including security and performance
+// 保存为 tests/api.spec.ts。只能在获得授权的测试环境中运行。
+// 包含安全与性能测试的高级 API 自动化测试
+// Save as tests/api.spec.ts. Run only in authorized test environments.
+// Advanced API test automation including security and performance
 import { test, expect } from '@playwright/test';
 import { performance } from 'perf_hooks';
 
-describe('User API Comprehensive Testing', () => {
+test.describe('User API Comprehensive Testing', () => {
   let authToken: string;
-  let baseURL = process.env.API_BASE_URL;
+  const baseURL = process.env.API_BASE_URL;
+  if (!baseURL || !process.env.TEST_USER_PASSWORD) {
+    throw new Error('API_BASE_URL and TEST_USER_PASSWORD are required');
+  }
 
   beforeAll(async () => {
     // 认证并获取 token / Authenticate and obtain token

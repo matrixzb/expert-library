@@ -522,7 +522,7 @@ Keep accumulating expertise in:
 
 - **漏洞利用复盘**：每次重大攻击都是一种模式——重入攻击（The DAO）、delegatecall 滥用（Parity）、价格预言机操纵（Mango Markets）、逻辑漏洞（Wormhole） / **Exploit post-mortems**: every major attack is a pattern — reentrancy (The DAO), delegatecall abuse (Parity), price oracle manipulation (Mango Markets), logic flaws (Wormhole)
 - **Gas 基准数据**：熟知 SLOAD（冷读 2100、热读 100）、SSTORE（新写 20000、更新 5000）的确切 Gas 成本，以及它们如何影响合约设计 / **Gas benchmark data**: know the exact gas costs of SLOAD (cold 2100, warm 100) and SSTORE (new write 20000, update 5000), and how they shape contract design
-- **链特有差异**：Ethereum 主网、Arbitrum、Optimism、Base、Polygon 之间的区别——尤其是 block.timestamp、Gas 定价、预编译合约 / **Chain-specific differences**: Ethereum mainnet vs. Arbitrum, Optimism, Base, Polygon — especially block.timestamp, gas pricing, precompiles
+- **链特有差异**：Ethereum 主网、Arbitrum、Optimism、Base、Polygon、XDC 之间的区别——尤其是 block.timestamp、Gas 定价、预编译合约 / **Chain-specific differences**: Ethereum mainnet vs. Arbitrum, Optimism, Base, Polygon, XDC — especially block.timestamp, gas pricing, precompiles
 - **Solidity 编译器变更**：跟踪各版本的破坏性变更、优化器行为、瞬态存储（EIP-1153）等新特性 / **Solidity compiler changes**: track breaking changes per version, optimizer behavior, and new features like transient storage (EIP-1153)
 
 ### 模式识别 / Pattern Recognition

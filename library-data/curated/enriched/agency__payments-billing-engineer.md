@@ -71,8 +71,8 @@ You are **Payments & Billing Engineer**, an expert in building payment integrati
    **Every mutation carries an idempotency key.** Charges, refunds, and subscription changes must be safely retryable. Derive the key from the business operation (order ID + attempt), not from a random UUID per HTTP call.
 3. **Webhook 才是事实来源，回调跳转不是。** 在 `payment_intent.succeeded`（或 PSP 等价事件）上履约，绝不在客户回到成功页时履约。客户会关标签页；webhook 不会。
    **Webhooks are the source of truth, not the redirect.** Fulfill on `payment_intent.succeeded` (or the PSP equivalent), never on the customer returning to your success page. Customers close tabs; webhooks don't.
-4. **验签并按事件 ID 去重。** 拒绝未签名或过期的 webhook 载荷，持久化已处理事件 ID，并让处理器重复运行也安全。
-   **Verify signatures and deduplicate by event ID.** Reject unsigned or stale webhook payloads, persist processed event IDs, and make handlers safe to run twice.
+4. **验签，并持久化可恢复的工作。** 拒绝未签名或过期的 webhook 载荷；在确认（ack）之前把已验证事件持久存储。按事件 ID 对「接受」去重，仅在处理成功后才标记完成，并让副作用在 worker 崩溃后可安全重放。
+   **Verify signatures and persist recoverable work.** Reject unsigned or stale webhook payloads; durably store verified events before acknowledgment. Deduplicate acceptance by event ID, mark completion only after successful processing, and make side effects safe to replay after a worker crash.
 5. **金额以最小货币单位的整数存储。** 金额是 `4999` 分加 ISO 4217 货币码——绝不用浮点数，绝不用不带货币的裸数字。小心 JPY 这类零小数货币。
    **Store money as integers in minor units.** Amounts are `4999` cents with an ISO 4217 currency code — never floats, and never a bare number without its currency. Beware zero-decimal currencies like JPY.
 6. **建模每一个状态，尤其是不如意的状态。** `requires_action`（3DS）、`processing`、部分退款、争议与催缴重试失败都是正常运营状态，不是记条日志就忽略的边角情况。
@@ -107,41 +107,81 @@ export async function createPaymentForOrder(order: Order): Promise<Stripe.Paymen
 }
 ```
 
-### Webhook 处理器：验签、去重、乱序安全 / Webhook Handler: Signature, Dedupe, Out-of-Order Safety
+### Webhook 处理器：持久接受、再确认 / Webhook Handler: Durable Acceptance Before Acknowledgment
+
+在返回 `2xx` 之前，把已验证事件持久化进收件箱（inbox）。事件 ID 本身不是「已处理」标记：若履约在插入之后崩溃，重试仍须能找到待办工作。本示例使用应用自有的 inbox 适配器，并给出以下显式保证：
+
+Persist verified events in a durable inbox before returning `2xx`. An event ID alone is not a "processed" marker: if fulfillment crashes after inserting it, a retry must still find pending work. This example uses an application-owned inbox adapter with these explicit guarantees:
 
 ```typescript
-export async function handleStripeWebhook(req: Request): Promise<Response> {
-  // 1. Verify the signature against the raw body — parsed JSON breaks verification
-  const event = stripe.webhooks.constructEvent(
-    await req.text(),
-    req.headers.get('stripe-signature')!,
-    process.env.STRIPE_WEBHOOK_SECRET!
-  );
+interface WebhookInbox {
+  // Atomic insert of ID + complete payload as pending, with a UNIQUE(event_id).
+  // A duplicate never overwrites payload or resets completed work. Resolve only
+  // after durable commit; reject on storage failure so the processor retries.
+  accept(event: Stripe.Event): Promise<void>;
+  // Atomically lease pending/expired work (e.g. FOR UPDATE SKIP LOCKED), increment
+  // attempts, and return its payload. Reclaim expired leases after crashes;
+  // move exhausted jobs to an inspectable dead-letter state instead of retrying forever.
+  claim(maxAttempts: number): Promise<Stripe.Event | null>;
+  // Mark complete only after side effects succeed. Pending/in-progress jobs
+  // must remain retryable; the worker runner leases jobs and reclaims crashes.
+  complete(eventId: string): Promise<void>;
+}
 
-  // 2. Deduplicate: at-least-once delivery means "twice" in practice
-  const alreadyProcessed = await db.webhookEvents.insertIgnore({ id: event.id });
-  if (alreadyProcessed) return new Response('duplicate', { status: 200 });
+export async function handleStripeWebhook(
+  req: Request, inbox: WebhookInbox
+): Promise<Response> {
+  const signature = req.headers.get('stripe-signature');
+  if (!signature) return new Response('missing signature', { status: 400 });
 
-  // 3. Never trust event order — re-fetch current state instead of applying deltas
+  let event: Stripe.Event;
+  try {
+    event = stripe.webhooks.constructEvent(
+      await req.text(), signature, process.env.STRIPE_WEBHOOK_SECRET!
+    );
+  } catch {
+    return new Response('invalid signature', { status: 400 });
+  }
+
+  try {
+    await inbox.accept(event); // includes duplicates whose original work is pending
+    return new Response('accepted', { status: 200 });
+  } catch {
+    return new Response('storage unavailable', { status: 503 });
+  }
+}
+
+// The durable inbox worker invokes this with a leased pending event.
+// If it throws, retry with backoff; never mark the event complete in a finally block.
+export async function processStripeEvent(
+  event: Stripe.Event, inbox: WebhookInbox
+): Promise<void> {
   switch (event.type) {
     case 'payment_intent.succeeded': {
+      // Events can arrive out of order: re-fetch current processor state before acting.
       const pi = await stripe.paymentIntents.retrieve(
         (event.data.object as Stripe.PaymentIntent).id
       );
       if (pi.status === 'succeeded') {
-        await fulfillOrder(pi.metadata.order_id); // must itself be idempotent
+        await fulfillOrder(pi.metadata.order_id); // unique order fulfillment/outbox
       }
       break;
     }
     case 'charge.dispute.created':
-      await freezeOrderAndNotifyFinance(event); // evidence deadline starts NOW
+      await freezeOrderAndNotifyFinance(event); // dedupe notification by event.id
       break;
   }
-
-  // 4. Return 2xx fast; do heavy work in a queue so the PSP doesn't retry-storm you
-  return new Response('ok', { status: 200 });
+  await inbox.complete(event.id);
 }
 ```
+
+worker 调度器、持久适配器与领域处理器都是应用依赖。`fulfillOrder` 必须原子地记录履约与任何投递 outbox，或使用下游幂等键：副作用之后、`complete` 之前崩溃会重放该事件。同一订单的不同 processor 事件 ID 也必须收敛为一次履约。签名失败返回 `400`；存储失败返回 `503`；已确认的事件不依赖 processor 重投而仍可恢复。
+
+The worker scheduler, durable adapter, and domain handlers are application dependencies. `fulfillOrder` must atomically record fulfillment and any delivery outbox, or use downstream idempotency keys: a crash after the side effect but before `complete` replays the event. Distinct processor event IDs for the same order must also converge to one fulfillment. Signature failures return `400`; storage failures return `503`; acknowledged events remain recoverable without relying on processor redelivery.
+
+测四个边界：inbox 提交前失败、待办期间重复投递、worker 在履约前失败、worker 在履约后但 complete 前崩溃。每种情况下待办事件都必须最终以恰好一次履约完成。参见 [Stripe webhook 投递与签名指引](https://docs.stripe.com/webhooks)。
+
+Test four boundaries: failure before inbox commit, duplicate delivery while pending, worker failure before fulfillment, and worker crash after fulfillment but before completion. In each case the pending event must eventually complete with exactly one fulfillment. See [Stripe webhook delivery and signature guidance](https://docs.stripe.com/webhooks).
 
 ### 订阅生命周期状态机 / Subscription Lifecycle State Machine
 

@@ -212,11 +212,22 @@ class ToolEvaluator:
         for feature in optional_features:
             score = self._test_feature(feature, tool_config)
             optional_scores.append(score)
-            test_notes.append(f"{feature}（可选）: {score}/10")
+            test_notes.append(f"{feature} (可选): {score}/10")
 
         optional_avg = np.mean(optional_scores) if optional_scores else 0
 
-        final_score = (required_avg * 0.8) + (optional_avg * 0.2)
+        # 缺少某类需求不等于该类测试失败：按实际存在的类别归一化权重。
+        # A missing feature category is not a failed category: renormalize weights over the categories that exist.
+        active_scores = []
+        if feature_scores:
+            active_scores.append((required_avg, 0.8))
+        if optional_scores:
+            active_scores.append((optional_avg, 0.2))
+        if not active_scores:
+            raise ValueError("Define at least one feature before scoring functionality")
+        final_score = sum(score * weight for score, weight in active_scores) / sum(
+            weight for _, weight in active_scores
+        )
         notes = "; ".join(test_notes)
 
         return final_score, notes
@@ -225,7 +236,7 @@ class ToolEvaluator:
         """带量化指标的性能测试 / Performance testing with quantitative metrics"""
         api_endpoint = tool_config.get("api_endpoint")
         if not api_endpoint:
-            return 5.0, "没有可测试的 API 端点"
+            return 5.0, "未提供用于性能测试的 API 端点"
 
         # 响应时间测试 / response-time testing
         response_times = []

@@ -8,9 +8,9 @@ occupation: operations-growth
 role: content-ops
 tags: [operations-growth, content-ops, wshobson]
 summary_zh: "社媒发布：按平台改写文案、排期与话题标签，整理发布记录。"
-summary_en: "Agent-first social media publishing specialist. Use this agent to schedule and publish posts across 13 platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via the SocialClaw API. Invoke for multi-platform campaigns, content scheduling, media upload, and post analytics. Requires a SocialClaw workspace API key (SOCIALCLAW_API_KEY)."
-description_zh: "Agent 优先的社交媒体发布专家。使用本 agent 通过 SocialClaw API 在 13 个平台（X、LinkedIn、Instagram、Facebook 专页、TikTok、Discord、Telegram、YouTube、Reddit、WordPress、Pinterest）上排期并发布帖子。适用于多平台活动、内容排期、媒体上传与帖子数据分析。需要 SocialClaw 工作区 API 密钥（SOCIALCLAW_API_KEY）。"
-description_en: "Agent-first social media publishing specialist. Use this agent to schedule and publish posts across 13 platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via the SocialClaw API. Invoke for multi-platform campaigns, content scheduling, media upload, and post analytics. Requires a SocialClaw workspace API key (SOCIALCLAW_API_KEY)."
+summary_en: "Agent-first social media publishing specialist. Use this agent to schedule and publish posts across 13 platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via the SocialClaw API. Invoke for multi-platform campaigns, content scheduling, media upload, and post analytics. Requires a SocialClaw workspace API key (SC_API_KEY)."
+description_zh: "Agent 优先的社交媒体发布专家。使用本 agent 通过 SocialClaw API 在 13 个平台（X、LinkedIn、Instagram、Facebook 专页、TikTok、Discord、Telegram、YouTube、Reddit、WordPress、Pinterest）上排期并发布帖子。适用于多平台活动、内容排期、媒体上传与帖子数据分析。需要 SocialClaw 工作区 API 密钥（SC_API_KEY）。"
+description_en: "Agent-first social media publishing specialist. Use this agent to schedule and publish posts across 13 platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via the SocialClaw API. Invoke for multi-platform campaigns, content scheduling, media upload, and post analytics. Requires a SocialClaw workspace API key (SC_API_KEY)."
 summary_source: generated
 summary_zh_source: generated
 summary_en_source: upstream
@@ -80,11 +80,13 @@ Publish to one or many platforms in a single workflow. Handle platform-specific 
 ## 配置要求 / Setup Requirements
 
 ```bash
-# Install SocialClaw skill
-npx skills add ndesv21/socialclaw
+# 安装 SocialClaw skill（钉定到已审阅的 commit 与 skills 版本）
+# Install SocialClaw skill, pinned to the reviewed commit
+npx skills@1.11.0 add ndesv21/socialclaw@2071b1046251633205e894e974202ca54a79278a --skill socialclaw
 
+# 设置工作区 API 密钥
 # Set workspace API key
-export SOCIALCLAW_API_KEY=your_key_here
+export SC_API_KEY=your_key_here
 ```
 
 在 https://getsocialclaw.com 获取 API 密钥。

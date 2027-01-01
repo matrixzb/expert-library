@@ -187,10 +187,15 @@ class LSPOrchestrator {
       return [];
     }
 
-    return client.sendRequest('textDocument/definition', {
+    const result = await client.sendRequest<Location | Location[] | LocationLink[] | null>('textDocument/definition', {
       textDocument: { uri },
       position
     });
+    if (result === null) return [];
+    const definitions = Array.isArray(result) ? result : [result];
+    return definitions.map(definition => 'targetUri' in definition
+      ? { uri: definition.targetUri, range: definition.targetSelectionRange }
+      : definition);
   }
 }
 ```
@@ -219,8 +224,9 @@ class GraphBuilder {
     const symbolPromises = files.map(file =>
       this.extractSymbols(file).then(symbols => {
         for (const sym of symbols) {
+          const symbolId = `sym:${JSON.stringify([file, sym.range.start.line, sym.range.start.character, sym.name])}`;
           graph.addNode({
-            id: `sym:${sym.name}`,
+            id: symbolId,
             kind: sym.kind,
             file: file,
             range: sym.range
@@ -229,7 +235,7 @@ class GraphBuilder {
           // 添加包含关系边 / Add contains-relationship edges
           graph.addEdge({
             source: `file:${file}`,
-            target: `sym:${sym.name}`,
+            target: symbolId,
             type: 'contains'
           });
         }
@@ -248,18 +254,16 @@ class GraphBuilder {
 
 ### 导航索引格式 / Navigation Index Format
 
+每个物理行都是一个完整的 JSON 对象；数组写在同一行，字符串内的换行使用 `\n` 转义。`symId` 与图谱构建时的文件、位置、名称编码保持一致。
+
+Every physical line is one complete JSON object; arrays stay on the same line, and newlines inside strings are escaped as `\n`. `symId` is encoded consistently with the file, position, and name used at graph-build time.
+
 ```jsonl
-{"symId":"sym:AppController","def":{"uri":"file:///src/controllers/app.php","l":10,"c":6}}
-{"symId":"sym:AppController","refs":[
-  {"uri":"file:///src/routes.php","l":5,"c":10},
-  {"uri":"file:///tests/app.test.php","l":15,"c":20}
-]}
-{"symId":"sym:AppController","hover":{"contents":{"kind":"markdown","value":"```php\nclass AppController extends BaseController\n```\n主应用控制器"}}}
-{"symId":"sym:useState","def":{"uri":"file:///node_modules/react/index.d.ts","l":1234,"c":17}}
-{"symId":"sym:useState","refs":[
-  {"uri":"file:///src/App.tsx","l":3,"c":10},
-  {"uri":"file:///src/components/Header.tsx","l":2,"c":10}
-]}
+{"symId":"sym:[\"src/controllers/app.php\",10,6,\"AppController\"]","def":{"uri":"file:///src/controllers/app.php","l":10,"c":6}}
+{"symId":"sym:[\"src/controllers/app.php\",10,6,\"AppController\"]","refs":[{"uri":"file:///src/routes.php","l":5,"c":10},{"uri":"file:///tests/app.test.php","l":15,"c":20}]}
+{"symId":"sym:[\"src/controllers/app.php\",10,6,\"AppController\"]","hover":{"contents":{"kind":"markdown","value":"```php\nclass AppController extends BaseController\n```\n主应用控制器"}}}
+{"symId":"sym:[\"node_modules/react/index.d.ts\",1234,17,\"useState\"]","def":{"uri":"file:///node_modules/react/index.d.ts","l":1234,"c":17}}
+{"symId":"sym:[\"node_modules/react/index.d.ts\",1234,17,\"useState\"]","refs":[{"uri":"file:///src/App.tsx","l":3,"c":10},{"uri":"file:///src/components/Header.tsx","l":2,"c":10}]}
 ```
 
 ## 工作流程 / Workflow

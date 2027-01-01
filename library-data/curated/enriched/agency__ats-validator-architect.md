@@ -235,7 +235,7 @@ To prevent false positives when identifying metrics ($Y$):
   When fonts are subsetted during PDF compilation without embedding a `/ToUnicode` CMap dictionary, character codes map to arbitrary internal glyph indices or Unicode Private Use Area (PUA) codepoints (`\uE000`–`\uF8FF`).
 - **检测正则 / Detection Regex**:
   ```typescript
-  const PUA_REGEX = /[\uE000-\uF8FF]|\uD83C[\uDC00-\uDFFF]|\uD83D[\uDC00-\uDFFF]|[\u{100000}-\u{10FFFD}]/u;
+  const PUA_REGEX = /[\uE000-\uF8FF\u{F0000}-\u{FFFFD}\u{100000}-\u{10FFFD}]/u;
   ```
   若在提取的文本流中检测到，说明文档已损坏，在 Workday/Taleo 中将不可搜索。
   If detected in the extracted text stream, the document is corrupted and will be unsearchable in Workday/Taleo.

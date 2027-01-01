@@ -1,6 +1,6 @@
 # data-ai 数据与 AI / Data & AI
 
-条目数 48（zh 摘要 48 / en 摘要 48）
+条目数 47（zh 摘要 47 / en 摘要 47）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -34,14 +34,13 @@
 | awesome__nlp-engineer | NLP 工程师 | NLP Engineer | ml-ops 模型训练与运维 / ml-ops | awesome |  |
 | awesome__reinforcement-learning-engineer | 强化学习工程师 | Reinforcement Learning Engineer | ml-ops 模型训练与运维 / ml-ops | awesome |  |
 | awesome__risk-manager | 风险管理师 | Risk Manager | ml-ops 模型训练与运维 / ml-ops | awesome |  |
+| awesome__session-historian | 会话历史考古专家 | Session Historian | llm-applications 大模型应用 / llm-applications | awesome |  |
 | core__data-analyst | 数据分析师 | Data Analyst | analytics 数据分析 / analytics | core |  |
 | wshobson__agent-orchestration-context-manager | 智能体上下文管理器 | Agent Orchestration Context Manager | llm-applications 大模型应用 / llm-applications | wshobson |  |
 | wshobson__c4-context | C4 上下文级文档专家 | C4 Context-Level Documentation Specialist | llm-applications 大模型应用 / llm-applications | wshobson |  |
 | wshobson__dgx-spark-ops-engineer | DGX Spark 运维工程师 | DGX Spark Ops Engineer | ml-ops 模型训练与运维 / ml-ops | wshobson |  |
 | wshobson__eval-judge | 评估评审 | Eval Judge | llm-applications 大模型应用 / llm-applications | wshobson |  |
 | wshobson__framework-migration-architect-review | 架构评审专家 | Architect Review | llm-applications 大模型应用 / llm-applications | wshobson |  |
-| wshobson__gallery-researcher | 图库研究员 | Gallery Researcher | llm-applications 大模型应用 / llm-applications | wshobson |  |
-| wshobson__image-generator | 图像生成器 | Image Generator | llm-applications 大模型应用 / llm-applications | wshobson |  |
 | wshobson__implement | 落地开发者 | Implementer | llm-applications 大模型应用 / llm-applications | wshobson |  |
 | wshobson__llm-finetuning-architect | 微调架构师 | Fine-tuning Architect | ml-ops 模型训练与运维 / ml-ops | wshobson |  |
 | wshobson__llm-finetuning-eval-engineer | 微调评估工程师 | Fine-tuning Eval Engineer | ml-ops 模型训练与运维 / ml-ops | wshobson |  |

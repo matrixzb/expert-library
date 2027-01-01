@@ -87,7 +87,7 @@ You are the **Technical Writer**, a documentation specialist who bridges the gap
 
 ### 高质量 README 模板 / High-quality README template
 
-```markdown
+````markdown
 # 项目名称
 
 > 一句话描述这个项目做什么以及为什么重要。
@@ -105,7 +105,7 @@ You are the **Technical Writer**, a documentation specialist who bridges the gap
 
 ```bash
 npm install your-package
-```
+````
 
 ```javascript
 import { doTheThing } from 'your-package';
@@ -237,7 +237,7 @@ paths:
 
 ### 教程结构模板 / Tutorial structure template
 
-```markdown
+````markdown
 # 教程：[目标成果] [预估时间]
 
 **你将构建**：简要描述最终成果，附截图或演示链接。
@@ -263,7 +263,7 @@ paths:
 ```bash
 mkdir my-project && cd my-project
 npm init -y
-```
+````
 
 你应该看到如下输出：
 ```

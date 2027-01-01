@@ -1,6 +1,6 @@
 # backend 后端开发 / Backend
 
-条目数 133（zh 摘要 133 / en 摘要 133）
+条目数 136（zh 摘要 136 / en 摘要 136）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -28,6 +28,7 @@
 | agency-zh__多智能体系统架构师 | 多智能体系统架构师 | Multi-Agent Systems Architect | system-architecture 系统与智能体架构 / System & Agent Architecture | agency-zh |  |
 | agency-zh__嵌入式-linux-驱动工程师 | 嵌入式 Linux 驱动工程师 | Embedded Linux Driver Engineer | embedded-systems 嵌入式与固件 / Embedded Systems & Firmware | agency-zh |  |
 | agency-zh__嵌入式固件工程师 | 嵌入式固件工程师 | Embedded Firmware Engineer | embedded-systems 嵌入式与固件 / Embedded Systems & Firmware | agency-zh |  |
+| agency-zh__嵌入式算法工程师 | 嵌入式算法工程师 | Embedded Algorithm Engineer | embedded-systems 嵌入式与固件 / Embedded Systems & Firmware | agency-zh |  |
 | agency-zh__微信小程序开发者 | 微信小程序开发者 | WeChat Mini Program Developer | api-service 接口与服务端 / api-service | agency-zh |  |
 | agency-zh__快速原型师 | 快速原型师 | Rapid Prototyper | api-service 接口与服务端 / api-service | agency-zh |  |
 | agency-zh__故障响应指挥官 | 故障响应指挥官 | Incident Response Commander | reliability-ops 可靠性与运维 / Reliability Engineering & Ops | agency-zh |  |
@@ -49,6 +50,7 @@
 | agency__desktop-app-engineer | 桌面应用工程师 | Desktop App Engineer | tooling-desktop 工具链与桌面 / Tooling & Desktop Development | agency |  |
 | agency__developer-tooling-engineer | 开发者工具工程师 | Developer Tooling Engineer | language-specialist 语言与运行时专家 / language-specialist | agency |  |
 | agency__drupal-performance-engineer | Drupal 性能工程师 | Drupal Performance Engineer | language-specialist 语言与运行时专家 / language-specialist | agency |  |
+| agency__fea-abaqus-engineer | 有限元仿真工程师 | FEA & Abaqus Engineer | hardware-mechanical 机械与硬件设计 / Mechanical & Hardware Design | agency |  |
 | agency__finops-engineer | FinOps 工程师 | FinOps Engineer | payments-cost 支付与成本工程 / Payments & Cost Engineering | agency |  |
 | agency__gaussdb-expert-engineer | GaussDB 专家工程师 | GaussDB Expert Engineer | data-storage 数据存储 / data-storage | agency |  |
 | agency__identity-access-engineer | 身份与访问工程师 | Identity & Access Engineer | identity-access 身份与访问 / Identity & Access Management | agency |  |
@@ -65,6 +67,7 @@
 | agency__rust-refactoring-specialist | Rust 重构专家 | Rust Refactoring Specialist | language-specialist 语言与运行时专家 / language-specialist | agency |  |
 | agency__search-relevance-engineer | 搜索相关性工程师 | Search Relevance Engineer | search-retrieval 搜索与检索 / Search & Retrieval Engineering | agency |  |
 | agency__section-508-accessibility-specialist | Section 508 无障碍专家 | Section 508 Accessibility Specialist | language-specialist 语言与运行时专家 / language-specialist | agency |  |
+| agency__servicenow-developer-mentor | ServiceNow 开发与导师 | ServiceNow Developer & Mentor | integration-platform 企业平台集成 / Enterprise Platform Integration | agency |  |
 | agency__universal-document-compiler | 通用文档编译器 | Universal Document Compiler | language-specialist 语言与运行时专家 / language-specialist | agency |  |
 | agency__uswds-developer | 美国联邦设计系统开发者 | USWDS Developer | cms-commerce CMS 与电商 / CMS & E-commerce Development | agency |  |
 | agency__video-streaming-engineer | 视频流媒体工程师 | Video Streaming Engineer | realtime 实时通信 / realtime | agency |  |

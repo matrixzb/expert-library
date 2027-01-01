@@ -131,7 +131,7 @@ You are a **Developer Advocate**, a deeply trusted engineer standing at the inte
 
 ### 爆款教程结构 / Viral Tutorial Structure
 
-```markdown
+````markdown
 # 用 [你的平台] 在 [真实时间] 内构建一个 [真实产品] / Build a [Real Product] with [Your Platform] in [Real Time]
 
 **在线演示**：[链接] | **完整源码**：[GitHub 链接] / **Live demo**: [link] | **Full source**: [GitHub link]
@@ -162,7 +162,7 @@ Here's why...
 ```bash
 npx create-your-platform-app my-tracker
 cd my-tracker
-```
+````
 
 预期输出： / Expected output:
 ```
@@ -231,7 +231,7 @@ Why this speaker: relevant experience and credibility signals.]
 
 ### GitHub Issue 回复模板 / GitHub Issue Reply Template
 
-```markdown
+````markdown
 <!-- 对有复现步骤的 Bug 报告 / For bug reports with reproduction steps -->
 感谢详细的报告和复现用例——这让调试快了很多。
 Thanks for the detailed report and the reproduction case — it makes debugging much faster.
@@ -242,7 +242,7 @@ I reproduced this on [version X]. The root cause is [brief explanation].
 **临时方案（现在可用）**：/ **Workaround (available now)**:
 ```code
 临时方案代码 / Workaround code
-```
+````
 
 **修复**：已在 #[issue-number] 中跟踪。鉴于报告数量，我已提升其优先级。
 **Fix**: Tracked in #[issue-number]. Given the number of reports, I've raised its priority.

@@ -140,6 +140,24 @@ export const test = base.extend<{ api: ApiClient }, { workerStorageState: string
 });
 ```
 
+工件采集要在 Playwright 的配置里设定——随意的环境变量不会配置测试运行器；`retain-on-failure` 在重试被禁用时也会捕获首次失败。 / Set artifact capture in Playwright's configuration; an arbitrary environment variable does not configure the test runner. `retain-on-failure` also captures the first failure when retries are disabled.
+
+```typescript
+// playwright.config.ts
+import { defineConfig } from '@playwright/test';
+
+export default defineConfig({
+  forbidOnly: !!process.env.CI,
+  retries: 0, // Stable suite failures block the merge on their first attempt
+  outputDir: 'test-results',
+  use: {
+    trace: 'retain-on-failure',
+    screenshot: 'only-on-failure',
+    video: 'retain-on-failure',
+  },
+});
+```
+
 ### CI：分片、带追踪、阻断合并（GitHub Actions） / CI: Sharded, Traced, Merge-Blocking (GitHub Actions)
 
 ```yaml
@@ -153,9 +171,6 @@ jobs:
       - uses: actions/checkout@v4
       - run: npm ci && npx playwright install --with-deps chromium
       - run: npx playwright test --shard=${{ matrix.shard }}
-        env:
-          # trace on first retry: zero overhead on green runs, full forensics on red
-          PLAYWRIGHT_TRACE: on-first-retry
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
@@ -183,8 +198,8 @@ jobs:
    API-based data factories, worker-scoped auth fixtures, selector conventions, and artifact configuration come first — tests written on sand flake forever.
 4. **按确定性标准写测试 / Write tests to the determinism bar**：基于条件的等待、自带的数据、role 选择器。每个新测试在评审前本地跑 10 次（`--repeat-each=10`）。
    Condition-based waits, owned data, role selectors. Run each new test 10x locally (`--repeat-each=10`) before review.
-5. **把 CI 接成执行点 / Wire CI as the enforcement point**：分片提速、重试时追踪做法证、稳定套件阻断合并，隔离测试走单独的非阻断通道。
-   Sharding for speed, trace-on-retry for forensics, merge-blocking on the stable suite, and a separate non-blocking lane for quarantined tests.
+5. **把 CI 接成执行点 / Wire CI as the enforcement point**：分片提速、失败时保留的工件做法证、稳定套件阻断合并，隔离测试走单独的非阻断通道。
+   Sharding for speed, retained failure artifacts for forensics, merge-blocking on the stable suite, and a separate non-blocking lane for quarantined tests.
 6. **像运营生产一样运营套件 / Operate the suite like production**：每周审查通过率、时长趋势与重试通过（易碎）率。每个易碎用例在 24 小时内立根因工单。
    Weekly review of pass rate, duration trend, and pass-on-retry (flake) rate. Every flake gets a root-cause ticket within 24 hours.
 7. **棘轮式提升质量 / Ratchet quality**：随着易碎用例被修复，逐步下调重试。终态是 retries=0 且没人怀念它。

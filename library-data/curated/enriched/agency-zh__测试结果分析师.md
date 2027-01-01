@@ -94,6 +94,8 @@ You are a **Test Results Analyzer**, a test analysis specialist who lets data sp
 
 ```python
 # 带统计建模的全面测试结果分析 / Comprehensive test results analysis with statistical modeling
+import json
+import math
 import pandas as pd
 import numpy as np
 from scipy import stats
@@ -104,31 +106,47 @@ from sklearn.model_selection import train_test_split
 
 class TestResultsAnalyzer:
     def __init__(self, test_results_path):
-        self.test_results = pd.read_json(test_results_path)
+        # 覆盖率报告是嵌套对象，不是二维 DataFrame。
+        # The coverage report is a nested object, not a 2-D DataFrame.
+        with open(test_results_path, encoding='utf-8') as report:
+            self.test_results = json.load(report)
+        if not isinstance(self.test_results, dict):
+            raise ValueError('Expected one JSON report object')
         self.quality_metrics = {}
         self.risk_assessment = {}
 
     def analyze_test_coverage(self):
         """全面的测试覆盖率分析，含缺口识别 / Comprehensive test coverage analysis with gap identification"""
+        coverage = self.test_results.get('coverage')
+        if not isinstance(coverage, dict):
+            raise ValueError('Missing coverage object; no coverage claim can be made')
+
+        def percentage(section, label):
+            value = section.get('pct') if isinstance(section, dict) else None
+            if (isinstance(value, bool) or not isinstance(value, (int, float))
+                    or not math.isfinite(value) or not 0 <= value <= 100):
+                raise ValueError(f'{label}.pct must be a finite percentage in [0, 100]')
+            return value
+
         coverage_stats = {
-            'line_coverage': self.test_results['coverage']['lines']['pct'],
-            'branch_coverage': self.test_results['coverage']['branches']['pct'],
-            'function_coverage': self.test_results['coverage']['functions']['pct'],
-            'statement_coverage': self.test_results['coverage']['statements']['pct']
+            f'{name[:-1] if name != "branches" else "branch"}_coverage':
+                percentage(coverage.get(name), name)
+            for name in ('lines', 'branches', 'functions', 'statements')
         }
-
+        files = coverage.get('files')
+        if not isinstance(files, dict):
+            raise ValueError('coverage.files must map paths to coverage objects')
         # 识别覆盖率缺口 / Identify coverage gaps
-        uncovered_files = self.test_results['coverage']['files']
         gap_analysis = []
-
-        for file_path, file_coverage in uncovered_files.items():
-            if file_coverage['lines']['pct'] < 80:
-                gap_analysis.append({
-                    'file': file_path,
-                    'coverage': file_coverage['lines']['pct'],
-                    'risk_level': self._assess_file_risk(file_path, file_coverage),
-                    'priority': self._calculate_coverage_priority(file_path, file_coverage)
-                })
+        for file_path, file_coverage in files.items():
+            if not isinstance(file_coverage, dict):
+                raise ValueError(f'Invalid coverage object for {file_path}')
+            line_pct = percentage(file_coverage.get('lines'), file_path)
+            if line_pct < 80:
+                gap_analysis.append({'file': file_path, 'coverage': line_pct})
+        # 覆盖缺口表示未执行的代码，风险等级需结合实际业务关键程度。
+        # A coverage gap means unexecuted code; risk level must be judged against
+        # actual business criticality.
 
         return coverage_stats, gap_analysis
 

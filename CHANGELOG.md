@@ -2,6 +2,30 @@
 
 本库遵循语义化版本。版本号见 [`VERSION`](VERSION)。
 
+## 0.5.0 — 2027-01-02
+
+**上游刷新收官：钉定前移＋sha256 全量对齐（13 位新专家收录、153 变更处置、meigen shadow、qa 改名）。**
+
+- 13 位新专家收录（阶段 1，manual-curation/0.3.0）：awesome 7 / agency 5 / zh 1。
+  其中 #2 fea-abaqus-engineer 经统筹再裁决 civil-engineering→backend/hardware-mechanical，
+  配套 taxonomy hardware-mechanical role aliases 扩充留痕（fea/cae/simulation/abaqus/ansys/ls-dyna/有限元/高应变率，只追加不删除）。
+- 153 条上游变更复核处置（阶段 2）：live 83＝synced 68 / kept 15 / merged 0；
+  shadowed 70＝无需同步（已去重，23 条实质级镜像单标为优先复核清单）。
+  逐条台账：[`report/upstream-refresh-phase2-ledger.json`](report/upstream-refresh-phase2-ledger.json)。
+- 上游删除/改名处置（阶段 3）：meigen×3 文件删除（2 条 shadowed＋1 条存量 shadow 登记）
+  ＋qa.md→qa-tester.md 改名（内容 kept，entry id 稳定）；enriched 全部保留，物理删除待主人另行批准。
+  明细：[`report/upstream-refresh-phase3-report.md`](report/upstream-refresh-phase3-report.md)。
+- 钉定前移（阶段 4）：四上游钉定 commit 前移至
+  awesome=`a6e45c61c2c210d4beed9414711cd7b60903ee42` /
+  wshobson=`6bd882757248cbe78282d8625b61fec169bf3045` /
+  agency=`74c8bb7343a5d86dacb5498d866e97fd772104d0` /
+  zh=`e45754cb3845693dbb10199b4ed1be945748aaef`；
+  roster sha256 与新 HEAD 全量对齐（153 条更新，核验一律树对树 blob diff，弃用旧 compare 产物；
+  口径＝NOTICE/SOP「sha256（上游文件钉定哈希）」，kept 条目同口径前移、其 enriched 内容有意保持旧版；
+  meigen×3 因上游文件已删除，保留历史哈希作溯源记录）。
+- 核验：check-library 六项全过；树对树 blob diff 与阶段 2 重算变更集双向零差（153/153）；
+  153 个变更文件内容逐一 git-blob-sha1 复核与新 HEAD 树一致；未变条目抽样核验全吻合。
+
 ## 0.4.0 — 2026-12-25
 
 **公共技能目录（轻量索引，主人拍板 v2 方案）。**

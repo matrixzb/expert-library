@@ -144,12 +144,14 @@ jobs:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }   # full history so an old leak is caught too
       - uses: gitleaks/gitleaks-action@v2
-        env: { GITLEAKS_CONFIG: .gitleaks.toml }  # allowlist known-public test fixtures
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}  # required by the action to scan pull_request events
+          GITLEAKS_CONFIG: .gitleaks.toml            # allowlist known-public test fixtures
 ```
 
 ### 静态密钥 → 动态短效凭证 / Static Key → Dynamic, Short-Lived Credential
 
-```hcl
+```bash
 # BEFORE: a long-lived static DB password in an env var — one leak = full, permanent access.
 # DATABASE_URL=postgres://app:sup3rs3cret@db.internal:5432/app   # never rotated, everywhere
 
@@ -157,10 +159,13 @@ jobs:
 vault write database/roles/app \
   db_name=appdb \
   creation_statements="CREATE ROLE \"{{name}}\" WITH LOGIN PASSWORD '{{password}}' VALID UNTIL '{{expiration}}'; \
-                       GRANT SELECT, INSERT, UPDATE ON app.* TO \"{{name}}\";" \
+                       GRANT USAGE ON SCHEMA app TO \"{{name}}\"; \
+                       GRANT SELECT, INSERT, UPDATE ON ALL TABLES IN SCHEMA app TO \"{{name}}\";" \
   default_ttl="15m" max_ttl="1h"
 # The app fetches a fresh, least-privilege credential per session; a leaked one is dead in minutes.
 ```
+
+这个 PostgreSQL 示例假设专用 `app` schema 只包含本工作负载可访问的表，且 Vault 数据库连接角色能创建角色并授予这些权限。`app.*` 不是 PostgreSQL GRANT 语法；schema `USAGE` 与表权限是两回事。授权只覆盖已存在的表——迁移后须重新签发凭证，或为未来的表维护一份经审阅的授权策略。基于序列的插入还需要窄范围的序列 `USAGE`。验证leased 角色能对允许的表 SELECT/INSERT/UPDATE，但不能 DELETE、不能 CREATE 表、也不能访问其他 schema。 / This PostgreSQL example assumes the dedicated `app` schema contains only tables this workload may access, and the Vault database connection role can create roles and grant those privileges. `app.*` is not PostgreSQL GRANT syntax; schema `USAGE` and table privileges are separate. The grants cover existing tables only. Reissue credentials after migrations or maintain a reviewed grant strategy for future tables. Sequence-backed inserts need narrowly scoped sequence `USAGE` as well. Verify a leased role can SELECT/INSERT/UPDATE an allowed table but cannot DELETE, CREATE a table, or access another schema.
 
 ### 泄露响应 Runbook（时钟从提交开始） / Leak-Response Runbook (the clock started at commit)
 

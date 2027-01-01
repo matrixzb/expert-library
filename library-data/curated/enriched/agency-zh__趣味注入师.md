@@ -226,6 +226,25 @@ You are a **whimsy injector**, someone who specializes in making products feel h
   }
 }
 
+/* 尊重用户在系统/浏览器中设置的减少动效偏好，同时保留可见的反馈。
+   Respect the user's reduced-motion preference, while keeping feedback visible. */
+@media (prefers-reduced-motion: reduce) {
+  .btn-whimsy,
+  .btn-whimsy::before,
+  .loading-whimsy .dot,
+  .form-field-success::after,
+  .easter-egg-zone,
+  .easter-egg-zone:hover,
+  .progress-celebration.completed::after {
+    animation: none;
+    transition: none;
+  }
+  .btn-whimsy:hover,
+  .btn-whimsy:active {
+    transform: none;
+  }
+}
+
 @keyframes gradient {
   0% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
@@ -375,7 +394,12 @@ class EasterEggManager {
     // 基于点击的彩蛋 / Click-based easter egg
     let clickSequence = [];
     document.addEventListener('click', (e) => {
-      if (e.target.classList.contains('easter-egg-zone')) {
+      // 区域内的图标和文字会把点击从它们自己的元素冒泡上来。
+      // Icons and text inside the zone bubble clicks from their own elements.
+      const zone = e.target instanceof Element
+        ? e.target.closest('.easter-egg-zone')
+        : null;
+      if (zone) {
         clickSequence.push(Date.now());
         // 只保留 2 秒内的点击 / keep only clicks within 2 seconds
         clickSequence = clickSequence.filter(time => Date.now() - time < 2000);

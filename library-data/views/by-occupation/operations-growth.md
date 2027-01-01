@@ -1,6 +1,6 @@
 # operations-growth 运营与增长 / Operations & Growth
 
-条目数 79（zh 摘要 79 / en 摘要 79）
+条目数 81（zh 摘要 81 / en 摘要 81）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -70,7 +70,9 @@
 | agency-zh__运营经理 | 运营经理 | Operations Manager | business-ops 业务运营/行政 / business-ops | agency-zh |  |
 | agency-zh__追踪与归因专家 | 追踪与归因专家 | Paid Media Tracking Specialist | growth-marketing 增长与营销 / growth-marketing | agency-zh |  |
 | agency-zh__邮件营销策略师 | 邮件营销策略师 | Email Strategist | growth-marketing 增长与营销 / growth-marketing | agency-zh |  |
+| agency__developer-community-builder | 开发者社区建设专家 | Developer Community Builder | content-ops 内容运营 / content-ops | agency |  |
 | awesome__content-marketer | 内容营销专家 | Content Marketer | growth-marketing 增长与营销 / growth-marketing | awesome |  |
+| awesome__telegram-ads-analyst | 电报广告投放分析师 | Telegram Ads Analyst | growth-marketing 增长与营销 / growth-marketing | awesome |  |
 | custom__novel-operations | 网文运营 | Web-Novel Operations | novel-operations 网文运营 / Web-Novel Operations | custom |  |
 | wshobson__seo-authority-builder | SEO 权威建设专家 | SEO Authority Builder | growth-marketing 增长与营销 / growth-marketing | wshobson |  |
 | wshobson__seo-cannibalization-detector | SEO 互蚕食检测专家 | SEO Cannibalization Detector | growth-marketing 增长与营销 / growth-marketing | wshobson |  |

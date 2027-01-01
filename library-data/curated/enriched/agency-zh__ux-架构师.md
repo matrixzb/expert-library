@@ -253,7 +253,7 @@ body {
 // 主题管理系统 / Theme management system
 class ThemeManager {
   constructor() {
-    this.currentTheme = this.getStoredTheme() || this.getSystemTheme();
+    this.currentTheme = this.getStoredTheme() || 'system';
     this.applyTheme(this.currentTheme);
     this.initializeToggle();
   }
@@ -263,17 +263,26 @@ class ThemeManager {
   }
 
   getStoredTheme() {
-    return localStorage.getItem('theme');
+    try {
+      const stored = localStorage.getItem('theme');
+      return stored === 'dark' || stored === 'light' ? stored : null;
+    } catch {
+      return null; // 在沙箱或受限环境中，存储可能不可用。/ In sandboxes or restricted environments, storage may be unavailable.
+    }
   }
 
   applyTheme(theme) {
     if (theme === 'system') {
       // 跟随系统时移除手动设置 / remove manual setting when following system
       document.documentElement.removeAttribute('data-theme');
-      localStorage.removeItem('theme');
     } else {
       document.documentElement.setAttribute('data-theme', theme);
-      localStorage.setItem('theme', theme);
+    }
+    try {
+      if (theme === 'system') localStorage.removeItem('theme');
+      else localStorage.setItem('theme', theme);
+    } catch {
+      // 存储不可用时主题仍可正常应用，只是不持久化。/ If storage is unavailable the theme still applies, it just isn't persisted.
     }
     this.currentTheme = theme;
     this.updateToggleUI();

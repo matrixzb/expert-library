@@ -98,9 +98,20 @@ release/1.3 ──────────────●────●── �
 
 ```bash
 git fetch origin
-git checkout -b feat/my-feature origin/main
-# 或使用工作树实现并行开发：/ Or use a worktree for parallel development:
-git worktree add ../my-feature feat/my-feature
+git switch --no-track -c feat/my-feature origin/main
+# 推送功能分支，并显式设置它的上游：/ Push the feature branch and set its upstream explicitly:
+git push -u origin feat/my-feature
+```
+
+并行开发时，用下面的方式**代替**在当前检出中创建分支。Git 不能在两个工作树中检出同一个分支：
+
+For parallel development, use the following INSTEAD OF creating a branch in the current checkout. Git cannot check out the same branch in two worktrees:
+
+```bash
+git fetch origin
+git worktree add --no-track -b feat/my-feature ../my-feature origin/main
+cd ../my-feature
+git push -u origin feat/my-feature
 ```
 
 ### PR 前清理 / Pre-PR Cleanup

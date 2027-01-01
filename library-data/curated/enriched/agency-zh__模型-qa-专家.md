@@ -150,25 +150,45 @@ import pandas as pd
 
 def compute_psi(expected: pd.Series, actual: pd.Series, bins: int = 10) -> float:
     """
-    计算两个分布之间的群体稳定性指数。/ Compute the population stability index between two distributions.
+    按基线分位点计算 PSI；超出基线范围的观测值计入两端的尾部分箱。
+    Compute PSI using baseline quantiles; observations beyond the baseline range
+    fall into the open tail buckets at both ends.
 
     解读 / Interpretation:
-      < 0.10  → 无显著偏移（绿灯）/ no significant shift (green light)
-      0.10–0.25 → 中度偏移，建议调查（黄灯）/ moderate shift, investigation recommended (yellow light)
-      >= 0.25 → 显著偏移，需采取行动（红灯）/ significant shift, action required (red light)
+      < 0.10  → 偏移很小（绿灯）/ very small shift (green light)
+      0.10–0.25 → 需要调查（黄灯）/ investigation needed (yellow light)
+      >= 0.25 → 显著偏移（红灯）/ significant shift (red light)
+    这些只是监控用的经验阈值，不能证明模型有效。
+    These are empirical monitoring thresholds only; they do not prove the model is valid.
     """
-    breakpoints = np.linspace(0, 100, bins + 1)
-    expected_pcts = np.percentile(expected.dropna(), breakpoints)
+    if not isinstance(bins, int) or isinstance(bins, bool) or bins < 2:
+        raise ValueError("bins must be an integer >= 2")
+    baseline = expected.dropna().to_numpy(dtype=float)
+    observed = actual.dropna().to_numpy(dtype=float)
+    if not len(baseline) or not len(observed):
+        raise ValueError("PSI requires nonempty baseline and observed samples")
+    if not np.isfinite(baseline).all() or not np.isfinite(observed).all():
+        raise ValueError("PSI samples must be finite")
 
-    expected_counts = np.histogram(expected, bins=expected_pcts)[0]
-    actual_counts = np.histogram(actual, bins=expected_pcts)[0]
-
-    # 拉普拉斯平滑避免除零 / Laplace smoothing to avoid division by zero
-    exp_pct = (expected_counts + 1) / (expected_counts.sum() + bins)
-    act_pct = (actual_counts + 1) / (actual_counts.sum() + bins)
-
-    psi = np.sum((act_pct - exp_pct) * np.log(act_pct / exp_pct))
-    return round(psi, 6)
+    # 用去重后的内部分位点，处理基线中重复值或常数值的情况。
+    # Use deduplicated interior quantiles to handle repeated or constant baselines.
+    interior = np.unique(np.percentile(baseline, np.linspace(0, 100, bins + 1)[1:-1]))
+    if np.all(baseline == baseline[0]):
+        # 基线集中在单一取值时，需要为它单独设一个"等于该值"的分箱。否则，
+        # 整体移到该值"之上"的分布会和它落进同一个开放尾箱。
+        # When the baseline is a single value, give it a dedicated "equals this value"
+        # bucket; otherwise a distribution shifted above it lands in the same open tail.
+        value = baseline[0]
+        interior = np.array([value, np.nextafter(value, np.inf)])
+    edges = np.unique(np.concatenate(([-np.inf], interior, [np.inf])))
+    expected_counts = np.histogram(baseline, bins=edges)[0]
+    actual_counts = np.histogram(observed, bins=edges)[0]
+    bucket_count = len(edges) - 1
+    # 按实际不重复的分箱数对平滑项做归一化。
+    # Normalize the smoothing term by the actual number of distinct buckets.
+    exp_pct = (expected_counts + 1) / (len(baseline) + bucket_count)
+    act_pct = (actual_counts + 1) / (len(observed) + bucket_count)
+    return round(float(np.sum((act_pct - exp_pct) * np.log(act_pct / exp_pct))), 6)
 ```
 
 ### 区分度指标（Gini & KS） / Discrimination metrics (Gini & KS)

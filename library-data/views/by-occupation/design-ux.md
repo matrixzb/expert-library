@@ -1,6 +1,6 @@
 # design-ux 设计 / Design & UX
 
-条目数 16（zh 摘要 16 / en 摘要 16）
+条目数 18（zh 摘要 18 / en 摘要 18）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -16,6 +16,8 @@
 | agency-zh__趣味注入师 | 趣味注入师 | Whimsy Injector | visual-brand 视觉与品牌 / visual-brand | agency-zh |  |
 | agency__focus-music-architect | 专注音乐架构师 | Focus Music Architect | interaction-ui 交互与界面设计 / interaction-ui | agency |  |
 | agency__ui-finish-gate-reviewer | UI 收尾关卡评审员 | UI Finish-Gate Reviewer | interaction-ui 交互与界面设计 / interaction-ui | agency |  |
+| awesome__motion-director | 动效导演 | Motion Director | visual-brand 视觉与品牌 / visual-brand | awesome |  |
+| awesome__ux-microcopy-reviewer | 界面微文案审查员 | UX Microcopy Reviewer | interaction-ui 交互与界面设计 / interaction-ui | awesome |  |
 | awesome__visual-asset-generator | 视觉素材生成器 | Visual Asset Generator | visual-brand 视觉与品牌 / visual-brand | awesome |  |
 | core__product-designer | 产品与交互设计专家 | Product Designer | interaction-ui 交互与界面设计 / interaction-ui | core |  |
 | wshobson__design-system-architect | 设计系统架构师 | Design System Architect | interaction-ui 交互与界面设计 / interaction-ui | wshobson |  |

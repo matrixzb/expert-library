@@ -132,13 +132,19 @@ subject="$(head -n 1 "$message_file")"
 branch_regex='^(feature|bugfix|hotfix)/[A-Z]+-[0-9]+-[a-z0-9-]+$|^release/[0-9]+\.[0-9]+\.[0-9]+$'
 commit_regex='^(🚀|✨|🐛|♻️|📚|🧪|💄|🔧|📦) [A-Z]+-[0-9]+: .+$'
 
-if [[ ! "$branch" =~ $branch_regex ]]; then
+# 接受上层工具约定的包装前缀，然后在其内部校验仓库的分支名。
+# 只去掉一层前缀；内部的分支名仍必须完整符合规范。
+# Accept the upstream tool's wrapper prefix, then validate the repository branch name inside it.
+# Strip only one level; the inner branch name must still fully match the convention.
+validation_branch="${branch#codex/}"
+
+if [[ ! "$validation_branch" =~ $branch_regex ]]; then
   echo "Invalid branch name: $branch" >&2
   echo "Use feature/JIRA-ID-description, bugfix/JIRA-ID-description, hotfix/JIRA-ID-description, or release/version." >&2
   exit 1
 fi
 
-if [[ "$branch" != release/* && ! "$subject" =~ $commit_regex ]]; then
+if [[ "$validation_branch" != release/* && ! "$subject" =~ $commit_regex ]]; then
   echo "Invalid commit subject: $subject" >&2
   echo "Use: <gitmoji> JIRA-ID: short description" >&2
   exit 1

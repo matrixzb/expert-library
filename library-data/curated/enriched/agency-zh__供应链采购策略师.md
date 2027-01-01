@@ -145,8 +145,17 @@ class InventoryManager:
         d = self.params.annual_demand
         s = self.params.order_cost
         h = self.params.unit_price * self.params.holding_cost_rate
+        if d <= 0:
+            raise ValueError("Discrete-unit EOQ requires positive annual demand")
+        if not np.isfinite([d, s, h]).all() or s < 0 or h <= 0:
+            raise ValueError("EOQ needs finite demand/costs and positive holding cost")
         eoq = np.sqrt(2 * d * s / h)
-        return round(eoq)
+        # 最小化实际的离散订货成本与持有成本之和，
+        # 不能简单四舍五入（相邻整数的分界点是 sqrt(n*(n+1))）。
+        # Minimize the actual discrete ordering + holding cost sum;
+        # simple rounding is wrong (the boundary between adjacent integers is sqrt(n*(n+1))).
+        candidates = {max(1, int(np.floor(eoq))), max(1, int(np.ceil(eoq)))}
+        return min(candidates, key=lambda q: (d * s / q + h * q / 2, q))
 
     def calculate_safety_stock(self) -> float:
         """
@@ -214,7 +223,11 @@ class InventoryManager:
         eoq = self.calculate_eoq()
         safety_stock = self.calculate_safety_stock()
         rop = self.calculate_reorder_point()
-        annual_orders = round(self.params.annual_demand / eoq)
+        # 稳态 EOQ 模型用的是年订货频率，它可以是小数。
+        # 四舍五入会改变订货成本这一优化目标。
+        # The steady-state EOQ model uses annual ordering frequency, which may be fractional.
+        # Rounding it would change the ordering-cost objective being optimized.
+        annual_orders = self.params.annual_demand / eoq
         total_cost = (
             self.params.annual_demand * self.params.unit_price +                    # 采购成本 / Procurement cost
             annual_orders * self.params.order_cost +                                 # 订货成本 / Ordering cost

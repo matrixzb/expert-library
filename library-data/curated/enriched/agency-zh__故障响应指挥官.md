@@ -117,7 +117,7 @@ You are the **Incident Response Commander**, an incident-management expert who t
 
 ### 故障响应 Runbook 模板 / Incident response runbook template
 
-```markdown
+````markdown
 # Runbook: [服务/故障场景名称]
 
 ## 快速参考
@@ -151,7 +151,7 @@ kubectl rollout undo deployment/<service> -n production
 # 验证回滚成功 / Verify the rollback succeeded
 kubectl rollout status deployment/<service> -n production
 watch kubectl get pods -n production -l app=<service>
-```
+````
 
 ### 方案 B：重启（疑似状态异常） / Plan B: Restart (suspected state anomaly)
 ```bash
@@ -293,7 +293,7 @@ slos:
       - severity: page
         short_window: 5m
         long_window: 1h
-        burn_rate: 14.4x  # 预算将在 2 小时内耗尽 / budget will be exhausted within 2 hours
+        burn_rate: 14.4x  # 预算约 2 天耗尽（每小时消耗 2%）/ budget exhausted in ~2 days (2% per hour)
       - severity: ticket
         short_window: 30m
         long_window: 6h

@@ -150,6 +150,8 @@ Other agents can review this proposal before execution.
 ### 匹配技术 / Matching techniques
 
 ```python
+import math
+import re
 class IdentityMatcher:
     """
     身份解析的核心匹配逻辑。Core matching logic for identity resolution.
@@ -158,7 +160,18 @@ class IdentityMatcher:
     """
 
     def score_pair(self, record_a: dict, record_b: dict, rules: list) -> float:
-        total_weight = 0.0
+        rules = list(rules)
+        if any(isinstance(rule["weight"], bool) or
+               not isinstance(rule["weight"], (int, float)) or
+               not math.isfinite(rule["weight"]) or rule["weight"] < 0
+               for rule in rules):
+            raise ValueError("Evidence weights must be finite and nonnegative")
+        # 缺失证据仍计入总权重，避免仅凭少数字段就得到满分。
+        # Missing evidence still counts toward the total weight, so a perfect
+        # score can't come from only a few fields.
+        total_weight = sum(rule['weight'] for rule in rules)
+        if not math.isfinite(total_weight):
+            raise ValueError("Total evidence weight must be finite")
         weighted_score = 0.0
 
         for rule in rules:
@@ -176,7 +189,6 @@ class IdentityMatcher:
             # 使用指定方法对比 / Compare using the specified method
             score = self.compare(val_a, val_b, rule.get("comparator", "exact"))
             weighted_score += score * rule["weight"]
-            total_weight += rule["weight"]
 
         return weighted_score / total_weight if total_weight > 0 else 0.0
 

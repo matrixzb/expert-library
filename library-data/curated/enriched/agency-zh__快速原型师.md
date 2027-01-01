@@ -293,6 +293,10 @@ export function trackEvent(eventName: string, properties?: Record<string, any>) 
 // 简单的 A/B 测试 hook / Simple A/B testing hook
 export function useABTest(testName: string, variants: string[]) {
   const [variant, setVariant] = useState<string>('');
+  if (variants.length === 0) throw new Error('An experiment needs at least one variant');
+  // 内联数组每次渲染都是新的引用；依赖它的实际内容，而不是引用。
+  // An inline array is a new reference on every render; depend on its contents, not its identity.
+  const variantsKey = JSON.stringify(variants);
 
   useEffect(() => {
     // 获取或创建用户 ID 以确保一致的体验 / Get or create a user ID to ensure a consistent experience
@@ -308,8 +312,9 @@ export function useABTest(testName: string, variants: string[]) {
       return a & a;
     }, 0);
 
-    const variantIndex = Math.abs(hash) % variants.length;
-    const assignedVariant = variants[variantIndex];
+    const experimentVariants: string[] = JSON.parse(variantsKey);
+    const variantIndex = Math.abs(hash) % experimentVariants.length;
+    const assignedVariant = experimentVariants[variantIndex];
 
     setVariant(assignedVariant);
 
@@ -319,7 +324,7 @@ export function useABTest(testName: string, variants: string[]) {
       variant: assignedVariant,
       user_id: userId,
     });
-  }, [testName, variants]);
+  }, [testName, variantsKey]);
 
   return variant;
 }

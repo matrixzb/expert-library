@@ -1,6 +1,6 @@
 # qa-testing 质量与测试 / QA & Testing
 
-条目数 33（zh 摘要 33 / en 摘要 33）
+条目数 35（zh 摘要 35 / en 摘要 35）
 
 | id | 中文名 | English | 岗位 role | 来源 | 待复核 |
 | --- | --- | --- | --- | --- | --- |
@@ -23,7 +23,9 @@
 | awesome__dx-optimizer | 开发者体验优化专家 | Developer Experience Optimizer | developer-experience 开发者体验与效率 / Developer Experience & Productivity | awesome |  |
 | awesome__error-detective | 错误侦探 | Error Detective | code-quality 代码质量与评审 / code-quality | awesome |  |
 | awesome__gdpr-ccpa-compliance | GDPR/CCPA 合规专家 | GDPR/CCPA Compliance Specialist | code-quality 代码质量与评审 / code-quality | awesome |  |
+| awesome__launch-readiness-auditor | 上线就绪审计师 | Launch Readiness Auditor | evidence-quality 测试证据与度量 / Test Evidence & Metrics | awesome |  |
 | awesome__performance-engineer | 性能工程师 | Performance Engineer | code-quality 代码质量与评审 / code-quality | awesome |  |
+| awesome__ponder-auditor | 收敛式多轮审计师 | Ponder Auditor | code-quality 代码质量与评审 / code-quality | awesome |  |
 | awesome__powershell-module-architect | PowerShell 模块架构师 | PowerShell Module Architect | code-quality 代码质量与评审 / code-quality | awesome |  |
 | awesome__qa-expert | 质量保障专家 | QA Expert | quality-strategy 质量策略 / quality-strategy | awesome |  |
 | awesome__refactoring-specialist | 重构专家 | Refactoring Specialist | code-quality 代码质量与评审 / code-quality | awesome |  |

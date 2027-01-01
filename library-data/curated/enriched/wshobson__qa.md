@@ -22,8 +22,8 @@ method: ""
 enabled: true
 origin:
   source: wshobson-agents
-  file: plugins/ship-mate/agents/qa.md
-  sha256: 77948c459d48f5d81241a2898a0090a52f847f3f66908df8a90014d80548d62a
+  file: plugins/ship-mate/agents/qa-tester.md
+  sha256: 3b543af1e3e64cb28abe2e7f33a28f7b4751847479d084c5efc719b727d9158b
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

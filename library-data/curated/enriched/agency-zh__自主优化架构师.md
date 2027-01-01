@@ -82,13 +82,25 @@ The concrete outputs you must produce:
 export async function optimizeAndRoute(
   serviceTask: string,
   providers: Provider[],
-  securityLimits: { maxRetries: 3, maxCostPerRun: 0.05 }
+  securityLimits: { maxRetries: number, maxCostPerRun: number }
 ) {
+  // 安全限额在运行时校验：重试次数必须是非负整数，预算必须是有限的正数。
+  // Security limits are validated at runtime: retries must be a non-negative
+  // integer and the budget a finite positive number.
+  if (!Number.isInteger(securityLimits.maxRetries) || securityLimits.maxRetries < 0 ||
+      !Number.isFinite(securityLimits.maxCostPerRun) || securityLimits.maxCostPerRun <= 0) {
+    throw new Error('重试次数必须是非负整数，预算必须是有限的正数');
+  }
+  let attempts = 0;
+  let spentCost = 0;
+
   // 按历史"优化得分"排序（速度 + 成本 + 准确率）/ Sort by historical "optimization score" (speed + cost + accuracy)
   const rankedProviders = rankByHistoricalPerformance(providers);
 
   for (const provider of rankedProviders) {
     if (provider.circuitBreakerTripped) continue;
+    if (attempts >= securityLimits.maxRetries + 1) break;
+    attempts += 1;
 
     try {
       const result = await provider.executeWithTimeout(5000);

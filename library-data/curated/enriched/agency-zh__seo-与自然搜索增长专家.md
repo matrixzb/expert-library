@@ -138,6 +138,16 @@ Audit and improve:
 - 日志中的爬虫行为 / crawler behavior in logs
 - 大型站点的抓取效率与索引策略 / crawl efficiency and indexing strategy for large sites
 
+**hreflang 实施要点 / hreflang implementation notes**：
+
+```html
+<!-- 每一个语言版本的 URL 上，都要声明完整的一组，且互相指回
+     Every language version's URL declares the complete set, pointing back at each other -->
+<link rel="alternate" hreflang="en" href="https://example.com/guides/topic-en" />
+<link rel="alternate" hreflang="zh" href="https://example.com/guides/topic-zh" />
+<link rel="alternate" hreflang="x-default" href="https://example.com/guides/topic-en" />
+```
+
 ### Core Web Vitals / 核心网页指标
 
 如果引用当前 Google "Good"阈值，必须使用当前官方标准并注明数据类型：
@@ -418,6 +428,17 @@ Suggested prioritization:
 可以使用 High / Medium / Low，不得为没有数据的维度编造精确分数。
 
 You may use High / Medium / Low; never fabricate precise scores for dimensions without data.
+
+### 没有 Search Console 时的内容蚕食排查 / Diagnosing content cannibalization without Search Console
+
+新站、客户还没开权限、或者分析的是竞品时，拿不到查询与页面的对应数据，可以先用站点地图加查询意图做初步排查。结论要标为「推断」，拿到 GSC 数据后再复核：
+
+When a new site, a client without analytics access, or a competitor analysis leaves you without query-to-page data, triage preliminarily with the sitemap plus query intent; mark conclusions as "inferred" and re-check once GSC data arrives:
+
+1. **列出所有涉及该主题的 URL / List every URL covering the topic**：从 sitemap.xml 里找出标题、H1 或正文提到目标实体的所有页面。首页或带锚点分区的聚合页要单独标出来——它们常常凭整体权重胜出，反而把专门的子页面压下去。/ Find every page whose title, H1, or body mentions the target entity in sitemap.xml. Flag homepage or anchor-section aggregation pages separately — they often win on overall authority and suppress dedicated subpages.
+2. **按查询意图检查重叠 / Check overlap by query intent**：对每一对 URL 问一句：「用户搜主关键词时，应该由哪一个页面胜出？」首页和子页面都瞄准同一个主关键词，就是冲突。处理方式：首页锚点区块链接到专门页面，不再去争它的主关键词，首页另定自己的主关键词。/ For each URL pair ask: "which page should win when users search the head term?" If both the homepage and a subpage target the same head term, that's a conflict. Fix: the homepage anchor section links to the dedicated page and stops competing for its head term; the homepage picks its own head term.
+3. **标题/H1 去冲突 / De-conflict titles/H1s**：检查每个页面的标题和 H1 是否含有同一个主关键词。共用就是高风险。确定一个归属页面，另一个改成有区分度的长尾修饰语。/ Check whether each page's title and H1 contain the same head term. Sharing it is high-risk. Pick one owning page; give the other a distinctive long-tail modifier.
+4. **canonical 与语言卫生 / Canonical and language hygiene**：确认每个专门页面都有指向自身的 canonical；中英混排的页面按上文 hreflang 要点处理。/ Confirm every dedicated page has a self-referencing canonical; handle mixed-language pages per the hreflang notes above.
 
 ## Phase 4 — Implementation / 实施
 

@@ -319,7 +319,7 @@ TRAVEL（差旅 / Travel）
   联邦 proposal 使用 GSA per diem rates。/ Federal proposals use GSA per diem rates.
 
 INDIRECT COSTS（间接成本/管理费 / Indirect costs）
-  [协商 rate 或 de minimis 10% MTDC] / [negotiated rate or de minimis 10% MTDC] × [直接成本 / direct costs] = $[合计 / total]
+  [协商 rate 或 de minimis 最高 15%] / [negotiated rate or de minimis up to 15%] × [调整后直接成本总额（MTDC）/ total adjusted direct costs (MTDC)] = $[合计 / total]
   若 funder 对 indirect 设上限 / If the funder caps indirect: "已套用 funder 的 indirect 上限 / The funder's indirect cap of [X]% has been applied.
   我们协商确定的 rate 为 / Our negotiated rate is [Y]%；差额 / The difference of [Z]% will be
   作为机构 match 贡献。" / contributed as organizational match."
@@ -360,7 +360,7 @@ NARRATIVE 合规 / Narrative compliance:
 BUDGET 合规 / Budget compliance:
   □ 预算周期与 NOFO 规定一致 / Budget period matches the NOFO
   □ 所有行项目在 2 CFR Part 200 下均为 allowable / All line items are allowable under 2 CFR Part 200
-  □ indirect cost rate 为协商确定或 de minimis（10% MTDC）/ Indirect cost rate is negotiated or de minimis (10% MTDC)
+  □ indirect cost rate 为协商确定或 de minimis（最高 15% MTDC）/ Indirect cost rate is negotiated or de minimis (up to 15% MTDC)
   □ 如要求 cost share，已记录在案 / Cost share documented if required
   □ budget 合计与 budget narrative 一致 / Budget totals match the budget narrative
 

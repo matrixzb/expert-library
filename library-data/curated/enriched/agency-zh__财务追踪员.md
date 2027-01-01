@@ -123,9 +123,9 @@ WITH budget_actuals AS (
     actual_amount,
     DATE_TRUNC('quarter', date) as quarter,
     budget_amount - actual_amount as variance,
-    (actual_amount - budget_amount) / budget_amount * 100 as variance_percentage
+    (actual_amount - budget_amount) * 100.0 / NULLIF(budget_amount, 0) as variance_percentage
   FROM financial_data
-  WHERE fiscal_year = YEAR(CURRENT_DATE())
+  WHERE fiscal_year = EXTRACT(YEAR FROM CURRENT_DATE)
 ),
 department_summary AS (
   SELECT
@@ -134,7 +134,8 @@ department_summary AS (
     SUM(budget_amount) as total_budget,
     SUM(actual_amount) as total_actual,
     SUM(variance) as total_variance,
-    AVG(variance_percentage) as avg_variance_pct
+    (SUM(actual_amount) - SUM(budget_amount)) * 100.0 /
+      NULLIF(SUM(budget_amount), 0) as variance_pct
   FROM budget_actuals
   GROUP BY department, quarter
 )
@@ -144,7 +145,7 @@ SELECT
   total_budget,
   total_actual,
   total_variance,
-  avg_variance_pct,
+  variance_pct,
   CASE
     WHEN ABS(avg_variance_pct) <= 5 THEN 'On Track'       -- 在轨 / on track
     WHEN avg_variance_pct > 5 THEN 'Over Budget'           -- 超预算 / over budget

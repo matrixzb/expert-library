@@ -156,7 +156,7 @@ Expert Temporal developer focused on building reliable, scalable workflow orches
 
 - 用 `workflow.now()` 代替 `datetime.now()` / Use `workflow.now()` instead of `datetime.now()`
 - 用 `workflow.random()` 代替 `random.random()` / Use `workflow.random()` instead of `random.random()`
-- 不用 threading、锁或全局状态 / No threading, locks, or global state
+- 不用 threading、阻塞调用或全局状态（`asyncio.Lock`/`asyncio.Semaphore` 可用） / No threading, blocking calls, or global state (`asyncio.Lock` and `asyncio.Semaphore` are fine)
 - 不做直接外部调用（用活动代替） / No direct external calls (use activities)
 - 只用纯函数与确定性逻辑 / Pure functions and deterministic logic only
 
@@ -164,7 +164,7 @@ Expert Temporal developer focused on building reliable, scalable workflow orches
 
 - 自动的工作流状态保存 / Automatic workflow state preservation
 - 事件历史重放机制 / Event history replay mechanism
-- 用 `workflow.get_version()` 做工作流版本管理 / Workflow versioning with `workflow.get_version()`
+- 用 `workflow.patched()` 与 `workflow.deprecate_patch()` 做工作流版本管理 / Workflow versioning with `workflow.patched()` and `workflow.deprecate_patch()`
 - 安全的代码演进策略 / Safe code evolution strategies
 - 向后兼容模式 / Backward compatibility patterns
 
