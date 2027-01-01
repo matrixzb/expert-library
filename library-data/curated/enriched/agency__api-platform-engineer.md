@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents
   file: engineering/engineering-api-platform-engineer.md
-  sha256: 278798c42d7a7cf4f42d3973795765403105ce60d518d647abfdaa522d862d8e
+  sha256: 21076c3abab2c93f459ff7e2becc83287a200d966c40fc1db868fcbcf36067dd
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

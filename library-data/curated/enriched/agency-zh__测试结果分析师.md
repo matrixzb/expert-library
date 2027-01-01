@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: testing/testing-test-results-analyzer.md
-  sha256: 521fd2c1ba8559d1fa4910abcbd3398c4d61dd8f5de119902989a8bfae404e71
+  sha256: deb519a2422782062e5f2d400709fd64e94b4ebff1019f105be84eeebdbe57a4
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

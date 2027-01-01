@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents
   file: engineering/engineering-desktop-app-engineer.md
-  sha256: 01b103bae349f127726e2a37a06502aad9be64793e72331c5ff01db9b8fffd55
+  sha256: aadae54475480341ee9db1017bc19778596f80ff25092970dabc7fba75b1d951
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

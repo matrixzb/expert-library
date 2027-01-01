@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: awesome-claude-code-subagents
   file: categories/03-infrastructure/docker-expert.md
-  sha256: 42aacc5f7e9cce3aa8950d25c55ebae7261262785681ff61f7ef37f7e39499e2
+  sha256: b5a8a53f0d55756dc0fcd4d370ef7a3cd0174ecabb758b6da9df12f5a26000a9
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

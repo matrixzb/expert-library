@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: specialized/lsp-index-engineer.md
-  sha256: 5a4aa3cd4519f31e91c9d7d62951ab6a73edb3c40511b483fc700980a9e42457
+  sha256: d0257f650e840500cb56e2130d01be5c6b1aa493460e7ee375762ceabf092413
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

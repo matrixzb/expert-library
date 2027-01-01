@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: support/support-infrastructure-maintainer.md
-  sha256: 1811e0a6c37d0206a4837271a7b5af5b486e69c690cdbfcc6166ba9786281e2b
+  sha256: 28c783b8f7500393b5081e629830d4eae274c8311b80e03301e4ce13482434bc
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

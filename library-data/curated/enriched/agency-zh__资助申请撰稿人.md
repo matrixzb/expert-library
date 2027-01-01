@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: specialized/grant-writer.md
-  sha256: 8c1a74ce895b67228475d9e742984b336bc58dd99eadefbda15ff10f039a286a
+  sha256: 7318bb833cfd63c489699ae34d9f420b5532d893f40056bea6d5bc27d997a2f5
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

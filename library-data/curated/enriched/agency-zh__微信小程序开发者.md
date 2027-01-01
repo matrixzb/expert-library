@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: engineering/engineering-wechat-mini-program-developer.md
-  sha256: d9a32063f86864f9c35f91df113d042e97278ffbe038ec92ba18d4eb625ccfcd
+  sha256: a3a30787535e7d3698dc49c947835ef93bf851eab064609ac3cb9ed9659716d0
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

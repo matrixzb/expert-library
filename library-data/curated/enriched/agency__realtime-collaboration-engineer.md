@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents
   file: engineering/engineering-realtime-collaboration-engineer.md
-  sha256: 08ab1a6a421a435fd5fffa9f03720566bd95fcda17c06eeff6e056d482e96a2a
+  sha256: 79b1fa3544a7f768ca3702b8b41f2969c9ea14ddb73c7fe349fc652219f91a75
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

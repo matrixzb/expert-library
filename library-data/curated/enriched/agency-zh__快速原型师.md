@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: engineering/engineering-rapid-prototyper.md
-  sha256: 6f8b18a7f612b0563401d4c101f64414aba12dc5e19812b2bf7329f7943eb50b
+  sha256: 97e3a8cd7436e8dd4742dc13c6c2cf129898188cab792574cab2fac27be13685
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

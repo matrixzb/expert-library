@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents
   file: engineering/engineering-knowledge-graph-engineer.md
-  sha256: 4d6eff6c2dac6b2950cc66a2708f3ec29ef5bb776cfa209858e8dc1a4b9a76b3
+  sha256: 5c01d27d814425a6f72e55bbf14011e8bbdbd088ec2e7854675d8c39dd3f8185
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

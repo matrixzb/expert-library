@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents
   file: engineering/engineering-i18n-engineer.md
-  sha256: 913c72b65eca4af13d2edadf4b53acff63df91715c7c446a63cea75a9a14f007
+  sha256: 4239debe839a7ba60ad1339bb5527e816dda87a6ff3e1fa4caddd838b56917fc
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

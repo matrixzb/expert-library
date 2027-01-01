@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: marketing/marketing-agentic-search-optimizer.md
-  sha256: 5fb0f3056ced9f0c0a88b9359e78801963644279f7c48ba998773feee66473c8
+  sha256: 489875cf41dab19802924cab2a1572c4138ca50482b552dc63b0b5d7a58ce519
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

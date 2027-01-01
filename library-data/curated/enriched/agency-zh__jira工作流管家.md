@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: project-management/project-management-jira-workflow-steward.md
-  sha256: 27046242b82d98e92fd11d49fececabf7d555d5ec704c22aa3485d750d8d9c4f
+  sha256: 79ec16ac95bd3cc600cc85a1e70f9d292c4fa69c7abfc8018378a3e5c7e7d509
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

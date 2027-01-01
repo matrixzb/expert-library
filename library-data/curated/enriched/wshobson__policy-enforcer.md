@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: wshobson-agents
   file: plugins/protect-mcp/agents/policy-enforcer.md
-  sha256: 06fa6f8a86cfec953fbdeb2023bd0a75c3d18dbd809c6148a2062b22a34975ce
+  sha256: 2e8df87502e075fc325f2266682a228a62badf1273d6cfa3070fe23887c5bb57
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

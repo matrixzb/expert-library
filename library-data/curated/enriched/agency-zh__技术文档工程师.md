@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: engineering/engineering-technical-writer.md
-  sha256: 736c31430de535e3bbbf3231244d537358eb35fbc8b5615887a69cf0534dac6d
+  sha256: 32bf766672468d0373b93855f7553078d566bfeafdc508c9db0c5cd6c3d36bfd
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

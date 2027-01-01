@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: support/support-analytics-reporter.md
-  sha256: 50851236ca1ed8a14002592795b1a6ee6e3c0957779f0788910449538476c204
+  sha256: 78c2d1458060dc23548e980985c3e27f03a843c0c0eb7999125a57c14d0188f7
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

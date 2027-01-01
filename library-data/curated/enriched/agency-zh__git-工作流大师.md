@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: engineering/engineering-git-workflow-master.md
-  sha256: b7059fff11988e6ab36355ad2eced5741dcee55188edbf9fedf798ab74cc2bb7
+  sha256: d2f23d0aa97c6424f689341f669745ae34f165e704ade835fea577ffd2de3699
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

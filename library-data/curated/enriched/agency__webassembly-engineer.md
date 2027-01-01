@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents
   file: engineering/engineering-webassembly-engineer.md
-  sha256: 013afbdab6688dfd278815e0ded8f2ce38580de2ee7e3b09d5974ca2f72c0b44
+  sha256: 746f387160d62d9d13a78c75c20a7f14607fe45cec1fd20f48848e89c5429ed4
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

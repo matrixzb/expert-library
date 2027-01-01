@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: engineering/engineering-autonomous-optimization-architect.md
-  sha256: 127db14dc99315b16283da3aff1f286277f1408c2da3d690ba2111441fc1cdde
+  sha256: cbe278f3b2060c7dd28160d3e1f1aad2028aa990551e90ecc91d0d261969706e
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

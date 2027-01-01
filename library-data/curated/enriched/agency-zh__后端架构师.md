@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: engineering/engineering-backend-architect.md
-  sha256: 8fe4312fa28978e6939d77cb09170b6fbb3b353306a6f55595f6ca27d56e6793
+  sha256: 02e68d213d08b12904df18dbcf90d87eda877844d2e9ff1887ac1b53a02e1712
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

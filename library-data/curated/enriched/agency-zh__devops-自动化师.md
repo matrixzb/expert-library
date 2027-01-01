@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: engineering/engineering-devops-automator.md
-  sha256: ea09f7bf48628a20b1132cc45d1510933c98be441c35f7fa77fecabd9576147d
+  sha256: fa6b9dc5c45556bd0ff5cd619fcc834185fa0c4933878c48a3268436f7d84042
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

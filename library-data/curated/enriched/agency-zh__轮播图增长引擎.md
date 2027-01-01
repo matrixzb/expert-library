@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: marketing/marketing-carousel-growth-engine.md
-  sha256: 8522387fc4212079816ce687a4611928de28c21eca1f8e1c9317bdb86ad75b30
+  sha256: 150b83539fe1fec5afb3f838f7991fda643957761d4ac56e3c3d16148f8638b5
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: testing/testing-performance-benchmarker.md
-  sha256: b57b5ca8efb40502dee8d44f59e7e0288aec3674e34f7553ade6398f87c07e70
+  sha256: 4b3e3fb49eea9dde52f135c8c8aeab244910008a91f17a602fc0eeb606def34a
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

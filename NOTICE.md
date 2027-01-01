@@ -14,6 +14,7 @@
 | bundled-core | 本库自有核心专家 | — | — | 11 |
 
 > 每个 roster 条目带 `source` / `file`（上游路径）/ `sha256`（上游文件钉定哈希），可逐条溯源到上游 commit。
+> enriched frontmatter origin.sha256＝正文当前反映的上游文件钉定哈希：synced＝roster.sha256；kept≠roster.sha256（有意分叉标志）；物理删除的 shadowed 条目保留历史值。
 
 ## 策展增强（本库自有）
 

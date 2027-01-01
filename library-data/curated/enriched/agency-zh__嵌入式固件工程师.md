@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: engineering/engineering-embedded-firmware-engineer.md
-  sha256: 9f0e73007ba56460154c3cd0e2e691c69053b73d6fa816ed70c51bbb197abf2f
+  sha256: 74fbcafc6621eaf37bfef43fb8a467e4897c6613c7c313ccd5ec0766d55db193
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

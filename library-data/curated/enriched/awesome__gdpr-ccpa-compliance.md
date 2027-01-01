@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: awesome-claude-code-subagents
   file: categories/04-quality-security/gdpr-ccpa-compliance.md
-  sha256: 71792aa0efbff1951e486a24219d975cd1ed1a32add183c38ae4efcba88b3033
+  sha256: 876cb77b954aae5d2a05998f539b4d16b3d86f2e8a8d63d351aa1ddd41c46fbe
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

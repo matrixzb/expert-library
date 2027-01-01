@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: specialized/specialized-developer-advocate.md
-  sha256: 993ab3f4757fa140a21a2fe2b72d057c2250bc56a8817401d64ecb07dc48c6f4
+  sha256: 8cc7744f37a71e192e13efa93a72ce1f615e12aa60b697850c474bfffea457bd
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

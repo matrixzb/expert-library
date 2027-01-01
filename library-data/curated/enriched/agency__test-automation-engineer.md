@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents
   file: testing/testing-test-automation-engineer.md
-  sha256: 479ba12efa5c19e87b60e3b154170c124ac38c46b95c342f0e3b62537113c0a7
+  sha256: 4299d038e88387546d645ccbe767b1dfdb7de10da55eba1ab103149972cd2b9b
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

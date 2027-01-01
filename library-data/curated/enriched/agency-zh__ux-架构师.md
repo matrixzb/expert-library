@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: design/design-ux-architect.md
-  sha256: d53059c7e304bf9d3023e55686b80981ccc0829e6610e94fe0f43b4f0e97f2ef
+  sha256: 85bd7ae98e228924cc6039533d23a3b019a6a5d8c9b22840d925d651f5cc7e23
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

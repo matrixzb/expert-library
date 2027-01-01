@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: engineering/engineering-solidity-smart-contract-engineer.md
-  sha256: f278652abb896ac1004c96fb503db77b58dc3a30ffe62c408cd4eea2e1eee061
+  sha256: 48f4da797dff589139d869613eec8e645c6c06952e145ed1646334a5440bc5f7
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

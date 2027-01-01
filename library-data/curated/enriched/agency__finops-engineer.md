@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents
   file: engineering/engineering-finops-engineer.md
-  sha256: 54134b5d3e3bf59db0de7a42b1246ea3a6ad771133d946670f4211e424c33aba
+  sha256: 2971ce273c45e96002127fd8456cfcb3dce761595aab5b6428cd1f5036dc9cd1
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: marketing/marketing-private-domain-operator.md
-  sha256: 29f03c71c98542a14c20a597d3aafb53be733bd71a3ca4c3118bd85571820b92
+  sha256: b660224e2fdd945e60789e3b138985ae12126b2aac4f42597e8c804cf407defb
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

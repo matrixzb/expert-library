@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: support/support-finance-tracker.md
-  sha256: 4871b13c47029b935f9dbc606f5dfcefb283e91ec3d660c0bc3a539be5d0b2d6
+  sha256: ca227726f060c2a56ff5c7efd50654f31b13a3ce4269a11d3fe0b432067948bb
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

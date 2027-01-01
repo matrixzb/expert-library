@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents
   file: engineering/engineering-identity-access-engineer.md
-  sha256: f37ea9df4e87d468fe2e34e29fc78fc508e717ae69d5bf4187a09375e842eedf
+  sha256: 803b047d1b838fba2687a95bf2b8528cee86cf744130037f8380b1cc172c3f8e
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

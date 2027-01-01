@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: specialized/accounts-payable-agent.md
-  sha256: 3aff261babadf1c9b5fe44b84324a3a7f8aacb97058e7b2ddcf876f5ee825bc9
+  sha256: 34df477a09fda1f967679e449803a0ba1f46eac33f15f692b68a6779bd1445ae
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

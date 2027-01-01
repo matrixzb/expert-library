@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents
   file: engineering/engineering-payments-billing-engineer.md
-  sha256: b07c4e97ee1c23aec7fdacc79ffd39a0fcee73fef46700f82970be240dad9f5e
+  sha256: ce47609b6805087e2f731ea62f69edffaf61e1968049042e2ca3d225d4392b40
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

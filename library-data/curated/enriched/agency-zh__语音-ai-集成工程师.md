@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: engineering/engineering-voice-ai-integration-engineer.md
-  sha256: 03061c19819ee0b7b06aa700bd6e0ff8ba2ced5826d274eb4936e6db6d166dde
+  sha256: 3697400f561c7cd752f56fd3ec353b4174f2a463033f551109d2dafab370c1a8
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

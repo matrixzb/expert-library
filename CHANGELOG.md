@@ -2,6 +2,10 @@
 
 本库遵循语义化版本。版本号见 [`VERSION`](VERSION)。
 
+## 0.5.1 — 2027-01-02
+
+- origin.sha256 溯源口径修正＋文档化：synced 68 条 enriched origin.sha256 批量前移至新 HEAD 哈希（＝roster.sha256，origin==roster 恒成立）；kept 15 条保留旧值（origin≠roster 即有意分叉标志）；meigen×3 保留历史值；口径文档化于 NOTICE.md sha256 段落。
+
 ## 0.5.0 — 2027-01-02
 
 **上游刷新收官：钉定前移＋sha256 全量对齐（13 位新专家收录、153 变更处置、meigen shadow、qa 改名）。**

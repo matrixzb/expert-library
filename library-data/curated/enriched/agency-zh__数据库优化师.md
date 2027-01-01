@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: engineering/engineering-database-optimizer.md
-  sha256: 65eae661bdc52becc21df2e2f40785023c089eb5bad4ce8319bacb344ebfdaeb
+  sha256: 28f99980aa8d4d1074ea3c72dc8d44fbeb1f43d651eea944049dbbe149ce4849
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

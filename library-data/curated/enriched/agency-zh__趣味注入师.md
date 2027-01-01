@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: design/design-whimsy-injector.md
-  sha256: 392e093fefa2c123ee9c8fe6f462a21e1a640ba6caa25e83512ac10912d88bd9
+  sha256: d086769105541a667c76fef5c3894d15b7ec87752c55ba8a0abcc1a7955ff658
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents
   file: engineering/engineering-database-reliability-engineer.md
-  sha256: a25e100eb5ada1b26a9b01ce82822c967dfabc09772bd4e3803dfc0a4382a247
+  sha256: 0096dc3c1b31e33814c509fda43853cc77cef6252bb94da527b833be13b53a5a
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

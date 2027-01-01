@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: security/security-threat-intelligence-analyst.md
-  sha256: ef386e8e922030df5c3bc9e08c5d0992164893ebf9e0dd23ec91222a262c9d0c
+  sha256: c639d328770329483b9c7cdfd749d5545a9ea40f15d67f2eb5a208847795f3c4
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

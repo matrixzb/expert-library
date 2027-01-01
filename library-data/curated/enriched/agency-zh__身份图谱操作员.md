@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: specialized/identity-graph-operator.md
-  sha256: 2762e8563a4f5f2c896b6d10eca6016d3dae7b51705a697c8a30169bba4c9789
+  sha256: 2065fc9210bfb6ae52875609694c1195dd0ee04d0574a953107edeb418246bd8
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: wshobson-agents
   file: plugins/protect-mcp/agents/receipt-verifier.md
-  sha256: 20918043344659b2946006e1543b667d2757a9fff67c597aca99082f183b8172
+  sha256: 05a0db8ecd4306436747c4b9f16ab107e2912e5f162ae63d75b9b0691d47cd3d
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

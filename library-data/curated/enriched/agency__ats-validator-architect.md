@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents
   file: engineering/engineering-ats-validator-architect.md
-  sha256: b2514fc107f8f8287401969dbf4030e70c9b4484162d5025d538af1c2c63882a
+  sha256: 742c17d1885f4345c366a4050e12e3b61711f38dc576a24fe365ed3ee7f266d5
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

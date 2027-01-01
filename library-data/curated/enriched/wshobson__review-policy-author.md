@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: wshobson-agents
   file: plugins/review-agent-governance/agents/review-policy-author.md
-  sha256: 8895ecc87159dd0c1f3642a7a464c4c5990324f81306b8fb3cf67577ac335ce1
+  sha256: 6e2d88527bb3cb453d23295a8ecd0c565258a95f2b435c2fb6cd51f537ac9031
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

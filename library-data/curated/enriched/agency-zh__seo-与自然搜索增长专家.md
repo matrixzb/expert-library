@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: marketing/marketing-seo-specialist.md
-  sha256: 0bd33aa3b4cdf132e34c5be61103cf7e4cb2d4e4f31a42acc66ca3dde3511570
+  sha256: 26feb253d855a8dadf698ca9387c74ebe26d83b4b6a4b62788fc63432fd53954
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents
   file: engineering/engineering-universal-document-compiler.md
-  sha256: 53c755d4ea1dfb083fd94b8d3cb16f8a8584e04adabdb3350b46f8ec1280119d
+  sha256: 70c47b2a1edfa10dd3b3206d22516565a4d3e134f6ca92e086770e2d088ea6f0
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents
   file: engineering/engineering-pdf-engine-architect.md
-  sha256: 8ca4ccb119fdb0d5f20f385d72b45d14e941a11073b95cedba254e0e74869dc9
+  sha256: 367dd859aeda52d2a3de6ffd33b8c38eac625e884a2f71574a73d38350f8f457
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

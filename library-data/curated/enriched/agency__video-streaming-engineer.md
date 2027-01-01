@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents
   file: engineering/engineering-video-streaming-engineer.md
-  sha256: a07dca52d7882ac55af9128fffd66c8a753d4c44170da19abffc51710dea9a11
+  sha256: 7abdbe217f43c41c7d0563d28683d44855a0e8c8871e7874ecd3deb31a543df0
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

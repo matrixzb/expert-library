@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: game-development/technical-artist.md
-  sha256: cd3deb32f80601800bf0baa41bb38075c16fe44f75f1f058793f8230713a3564
+  sha256: 4baf66c63d56c0cc8fe34e10cf79cc32cf9bbec48f25e4d32b076ad175fba950
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

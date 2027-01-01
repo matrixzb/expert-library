@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: engineering/engineering-feishu-integration-developer.md
-  sha256: 850dcd4cf628ce15b99ca4f82e47e1b03898222601dcc6ba762b8dcca12f4af5
+  sha256: 9b8c4c3c4df42103f5b5bee646ea4ba0058470cc627f29ffd0ff2c5fe9aeff08
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

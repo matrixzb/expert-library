@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents
   file: security/security-secrets-credential-engineer.md
-  sha256: 5a52e4c1045d8805c74414cfb334bb80da429fd191b987bdd8889ee60ca7561b
+  sha256: 356c73f5feb867b3e0d3c58d463a98f5f1b241709ff9dc9e64a5bd6d91457484
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

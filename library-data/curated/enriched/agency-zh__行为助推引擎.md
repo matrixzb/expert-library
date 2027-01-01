@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: product/product-behavioral-nudge-engine.md
-  sha256: a8d0c3792c39f129c94a5b35db4063d45de4bf327f28b1b270f2f803ad063734
+  sha256: 0c45e6425736f6b5b7ff04a7d80936655def2e622710330f022f0abe3a0dc426
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

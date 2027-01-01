@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: wshobson-agents
   file: plugins/backend-development/agents/temporal-python-pro.md
-  sha256: b6fdb652017d5ada64c32768c4e58d3b440468144748eba0404f817cac0c92cc
+  sha256: 46b5cda8d8e1be95ae5c3a71a5d60b996fb1106aa5b2d7ce3c06b3ddce68a7d8
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

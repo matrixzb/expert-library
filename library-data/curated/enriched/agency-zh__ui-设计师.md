@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: design/design-ui-designer.md
-  sha256: 281edf2c63124b5762bf01a6995087a3734a186d65135bc0d80218d7ef659684
+  sha256: df5e762b07c20fa8724c2f465de8974e0e98fb88b3824a8ba3bdf7245ba03a10
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

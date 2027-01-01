@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: supply-chain/supply-chain-strategist.md
-  sha256: 6a6954c651a88577a31967f2ac47d4e660986834c254d72601fab2ad171de853
+  sha256: 8ffb8159439813bce0a0a45b9fc25d9f4b2b127a5844b3b50c1f38d0dc99a0a2
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

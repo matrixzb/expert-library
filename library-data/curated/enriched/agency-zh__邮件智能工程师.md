@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: engineering/engineering-email-intelligence-engineer.md
-  sha256: 35e50b8c7bad830313972aaa938065c9cef69b29f270bbc095f69aebae03d458
+  sha256: fa1e4a01f88f0de0a0aabd4173c34fee6d196b4142423a9dd5d4824364aed526
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: wshobson-agents
   file: plugins/social-publishing/agents/social-publishing-publisher.md
-  sha256: 2a141bd9fb3299f0e48b8e69aaa14aeb5f8cf0154dfd560e6cd2b26d1bce4731
+  sha256: 60e753399fc3baa9392bc902bc6e452ee96f6e2ffa59d32abf5119f4a4d0ebe6
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

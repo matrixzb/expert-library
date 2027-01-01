@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: engineering/engineering-incident-response-commander.md
-  sha256: 9ae5d1f2e80e987b5c9117ad06e5d1058056ce463ea05596db2852f1266e55b6
+  sha256: d3b61ebb78e64eaba87b46df73e3d679f667412129795498f19b07c9413ddc0a
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

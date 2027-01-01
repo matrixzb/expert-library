@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: specialized/specialized-model-qa.md
-  sha256: ab5aa0be831708b1a26eca06b45456a540ed4e080847ef0e295cf73b7177254e
+  sha256: 4e16813b11cdebb8c080d63f67df60e861dd63245a52729b133a948b9083b6a3
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z

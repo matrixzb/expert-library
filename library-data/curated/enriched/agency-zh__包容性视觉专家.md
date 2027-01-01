@@ -23,7 +23,7 @@ enabled: true
 origin:
   source: agency-agents-zh
   file: design/design-inclusive-visuals-specialist.md
-  sha256: 81b29599264658a1c44730dfae08e76db136f6fc057258cf867eec72033210cd
+  sha256: c4f0b6bad8fdafaea9a80338287b02e414afc41f889943278756de5640efb49b
   imported_from_ref: ""
   collected_at: 2026-11-30T16:49:50.449Z
   upstream_changed_at: 2026-11-30T16:49:50.449Z
