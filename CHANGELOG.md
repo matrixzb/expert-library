@@ -2,6 +2,13 @@
 
 本库遵循语义化版本。版本号见 [`VERSION`](VERSION)。
 
+## 0.5.2 — 2027-01-02
+
+- meigen enriched 物理删除：上游 meigen-ai-design 插件已移除，3 个 shadowed 条目
+  （wshobson__gallery-researcher / image-generator / prompt-crafter）的 enriched 人设稿删除、
+  roster enriched 字段置 null（溯源字段 shadowed/merged_into/dedup_phase 不动）；
+  主人 2027-01-02 批准（item #38，阶段 3 遗留项），git 历史可恢复。
+
 ## 0.5.1 — 2027-01-02
 
 - origin.sha256 溯源口径修正＋文档化：synced 68 条 enriched origin.sha256 批量前移至新 HEAD 哈希（＝roster.sha256，origin==roster 恒成立）；kept 15 条保留旧值（origin≠roster 即有意分叉标志）；meigen×3 保留历史值；口径文档化于 NOTICE.md sha256 段落。
